@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,700&display=swap" rel="stylesheet">
 <title>Grade 9 · Week 1 — Arguing a Position | Full Reference</title>
 <style>
 :root {
@@ -24,7 +27,7 @@
   --concrete:    #7F8C8D;
 }
 *{box-sizing:border-box;margin:0;padding:0;}
-body{background:var(--paper);color:var(--ink);font-family:Cambria,Georgia,serif;font-size:16.5px;line-height:1.78;}
+body{background:var(--paper);color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:16.5px;line-height:1.78;}
 .wrap{max-width:940px;margin:0 auto;padding:0 24px 80px;}
 .progress-track{position:sticky;top:0;height:4px;background:var(--paper-line);z-index:100;}
 .progress-fill{height:100%;width:0;background:var(--red);transition:width .1s;}
@@ -34,30 +37,23 @@ body{background:var(--paper);color:var(--ink);font-family:Cambria,Georgia,serif;
 .divide{position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--red);opacity:0.18;}
 .masthead::after{content:'';position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(to right,var(--red),var(--sage));}
 .masthead-inner{max-width:892px;margin:0 auto;position:relative;z-index:1;}
-.eyebrow{font-family:Arial,sans-serif;font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--red);margin:0 0 12px;font-weight:bold;}
-h1.title{font-family:Cambria,Georgia,serif;font-size:36px;line-height:1.1;color:var(--white);margin:0 0 16px;max-width:700px;}
-.masthead-meta{display:flex;gap:28px;flex-wrap:wrap;font-family:Arial,sans-serif;font-size:13px;color:#6B8096;margin-top:14px;}
+.eyebrow{font-family:'Inter',Arial,sans-serif;font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--red);margin:0 0 12px;font-weight:bold;}
+h1.title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:36px;line-height:1.1;color:var(--white);margin:0 0 16px;max-width:700px;}
+.masthead-meta{display:flex;gap:28px;flex-wrap:wrap;font-family:'Inter',Arial,sans-serif;font-size:13px;color:#6B8096;margin-top:14px;}
 .masthead-meta span{color:var(--white);font-weight:bold;}
-.versus{position:absolute;right:40px;top:50%;transform:translateY(-50%);font-family:Cambria,serif;font-size:72px;font-weight:bold;color:var(--white);opacity:.05;letter-spacing:-.04em;line-height:1;}
-
-/* DIVIDER BAND */
-.debate-band{display:flex;height:32px;margin:0 -24px;}
-.debate-band .side{flex:1;display:flex;align-items:center;padding:0 20px;font-family:Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.12em;text-transform:uppercase;}
-.debate-band .pro{background:var(--sage);color:var(--white);justify-content:flex-end;}
-.debate-band .con{background:var(--red);color:var(--white);}
-
+.versus{position:absolute;right:40px;top:50%;transform:translateY(-50%);font-family:'Playfair Display',Cambria,Georgia,serif;font-size:72px;font-weight:bold;color:var(--white);opacity:.05;letter-spacing:-.04em;line-height:1;}
 /* TOC */
 .toc{background:var(--white);border-radius:10px;margin-top:-12px;padding:22px 28px;box-shadow:0 4px 20px rgba(28,43,58,.13);position:relative;z-index:2;}
-.toc h2{font-family:Arial,sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--concrete);margin:0 0 12px;}
+.toc h2{font-family:'Inter',Arial,sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--concrete);margin:0 0 12px;}
 .toc ol{margin:0;padding-left:18px;columns:2;column-gap:32px;font-size:14px;line-height:1.65;}
 .toc li{margin-bottom:5px;}
-.toc a{color:var(--slate-mid);text-decoration:none;font-weight:bold;font-family:Arial,sans-serif;}
+.toc a{color:var(--slate-mid);text-decoration:none;font-weight:bold;font-family:'Inter',Arial,sans-serif;}
 .toc a:hover{color:var(--red);text-decoration:underline;}
 
 /* SECTIONS */
 .tab-section{margin-top:50px;}
 .tab-header{display:flex;align-items:center;gap:14px;margin-bottom:6px;flex-wrap:wrap;}
-.tab-badge{font-family:Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.1em;text-transform:uppercase;border-radius:5px;padding:5px 12px;white-space:nowrap;}
+.tab-badge{font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.1em;text-transform:uppercase;border-radius:5px;padding:5px 12px;white-space:nowrap;}
 .tb-engage{background:var(--slate);color:var(--white);}
 .tb-context{background:var(--slate-soft);color:var(--white);}
 .tb-notice{background:var(--slate-mid);color:var(--white);}
@@ -68,29 +64,29 @@ h1.title{font-family:Cambria,Georgia,serif;font-size:36px;line-height:1.1;color:
 .tb-together{background:var(--gold);color:var(--white);}
 .tb-explore{background:#6A3D8F;color:var(--white);}
 .tb-ref{background:var(--slate);color:var(--white);}
-h2.tab-title{font-family:Cambria,Georgia,serif;font-size:22px;color:var(--ink);}
+h2.tab-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:22px;color:var(--ink);}
 .tab-rule{border:none;border-top:1.5px solid var(--paper-line);margin:12px 0 22px;}
 
 /* CARDS */
 .card{background:var(--white);border-radius:10px;padding:22px 26px;margin-bottom:20px;box-shadow:0 2px 10px rgba(28,43,58,.07);}
-.card h3{font-family:Cambria,serif;font-size:17px;margin:0 0 10px;color:var(--ink);}
+.card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:17px;margin:0 0 10px;color:var(--ink);}
 .card p{margin:0 0 10px;}
 .card p:last-child{margin-bottom:0;}
 
 /* HOOK */
 .hook-box{background:var(--slate);border-radius:10px;padding:28px 32px;margin-bottom:20px;border-bottom:4px solid var(--red);}
-.hook-box h3{font-family:Cambria,serif;font-size:20px;color:var(--white);margin:0 0 12px;}
+.hook-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:20px;color:var(--white);margin:0 0 12px;}
 .hook-box p{color:#A0B4C4;margin:0 0 10px;font-size:15.5px;}
 .poll{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;}
-.poll-opt{border:2px solid var(--red);color:var(--red);border-radius:999px;padding:8px 18px;font-size:13.5px;font-weight:bold;cursor:pointer;background:transparent;font-family:Arial,sans-serif;transition:all .15s;}
+.poll-opt{border:2px solid var(--red);color:var(--red);border-radius:999px;padding:8px 18px;font-size:13.5px;font-weight:bold;cursor:pointer;background:transparent;font-family:'Inter',Arial,sans-serif;transition:all .15s;}
 .poll-opt.sage{border-color:var(--sage);color:var(--sage);}
 .poll-opt:hover,.poll-opt.selected{background:var(--red);color:var(--white);border-color:var(--red);}
 .poll-opt.sage:hover,.poll-opt.sage.selected{background:var(--sage);color:var(--white);border-color:var(--sage);}
-.poll-result{margin-top:12px;font-size:13.5px;color:#A0B4C4;display:none;font-family:Arial,sans-serif;}
+.poll-result{margin-top:12px;font-size:13.5px;color:#A0B4C4;display:none;font-family:'Inter',Arial,sans-serif;}
 
 /* OP-ED DOCUMENTS */
 .oped{border-radius:10px;overflow:hidden;margin-bottom:22px;box-shadow:0 4px 16px rgba(28,43,58,.10);}
-.oped-header{padding:14px 24px;font-family:Arial,sans-serif;font-size:12px;display:flex;align-items:center;justify-content:space-between;}
+.oped-header{padding:14px 24px;font-family:'Inter',Arial,sans-serif;font-size:12px;display:flex;align-items:center;justify-content:space-between;}
 .oped-header.pro{background:var(--sage);color:var(--white);}
 .oped-header.con{background:var(--red);color:var(--white);}
 .oped-author{font-weight:bold;font-size:15px;}
@@ -98,7 +94,7 @@ h2.tab-title{font-family:Cambria,Georgia,serif;font-size:22px;color:var(--ink);}
 .oped-body{background:var(--white);padding:26px 30px;}
 .oped-body p{margin:0 0 14px;font-size:15.5px;line-height:1.78;}
 .oped-body p:last-child{margin:0;}
-.oped-title{font-family:Cambria,serif;font-size:20px;font-weight:bold;color:var(--ink);margin:0 0 16px;border-bottom:2px solid var(--paper-line);padding-bottom:12px;}
+.oped-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:20px;font-weight:bold;color:var(--ink);margin:0 0 16px;border-bottom:2px solid var(--paper-line);padding-bottom:12px;}
 
 /* HIGHLIGHTS */
 .hl-red{background:var(--red-pale);color:var(--red);padding:1px 5px;border-radius:3px;font-weight:bold;}
@@ -107,21 +103,21 @@ h2.tab-title{font-family:Cambria,Georgia,serif;font-size:22px;color:var(--ink);}
 
 /* NOTICE */
 .notice-box{background:#FFFBF0;border:2px dashed var(--gold);border-radius:10px;padding:22px 26px;margin-bottom:20px;}
-.notice-box h3{font-family:Cambria,serif;font-size:18px;color:var(--gold);margin:0 0 14px;}
+.notice-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;color:var(--gold);margin:0 0 14px;}
 .notice-q{margin-bottom:14px;padding-left:30px;position:relative;font-size:15.5px;}
-.notice-q::before{content:'?';position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--gold);color:var(--white);font-size:13px;font-weight:bold;text-align:center;line-height:20px;font-family:Arial,sans-serif;}
-.reveal-btn{display:inline-block;margin-top:6px;background:none;border:1px solid var(--gold);color:var(--gold);border-radius:5px;padding:3px 10px;font-size:12px;cursor:pointer;font-family:Arial,sans-serif;transition:all .15s;}
+.notice-q::before{content:'?';position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--gold);color:var(--white);font-size:13px;font-weight:bold;text-align:center;line-height:20px;font-family:'Inter',Arial,sans-serif;}
+.reveal-btn{display:inline-block;margin-top:6px;background:none;border:1px solid var(--gold);color:var(--gold);border-radius:5px;padding:3px 10px;font-size:12px;cursor:pointer;font-family:'Inter',Arial,sans-serif;transition:all .15s;}
 .reveal-btn:hover{background:var(--gold);color:var(--white);}
 .notice-reveal{margin-top:8px;font-size:14px;color:var(--slate-mid);font-style:italic;border-left:3px solid var(--gold);padding-left:10px;display:none;}
 
 /* GRAMMAR BOXES */
 .grammar-box{background:var(--white);border-radius:10px;padding:26px 30px;margin-bottom:24px;box-shadow:0 2px 10px rgba(28,43,58,.07);}
-.grammar-box h3{font-family:Cambria,serif;font-size:21px;color:var(--red);margin:0 0 6px;}
+.grammar-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:21px;color:var(--red);margin:0 0 6px;}
 .grammar-box h3.sage{color:var(--sage);}
-.grammar-sub{font-family:Arial,sans-serif;font-size:14px;color:var(--concrete);margin:0 0 18px;font-style:italic;}
+.grammar-sub{font-family:'Inter',Arial,sans-serif;font-size:14px;color:var(--concrete);margin:0 0 18px;font-style:italic;}
 
 /* TABLES */
-table.rule-table{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:14.5px;font-family:Arial,sans-serif;}
+table.rule-table{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:14.5px;font-family:'Inter',Arial,sans-serif;}
 table.rule-table th{background:var(--slate);color:var(--white);padding:9px 13px;text-align:left;font-size:13px;}
 table.rule-table td{padding:9px 13px;border-bottom:1px solid var(--paper-line);vertical-align:top;}
 table.rule-table tr:nth-child(even) td{background:var(--sage-pale);}
@@ -131,112 +127,244 @@ table.rule-table tr:nth-child(even) td{background:var(--sage-pale);}
 .vs-col{border-radius:10px;overflow:hidden;}
 .vs-col.left{border-top-right-radius:0;border-bottom-right-radius:0;}
 .vs-col.right{border-top-left-radius:0;border-bottom-left-radius:0;}
-.vs-head{padding:10px 14px;font-family:Arial,sans-serif;font-size:12px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;color:var(--white);}
+.vs-head{padding:10px 14px;font-family:'Inter',Arial,sans-serif;font-size:12px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;color:var(--white);}
 .vs-head.red{background:var(--red);}
 .vs-head.sage{background:var(--sage);}
 .vs-body{padding:14px;background:var(--white);box-shadow:0 2px 8px rgba(28,43,58,.07);}
 .vs-body p{font-size:14px;margin:0 0 8px;line-height:1.6;}
 .vs-body p:last-child{margin:0;}
-.vs-divider{display:flex;align-items:center;justify-content:center;font-family:Cambria,serif;font-weight:bold;font-size:18px;color:var(--concrete);}
+.vs-divider{display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',Cambria,Georgia,serif;font-weight:bold;font-size:18px;color:var(--concrete);}
 
 /* EXAMPLE ROWS */
 .example-row{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;margin-bottom:10px;padding:10px 14px;background:var(--paper);border-radius:8px;}
 .example-row .mark{font-weight:bold;font-size:18px;}
 .example-row .mark.ok{color:var(--sage);}
 .example-row .mark.bad{color:var(--red);}
-.example-row .gloss{display:block;font-family:Arial,sans-serif;font-size:13px;color:var(--concrete);margin-top:3px;}
-.example-row .note{display:block;font-family:Arial,sans-serif;font-size:12.5px;color:var(--red);margin-top:3px;font-weight:bold;}
+.example-row .gloss{display:block;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--concrete);margin-top:3px;}
+.example-row .note{display:block;font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--red);margin-top:3px;font-weight:bold;}
 
 /* CHIP ROWS */
 .chip-row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;}
-.chip{background:var(--paper);border:1px solid var(--paper-line);border-radius:999px;padding:5px 14px;font-family:Arial,sans-serif;font-size:13.5px;color:var(--ink);}
+.chip{background:var(--paper);border:1px solid var(--paper-line);border-radius:999px;padding:5px 14px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;color:var(--ink);}
 .chip.red{background:var(--red-pale);border-color:var(--red);color:var(--red);}
 .chip.sage{background:var(--sage-pale);border-color:var(--sage);color:var(--sage);}
 .chip.gold{background:var(--gold-pale);border-color:var(--gold);color:var(--gold);}
 
 /* CONDITIONAL STRUCTURE BOX */
 .struct-box{border-radius:10px;overflow:hidden;margin:16px 0;}
-.struct-header{padding:10px 18px;font-family:Arial,sans-serif;font-size:12px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;}
+.struct-header{padding:10px 18px;font-family:'Inter',Arial,sans-serif;font-size:12px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;}
 .struct-row{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--paper-line);padding:2px;}
 .struct-cell{background:var(--white);padding:10px 14px;font-size:14px;}
-.struct-cell.label{font-family:Arial,sans-serif;font-weight:bold;font-size:12px;color:var(--concrete);text-transform:uppercase;letter-spacing:.06em;background:var(--paper);}
+.struct-cell.label{font-family:'Inter',Arial,sans-serif;font-weight:bold;font-size:12px;color:var(--concrete);text-transform:uppercase;letter-spacing:.06em;background:var(--paper);}
 
 /* VOCAB */
 .vocab-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:14px 0;}
 .vocab-card{background:var(--white);border-radius:8px;padding:14px 16px;border-left:4px solid var(--slate-mid);box-shadow:0 2px 8px rgba(28,43,58,.06);}
 .vocab-card.red{border-left-color:var(--red);}
 .vocab-card.sage{border-left-color:var(--sage);}
-.vocab-card .word{font-family:Cambria,serif;font-weight:bold;color:var(--ink);font-size:16px;}
-.vocab-card .pos{font-family:Arial,sans-serif;font-size:11px;color:var(--concrete);text-transform:uppercase;margin-left:6px;}
-.vocab-card .pron{font-family:Arial,sans-serif;font-size:13px;color:var(--concrete);margin-top:3px;}
+.vocab-card .word{font-family:'Playfair Display',Cambria,Georgia,serif;font-weight:bold;color:var(--ink);font-size:16px;}
+.vocab-card .pos{font-family:'Inter',Arial,sans-serif;font-size:11px;color:var(--concrete);text-transform:uppercase;margin-left:6px;}
+.vocab-card .pron{font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--concrete);margin-top:3px;}
 .vocab-card .def{font-size:14px;margin-top:5px;}
-.vocab-card .ex{font-family:Arial,sans-serif;font-size:13px;color:var(--concrete);margin-top:5px;font-style:italic;}
+.vocab-card .ex{font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--concrete);margin-top:5px;font-style:italic;}
 
 /* EXERCISES */
 .exercise{background:var(--white);border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(28,43,58,.07);}
-.ex-label{display:inline-block;font-family:Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;border-radius:4px;padding:3px 10px;margin-bottom:10px;}
+.ex-label{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;border-radius:4px;padding:3px 10px;margin-bottom:10px;}
 .ex-label.red{background:var(--red);color:var(--white);}
 .ex-label.sage{background:var(--sage);color:var(--white);}
 .ex-label.slate{background:var(--slate-mid);color:var(--white);}
 .ex-label.gold{background:var(--gold);color:var(--white);}
-.exercise h4{font-family:Cambria,serif;font-size:18px;margin:0 0 12px;color:var(--ink);}
-.exercise .instr{font-family:Arial,sans-serif;font-size:13.5px;color:var(--concrete);margin-bottom:14px;font-style:italic;}
+.exercise h4{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0 0 12px;color:var(--ink);}
+.exercise .instr{font-family:'Inter',Arial,sans-serif;font-size:13.5px;color:var(--concrete);margin-bottom:14px;font-style:italic;}
 .q-row{display:flex;align-items:baseline;gap:10px;margin-bottom:11px;flex-wrap:wrap;}
-.q-num{font-family:Arial,sans-serif;font-weight:bold;color:var(--red);min-width:22px;}
-.blank-input{border:none;border-bottom:2px solid var(--red);background:var(--paper);font-family:Cambria,serif;font-size:15px;padding:3px 8px;width:260px;color:var(--ink);}
+.q-num{font-family:'Inter',Arial,sans-serif;font-weight:bold;color:var(--red);min-width:22px;}
+.blank-input{border:none;border-bottom:2px solid var(--red);background:var(--paper);font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;padding:3px 8px;width:260px;color:var(--ink);}
 .blank-input:focus{outline:none;border-color:var(--sage);}
 .wide-input{width:100%;margin-top:6px;}
-.check-btn{background:var(--slate-mid);color:var(--white);border:none;border-radius:6px;padding:9px 22px;font-family:Arial,sans-serif;font-weight:bold;font-size:14px;cursor:pointer;margin-top:10px;transition:background .15s;}
+.check-btn{background:var(--slate-mid);color:var(--white);border:none;border-radius:6px;padding:9px 22px;font-family:'Inter',Arial,sans-serif;font-weight:bold;font-size:14px;cursor:pointer;margin-top:10px;transition:background .15s;}
 .check-btn:hover{background:var(--slate);}
-.feedback{margin-top:12px;font-family:Arial,sans-serif;font-size:14px;border-radius:6px;padding:10px 14px;display:none;}
+.feedback{margin-top:12px;font-family:'Inter',Arial,sans-serif;font-size:14px;border-radius:6px;padding:10px 14px;display:none;}
 .feedback.show{display:block;}
 .feedback.good{background:var(--sage-pale);color:var(--sage);}
 .feedback.bad{background:var(--red-pale);color:var(--red);}
-textarea.response-box{width:100%;min-height:110px;border-radius:8px;border:2px solid var(--paper-line);padding:12px 14px;font-family:Cambria,serif;font-size:15px;resize:vertical;background:var(--white);color:var(--ink);line-height:1.65;}
+textarea.response-box{width:100%;min-height:110px;border-radius:8px;border:2px solid var(--paper-line);padding:12px 14px;font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;resize:vertical;background:var(--white);color:var(--ink);line-height:1.65;}
 textarea.response-box:focus{outline:none;border-color:var(--sage);}
-.word-count{font-family:Arial,sans-serif;font-size:12px;color:var(--concrete);margin-top:5px;text-align:right;}
+.word-count{font-family:'Inter',Arial,sans-serif;font-size:12px;color:var(--concrete);margin-top:5px;text-align:right;}
 
 /* ACTIVATE */
 .activate-box{background:var(--gold);border-radius:10px;padding:26px 30px;margin-bottom:20px;}
-.activate-box h3{font-family:Cambria,serif;font-size:20px;color:var(--white);margin:0 0 12px;}
+.activate-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:20px;color:var(--white);margin:0 0 12px;}
 .activate-box p{color:var(--white);margin:0 0 10px;font-size:15.5px;}
 
 /* EXPLORE */
 .explore-card{background:#F4EDF9;border:1px solid #D5B8EA;border-radius:10px;padding:22px 26px;margin-bottom:18px;}
-.explore-card h3{font-family:Cambria,serif;font-size:17px;color:#6A3D8F;margin:0 0 10px;}
-.explore-tag{display:inline-block;font-family:Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;background:#6A3D8F;color:var(--white);border-radius:4px;padding:3px 9px;margin-bottom:10px;}
+.explore-card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:17px;color:#6A3D8F;margin:0 0 10px;}
+.explore-tag{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;background:#6A3D8F;color:var(--white);border-radius:4px;padding:3px 9px;margin-bottom:10px;}
 .explore-card ul{padding-left:20px;margin:10px 0 0;font-size:15px;}
 .explore-card li{margin-bottom:7px;}
 
 /* ANSWER KEY */
 .answer-key{background:var(--white);border-radius:10px;padding:26px 30px;margin-top:48px;border:2px solid var(--gold);box-shadow:0 4px 16px rgba(28,43,58,.10);}
-.ak-title{font-family:Cambria,serif;font-size:22px;color:var(--ink);margin:0 0 6px;}
-.ak-sub{font-family:Arial,sans-serif;font-size:13.5px;color:var(--concrete);margin:0 0 20px;font-style:italic;}
+.ak-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:22px;color:var(--ink);margin:0 0 6px;}
+.ak-sub{font-family:'Inter',Arial,sans-serif;font-size:13.5px;color:var(--concrete);margin:0 0 20px;font-style:italic;}
 .ak-section{margin-bottom:20px;}
-.ak-section h4{font-family:Arial,sans-serif;font-size:13px;font-weight:bold;letter-spacing:.07em;text-transform:uppercase;color:var(--red);margin:0 0 10px;border-bottom:1px solid var(--paper-line);padding-bottom:6px;}
+.ak-section h4{font-family:'Inter',Arial,sans-serif;font-size:13px;font-weight:bold;letter-spacing:.07em;text-transform:uppercase;color:var(--red);margin:0 0 10px;border-bottom:1px solid var(--paper-line);padding-bottom:6px;}
 .ak-item{display:grid;grid-template-columns:28px 1fr 1fr;gap:8px;padding:8px 4px;border-bottom:1px solid var(--paper-line);font-size:14px;}
 .ak-item:last-child{border-bottom:none;}
-.an{font-family:Arial,sans-serif;font-weight:bold;color:var(--red);}
+.an{font-family:'Inter',Arial,sans-serif;font-weight:bold;color:var(--red);}
 .av{font-weight:bold;color:var(--sage);}
-.anote{font-family:Arial,sans-serif;font-size:13px;color:var(--concrete);font-style:italic;}
+.anote{font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--concrete);font-style:italic;}
+
+/* INLINE ANSWER PANELS */
+.ak-inline{margin-top:12px;}
+.ak-toggle{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:bold;color:#946f10;background:transparent;border:1.5px solid #946f10;border-radius:6px;padding:9px 16px;cursor:pointer;min-height:40px;}
+.ak-toggle:hover{background:#946f10;color:var(--white);}
+.ak-panel{margin-top:10px;background:var(--white);border:1.5px solid #946f10;border-radius:8px;padding:12px 16px;}
+.ak-panel .ak-item{font-size:14px;}
 
 /* REF TABLE */
-table.ref-table{width:100%;border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px;}
+table.ref-table{width:100%;border-collapse:collapse;font-family:'Inter',Arial,sans-serif;font-size:14px;}
 table.ref-table th{background:var(--slate);color:var(--white);padding:10px 14px;text-align:left;font-size:13px;}
 table.ref-table td{padding:10px 14px;border-bottom:1px solid var(--paper-line);vertical-align:top;}
 table.ref-table tr:nth-child(even) td{background:var(--paper);}
 
 .wrapup{background:var(--slate);color:var(--white);border-radius:10px;padding:26px 30px;margin-top:40px;border-bottom:4px solid var(--red);}
-.wrapup h3{font-family:Cambria,serif;color:var(--red);margin:0 0 12px;font-size:18px;}
+.wrapup h3{font-family:'Playfair Display',Cambria,Georgia,serif;color:var(--red);margin:0 0 12px;font-size:18px;}
 .wrapup ul{padding-left:20px;margin:0;}
 .wrapup li{margin-bottom:7px;font-size:15px;color:#A0B4C4;}
 
 @media(max-width:600px){h1.title{font-size:26px;}.vocab-grid{grid-template-columns:1fr;}.toc ol{columns:1;}.ak-item{grid-template-columns:28px 1fr;}.ak-item .anote{grid-column:2;}.vs-table{grid-template-columns:1fr;}.vs-divider{display:none;}}
+
+/* ============================================================
+   SITE FRAME (added): fixed top nav + progress bar, slide-out
+   contents panel with creator branding, sticky section headers,
+   responsive & overflow fixes, footer, speaking/listening cards
+   ============================================================ */
+:root{--navh:52px;}
+html{scroll-behavior:smooth;}
+html{overflow-x:hidden;}
+body{overflow-x:hidden;padding-top:calc(var(--navh) + 4px);}
+[id]{scroll-margin-top:calc(var(--navh) + 20px);}
+img,svg,table{max-width:100%;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{overflow-wrap:break-word;word-break:break-word;}
+
+/* Progress bar: fixed, always visible below the nav */
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;z-index:120;}
+
+/* Top navigation bar */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--slate);color:#FFFFFF;display:flex;align-items:center;gap:10px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);}
+.nav-btn{min-width:44px;min-height:44px;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;transition:background .15s;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.75;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+/* Slide-out contents panel */
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:135;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:0;bottom:0;left:0;width:min(330px,88vw);background:#FFFFFF;z-index:140;transform:translateX(-103%);transition:transform .28s ease;display:flex;flex-direction:column;box-shadow:6px 0 28px rgba(0,0,0,.22);}
+.nav-panel.open{transform:translateX(0);}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--concrete);border-bottom:1px solid var(--paper-line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{flex:1;overflow-y:auto;padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--paper);color:var(--red);}
+/* Branding zone: visually separated from navigation */
+.nav-panel-brand{border-top:2px solid var(--paper-line);background:var(--paper);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--concrete);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--red);text-decoration:none;font-weight:600;}
+.nav-panel-brand a:hover{text-decoration:underline;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:11.5px;color:var(--concrete);}
+
+/* Sticky section headers: current section title stays visible */
+.tab-header{position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--paper);padding:10px 0 8px;}
+
+/* Scrollable table wrapper with mobile hint */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;}
+.table-scroll table{max-width:none;}
+.table-scroll.has-overflow{background:linear-gradient(to left,rgba(0,0,0,.12),rgba(0,0,0,0) 26px) right center / 26px 100% no-repeat;}
+.table-scroll.has-overflow::before{content:'scroll \2192';display:block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--concrete);text-align:right;padding:0 6px 4px;}
+
+/* Speaking & Listening sections */
+.tb-speak{background:var(--sage);color:#FFFFFF;}
+.tb-listen{background:#946f10;color:#FFFFFF;}
+.section-intro{font-family:'Inter',Arial,sans-serif;font-size:14.5px;color:var(--concrete);margin:0 0 18px;line-height:1.65;}
+.speak-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--sage);}
+.speak-type{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--sage);margin-bottom:8px;}
+.speak-card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0 0 10px;color:var(--ink);}
+.speak-card p{margin:0 0 10px;}
+.speak-card ul{margin:0 0 10px 20px;padding:0;}
+.speak-card li{margin-bottom:6px;}
+.speak-how{background:var(--paper);border-radius:8px;padding:12px 16px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:12px;}
+.media-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid #946f10;}
+.media-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px;}
+.media-head h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0;color:var(--ink);}
+.media-platform{font-family:'Inter',Arial,sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#946f10;}
+.media-card p{margin:0 0 10px;}
+.media-task{border-left:3px solid #946f10;background:var(--paper);padding:10px 14px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:10px;border-radius:0 8px 8px 0;}
+.tip-box{border:2px dashed var(--sage);border-radius:10px;padding:18px 22px;background:#FFFFFF;margin-top:6px;}
+.tip-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;margin:0 0 10px;color:var(--sage);}
+.tip-box ul{margin:0 0 0 20px;padding:0;}
+.tip-box li{margin-bottom:6px;font-size:14.5px;}
+
+/* Footer */
+.site-footer{background:var(--slate);color:#FFFFFF;margin-top:56px;padding:34px 24px 40px;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;opacity:.88;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-links a:hover{border-bottom-color:#FFFFFF;}
+.footer-dot{opacity:.5;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.72;margin:0;}
+
+/* Mobile refinements (375px-safe) */
+@media(max-width:600px){
+  .masthead{padding:34px 20px 28px;}
+  .grammar-box,.card{padding:20px 18px;}
+  .oped-body{padding:20px 18px;}
+  .speak-card,.media-card{padding:18px 16px;}
+  .check-btn,.reveal-btn,.rev-btn,.poll-opt{min-height:44px;}
+  .vs-table{grid-template-columns:1fr;}
+  .vs-divider{display:none;}
+  table.rule-table{font-size:13.5px;}
+  .nav-top{font-size:12px;}
+  .site-footer{padding:28px 18px 34px;}
+}
+
 </style>
 </head>
 <body>
+
+<!-- SECTION: Top Navigation Bar -->
+<header class="nav-bar" id="navBar">
+  <button class="nav-btn nav-hamburger" id="navHamburger" aria-label="Open contents menu" aria-expanded="false">&#9776;</button>
+  <div class="nav-brand">
+    <span class="nav-brand-week">Grade 9 · Week 1</span>
+    <span class="nav-brand-title">Arguing a Position</span>
+  </div>
+  <button class="nav-btn nav-top" id="navTopBtn" aria-label="Back to top">&#8593; Top</button>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+<aside class="nav-panel" id="navPanel" aria-hidden="true">
+  <div class="nav-panel-head"><span>On this page</span><button class="nav-btn nav-close" id="navClose" aria-label="Close menu">&#10005;</button></div>
+  <nav class="nav-panel-links" id="navPanelLinks"></nav>
+  <!-- Creator & branding section of the menu -->
+  <div class="nav-panel-brand">
+    <div class="brand-name">Bahar Esmaeelzadeh</div>
+    <div class="brand-line">Designed and created for English learners by Bahar Esmaeelzadeh.</div>
+    <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+    <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn &mdash; Bahar Esmaeelzadeh</a>
+    <div class="brand-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</div>
+  </div>
+</aside>
+
 <div class="progress-track"><div class="progress-fill" id="pf"></div></div>
 
+<!-- SECTION: Masthead / Header -->
 <div class="masthead">
   <div class="divide"></div>
   <div class="versus">VS</div>
@@ -251,9 +379,9 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
     </div>
   </div>
 </div>
-<div class="debate-band"><div class="side pro">For the motion →</div><div class="side con">← Against the motion</div></div>
 
 <div class="wrap">
+  <!-- SECTION: Table of Contents -->
   <div class="toc">
     <h2>On this page</h2>
     <ol>
@@ -268,14 +396,15 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
       <li><a href="#p2">9. Practice: argument language</a></li>
       <li><a href="#vocab">10. Vocabulary: controversy</a></li>
       <li><a href="#vp">11. Practice: vocabulary</a></li>
-      <li><a href="#together">12. Putting it together</a></li>
-      <li><a href="#explore">13. Explore on your own</a></li>
-      <li><a href="#ref">14. Quick reference</a></li>
-      <li><a href="#ak">15. Answer key</a></li>
+      <li><a href="#speaking">12. Speaking practice</a></li>
+      <li><a href="#together">13. Putting it together</a></li>
+      <li><a href="#listening">14. Listening &amp; watching</a></li>
+      <li><a href="#explore">15. Explore on your own</a></li>
+      <li><a href="#ref">16. Quick reference</a></li>
     </ol>
   </div>
 
-  <!-- 1. ENGAGE -->
+  <!-- SECTION: Where do you stand? -->
   <div class="tab-section" id="engage">
     <div class="tab-header"><span class="tab-badge tb-engage">ENGAGE</span><h2 class="tab-title">Where do you stand?</h2></div>
     <hr class="tab-rule">
@@ -297,7 +426,7 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
         <button class="poll-opt sage" data-poll="2" data-opt="b">No — determining "disproven" gives too much power to governments and platforms</button>
         <button class="poll-opt" data-poll="2" data-opt="c" style="border-color:var(--gold);color:var(--gold);">Partial — labelling misinformation is acceptable, but removal goes too far</button>
       </div>
-      <p id="pollResult" style="margin-top:12px;font-size:13.5px;color:#6B8096;font-family:Arial,sans-serif;display:none;">Bring your reasoning to class — we open Session 1 by comparing positions.</p>
+      <p id="pollResult" style="margin-top:12px;font-size:13.5px;color:#6B8096;font-family:'Inter',Arial,sans-serif;display:none;">Bring your reasoning to class — we open Session 1 by comparing positions.</p>
     </div>
     <div class="card">
       <h3>This week's colour code</h3>
@@ -306,7 +435,7 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
     </div>
   </div>
 
-  <!-- 2. CONTEXT: TWO OP-EDS -->
+  <!-- SECTION: Read first: two op-eds in response to each other -->
   <div class="tab-section" id="ctx1">
     <div class="tab-header"><span class="tab-badge tb-context">CONTEXT</span><h2 class="tab-title">Read first: two op-eds in response to each other</h2></div>
     <hr class="tab-rule">
@@ -349,7 +478,7 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
     </div>
   </div>
 
-  <!-- 3. NOTICE & DISCOVER -->
+  <!-- SECTION: Find the pattern in the red sentences -->
   <div class="tab-section" id="nd1">
     <div class="tab-header"><span class="tab-badge tb-notice">NOTICE &amp; DISCOVER</span><h2 class="tab-title">Find the pattern in the red sentences</h2></div>
     <hr class="tab-rule">
@@ -376,7 +505,7 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
     </div>
   </div>
 
-  <!-- 4. STUDY: UNREAL CONDITIONALS REVIEW -->
+  <!-- SECTION: Unreal Conditionals — Brief Review (Types 2 & 3) -->
   <div class="tab-section" id="s1">
     <div class="tab-header"><span class="tab-badge tb-study">STUDY</span><h2 class="tab-title">Unreal Conditionals — Brief Review (Types 2 &amp; 3)</h2></div>
     <hr class="tab-rule">
@@ -407,16 +536,16 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
       </div>
 
       <p style="margin-top:18px;"><strong>Quick test — which type?</strong></p>
-      <table class="rule-table">
+      <div class="table-scroll"><table class="rule-table">
         <tr><th>Sentence</th><th>If-clause time</th><th>Result time</th><th>Type</th></tr>
         <tr><td><em>"If I were a scientist, I would study vaccine development."</em></td><td>Present (unreal)</td><td>Present (unreal)</td><td>Type 2</td></tr>
         <tr><td><em>"If the trial had succeeded, the drug would have been approved."</em></td><td>Past (unreal)</td><td>Past (unreal)</td><td>Type 3</td></tr>
         <tr><td><em>"If the mandate had passed in 2018, we would now have herd immunity."</em></td><td>Past (unreal)</td><td>Present (real gap)</td><td><strong>Mixed</strong></td></tr>
-      </table>
+      </table></div>
     </div>
   </div>
 
-  <!-- 5. STUDY: MIXED CONDITIONALS -->
+  <!-- SECTION: Mixed Conditionals — Form, Meaning, and Register -->
   <div class="tab-section" id="s2">
     <div class="tab-header"><span class="tab-badge tb-study">STUDY</span><h2 class="tab-title">Mixed Conditionals — Form, Meaning, and Register</h2></div>
     <hr class="tab-rule">
@@ -461,13 +590,13 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
       </div>
 
       <p style="margin-top:20px;"><strong>All examples from the op-eds:</strong></p>
-      <table class="rule-table">
+      <div class="table-scroll"><table class="rule-table">
         <tr><th>Sentence</th><th>If-clause</th><th>Result</th><th>Type</th></tr>
         <tr><td><em>"If governments had enforced vaccination requirements a decade ago, the current outbreaks would not be threatening children."</em></td><td>Past perfect</td><td>Present continuous (now)</td><td>Mixed A</td></tr>
         <tr><td><em>"Had social media platforms removed anti-vaccination content five years ago, vaccine uptake rates would be significantly higher today."</em></td><td>Past perfect (inverted)</td><td>Present state (today)</td><td>Mixed A</td></tr>
         <tr><td><em>"If investment in health communication had matched enforcement spending, we might now have both higher uptake and trust."</em></td><td>Past perfect</td><td>Present state (now)</td><td>Mixed A</td></tr>
         <tr><td><em>"Had platforms taken a transparency-first approach, the vaccine-hesitant community would arguably be more reachable today."</em></td><td>Past perfect (inverted)</td><td>Present state (today)</td><td>Mixed A</td></tr>
-      </table>
+      </table></div>
 
       <p style="margin-top:20px;"><strong>⚠ Corpus note — register:</strong></p>
       <div class="card" style="background:var(--red-pale);border-left:4px solid var(--red);margin-top:0;">
@@ -497,7 +626,7 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
     </div>
   </div>
 
-  <!-- 6. PRACTICE: CONDITIONALS -->
+  <!-- SECTION: Try it: conditional forms -->
   <div class="tab-section" id="p1">
     <div class="tab-header"><span class="tab-badge tb-practice">PRACTICE</span><h2 class="tab-title">Try it: conditional forms</h2></div>
     <hr class="tab-rule">
@@ -516,6 +645,17 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
         <input type="text" class="blank-input" id="e1e" data-answer="mixed b|mixed" placeholder="Type…"></div>
       <button class="check-btn" onclick="checkEx1()">Check my answers</button>
       <div class="feedback" id="fb-ex1"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">Mixed</span><span class="anote">If-clause = past unreal (were as low as it was in the 1990s → imaginary present); result = present progressive (would not be facing). Past condition → present ongoing result.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">Type 3</span><span class="anote">If-clause: past perfect (had succeeded). Result: past (would have entered). Both past — standard Type 3.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">Type 2</span><span class="anote">If-clause: past simple (invested — imaginary present). Result: present (would improve). Imaginary present → present result.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">Mixed</span><span class="anote">Inverted form (Had the EU introduced…). Result: present (would now have). Past condition → present result = Mixed A.</span></div>
+      <div class="ak-item"><span class="an">5.</span><span class="av">Mixed B</span><span class="anote">If-clause: past simple unreal present (weren't — she IS a researcher). Result: past (would never have questioned). Present state → past result = Mixed B.</span></div>
+    
+        </div>
+      </div>
     </div>
 
     <div class="exercise">
@@ -533,6 +673,18 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
       <input type="text" class="blank-input wide-input" id="e2f" data-answer="not have developed|never have developed" placeholder="main clause (past result — Mixed B)…" style="margin-top:6px;">
       <button class="check-btn" onclick="checkEx2()">Check my answers</button>
       <div class="feedback" id="fb-ex2"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1a.</span><span class="av">had adopted</span><span class="anote">Past perfect in the if-clause — Mixed A.</span></div>
+      <div class="ak-item"><span class="an">1b.</span><span class="av">would be</span><span class="anote">Present infinitive (not "would have been") — the result is the current state across Europe.</span></div>
+      <div class="ak-item"><span class="an">2a.</span><span class="av">Had governments invested</span><span class="anote">Inverted form: Had + subject + past participle. No "if." Formal written only.</span></div>
+      <div class="ak-item"><span class="an">2b.</span><span class="av">would not exist</span><span class="anote">Present infinitive — the gap is a current situation. "Would not have existed" would mean the gap never existed at all (different meaning).</span></div>
+      <div class="ak-item"><span class="an">3a.</span><span class="av">didn't hold / weren't holding</span><span class="anote">Mixed B: imaginary present state — he DOES hold this position. Past simple (unreal present).</span></div>
+      <div class="ak-item"><span class="an">3b.</span><span class="av">not have developed / never have developed</span><span class="anote">Past result (he developed the view at some point in the past). would not/never have developed.</span></div>
+    
+        </div>
+      </div>
     </div>
 
     <div class="exercise">
@@ -548,10 +700,20 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
       <input type="text" class="blank-input wide-input" id="e3d" data-answer="if she had been a stronger advocate in 2015, the policy would have passed" placeholder="Corrected sentence…">
       <button class="check-btn" onclick="checkEx3()">Check my answers</button>
       <div class="feedback" id="fb-ex3"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">If the mandate had been introduced earlier, public trust would be higher now.</span><span class="anote">"would have been" → no "would" in the if-clause. Must be past perfect (had been introduced).</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">Had the research been published sooner, doctors would be better informed today.</span><span class="anote">"would have been" → this should be a Mixed conditional (past → present). Result = "would be" (now/today), not "would have been" (past).</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">If governments had taken action earlier, the situation would be different now.</span><span class="anote">"would been" is missing the auxiliary "be": "would be different." Classic modal error.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">If she had been a stronger advocate in 2015, the policy would have passed.</span><span class="anote">"If she is" → present tense in the if-clause with a past result doesn't work. The hypothesis is in the past (2015), so: past perfect (had been). Both clauses past → Type 3.</span></div>
+    
+        </div>
+      </div>
     </div>
   </div>
 
-  <!-- 7. CONTEXT 2: ABORTION & ADOPTION -->
+  <!-- SECTION: Read next: a second controversy -->
   <div class="tab-section" id="ctx2">
     <div class="tab-header"><span class="tab-badge tb-context">CONTEXT</span><h2 class="tab-title">Read next: a second controversy</h2></div>
     <hr class="tab-rule">
@@ -581,7 +743,7 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
     </div>
   </div>
 
-  <!-- 8. STUDY: ARGUING A POSITION -->
+  <!-- SECTION: Arguing a Position — Language for Academic Opinion -->
   <div class="tab-section" id="s3">
     <div class="tab-header"><span class="tab-badge tb-studyb">STUDY</span><h2 class="tab-title">Arguing a Position — Language for Academic Opinion</h2></div>
     <hr class="tab-rule">
@@ -610,14 +772,14 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
 
       <p style="margin-top:16px;"><strong>3. Conceding a point (then counter-arguing)</strong></p>
       <p style="font-size:14px;color:var(--concrete);font-style:italic;margin-bottom:8px;">The concede-then-rebuttal move is one of the most powerful academic argument structures. You acknowledge the other side — then show why your position still holds.</p>
-      <table class="rule-table">
+      <div class="table-scroll"><table class="rule-table">
         <tr><th>Concession</th><th>Counter-argument link</th></tr>
         <tr><td><em>While it is true that…</em></td><td><em>…it does not follow that…</em></td></tr>
         <tr><td><em>I do not dispute the fact that…</em></td><td><em>…however, the claim that X is empirically contestable.</em></td></tr>
         <tr><td><em>This is not to say that…</em></td><td><em>…rather, the point is that…</em></td></tr>
         <tr><td><em>Granted,…</em></td><td><em>…but this misses the broader picture…</em></td></tr>
         <tr><td><em>It may well be that…</em></td><td><em>…nevertheless, the evidence indicates…</em></td></tr>
-      </table>
+      </table></div>
 
       <p style="margin-top:18px;"><strong>4. Introducing evidence or examples</strong></p>
       <div class="chip-row">
@@ -644,7 +806,7 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
     </div>
   </div>
 
-  <!-- 9. PRACTICE: ARGUMENT LANGUAGE -->
+  <!-- SECTION: Try it: arguing a position -->
   <div class="tab-section" id="p2">
     <div class="tab-header"><span class="tab-badge tb-practice">PRACTICE</span><h2 class="tab-title">Try it: arguing a position</h2></div>
     <hr class="tab-rule">
@@ -663,6 +825,17 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
         <input type="text" class="blank-input" id="e4e" data-answer="b" placeholder="A/B/C/D/E"></div>
       <button class="check-btn" onclick="checkEx4()">Check my answers</button>
       <div class="feedback" id="fb-ex4"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">C — Concede + rebut</span><span class="anote">"I do not dispute…" = concession; "however, the claim that… is contestable" = rebuttal.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">E — Drawing a conclusion</span><span class="anote">"It is difficult to escape the conclusion that…" is a fixed conclusion phrase.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">D — Introducing evidence (also B)</span><span class="anote">"The evidence suggests…" introduces a finding from data. It also hedges (B) — "suggests" not "proves." Both D and B are defensible; D is primary.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">A — Stating a position</span><span class="anote">"The position I want to advance is…" is a direct position statement.</span></div>
+      <div class="ak-item"><span class="an">5.</span><span class="av">B — Hedging</span><span class="anote">"It seems likely that…" softens the claim — it's probable, not certain.</span></div>
+    
+        </div>
+      </div>
     </div>
 
     <div class="exercise">
@@ -675,11 +848,11 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
       <textarea class="response-box" id="e5b" style="min-height:80px;" placeholder="I would argue that if… had…, the debate would now…"></textarea>
       <div class="q-row" style="margin-top:10px;"><span class="q-num">3.</span><span>Function: <strong>Draw conclusion + evidence</strong>. Topic: the relationship between social media content removal and vaccine hesitancy.</span></div>
       <textarea class="response-box" id="e5c" style="min-height:80px;" placeholder="It is difficult to escape the conclusion that… The evidence suggests…"></textarea>
-      <p style="font-family:Arial,sans-serif;font-size:13.5px;color:var(--concrete);margin-top:10px;font-style:italic;">Open-ended — bring your best sentence to class for peer review.</p>
+      <p style="font-family:'Inter',Arial,sans-serif;font-size:13.5px;color:var(--concrete);margin-top:10px;font-style:italic;">Open-ended — bring your best sentence to class for peer review.</p>
     </div>
   </div>
 
-  <!-- 10. VOCABULARY -->
+  <!-- SECTION: Controversy — The Full Word Set -->
   <div class="tab-section" id="vocab">
     <div class="tab-header"><span class="tab-badge tb-vocab">VOCABULARY</span><h2 class="tab-title">Controversy — The Full Word Set</h2></div>
     <hr class="tab-rule">
@@ -713,14 +886,14 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
 
     <div class="card">
       <h3>Word family — CONTROVERSY</h3>
-      <table class="rule-table">
+      <div class="table-scroll"><table class="rule-table">
         <tr><th>Form</th><th>Word</th><th>Example</th></tr>
         <tr><td>Noun</td><td>controversy</td><td><em>"The mandate sparked widespread controversy across the political spectrum."</em></td></tr>
         <tr><td>Adjective</td><td>controversial</td><td><em>"Mandatory vaccination remains one of the most controversial public health issues."</em></td></tr>
         <tr><td>Adverb</td><td>controversially</td><td><em>"The court controversially overturned the regulation, citing constitutional grounds."</em></td></tr>
         <tr><td>Verb</td><td>to contest · to dispute</td><td><em>"Critics contested the government's interpretation of the epidemiological data."</em></td></tr>
         <tr><td>Related noun</td><td>contention · contentiousness</td><td><em>"Her main contention is that compulsion backfires in low-trust communities."</em></td></tr>
-      </table>
+      </table></div>
     </div>
 
     <div class="card">
@@ -740,7 +913,7 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
     </div>
   </div>
 
-  <!-- 11. VOCAB PRACTICE -->
+  <!-- SECTION: Try it: vocabulary -->
   <div class="tab-section" id="vp">
     <div class="tab-header"><span class="tab-badge tb-vocab">PRACTICE</span><h2 class="tab-title">Try it: vocabulary</h2></div>
     <hr class="tab-rule">
@@ -762,6 +935,18 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
         <input type="text" class="blank-input" id="e6f" data-answer="bodily autonomy" placeholder="phrase…"></div>
       <button class="check-btn" onclick="checkEx6()">Check my answers</button>
       <div class="feedback" id="fb-ex6"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">empirical</span><span class="anote">Empirical evidence = based on data and observation.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">compulsion</span><span class="anote">Osei distinguishes compulsion (legal force) from persuasion.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">mandate</span><span class="anote">A vaccination mandate = a legal requirement to vaccinate.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">counterfactual</span><span class="anote">Counterfactual = "what if it had been different" — cannot be empirically tested against an alternative reality.</span></div>
+      <div class="ak-item"><span class="an">5.</span><span class="av">polarise</span><span class="anote">To polarise communities = to divide them into opposing camps.</span></div>
+      <div class="ak-item"><span class="an">6.</span><span class="av">bodily autonomy</span><span class="anote">The right to make medical decisions about one's own body.</span></div>
+    
+        </div>
+      </div>
     </div>
 
     <div class="exercise">
@@ -777,10 +962,67 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
         <input type="text" class="blank-input" id="e7d" data-answer="deeply|highly|bitterly" placeholder="adverb…"></div>
       <button class="check-btn" onclick="checkEx7()">Check my answers</button>
       <div class="feedback" id="fb-ex7"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">sparked / fuelled / stoked (all correct)</span><span class="anote">All three collocate with "controversy." "Sparked" = started it; "fuelled" = intensified it; "stoked" = deliberately increased it.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">advancing / defending</span><span class="anote">"Advancing a position" = putting it forward for the first time. "Defending" = protecting it from objections. "Mounting" collocates with argument/case, not position.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">rebutted / challenged</span><span class="anote">"Rebutted" = directly argued against. "Challenged" = questioned. "Addressed" is weaker — it means dealt with, not necessarily opposed.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">deeply / highly / bitterly</span><span class="anote">All three work. "Bitterly controversial" implies more personal or painful division; "highly" is neutral; "deeply" suggests embedded disagreement.</span></div>
+    
+        </div>
+      </div>
     </div>
   </div>
 
   <!-- 12. PUTTING IT TOGETHER -->
+
+  <!-- SECTION: Speaking Practice -->
+  <div class="tab-section" id="speaking">
+    <div class="tab-header"><span class="tab-badge tb-speak">SPEAKING PRACTICE</span><h2 class="tab-title">Argue it out loud</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">Written argument and spoken argument are different skills. These three tasks move this week's conditionals, argument language, and vocabulary from the page into your mouth. All you need is your phone's voice memo app.</p>
+
+    <div class="speak-card">
+      <span class="speak-type">Opinion card</span>
+      <h3>Do you agree or disagree?</h3>
+      <p><em>"No government should ever have the power to make a medical treatment compulsory &mdash; regardless of the public health benefit."</em></p>
+      <p>Speak for <strong>90 seconds</strong>. State your position, concede one point to the other side, then rebut it &mdash; exactly the concede-and-rebut structure from the Study section. Use at least <strong>3 words</strong> from this week's set: <em>mandate, bodily autonomy, compulsion, empirical, polarise, hesitancy</em>.</p>
+      <div class="speak-how"><strong>How:</strong> Record yourself on your phone (voice memo app), or send the recording to your teacher. <strong>When you listen back, check:</strong> Did you actually concede before rebutting, or did you only attack? Did the three vocabulary items sound natural in context?</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Timed monologue</span>
+      <h3>The decision that changed the present</h3>
+      <p>Set a timer for <strong>2 minutes</strong>. Speak without stopping about <em>a past decision &mdash; yours, or a government's &mdash; that, if it had been made differently, would have changed how things are today.</em></p>
+      <p>This topic is designed to force mixed conditionals: <em>"If I had&hellip;, I would now&hellip;"</em> / <em>"Had the government&hellip;, we would be&hellip;"</em></p>
+      <div class="speak-how"><strong>How:</strong> Record it. Don't stop to fix mistakes &mdash; keep going. <strong>When you listen back, note:</strong> where you paused or searched for a word, and how many mixed conditionals you actually produced. Then record a second version and compare.</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Discussion questions</span>
+      <h3>For a speaking partner &mdash; or for yourself</h3>
+      <p>Discuss with a partner, or record your answers as short spoken paragraphs (60&ndash;90 seconds each):</p>
+      <ul>
+        <li>Where exactly is the line between <em>persuasion</em> and <em>manipulation</em> in public debate?</li>
+        <li>On technical questions &mdash; vaccines, climate, AI &mdash; should experts' views carry more weight than voters' views? Why, or why not?</li>
+        <li>Is it ever legitimate to remove an individual's choice for a collective benefit? Where would <em>you</em> draw the boundary?</li>
+        <li>Think of a debate in your own country that has polarised people. If one key event in that debate had gone differently, what would the situation be now?</li>
+      </ul>
+      <div class="speak-how"><strong>How:</strong> If you're alone, pick two questions and record spoken answers. <strong>When you listen back, check:</strong> Did you hedge your claims (<em>"I would argue&hellip;", "It seems to me&hellip;"</em>) or state everything as absolute fact?</div>
+    </div>
+
+    <div class="tip-box">
+      <h3>Technique: the 15-second skeleton</h3>
+      <ul>
+        <li>Before you press record, take 15 seconds to plan four beats: <strong>position &rarr; reason &rarr; concession &rarr; rebuttal</strong>. Don't script sentences &mdash; just the beats.</li>
+        <li>If you lose a word mid-flow, paraphrase and keep moving. Fluency first; precision on the second recording.</li>
+        <li>Record each task twice at most. The second take is where the improvement happens; a third rarely adds anything.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- SECTION: Write a formal opinion paragraph -->
   <div class="tab-section" id="together">
     <div class="tab-header"><span class="tab-badge tb-together">PUTTING IT TOGETHER</span><h2 class="tab-title">Write a formal opinion paragraph</h2></div>
     <hr class="tab-rule">
@@ -804,6 +1046,33 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
   </div>
 
   <!-- 13. EXPLORE -->
+
+  <!-- SECTION: Listening & Watching -->
+  <div class="tab-section" id="listening">
+    <div class="tab-header"><span class="tab-badge tb-listen">LISTENING &amp; WATCHING</span><h2 class="tab-title">Hear the argument language in the wild</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">All three sources below are real and free. Each comes with a specific task &mdash; don't just "watch and enjoy." At C1, the goal is to notice <em>how</em> skilled speakers build a position, not just what they say.</p>
+
+    <div class="media-card">
+      <div class="media-head"><h3>TED Talks</h3><span class="media-platform">ted.com &middot; YouTube</span></div>
+      <p><strong>Why this week:</strong> TED speakers argue positions for a living, and almost every strong talk uses the exact architecture from the Study section &mdash; position, evidence, concession, rebuttal. Choose any full-length talk (12&ndash;18 min) on public health, technology policy, or another contested issue.</p>
+      <div class="media-task"><strong>Your task:</strong> Listen once without subtitles, then again with the transcript on. (1) Write down verbatim any conditional sentence you hear &mdash; is any of them mixed? (2) Note every hedging phrase (<em>"the evidence suggests," "I would argue"</em>). (3) Mark the moment the speaker concedes a point &mdash; what words signal it?</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>The Guardian Audio Long Reads</h3><span class="media-platform">Podcast &middot; theguardian.com</span></div>
+      <p><strong>Why this week:</strong> Narrated long-form journalism at exactly the register of this week's op-eds &mdash; formal, argumentative, dense. Pick any episode on politics, health, or society.</p>
+      <div class="media-task"><strong>Your task:</strong> After listening, summarise the writer's position in 2&ndash;3 spoken or written sentences using at least three words from this week's vocabulary set (<em>contentious, advocate, empirical, polarise&hellip;</em>). Note one expression from the episode you'd like to add to your active vocabulary.</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>Thinking in English (Tom Wilkinson)</h3><span class="media-platform">Podcast &middot; YouTube</span></div>
+      <p><strong>Why this week:</strong> Episodes regularly take a controversial social question and present both sides &mdash; a spoken model of the balanced-argument structure you'll write in Putting It Together. Made for B1&ndash;C1 learners, so the pace is natural but clear.</p>
+      <div class="media-task"><strong>Your task:</strong> Choose any debate-style episode. Shadow the host for 30 seconds &mdash; copy his rhythm and intonation exactly, especially on contrast words (<em>however, nevertheless, on the other hand</em>). Then note 3 words or phrases you didn't know.</div>
+    </div>
+  </div>
+
+  <!-- SECTION: Go further -->
   <div class="tab-section" id="explore">
     <div class="tab-header"><span class="tab-badge tb-explore">EXPLORE ON YOUR OWN</span><h2 class="tab-title">Go further</h2></div>
     <hr class="tab-rule">
@@ -854,12 +1123,12 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
     </div>
   </div>
 
-  <!-- 14. QUICK REFERENCE -->
+  <!-- SECTION: Everything on one page -->
   <div class="tab-section" id="ref">
     <div class="tab-header"><span class="tab-badge tb-ref">QUICK REFERENCE</span><h2 class="tab-title">Everything on one page</h2></div>
     <hr class="tab-rule">
     <div style="overflow-x:auto;">
-      <table class="ref-table">
+      <div class="table-scroll"><table class="ref-table">
         <tr><th>Form</th><th>Structure</th><th>Meaning / time</th><th>Example</th></tr>
         <tr><td><strong>Type 2</strong></td><td>If + past simple → would + inf.</td><td>Imaginary present/future</td><td><em>"If it were introduced tomorrow, many would resist."</em></td></tr>
         <tr><td><strong>Type 3</strong></td><td>If + past perfect → would have + p.p.</td><td>Imaginary past → past result</td><td><em>"If France hadn't introduced the mandate, uptake might have been lower."</em></td></tr>
@@ -867,10 +1136,10 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
         <tr><td><strong>Mixed B</strong></td><td>If + past simple (were/didn't) → would have + p.p.</td><td>Imaginary present → past result</td><td><em>"If she weren't a researcher, she would have believed it."</em></td></tr>
         <tr><td><strong>Inversion (formal)</strong></td><td>Had + subject + p.p. → would + inf.</td><td>Formal written Mixed A — no "if"</td><td><em>"Had governments acted sooner, uptake would be higher today."</em></td></tr>
         <tr><td><strong>Register note</strong></td><td>Mixed conditionals = formal written</td><td>Rare in casual spoken English</td><td>Use in essays, op-eds, formal speeches</td></tr>
-      </table>
+      </table></div>
     </div>
     <div style="overflow-x:auto;margin-top:20px;">
-      <table class="ref-table">
+      <div class="table-scroll"><table class="ref-table">
         <tr><th>Function</th><th>Phrase</th></tr>
         <tr><td>State position</td><td><em>I would argue that… / My contention is that… / The position I want to advance is…</em></td></tr>
         <tr><td>Hedge</td><td><em>The evidence suggests… / It seems likely that… / arguably / presumably</em></td></tr>
@@ -878,67 +1147,7 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
         <tr><td>Rebut</td><td><em>…it does not follow that… / …however, the claim that X is contestable… / …this misses the broader picture…</em></td></tr>
         <tr><td>Introduce evidence</td><td><em>It is worth noting that… / The data indicates… / As the case of X illustrates…</em></td></tr>
         <tr><td>Draw conclusion</td><td><em>It is difficult to escape the conclusion that… / What strikes me as troubling is… / It is difficult to see why…</em></td></tr>
-      </table>
-    </div>
-  </div>
-
-  <!-- 15. ANSWER KEY -->
-  <div class="answer-key" id="ak">
-    <div class="ak-title">Answer Key</div>
-    <p class="ak-sub">Exercises 5 and Putting It Together are open-ended — review in class. Ex 7 notes acceptable alternatives.</p>
-
-    <div class="ak-section">
-      <h4>Exercise 1 — Identify the type</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">Mixed</span><span class="anote">If-clause = past unreal (were as low as it was in the 1990s → imaginary present); result = present progressive (would not be facing). Past condition → present ongoing result.</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">Type 3</span><span class="anote">If-clause: past perfect (had succeeded). Result: past (would have entered). Both past — standard Type 3.</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">Type 2</span><span class="anote">If-clause: past simple (invested — imaginary present). Result: present (would improve). Imaginary present → present result.</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">Mixed</span><span class="anote">Inverted form (Had the EU introduced…). Result: present (would now have). Past condition → present result = Mixed A.</span></div>
-      <div class="ak-item"><span class="an">5.</span><span class="av">Mixed B</span><span class="anote">If-clause: past simple unreal present (weren't — she IS a researcher). Result: past (would never have questioned). Present state → past result = Mixed B.</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 2 — Complete the mixed conditional</h4>
-      <div class="ak-item"><span class="an">1a.</span><span class="av">had adopted</span><span class="anote">Past perfect in the if-clause — Mixed A.</span></div>
-      <div class="ak-item"><span class="an">1b.</span><span class="av">would be</span><span class="anote">Present infinitive (not "would have been") — the result is the current state across Europe.</span></div>
-      <div class="ak-item"><span class="an">2a.</span><span class="av">Had governments invested</span><span class="anote">Inverted form: Had + subject + past participle. No "if." Formal written only.</span></div>
-      <div class="ak-item"><span class="an">2b.</span><span class="av">would not exist</span><span class="anote">Present infinitive — the gap is a current situation. "Would not have existed" would mean the gap never existed at all (different meaning).</span></div>
-      <div class="ak-item"><span class="an">3a.</span><span class="av">didn't hold / weren't holding</span><span class="anote">Mixed B: imaginary present state — he DOES hold this position. Past simple (unreal present).</span></div>
-      <div class="ak-item"><span class="an">3b.</span><span class="av">not have developed / never have developed</span><span class="anote">Past result (he developed the view at some point in the past). would not/never have developed.</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 3 — Error correction</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">If the mandate had been introduced earlier, public trust would be higher now.</span><span class="anote">"would have been" → no "would" in the if-clause. Must be past perfect (had been introduced).</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">Had the research been published sooner, doctors would be better informed today.</span><span class="anote">"would have been" → this should be a Mixed conditional (past → present). Result = "would be" (now/today), not "would have been" (past).</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">If governments had taken action earlier, the situation would be different now.</span><span class="anote">"would been" is missing the auxiliary "be": "would be different." Classic modal error.</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">If she had been a stronger advocate in 2015, the policy would have passed.</span><span class="anote">"If she is" → present tense in the if-clause with a past result doesn't work. The hypothesis is in the past (2015), so: past perfect (had been). Both clauses past → Type 3.</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 4 — Match the function</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">C — Concede + rebut</span><span class="anote">"I do not dispute…" = concession; "however, the claim that… is contestable" = rebuttal.</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">E — Drawing a conclusion</span><span class="anote">"It is difficult to escape the conclusion that…" is a fixed conclusion phrase.</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">D — Introducing evidence (also B)</span><span class="anote">"The evidence suggests…" introduces a finding from data. It also hedges (B) — "suggests" not "proves." Both D and B are defensible; D is primary.</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">A — Stating a position</span><span class="anote">"The position I want to advance is…" is a direct position statement.</span></div>
-      <div class="ak-item"><span class="an">5.</span><span class="av">B — Hedging</span><span class="anote">"It seems likely that…" softens the claim — it's probable, not certain.</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 6 — Gap-fill</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">empirical</span><span class="anote">Empirical evidence = based on data and observation.</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">compulsion</span><span class="anote">Osei distinguishes compulsion (legal force) from persuasion.</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">mandate</span><span class="anote">A vaccination mandate = a legal requirement to vaccinate.</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">counterfactual</span><span class="anote">Counterfactual = "what if it had been different" — cannot be empirically tested against an alternative reality.</span></div>
-      <div class="ak-item"><span class="an">5.</span><span class="av">polarise</span><span class="anote">To polarise communities = to divide them into opposing camps.</span></div>
-      <div class="ak-item"><span class="an">6.</span><span class="av">bodily autonomy</span><span class="anote">The right to make medical decisions about one's own body.</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 7 — Collocation build</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">sparked / fuelled / stoked (all correct)</span><span class="anote">All three collocate with "controversy." "Sparked" = started it; "fuelled" = intensified it; "stoked" = deliberately increased it.</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">advancing / defending</span><span class="anote">"Advancing a position" = putting it forward for the first time. "Defending" = protecting it from objections. "Mounting" collocates with argument/case, not position.</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">rebutted / challenged</span><span class="anote">"Rebutted" = directly argued against. "Challenged" = questioned. "Addressed" is weaker — it means dealt with, not necessarily opposed.</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">deeply / highly / bitterly</span><span class="anote">All three work. "Bitterly controversial" implies more personal or painful division; "highly" is neutral; "deeply" suggests embedded disagreement.</span></div>
+      </table></div>
     </div>
   </div>
 
@@ -955,6 +1164,21 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
     </ul>
   </div>
 </div>
+
+
+<!-- SECTION: Footer - Creator & Copyright -->
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p class="footer-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</p>
+    <p class="footer-line">Designed and created for English learners by Bahar Esmaeelzadeh.</p>
+    <p class="footer-links">
+      <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+      <span class="footer-dot">&middot;</span>
+      <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn</a>
+    </p>
+    <p class="footer-note">If you found this helpful, feel free to get in touch.</p>
+  </div>
+</footer>
 
 <script>
 window.addEventListener('scroll',()=>{
@@ -988,7 +1212,7 @@ function checkGroup(ids,answers,fbId){
   });
   const fb=document.getElementById(fbId);fb.classList.add('show');
   if(ok===ids.length){fb.classList.remove('bad');fb.classList.add('good');fb.textContent='All '+ids.length+' correct!';}
-  else{fb.classList.remove('good');fb.classList.add('bad');fb.textContent=ok+' of '+ids.length+' correct — check red borders. See answer key below.';}
+  else{fb.classList.remove('good');fb.classList.add('bad');fb.textContent=ok+' of '+ids.length+' correct — check red borders. Then open “Show answers &amp; explanations” for the full key.';}
 }
 function checkEx1(){checkGroup(['e1a','e1b','e1c','e1d','e1e'],['mixed','type 3|3','type 2|2','mixed','mixed b|mixed'],'fb-ex1');}
 function checkEx2(){checkGroup(['e2a','e2b','e2c','e2d','e2e','e2f'],['had adopted','would be','had governments invested|if governments had invested','would not exist|wouldn\'t exist',"didn't hold|weren't holding|did not hold","not have developed|never have developed|have developed"],'fb-ex2');}
@@ -1003,6 +1227,37 @@ if(box&&cnt) box.addEventListener('input',()=>{
   const w=box.value.trim().split(/\s+/).filter(x=>x.length>0);
   cnt.textContent=(box.value.trim()===''?0:w.length)+' words';
 });
+
+/* Site frame (added): contents panel, back-to-top, table scroll hints */
+(function(){
+  var panel=document.getElementById('navPanel'),ov=document.getElementById('navOverlay'),
+      ham=document.getElementById('navHamburger'),closeB=document.getElementById('navClose'),
+      links=document.getElementById('navPanelLinks');
+  document.querySelectorAll('.toc a').forEach(function(a){
+    var n=document.createElement('a');
+    n.href=a.getAttribute('href');
+    n.textContent=a.textContent.replace(/^\s*\d+[a-z]?\.\s*/,'');
+    links.appendChild(n);
+  });
+  function openP(){panel.classList.add('open');ov.classList.add('open');ham.setAttribute('aria-expanded','true');panel.setAttribute('aria-hidden','false');}
+  function closeP(){panel.classList.remove('open');ov.classList.remove('open');ham.setAttribute('aria-expanded','false');panel.setAttribute('aria-hidden','true');}
+  ham.addEventListener('click',function(){panel.classList.contains('open')?closeP():openP();});
+  closeB.addEventListener('click',closeP);
+  ov.addEventListener('click',closeP);
+  links.addEventListener('click',function(e){if(e.target.tagName==='A')closeP();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeP();});
+  document.getElementById('navTopBtn').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  function hints(){document.querySelectorAll('.table-scroll').forEach(function(w){
+    if(w.scrollWidth>w.clientWidth+2){w.classList.add('has-overflow');}else{w.classList.remove('has-overflow');}
+  });}
+  window.addEventListener('resize',hints);window.addEventListener('load',hints);hints();
+  document.querySelectorAll('.table-scroll').forEach(function(w){
+    w.addEventListener('scroll',function(){if(w.scrollLeft>12)w.classList.remove('has-overflow');},{passive:true});
+  });
+})();
+
+
+function toggleAK(btn){var p=btn.nextElementSibling;if(p.hasAttribute('hidden')){p.removeAttribute('hidden');btn.setAttribute('aria-expanded','true');btn.textContent=btn.textContent.replace(/^Show/,'Hide');}else{p.setAttribute('hidden','');btn.setAttribute('aria-expanded','false');btn.textContent=btn.textContent.replace(/^Hide/,'Show');}}
 </script>
 </body>
 </html>

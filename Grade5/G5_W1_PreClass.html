@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,700&display=swap" rel="stylesheet">
 <title>Grade 5 · Week 1 · Going to, Future Plans & Movies</title>
 <style>
   :root {
@@ -26,7 +29,7 @@
   body {
     margin: 0; background: var(--paper);
     background-image: repeating-linear-gradient(transparent, transparent 35px, var(--paper-line) 35px, var(--paper-line) 36px);
-    color: var(--ink); font-family: Calibri, "Segoe UI", Arial, sans-serif; font-size: 17px; line-height: 1.65;
+    color: var(--ink); font-family:'Inter',Calibri,Arial,sans-serif; font-size: 17px; line-height: 1.65;
   }
   .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px 80px; }
 
@@ -37,16 +40,16 @@
   /* MASTHEAD */
   .masthead { background: var(--chalk-green); color: var(--paper); margin: 0 -24px 0; padding: 38px 24px 30px; position: relative; overflow: hidden; }
   .masthead::after { content: ""; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%; background: var(--chalk-green-light); opacity: 0.5; }
-  .masthead::before { content: "Going to"; position: absolute; right: 40px; bottom: -10px; font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 110px; font-weight: bold; color: rgba(255,255,255,0.04); white-space: nowrap; pointer-events: none; }
+  .masthead::before { content: "Going to"; position: absolute; right: 40px; bottom: -10px; font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 110px; font-weight: bold; color: rgba(255,255,255,0.04); white-space: nowrap; pointer-events: none; }
   .masthead-inner { max-width: 872px; margin: 0 auto; position: relative; z-index: 1; }
-  .eyebrow { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--chalk-yellow); margin: 0 0 10px; }
-  h1.title { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 36px; line-height: 1.2; margin: 0 0 14px; max-width: 640px; }
+  .eyebrow { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--chalk-yellow); margin: 0 0 10px; }
+  h1.title { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 36px; line-height: 1.2; margin: 0 0 14px; max-width: 640px; }
   .masthead-meta { display: flex; gap: 24px; flex-wrap: wrap; font-size: 14px; color: #D9E5DC; margin-top: 16px; }
   .masthead-meta span { font-weight: bold; color: var(--paper); }
 
   /* TOC */
   .toc { background: var(--white); border-radius: 10px; margin-top: -18px; padding: 20px 26px; box-shadow: 0 4px 16px rgba(40,52,74,0.12); position: relative; z-index: 2; }
-  .toc h2 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 16px; margin: 0 0 10px; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.06em; }
+  .toc h2 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 16px; margin: 0 0 10px; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.06em; }
   .toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 30px; font-size: 14px; }
   .toc li { margin-bottom: 6px; }
   .toc a { color: var(--coral-deep); text-decoration: none; font-weight: bold; }
@@ -55,23 +58,23 @@
   /* TAB SECTIONS */
   .tab-section { margin-top: 46px; }
   .tab-header { display: flex; align-items: center; gap: 14px; margin-bottom: 4px; flex-wrap: wrap; }
-  .tab-num { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 14px; font-weight: bold; color: var(--white); background: var(--chalk-green); border-radius: 6px; padding: 6px 14px; white-space: nowrap; }
+  .tab-num { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 14px; font-weight: bold; color: var(--white); background: var(--chalk-green); border-radius: 6px; padding: 6px 14px; white-space: nowrap; }
   .tab-header.study .tab-num { background: var(--coral-deep); }
   .tab-header.vocab .tab-num { background: var(--blue-deep); }
   .tab-header.exercise .tab-num { background: var(--chalk-yellow-deep); color: var(--ink); }
   .tab-header.autonomy .tab-num { background: var(--purple); }
   .tab-header.activate .tab-num { background: #2A5040; }
-  h2.tab-title { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 24px; margin: 0; color: var(--ink); }
+  h2.tab-title { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 24px; margin: 0; color: var(--ink); }
   .tab-rule { border: none; border-top: 2px solid var(--paper-line); margin: 14px 0 22px; }
 
   /* CARDS */
   .card { background: var(--white); border-radius: 10px; padding: 22px 26px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(40,52,74,0.08); }
-  .card h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 19px; margin: 0 0 10px; color: var(--chalk-green); }
+  .card h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 19px; margin: 0 0 10px; color: var(--chalk-green); }
   .card p { margin: 0 0 10px; } .card p:last-child { margin-bottom: 0; }
 
   /* HOOK BOX */
   .hook-box { background: var(--chalk-green); color: var(--paper); border-radius: 10px; padding: 26px 28px; margin-bottom: 20px; }
-  .hook-box h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; margin: 0 0 12px; color: var(--chalk-yellow); font-size: 19px; }
+  .hook-box h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; margin: 0 0 12px; color: var(--chalk-yellow); font-size: 19px; }
   .hook-box p { margin: 0 0 10px; color: #E7EFE9; font-size: 16px; }
   .hook-box p:last-child { margin-bottom: 0; }
 
@@ -80,7 +83,7 @@
   .tf-card { background: var(--chalk-green-light); border-radius: 8px; padding: 16px 18px; }
   .tf-statement { margin: 0 0 12px; font-size: 14.5px; color: var(--paper); }
   .tf-buttons { display: flex; gap: 10px; }
-  .tf-btn { flex: 1; border: 2px solid var(--chalk-yellow); color: var(--chalk-yellow); background: transparent; border-radius: 6px; padding: 7px 0; font-size: 13px; font-weight: bold; cursor: pointer; transition: all 0.15s ease; font-family: Calibri, sans-serif; }
+  .tf-btn { flex: 1; border: 2px solid var(--chalk-yellow); color: var(--chalk-yellow); background: transparent; border-radius: 6px; padding: 7px 0; font-size: 13px; font-weight: bold; cursor: pointer; transition: all 0.15s ease; font-family:'Inter',Calibri,sans-serif; }
   .tf-btn:hover { background: var(--chalk-yellow); color: var(--chalk-green); }
   .tf-btn.correct-guess { background: #4F7A5E; border-color: #4F7A5E; color: var(--white); }
   .tf-btn.wrong-guess { background: var(--coral); border-color: var(--coral); color: var(--white); }
@@ -95,7 +98,7 @@
   .realia-header.coral-hd { background: var(--coral-deep); }
   .realia-header.yellow-hd { background: var(--chalk-yellow-deep); }
   .realia-header .doctype { font-size: 11px; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase; background: rgba(255,255,255,0.2); border-radius: 4px; padding: 3px 9px; }
-  .realia-header .docname { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 17px; }
+  .realia-header .docname { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 17px; }
   .realia-body { padding: 22px 28px; font-size: 15.5px; line-height: 1.75; }
   .realia-body p { margin: 0 0 12px; } .realia-body p:last-child { margin-bottom: 0; }
 
@@ -116,24 +119,24 @@
 
   /* NOTICE BOX */
   .notice-box { background: #FFF8E8; border: 2px dashed var(--chalk-yellow-deep); border-radius: 10px; padding: 20px 26px; margin-bottom: 20px; }
-  .notice-box h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 18px; margin: 0 0 12px; color: var(--chalk-yellow-deep); }
+  .notice-box h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 18px; margin: 0 0 12px; color: var(--chalk-yellow-deep); }
   .notice-q { margin-bottom: 14px; padding-left: 30px; position: relative; }
   .notice-q::before { content: "?"; position: absolute; left: 0; top: -2px; width: 20px; height: 20px; border-radius: 50%; background: var(--chalk-yellow-deep); color: var(--white); font-size: 13px; font-weight: bold; text-align: center; line-height: 20px; }
   .notice-reveal { margin-top: 6px; font-size: 14px; color: var(--ink-soft); font-style: italic; border-left: 3px solid var(--chalk-yellow-deep); padding-left: 10px; display: none; }
-  .reveal-btn { background: none; border: 1px solid var(--chalk-yellow-deep); color: var(--chalk-yellow-deep); border-radius: 5px; padding: 3px 10px; font-size: 12px; cursor: pointer; margin-top: 4px; font-family: Calibri, sans-serif; }
+  .reveal-btn { background: none; border: 1px solid var(--chalk-yellow-deep); color: var(--chalk-yellow-deep); border-radius: 5px; padding: 3px 10px; font-size: 12px; cursor: pointer; margin-top: 4px; font-family:'Inter',Calibri,sans-serif; }
   .reveal-btn:hover { background: var(--chalk-yellow-deep); color: var(--white); }
 
   /* GRAMMAR BOX */
   .grammar-box { background: var(--white); border-radius: 10px; padding: 24px 28px; margin-bottom: 22px; box-shadow: 0 2px 10px rgba(40,52,74,0.08); }
-  .grammar-box h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 21px; margin: 0 0 6px; color: var(--coral-deep); }
+  .grammar-box h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 21px; margin: 0 0 6px; color: var(--coral-deep); }
   .grammar-sub { font-size: 14px; color: var(--ink-soft); margin: 0 0 18px; font-style: italic; }
 
   /* FORM FORMULA BOX */
-  .formula-box { background: var(--chalk-green); color: var(--paper); border-radius: 8px; padding: 18px 22px; margin: 16px 0; font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 16px; }
-  .formula-box .f-label { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--chalk-yellow); margin-bottom: 8px; font-family: Calibri, sans-serif; font-weight: bold; }
+  .formula-box { background: var(--chalk-green); color: var(--paper); border-radius: 8px; padding: 18px 22px; margin: 16px 0; font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 16px; }
+  .formula-box .f-label { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--chalk-yellow); margin-bottom: 8px; font-family:'Inter',Calibri,sans-serif; font-weight: bold; }
   .formula-box .f-line { margin-bottom: 6px; }
   .formula-box .f-slot { color: var(--chalk-yellow); font-weight: bold; }
-  .formula-box .f-ex { font-size: 14px; color: #D9E5DC; font-style: italic; margin-top: 10px; font-family: Calibri, sans-serif; }
+  .formula-box .f-ex { font-size: 14px; color: #D9E5DC; font-style: italic; margin-top: 10px; font-family:'Inter',Calibri,sans-serif; }
 
   /* EXAMPLE ROWS */
   .example-row { display: grid; grid-template-columns: 24px 1fr; gap: 10px; align-items: start; margin-bottom: 10px; padding: 10px 14px; background: var(--paper); border-radius: 8px; }
@@ -149,12 +152,12 @@
 
   /* TABLES */
   table.conj-table { width: 100%; border-collapse: collapse; margin: 14px 0 6px; font-size: 15px; }
-  table.conj-table th { background: var(--chalk-green); color: var(--paper); padding: 9px 12px; text-align: left; font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 14px; }
+  table.conj-table th { background: var(--chalk-green); color: var(--paper); padding: 9px 12px; text-align: left; font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 14px; }
   table.conj-table td { padding: 9px 12px; border-bottom: 1px solid var(--paper-line); }
   table.conj-table tr:nth-child(even) td { background: var(--paper); }
   .ref-table-wrap { overflow-x: auto; margin: 14px 0; }
   table.ref-table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
-  table.ref-table th { background: var(--ink); color: var(--paper); padding: 10px 14px; text-align: left; font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 13.5px; }
+  table.ref-table th { background: var(--ink); color: var(--paper); padding: 10px 14px; text-align: left; font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 13.5px; }
   table.ref-table td { padding: 10px 14px; border-bottom: 1px solid var(--paper-line); vertical-align: top; }
   table.ref-table tr:nth-child(even) td { background: var(--paper); }
   table.ref-table .ok { color: var(--chalk-green); font-weight: bold; }
@@ -184,20 +187,20 @@
   /* EXERCISES */
   .exercise { background: var(--white); border-radius: 10px; padding: 22px 26px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(40,52,74,0.08); }
   .exercise-label { display: inline-block; font-size: 12px; font-weight: bold; letter-spacing: 0.06em; text-transform: uppercase; color: var(--white); background: var(--chalk-green); border-radius: 5px; padding: 3px 10px; margin-bottom: 10px; }
-  .exercise h4 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 17px; margin: 0 0 6px; color: var(--ink); }
+  .exercise h4 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 17px; margin: 0 0 6px; color: var(--ink); }
   .exercise .instr { font-size: 14px; color: var(--ink-soft); margin-bottom: 14px; font-style: italic; }
   .q-row { display: flex; align-items: baseline; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
   .q-num { font-weight: bold; color: var(--coral-deep); min-width: 22px; }
   .q-text { flex: 1; min-width: 220px; }
-  .blank-input { border: none; border-bottom: 2px solid var(--chalk-yellow-deep); background: var(--paper); font-family: Calibri, sans-serif; font-size: 15px; padding: 4px 8px; width: 180px; color: var(--ink); }
+  .blank-input { border: none; border-bottom: 2px solid var(--chalk-yellow-deep); background: var(--paper); font-family:'Inter',Calibri,sans-serif; font-size: 15px; padding: 4px 8px; width: 180px; color: var(--ink); }
   .blank-input:focus { outline: none; border-color: var(--coral-deep); }
-  .check-btn { background: var(--chalk-yellow); color: var(--ink); border: none; border-radius: 6px; padding: 9px 20px; font-weight: bold; font-size: 14px; cursor: pointer; margin-top: 8px; font-family: Calibri, sans-serif; }
+  .check-btn { background: var(--chalk-yellow); color: var(--ink); border: none; border-radius: 6px; padding: 9px 20px; font-weight: bold; font-size: 14px; cursor: pointer; margin-top: 8px; font-family:'Inter',Calibri,sans-serif; }
   .check-btn:hover { background: var(--chalk-yellow-deep); }
   .feedback { margin-top: 12px; font-size: 14px; border-radius: 6px; padding: 10px 14px; display: none; }
   .feedback.show { display: block; }
   .feedback.good { background: #E3F0E5; color: var(--chalk-green); }
   .feedback.bad { background: #F8E4DE; color: var(--coral-deep); }
-  .mc-opt { display: block; background: var(--paper); border: 2px solid var(--paper-line); border-radius: 8px; padding: 10px 14px; margin-bottom: 8px; cursor: pointer; font-size: 15px; transition: border-color 0.15s ease; width: 100%; text-align: left; font-family: Calibri, sans-serif; }
+  .mc-opt { display: block; background: var(--paper); border: 2px solid var(--paper-line); border-radius: 8px; padding: 10px 14px; margin-bottom: 8px; cursor: pointer; font-size: 15px; transition: border-color 0.15s ease; width: 100%; text-align: left; font-family:'Inter',Calibri,sans-serif; }
   .mc-opt:hover { border-color: var(--chalk-yellow-deep); }
   .mc-opt.correct-flash { border-color: var(--chalk-green); background: #E3F0E5; }
   .mc-opt.wrong-flash { border-color: var(--coral-deep); background: #F8E4DE; }
@@ -210,15 +213,15 @@
 
   /* ACTIVATE */
   .activate-box { background: var(--chalk-yellow); border-radius: 10px; padding: 26px 28px; margin-bottom: 20px; }
-  .activate-box h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; margin: 0 0 12px; color: var(--ink); font-size: 19px; }
+  .activate-box h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; margin: 0 0 12px; color: var(--ink); font-size: 19px; }
   .activate-box p { color: var(--ink); margin: 0 0 10px; }
-  textarea.response-box { width: 100%; min-height: 110px; border-radius: 8px; border: 2px solid var(--chalk-yellow-deep); padding: 12px 14px; font-family: Calibri, sans-serif; font-size: 15px; resize: vertical; background: var(--white); color: var(--ink); }
+  textarea.response-box { width: 100%; min-height: 110px; border-radius: 8px; border: 2px solid var(--chalk-yellow-deep); padding: 12px 14px; font-family:'Inter',Calibri,sans-serif; font-size: 15px; resize: vertical; background: var(--white); color: var(--ink); }
   textarea.response-box:focus { outline: none; border-color: var(--coral-deep); }
   .word-count { font-size: 12px; color: var(--ink-soft); margin-top: 6px; text-align: right; }
 
   /* RESEARCH / AUTONOMY */
   .research-card { background: var(--purple-light); border-radius: 10px; padding: 22px 26px; margin-bottom: 18px; border: 1px solid #DCC8EA; }
-  .research-card h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 18px; margin: 0 0 10px; color: var(--purple); }
+  .research-card h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 18px; margin: 0 0 10px; color: var(--purple); }
   .research-card p { margin: 0 0 8px; font-size: 15px; }
   .research-card ul { margin: 8px 0; padding-left: 22px; }
   .research-card li { margin-bottom: 6px; font-size: 15px; }
@@ -228,13 +231,13 @@
 
   /* WRAP UP */
   .wrapup { background: var(--ink); color: var(--paper); border-radius: 10px; padding: 24px 28px; margin-top: 40px; }
-  .wrapup h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; color: var(--chalk-yellow); margin: 0 0 10px; font-size: 18px; }
+  .wrapup h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; color: var(--chalk-yellow); margin: 0 0 10px; font-size: 18px; }
   .wrapup ul { margin: 0; padding-left: 20px; }
   .wrapup li { margin-bottom: 7px; font-size: 15px; }
 
   /* VISUAL AIDS */
   .timeline-visual { margin: 18px 0; padding: 20px 22px; background: var(--white); border-radius: 10px; box-shadow: 0 2px 10px rgba(40,52,74,0.08); }
-  .timeline-visual h4 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 15px; color: var(--ink-soft); margin: 0 0 16px; text-align: center; }
+  .timeline-visual h4 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 15px; color: var(--ink-soft); margin: 0 0 16px; text-align: center; }
   .tl-track { display: flex; align-items: center; gap: 0; position: relative; padding: 0 10px; }
   .tl-line { flex: 1; height: 3px; background: var(--paper-line); }
   .tl-line.filled { background: var(--chalk-green); }
@@ -250,7 +253,7 @@
   .compare-col { padding: 16px 18px; border-radius: 8px; }
   .compare-col.go { background: #E9F0F5; border: 1px solid #C8DAE5; }
   .compare-col.will { background: #FBEDE9; border: 1px solid #F0CABA; }
-  .compare-col h4 { margin: 0 0 10px; font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 15px; }
+  .compare-col h4 { margin: 0 0 10px; font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 15px; }
   .compare-col.go h4 { color: var(--blue-deep); }
   .compare-col.will h4 { color: var(--coral-deep); }
   .compare-col ul { margin: 0; padding-left: 18px; font-size: 14.5px; }
@@ -267,7 +270,7 @@
 
   /* SUGGESTION LANGUAGE TABLE */
   .suggestion-table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14.5px; }
-  .suggestion-table th { background: var(--blue-deep); color: var(--white); padding: 9px 14px; text-align: left; font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 13.5px; }
+  .suggestion-table th { background: var(--blue-deep); color: var(--white); padding: 9px 14px; text-align: left; font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 13.5px; }
   .suggestion-table td { padding: 9px 14px; border-bottom: 1px solid var(--paper-line); vertical-align: top; }
   .suggestion-table tr:nth-child(even) td { background: var(--paper); }
   .suggestion-table .fn { font-size: 12px; color: var(--ink-soft); font-style: italic; display: block; margin-top: 3px; }
@@ -285,12 +288,138 @@
     .toc ol { columns: 1; }
     .tl-track { flex-wrap: wrap; }
   }
+
+/* ============================================================
+   SITE FRAME (added): fixed top nav + progress bar, slide-out
+   contents panel with creator branding, sticky section headers,
+   responsive & overflow fixes, footer, speaking/listening cards
+   ============================================================ */
+:root{--navh:52px;}
+html{scroll-behavior:smooth;}
+body{overflow-x:hidden;padding-top:calc(var(--navh) + 4px);}
+[id]{scroll-margin-top:calc(var(--navh) + 20px);}
+img,svg,table{max-width:100%;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{overflow-wrap:break-word;word-break:break-word;}
+.masthead{margin-left:0;margin-right:0;}
+.debate-band{margin-left:0;margin-right:0;}
+
+/* Progress bar: fixed, always visible below the nav */
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;z-index:120;}
+
+/* Top navigation bar */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--chalk-green);color:#FFFFFF;display:flex;align-items:center;gap:10px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);}
+.nav-btn{min-width:44px;min-height:44px;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;transition:background .15s;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.75;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+/* Slide-out contents panel */
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:135;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:0;bottom:0;left:0;width:min(330px,88vw);background:#FFFFFF;z-index:140;transform:translateX(-103%);transition:transform .28s ease;display:flex;flex-direction:column;box-shadow:6px 0 28px rgba(0,0,0,.22);}
+.nav-panel.open{transform:translateX(0);}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--paper-line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{flex:1;overflow-y:auto;padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--paper);color:var(--coral-deep);}
+/* Branding zone: visually separated from navigation */
+.nav-panel-brand{border-top:2px solid var(--paper-line);background:var(--paper);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--coral-deep);text-decoration:none;font-weight:600;}
+.nav-panel-brand a:hover{text-decoration:underline;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:11.5px;color:var(--ink-soft);}
+
+/* Sticky section headers: current section title stays visible */
+.tab-header{position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--paper);padding:10px 0 8px;}
+
+/* Scrollable table wrapper with mobile hint */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;}
+.table-scroll table{max-width:none;}
+.table-scroll.has-overflow{background:linear-gradient(to left,rgba(0,0,0,.12),rgba(0,0,0,0) 26px) right center / 26px 100% no-repeat;}
+.table-scroll.has-overflow::before{content:'scroll \2192';display:block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--ink-soft);text-align:right;padding:0 6px 4px;}
+
+/* Speaking & Listening sections */
+.tb-speak{background:var(--chalk-green-light);color:#FFFFFF;}
+.tb-listen{background:var(--coral-deep);color:#FFFFFF;}
+.section-intro{font-family:'Inter',Arial,sans-serif;font-size:14.5px;color:var(--ink-soft);margin:0 0 18px;line-height:1.65;}
+.speak-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--chalk-green-light);}
+.speak-type{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--chalk-green-light);margin-bottom:8px;}
+.speak-card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0 0 10px;color:var(--ink);}
+.speak-card p{margin:0 0 10px;}
+.speak-card ul{margin:0 0 10px 20px;padding:0;}
+.speak-card li{margin-bottom:6px;}
+.speak-how{background:var(--paper);border-radius:8px;padding:12px 16px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:12px;}
+.media-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--coral-deep);}
+.media-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px;}
+.media-head h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0;color:var(--ink);}
+.media-platform{font-family:'Inter',Arial,sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--coral-deep);}
+.media-card p{margin:0 0 10px;}
+.media-task{border-left:3px solid var(--coral-deep);background:var(--paper);padding:10px 14px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:10px;border-radius:0 8px 8px 0;}
+.tip-box{border:2px dashed var(--chalk-green-light);border-radius:10px;padding:18px 22px;background:#FFFFFF;margin-top:6px;}
+.tip-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;margin:0 0 10px;color:var(--chalk-green-light);}
+.tip-box ul{margin:0 0 0 20px;padding:0;}
+.tip-box li{margin-bottom:6px;font-size:14.5px;}
+
+/* Footer */
+.site-footer{background:var(--chalk-green);color:#FFFFFF;margin-top:56px;padding:34px 24px 40px;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;opacity:.88;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-links a:hover{border-bottom-color:#FFFFFF;}
+.footer-dot{opacity:.5;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.72;margin:0;}
+
+/* Mobile refinements (375px-safe) */
+@media(max-width:600px){
+  .wrap{padding-left:18px;padding-right:18px;}
+  .masthead{padding:34px 20px 28px;}
+  .grammar-box,.card{padding:20px 18px;}
+  .oped-body{padding:20px 18px;}
+  .speak-card,.media-card{padding:18px 16px;}
+  .check-btn,.reveal-btn,.rev-btn,.poll-opt{min-height:44px;}
+  .vs-table{grid-template-columns:1fr;}
+  .vs-divider{display:none;}
+  table.rule-table{font-size:13.5px;}
+  .nav-top{font-size:12px;}
+  .site-footer{padding:28px 18px 34px;}
+}
+
 </style>
 </head>
 <body>
 
+<!-- SECTION: Top Navigation Bar -->
+<header class="nav-bar" id="navBar">
+  <button class="nav-btn nav-hamburger" id="navHamburger" aria-label="Open contents menu" aria-expanded="false">&#9776;</button>
+  <div class="nav-brand">
+    <span class="nav-brand-week">Grade 5 · Week 1</span>
+    <span class="nav-brand-title">Going to, Plans & Movies</span>
+  </div>
+  <button class="nav-btn nav-top" id="navTopBtn" aria-label="Back to top">&#8593; Top</button>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+<aside class="nav-panel" id="navPanel" aria-hidden="true">
+  <div class="nav-panel-head"><span>On this page</span><button class="nav-btn nav-close" id="navClose" aria-label="Close menu">&#10005;</button></div>
+  <nav class="nav-panel-links" id="navPanelLinks"></nav>
+  <!-- Creator & branding section of the menu -->
+  <div class="nav-panel-brand">
+    <div class="brand-name">Bahar Esmaeelzadeh</div>
+    <div class="brand-line">Designed and created for English learners by Bahar Esmaeelzadeh.</div>
+    <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+    <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn &mdash; Bahar Esmaeelzadeh</a>
+    <div class="brand-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</div>
+  </div>
+</aside>
+
 <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
 
+<!-- SECTION: Masthead / Header -->
 <div class="masthead">
   <div class="masthead-inner">
     <p class="eyebrow">Grade 5 &middot; Week 1 &middot; Complete Reference &amp; Pre-Class Material</p>
@@ -305,6 +434,7 @@
 </div>
 
 <div class="wrap">
+  <!-- SECTION: Table of Contents -->
   <div class="toc">
     <h2>On this page</h2>
     <ol>
@@ -321,12 +451,14 @@
       <li><a href="#vocab2">11. Vocabulary: planning &amp; arranging</a></li>
       <li><a href="#exercises">12. Practice exercises</a></li>
       <li><a href="#activate">13. A taste of activate &mdash; try it now</a></li>
-      <li><a href="#autonomy">14. Explore on your own</a></li>
-      <li><a href="#summary">15. Quick-reference summary</a></li>
+      <li><a href="#speaking">14. Speaking practice</a></li>
+      <li><a href="#listening">15. Listening &amp; watching</a></li>
+      <li><a href="#autonomy">16. Explore on your own</a></li>
+      <li><a href="#summary">17. Quick-reference summary</a></li>
     </ol>
   </div>
 
-  <!-- ========== ENGAGE ========== -->
+  <!-- SECTION: Before we start &mdash; your weekend plans -->
   <div class="tab-section" id="engage">
     <div class="tab-header">
       <span class="tab-num">ENGAGE</span>
@@ -358,6 +490,7 @@
     <strong style="color:var(--blue);">&#8599; Read before you study.</strong>
     Below is the friends&rsquo; group chat exactly as it happened. Read it naturally — don&rsquo;t analyse anything yet. Just get the story. You will zoom in on the language in the next section.
   </div>
+<!-- SECTION: A group chat about the cinema -->
 <div class="tab-section" id="context1">
     <div class="tab-header">
       <span class="tab-num">CONTEXT</span>
@@ -447,6 +580,7 @@
     <strong style="color:var(--chalk-green);">&#8599; Now look more closely.</strong>
     You read the chat as a story. Now read it as a language learner. The highlighted phrases below are the key ones — before you read any rules, notice what they have in common and try to answer the questions.
   </div>
+<!-- SECTION: What did you notice in the chat? -->
 <div class="tab-section" id="notice1">
     <div class="tab-header">
       <span class="tab-num">NOTICE &amp; DISCOVER</span>
@@ -490,6 +624,7 @@
     <strong style="color:#8A6A00;">&#8599; From noticing to naming.</strong>
     You spotted the pattern in the chat. Now we give it a name and show you exactly how it works — form, meaning, and the typical mistakes to avoid. Keep the chat in mind as you read each rule.
   </div>
+<!-- SECTION: Going to &mdash; form, meaning & use -->
 <div class="tab-section" id="study1">
     <div class="tab-header study">
       <span class="tab-num">STUDY</span>
@@ -521,7 +656,7 @@
 
       <h3 style="margin-top:24px;">2. Full conjugation table</h3>
       <div class="ref-table-wrap">
-        <table class="conj-table">
+        <div class="table-scroll"><table class="conj-table">
           <thead><tr><th>Subject</th><th>Positive</th><th>Negative</th><th>Question</th></tr></thead>
           <tbody>
             <tr><td>I</td><td>I <strong>am going to</strong> see it</td><td>I <strong>am not going to</strong> see it</td><td><strong>Am</strong> I <strong>going to</strong> see it?</td></tr>
@@ -530,7 +665,7 @@
             <tr><td>We</td><td>We <strong>are going to</strong> book</td><td>We <strong>aren't going to</strong> book</td><td><strong>Are</strong> we <strong>going to</strong> book?</td></tr>
             <tr><td>They</td><td>They <strong>are going to</strong> come</td><td>They <strong>aren't going to</strong> come</td><td><strong>Are</strong> they <strong>going to</strong> come?</td></tr>
           </tbody>
-        </table>
+        </table></div>
       </div>
       <p style="font-size:13px;color:var(--ink-soft);">In everyday speech, contractions are standard: <em>I'm / you're / she's / we're / they're going to…</em></p>
 
@@ -609,6 +744,7 @@
     <strong style="color:var(--coral);">&#8599; Same structure, different meaning.</strong>
     You now know how <em>going to</em> is formed. But it carries two distinct meanings — and confusing them is a very common B1 mistake. The next section shows you the difference between a <em>plan</em> and an <em>evidence-based prediction</em>.
   </div>
+<!-- SECTION: Going to vs Will &mdash; a first look -->
 <div class="tab-section" id="study2">
     <div class="tab-header study">
       <span class="tab-num">STUDY</span>
@@ -621,7 +757,7 @@
       <p class="grammar-sub">This is the most common confusion at B1 level. You do not need to master the full contrast yet &mdash; that comes in Week 3. But you need to understand the core difference now so you don't confuse them in your plans and predictions.</p>
 
       <div class="ref-table-wrap">
-        <table class="ref-table">
+        <div class="table-scroll"><table class="ref-table">
           <thead>
             <tr><th style="width:22%">Feature</th><th style="width:39%">Going to</th><th style="width:39%">Will</th></tr>
           </thead>
@@ -647,7 +783,7 @@
               <td class="ok">✓ Natural for promises/offers<br><em>"I'll help you."&nbsp; "I'll get the tickets."</em></td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
       </div>
 
       <h3 style="margin-top:22px;">The simplest test</h3>
@@ -676,6 +812,7 @@
     <strong style="color:var(--blue);">&#8599; And what about <em>will</em>?</strong>
     Now that you are confident with <em>going to</em>, it is time to put it next to <em>will</em>. These two forms are often confused — but they are not interchangeable. The comparison below shows you exactly when to use which.
   </div>
+<!-- SECTION: Making suggestions & arranging plans -->
 <div class="tab-section" id="study3">
     <div class="tab-header study">
       <span class="tab-num">STUDY</span>
@@ -688,7 +825,7 @@
       <p class="grammar-sub">When you arrange plans with other people, you need more than <em>going to</em>. You need the language of <strong>suggestions</strong>, <strong>agreement</strong>, and <strong>counter-proposals</strong>. All of these appeared in the group chat.</p>
 
       <div class="ref-table-wrap">
-        <table class="suggestion-table">
+        <div class="table-scroll"><table class="suggestion-table">
           <thead>
             <tr><th>Structure</th><th>Example from the chat</th><th>Register</th><th>Grammar note</th></tr>
           </thead>
@@ -742,14 +879,14 @@
               <td class="fn">Quick, casual. Base verb (not -ing) after <em>Why not</em>.</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
       </div>
 
       <h3 style="margin-top:22px;">Responding to suggestions</h3>
       <p class="grammar-sub">Suggestions only work if people can respond. Here are the most natural ways to agree, reject, or counter a suggestion:</p>
 
       <div class="ref-table-wrap">
-        <table class="ref-table">
+        <div class="table-scroll"><table class="ref-table">
           <thead><tr><th>Agreeing</th><th>Partially agreeing / adjusting</th><th>Declining / offering alternative</th></tr></thead>
           <tbody>
             <tr>
@@ -758,7 +895,7 @@
               <td>I can't make that time.<br>Actually, I'd rather…<br>What if we did something else?<br>Could we do it another night?<br>I'm not sure &mdash; maybe…</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
       </div>
 
       <div class="callout green">
@@ -774,6 +911,7 @@
     <strong style="color:var(--chalk-green);">&#8599; Back to context — see it in the wild.</strong>
     You have studied the rules. Now meet the same language in a new situation: Monday morning messages. Read them naturally first, then notice how each future form is being used differently.
   </div>
+<!-- SECTION: Planning a weekend trip &mdash; a different kind of future talk -->
 <div class="tab-section" id="context2">
     <div class="tab-header">
       <span class="tab-num">CONTEXT</span>
@@ -862,6 +1000,7 @@
     <strong style="color:var(--purple);">&#8599; Add making suggestions.</strong>
     Planning a cinema trip is not just about <em>going to</em> — it also means making, accepting and declining suggestions. These eight high-frequency structures will turn your plans into real conversation.
   </div>
+<!-- SECTION: Going to for predictions &mdash; reading the signs -->
 <div class="tab-section" id="study4">
     <div class="tab-header study">
       <span class="tab-num">STUDY</span>
@@ -910,7 +1049,7 @@
 
       <h3 style="margin-top:22px;">Types of evidence for <em>going to</em> predictions</h3>
       <div class="ref-table-wrap">
-        <table class="ref-table">
+        <div class="table-scroll"><table class="ref-table">
           <thead><tr><th>Type of evidence</th><th>Example</th><th>What you're seeing/knowing</th></tr></thead>
           <tbody>
             <tr><td><strong>Visual sign</strong></td><td><em>"Look at those clouds — it's going to rain."</em></td><td>You can see the clouds right now</td></tr>
@@ -919,7 +1058,7 @@
             <tr><td><strong>Known pattern / data</strong></td><td><em>"The early train's going to be packed &mdash; it always is."</em></td><td>Past experience counts as evidence</td></tr>
             <tr><td><strong>Something you've read/seen</strong></td><td><em>"The forecast says it's going to snow."</em></td><td>You have just read the information</td></tr>
           </tbody>
-        </table>
+        </table></div>
       </div>
 
       <div class="callout yellow">
@@ -989,7 +1128,7 @@
 
       <h3 style="margin-top:20px;">Listen for these reductions</h3>
       <div class="ref-table-wrap">
-        <table class="ref-table">
+        <div class="table-scroll"><table class="ref-table">
           <thead><tr><th>Written form</th><th>Spoken form</th><th>Phonetic</th><th>Example sentence (spoken)</th></tr></thead>
           <tbody>
             <tr><td><em>I am going to</em></td><td><strong>I'm gonna</strong></td><td>/aɪm ˈɡɒnə/</td><td><em>"I'm gonna book the tickets."</em></td></tr>
@@ -998,7 +1137,7 @@
             <tr><td><em>It is going to</em></td><td><strong>It's gonna</strong></td><td>/ɪts ˈɡɒnə/</td><td><em>"It's gonna rain all day."</em></td></tr>
             <tr><td><em>Are you going to</em></td><td><strong>You gonna?</strong></td><td>/juː ˈɡɒnə/</td><td><em>"You gonna get the late showing?"</em></td></tr>
           </tbody>
-        </table>
+        </table></div>
       </div>
 
       <h3 style="margin-top:20px;">When to use each form</h3>
@@ -1047,6 +1186,7 @@
     <strong style="color:var(--blue);">&#8599; Build your cinema vocabulary.</strong>
     Grammar in your pocket — now fill it with words. The vocabulary below covers everything you need to talk about films, cinema trips, and entertainment plans. You will need this for the speaking tasks in class.
   </div>
+<!-- SECTION: Movies & entertainment &mdash; the complete set -->
 <div class="tab-section" id="vocab">
     <div class="tab-header vocab">
       <span class="tab-num">VOCABULARY</span>
@@ -1196,7 +1336,7 @@
       <!-- REGISTER NOTE BOX -->
       <div style="background:#EEF6F0;border:1px solid #A8D0B8;border-radius:8px;padding:16px 20px;margin-top:20px;">
         <strong style="color:#2E5240;">📋 Film vs. movie vs. TV show — register guide</strong>
-        <table style="width:100%;border-collapse:collapse;margin-top:12px;font-size:14px;">
+        <div class="table-scroll"><table style="width:100%;border-collapse:collapse;margin-top:12px;font-size:14px;">
           <tr style="background:#2E5240;color:#F7F3E8;">
             <th style="padding:8px 12px;text-align:left;border-radius:4px 0 0 0;">Term</th>
             <th style="padding:8px 12px;text-align:left;">Used for</th>
@@ -1222,7 +1362,7 @@
             <td style="padding:8px 12px;">Theatre or formal contexts</td>
             <td style="padding:8px 12px;">Formal / written</td>
           </tr>
-        </table>
+        </table></div>
       </div>
 
       <h3 style="margin-top:24px;">The cinema experience &mdash; key vocabulary</h3>
@@ -1294,6 +1434,7 @@
     <strong style="color:var(--chalk-green);">&#8599; And the planning language.</strong>
     Talking about films is one skill — <em>arranging</em> to see one is another. Below are the key verbs and phrases for making plans, confirming times, and organising meetings. These overlap directly with <em>going to</em> and suggestions.
   </div>
+<!-- SECTION: Planning & arranging &mdash; the language of making things happen -->
 <div class="tab-section" id="vocab2">
     <div class="tab-header vocab">
       <span class="tab-num">VOCABULARY</span>
@@ -1357,7 +1498,7 @@
 
       <h3 style="margin-top:22px;">Useful expressions for arranging &amp; declining</h3>
       <div class="ref-table-wrap">
-        <table class="ref-table">
+        <div class="table-scroll"><table class="ref-table">
           <thead><tr><th>Function</th><th>Formal-neutral</th><th>Informal</th></tr></thead>
           <tbody>
             <tr><td>Saying you're free</td><td><em>I'm available on Saturday.</em></td><td><em>I'm free Saturday!</em> / <em>Saturday works for me.</em></td></tr>
@@ -1367,7 +1508,7 @@
             <tr><td>Suggesting a change</td><td><em>Could we make it 7:30 instead?</em></td><td><em>What if we push it to 7:30?</em></td></tr>
             <tr><td>Confirming attendance</td><td><em>I'll confirm by Friday.</em></td><td><em>I'll let you know by Friday.</em></td></tr>
           </tbody>
-        </table>
+        </table></div>
       </div>
     </div>
   </div>
@@ -1378,6 +1519,7 @@
     <strong style="color:#8A6A00;">&#8599; From study to practice.</strong>
     You have read every grammar rule and vocabulary set. Now test yourself. Complete each exercise independently before you reveal the answers — that effort is what makes the knowledge stick.
   </div>
+<!-- SECTION: Practice &mdash; complete before class -->
 <div class="tab-section" id="exercises">
     <div class="tab-header exercise">
       <span class="tab-num">EXERCISES</span>
@@ -1543,6 +1685,7 @@
     <strong style="color:var(--coral);">&#8599; From controlled practice to free use.</strong>
     Exercises test recall. The Activate task below asks you to <em>use</em> the language freely and creatively — as the characters themselves. This is how language becomes yours.
   </div>
+<!-- SECTION: A taste of the class session &mdash; try it now -->
 <div class="tab-section" id="activate">
     <div class="tab-header activate">
       <span class="tab-num">ACTIVATE</span>
@@ -1580,6 +1723,81 @@
     <strong style="color:var(--purple);">&#8599; Go beyond the classroom.</strong>
     The cards below are invitations — not assignments. Choose one or two that genuinely interest you and explore independently. Autonomous learners progress faster than learners who only work inside the syllabus.
   </div>
+
+  <!-- SECTION: Speaking Practice -->
+  <div class="tab-section" id="speaking">
+    <div class="tab-header"><span class="tab-badge tb-speak">SPEAKING PRACTICE</span><h2 class="tab-title">Making plans &mdash; out loud</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">Rasha, Marco, Yuna, and Tom made their Saturday plans by talking (well, typing). Now it's your turn to do it with your voice. All you need is your phone's voice memo app.</p>
+
+    <div class="speak-card">
+      <span class="speak-type">Roleplay scenario</span>
+      <h3>Planning Saturday night</h3>
+      <p><strong>Role A:</strong> You want to see a film this Saturday. Suggest a film, a time, and a place: <em>"Shall we see the new thriller? How about the 7 o'clock show?"</em></p>
+      <p><strong>Role B:</strong> You like the idea but not the details. Say what you're going to do earlier that day, and suggest changes: <em>"I'm going to visit my aunt in the afternoon, so&hellip; why don't we go to the later one?"</em></p>
+      <p>Agree on a final plan and say it clearly: <em>"OK, so we're going to meet at&hellip;"</em></p>
+      <div class="speak-how"><strong>How:</strong> With a partner, or play both roles yourself with two voices; record 2 minutes. <strong>When you listen back, check:</strong> plans use <em>going to</em> or <em>we're meeting</em> &mdash; and suggestions get an answer, not silence.</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Timed monologue</span>
+      <h3>One minute: your next weekend</h3>
+      <p>Set a timer for <strong>1 minute</strong>. Speak without stopping about your real plans for next weekend &mdash; what you're going to do, where, and with whom. If you have no plans, invent your perfect Saturday. Aim for at least five <em>going to</em> sentences.</p>
+      <div class="speak-how"><strong>How:</strong> Record it; don't stop to fix mistakes. <strong>When you listen back, note:</strong> where you paused to search for a word &mdash; and try the natural short form at least once: <em>"I'm gonna sleep late."</em> You heard it in the Pronunciation section; now say it.</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Sentence challenge</span>
+      <h3>Six film words, sixty seconds each</h3>
+      <p>Use each of these words from this week's vocabulary in a spoken sentence about films you've really seen (or refuse to see!). <strong>60 seconds per word</strong>:</p>
+      <ul>
+        <li><em>a thriller</em></li>
+        <li><em>a documentary</em></li>
+        <li><em>a romantic comedy</em></li>
+        <li><em>science fiction</em></li>
+        <li><em>an animated film</em></li>
+        <li><em>a period drama</em></li>
+      </ul>
+      <div class="speak-how"><strong>How:</strong> One continuous recording, timer running. <strong>When you listen back, check:</strong> word stress &mdash; <em>DOCumentary? No: docuMENtary.</em> Say any misplaced one five times correctly.</div>
+    </div>
+
+    <div class="tip-box">
+      <h3>Technique: plans have music</h3>
+      <ul>
+        <li><em>Going to</em> naturally squeezes into <em>gonna</em> when another verb follows: <em>"I'm gonna watch&hellip;"</em> You never write it, but saying it sometimes makes you easier to understand &mdash; because you'll understand others.</li>
+        <li>Suggestions rise at the end: <em>"Shall we go? &#8599;"</em> Practise the rise &mdash; a flat suggestion sounds like you don't care.</li>
+        <li>Confirm the plan at the end of every planning talk: <em>"So: Saturday, seven o'clock, at the cinema."</em> Native speakers almost always do this &mdash; it's free fluency.</li>
+      </ul>
+    </div>
+  </div>
+
+
+  <!-- SECTION: Listening & Watching -->
+  <div class="tab-section" id="listening">
+    <div class="tab-header"><span class="tab-badge tb-listen">LISTENING &amp; WATCHING</span><h2 class="tab-title">Plans, films &amp; the sound of "gonna"</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">These free, real sources use clear speech at the right pace for this level &mdash; and each comes with one small, specific task.</p>
+
+    <div class="media-card">
+      <div class="media-head"><h3>English with Lucy</h3><span class="media-platform">YouTube</span></div>
+      <p><strong>Why this week:</strong> Clear, friendly lessons with words on screen &mdash; including full lessons on <em>going to</em> and future plans, this week's exact grammar, explained slowly with lots of examples.</p>
+      <div class="media-task"><strong>Your task:</strong> Find her lesson on <em>going to</em> / future plans. Watch once without subtitles, then once with. Pause at three example sentences and say each one aloud, copying her rhythm. Then say three true sentences about your own weekend.</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>Rachel's English</h3><span class="media-platform">YouTube</span></div>
+      <p><strong>Why this week:</strong> The clearest pronunciation teaching on YouTube &mdash; and she has videos on exactly this week's sound: how <em>going to</em> becomes <em>gonna</em> in real American speech, with slow-motion mouth close-ups.</p>
+      <div class="media-task"><strong>Your task:</strong> Find her video on <em>gonna</em> (reductions). Watch it once, then shadow: repeat each example straight after her, copying the rhythm exactly. Finish by recording yourself saying five <em>gonna</em> sentences about your week.</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>Culips ESL Podcast</h3><span class="media-platform">Podcast &middot; culips.com</span></div>
+      <p><strong>Why this week:</strong> Slow, natural conversation made for learners &mdash; the hosts chat about everyday things like films, weekends, and plans, and explain useful phrases as they go. Real planning talk at a pace you can follow.</p>
+      <div class="media-task"><strong>Your task:</strong> Pick an episode about movies or weekend plans. Listen once, then again. Note 3 words you didn't know &mdash; and one phrase for suggesting something. Use that phrase in the Roleplay above, second take.</div>
+    </div>
+  </div>
+
+<!-- SECTION: Independent learning &mdash; go further -->
 <div class="tab-section" id="autonomy">
     <div class="tab-header autonomy">
       <span class="tab-num">EXPLORE ON YOUR OWN</span>
@@ -1660,6 +1878,7 @@
     <strong style="color:var(--chalk-green);">&#8599; Bring it all together.</strong>
     You have covered the full week. The summary below gives you a one-page reference — every key rule and phrase on a single screen. Use the self-check to see what you are confident about before class.
   </div>
+<!-- SECTION: Quick-reference summary -->
 <div class="tab-section" id="summary">
     <div class="tab-header">
       <span class="tab-num">SUMMARY</span>
@@ -1668,7 +1887,7 @@
     <hr class="tab-rule">
 
     <div class="ref-table-wrap">
-      <table class="ref-table">
+      <div class="table-scroll"><table class="ref-table">
         <thead><tr><th colspan="3">Going to &mdash; complete reference</th></tr></thead>
         <tbody>
           <tr>
@@ -1700,11 +1919,11 @@
             <td colspan="2">In natural speech: <em>going to</em> → <strong>gonna</strong> /ˈɡɒnə/<br>Only in writing and formal spoken contexts: full form <em>going to</em>.</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
     </div>
 
     <div class="ref-table-wrap" style="margin-top:20px;">
-      <table class="ref-table">
+      <div class="table-scroll"><table class="ref-table">
         <thead><tr><th colspan="3">Suggestions &mdash; complete reference</th></tr></thead>
         <tbody>
           <tr><td><strong>Let's + base verb</strong></td><td><em>"Let's meet at 7."</em></td><td>Informal; speaker included; both agree to do it</td></tr>
@@ -1714,7 +1933,7 @@
           <tr><td><strong>We could + base verb</strong></td><td><em>"We could take the earlier train."</em></td><td>Softest; no commitment; polite</td></tr>
           <tr><td><strong>What if we + past simple?</strong></td><td><em>"What if we went on Sunday?"</em></td><td>Tentative; useful when uncertain</td></tr>
         </tbody>
-      </table>
+      </table></div>
     </div>
 
     <div class="wrapup">
@@ -1735,6 +1954,21 @@
   </div>
 
 </div><!-- end .wrap -->
+
+
+<!-- SECTION: Footer - Creator & Copyright -->
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p class="footer-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</p>
+    <p class="footer-line">Designed and created for English learners by Bahar Esmaeelzadeh.</p>
+    <p class="footer-links">
+      <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+      <span class="footer-dot">&middot;</span>
+      <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn</a>
+    </p>
+    <p class="footer-note">If you found this helpful, feel free to get in touch.</p>
+  </div>
+</footer>
 
 <script>
   // Progress bar
@@ -1850,6 +2084,35 @@
     const count = text ? text.split(/\s+/).filter(w => w).length : 0;
     document.getElementById('activateCount').textContent = count;
   }
+
+/* Site frame (added): contents panel, back-to-top, table scroll hints */
+(function(){
+  var panel=document.getElementById('navPanel'),ov=document.getElementById('navOverlay'),
+      ham=document.getElementById('navHamburger'),closeB=document.getElementById('navClose'),
+      links=document.getElementById('navPanelLinks');
+  document.querySelectorAll('.toc a').forEach(function(a){
+    var n=document.createElement('a');
+    n.href=a.getAttribute('href');
+    n.textContent=a.textContent.replace(/^\s*\d+[a-z]?\.\s*/,'');
+    links.appendChild(n);
+  });
+  function openP(){panel.classList.add('open');ov.classList.add('open');ham.setAttribute('aria-expanded','true');panel.setAttribute('aria-hidden','false');}
+  function closeP(){panel.classList.remove('open');ov.classList.remove('open');ham.setAttribute('aria-expanded','false');panel.setAttribute('aria-hidden','true');}
+  ham.addEventListener('click',function(){panel.classList.contains('open')?closeP():openP();});
+  closeB.addEventListener('click',closeP);
+  ov.addEventListener('click',closeP);
+  links.addEventListener('click',function(e){if(e.target.tagName==='A')closeP();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeP();});
+  document.getElementById('navTopBtn').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  function hints(){document.querySelectorAll('.table-scroll').forEach(function(w){
+    if(w.scrollWidth>w.clientWidth+2){w.classList.add('has-overflow');}else{w.classList.remove('has-overflow');}
+  });}
+  window.addEventListener('resize',hints);window.addEventListener('load',hints);hints();
+  document.querySelectorAll('.table-scroll').forEach(function(w){
+    w.addEventListener('scroll',function(){if(w.scrollLeft>12)w.classList.remove('has-overflow');},{passive:true});
+  });
+})();
+
 </script>
 </body>
 </html>

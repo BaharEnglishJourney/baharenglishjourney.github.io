@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,700&display=swap" rel="stylesheet">
 <title>Grade 7 · Week 4 — Relative Clauses, Whose, Supposed To & Discourse Coherence</title>
 <style>
   :root {
@@ -28,7 +31,7 @@
   body {
     margin: 0; background: var(--paper);
     background-image: repeating-linear-gradient(transparent, transparent 35px, var(--paper-line) 35px, var(--paper-line) 36px);
-    color: var(--ink); font-family: Calibri, "Segoe UI", Arial, sans-serif; font-size: 17px; line-height: 1.65;
+    color: var(--ink); font-family:'Inter',Calibri,Arial,sans-serif; font-size: 17px; line-height: 1.65;
   }
   .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px 80px; }
 
@@ -36,13 +39,13 @@
   .masthead::before { content: ""; position: absolute; right: -50px; top: -50px; width: 230px; height: 230px; border-radius: 50%; background: #155A4C; opacity: 0.5; }
   .masthead::after  { content: ""; position: absolute; left: 58%; bottom: -40px; width: 170px; height: 170px; border-radius: 50%; background: #155A4C; opacity: 0.35; }
   .masthead-inner { max-width: 872px; margin: 0 auto; position: relative; z-index: 1; }
-  .eyebrow { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--chalk-yellow); margin: 0 0 10px; }
-  h1.title { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 34px; line-height: 1.2; margin: 0 0 14px; max-width: 720px; }
+  .eyebrow { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--chalk-yellow); margin: 0 0 10px; }
+  h1.title { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 34px; line-height: 1.2; margin: 0 0 14px; max-width: 720px; }
   .masthead-meta { display: flex; gap: 24px; flex-wrap: wrap; font-size: 14px; color: #B5D9D0; margin-top: 16px; }
   .masthead-meta span { font-weight: bold; color: var(--paper); }
 
   .toc { background: var(--white); border-radius: 10px; margin-top: -18px; padding: 20px 26px; box-shadow: 0 4px 16px rgba(40,52,74,0.12); position: relative; z-index: 2; }
-  .toc h2 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 16px; margin: 0 0 10px; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.06em; }
+  .toc h2 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 16px; margin: 0 0 10px; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.06em; }
   .toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 30px; font-size: 14px; }
   .toc li { margin-bottom: 6px; }
   .toc a { color: var(--coral-deep); text-decoration: none; font-weight: bold; }
@@ -50,22 +53,22 @@
 
   .tab-section { margin-top: 46px; }
   .tab-header { display: flex; align-items: center; gap: 14px; margin-bottom: 4px; flex-wrap: wrap; }
-  .tab-num { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 14px; font-weight: bold; color: var(--white); background: var(--teal); border-radius: 6px; padding: 6px 14px; white-space: nowrap; }
+  .tab-num { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 14px; font-weight: bold; color: var(--white); background: var(--teal); border-radius: 6px; padding: 6px 14px; white-space: nowrap; }
   .tab-header.study  .tab-num { background: var(--coral-deep); }
   .tab-header.activate .tab-num { background: var(--chalk-yellow-deep); color: var(--ink); }
   .tab-header.vocab  .tab-num { background: var(--blue-deep); }
   .tab-header.autonomy .tab-num { background: var(--teal); }
-  h2.tab-title { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 24px; margin: 0; color: var(--ink); }
+  h2.tab-title { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 24px; margin: 0; color: var(--ink); }
   .tab-rule { border: none; border-top: 2px solid var(--paper-line); margin: 14px 0 22px; }
 
   .card { background: var(--white); border-radius: 10px; padding: 22px 26px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(40,52,74,0.08); }
-  .card h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 19px; margin: 0 0 10px; color: var(--teal); }
+  .card h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 19px; margin: 0 0 10px; color: var(--teal); }
   .card p { margin: 0 0 10px; }
   .card p:last-child { margin-bottom: 0; }
 
   /* Engage: Fix-the-festival */
   .broken-text { background: var(--white); border-radius: 10px; border: 2px dashed var(--coral-deep); padding: 22px 26px; margin-bottom: 18px; position: relative; }
-  .broken-text h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 18px; color: var(--coral-deep); margin: 0 0 12px; }
+  .broken-text h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 18px; color: var(--coral-deep); margin: 0 0 12px; }
   .error-span { background: #FBEDE9; color: var(--coral-deep); border-bottom: 2px solid var(--coral-deep); padding: 1px 4px; cursor: pointer; border-radius: 2px; position: relative; }
   .error-span.revealed { background: #E3F0E5; color: var(--chalk-green); border-bottom-color: var(--chalk-green); }
   .fix-count { font-size: 13px; color: var(--ink-soft); margin-top: 12px; }
@@ -80,7 +83,7 @@
   .article-block { background: var(--white); border-radius: 10px; margin-bottom: 20px; box-shadow: 0 4px 16px rgba(40,52,74,0.12); overflow: hidden; border: 1px solid var(--paper-line); }
   .article-header { background: var(--teal); color: var(--white); padding: 14px 26px; display: flex; align-items: center; gap: 12px; }
   .art-tag { font-size: 11px; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase; background: var(--chalk-yellow); color: var(--ink); border-radius: 4px; padding: 3px 9px; }
-  .art-title { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 17px; }
+  .art-title { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 17px; }
   .article-body { padding: 26px 30px; line-height: 1.8; }
   .article-body p { margin: 0 0 16px; }
   .article-body p:last-child { margin-bottom: 0; }
@@ -89,7 +92,7 @@
   /* Incident report */
   .report-block { background: var(--white); border-radius: 10px; margin-bottom: 20px; overflow: hidden; border: 2px solid var(--paper-line); }
   .report-header { background: var(--ink); color: var(--white); padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; }
-  .report-title-txt { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 16px; }
+  .report-title-txt { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 16px; }
   .report-ref { font-size: 12px; color: #90A0B8; }
   .report-body { padding: 20px 26px; }
   .report-body p { margin: 0 0 14px; font-size: 15.5px; line-height: 1.72; }
@@ -103,7 +106,7 @@
   .t5 { background: #F2EBF7; color: #6B4C8A; padding: 1px 5px; border-radius: 3px; font-weight: bold; } /* discourse connectors */
 
   .notice-box { background: #FFF8E8; border: 2px dashed var(--chalk-yellow-deep); border-radius: 10px; padding: 20px 26px; margin-bottom: 20px; }
-  .notice-box h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 18px; margin: 0 0 12px; color: var(--chalk-yellow-deep); }
+  .notice-box h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 18px; margin: 0 0 12px; color: var(--chalk-yellow-deep); }
   .notice-q { margin-bottom: 14px; padding-left: 28px; position: relative; }
   .notice-q::before { content: "?"; position: absolute; left: 0; top: -2px; width: 20px; height: 20px; border-radius: 50%; background: var(--chalk-yellow-deep); color: var(--white); font-size: 13px; font-weight: bold; text-align: center; line-height: 20px; }
   .reveal-btn { background: none; border: 1px solid var(--chalk-yellow-deep); color: var(--chalk-yellow-deep); border-radius: 5px; padding: 3px 10px; font-size: 12px; cursor: pointer; margin-top: 4px; }
@@ -111,7 +114,7 @@
   .notice-reveal { margin-top: 6px; font-size: 14px; color: var(--ink-soft); font-style: italic; border-left: 3px solid var(--chalk-yellow-deep); padding-left: 10px; display: none; }
 
   .grammar-box { background: var(--white); border-radius: 10px; padding: 24px 28px; margin-bottom: 22px; box-shadow: 0 2px 10px rgba(40,52,74,0.08); }
-  .grammar-box h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 21px; margin: 0 0 6px; color: var(--coral-deep); }
+  .grammar-box h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 21px; margin: 0 0 6px; color: var(--coral-deep); }
   .grammar-sub { font-size: 14px; color: var(--ink-soft); margin: 0 0 18px; font-style: italic; }
   .example-row { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start; margin-bottom: 10px; padding: 10px 14px; background: var(--paper); border-radius: 8px; }
   .example-row .mark { font-weight: bold; color: var(--coral-deep); font-size: 18px; }
@@ -124,14 +127,14 @@
   .rc-col { padding: 18px 20px; }
   .rc-col.def { background: #FBEDE9; }
   .rc-col.non { background: var(--teal-light); }
-  .rc-col h4 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 16px; margin: 0 0 10px; }
+  .rc-col h4 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 16px; margin: 0 0 10px; }
   .rc-col.def h4 { color: var(--coral-deep); }
   .rc-col.non h4 { color: var(--teal); }
   .rc-col p { margin: 0 0 8px; font-size: 14.5px; }
   .rc-col p:last-child { margin-bottom: 0; }
 
   table.conj-table { width: 100%; border-collapse: collapse; margin: 14px 0 6px; font-size: 15px; }
-  table.conj-table th { background: var(--teal); color: var(--paper); padding: 8px 12px; text-align: left; font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 14px; }
+  table.conj-table th { background: var(--teal); color: var(--paper); padding: 8px 12px; text-align: left; font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 14px; }
   table.conj-table td { padding: 8px 12px; border-bottom: 1px solid var(--paper-line); vertical-align: top; }
   table.conj-table tr:nth-child(even) td { background: var(--paper); }
 
@@ -165,10 +168,10 @@
 
   .exercise { background: var(--white); border-radius: 10px; padding: 22px 26px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(40,52,74,0.08); }
   .exercise-label { display: inline-block; font-size: 12px; font-weight: bold; letter-spacing: 0.06em; text-transform: uppercase; color: var(--white); background: var(--teal); border-radius: 5px; padding: 3px 10px; margin-bottom: 10px; }
-  .exercise h4 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 17px; margin: 0 0 12px; color: var(--ink); }
+  .exercise h4 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 17px; margin: 0 0 12px; color: var(--ink); }
   .q-row { display: flex; align-items: baseline; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
   .q-num { font-weight: bold; color: var(--coral-deep); min-width: 22px; }
-  .blank-input { border: none; border-bottom: 2px solid var(--chalk-yellow-deep); background: var(--paper); font-family: Calibri, sans-serif; font-size: 15px; padding: 4px 8px; width: 220px; color: var(--ink); }
+  .blank-input { border: none; border-bottom: 2px solid var(--chalk-yellow-deep); background: var(--paper); font-family:'Inter',Calibri,sans-serif; font-size: 15px; padding: 4px 8px; width: 220px; color: var(--ink); }
   .blank-input:focus { outline: none; border-color: var(--coral-deep); }
   .check-btn { background: var(--chalk-yellow); color: var(--ink); border: none; border-radius: 6px; padding: 9px 20px; font-weight: bold; font-size: 14px; cursor: pointer; margin-top: 8px; }
   .check-btn:hover { background: var(--chalk-yellow-deep); }
@@ -188,23 +191,23 @@
   .match-item.wrong-flash { border-color: var(--coral-deep); background: #F8E4DE; }
 
   .activate-box { background: var(--chalk-yellow); border-radius: 10px; padding: 26px 28px; margin-bottom: 20px; }
-  .activate-box h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; margin: 0 0 12px; color: var(--ink); font-size: 19px; }
-  textarea.response-box { width: 100%; min-height: 120px; border-radius: 8px; border: 2px solid var(--chalk-yellow-deep); padding: 12px 14px; font-family: Calibri, sans-serif; font-size: 15px; resize: vertical; background: var(--white); color: var(--ink); }
+  .activate-box h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; margin: 0 0 12px; color: var(--ink); font-size: 19px; }
+  textarea.response-box { width: 100%; min-height: 120px; border-radius: 8px; border: 2px solid var(--chalk-yellow-deep); padding: 12px 14px; font-family:'Inter',Calibri,sans-serif; font-size: 15px; resize: vertical; background: var(--white); color: var(--ink); }
   textarea.response-box:focus { outline: none; border-color: var(--coral-deep); }
   .word-count { font-size: 12px; color: var(--ink-soft); margin-top: 6px; text-align: right; }
 
   .research-card { background: var(--teal-light); border-radius: 10px; padding: 22px 26px; margin-bottom: 18px; border: 1px solid #9DD4CC; }
-  .research-card h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 18px; margin: 0 0 10px; color: var(--teal); }
+  .research-card h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 18px; margin: 0 0 10px; color: var(--teal); }
   .research-tag { display: inline-block; font-size: 11px; font-weight: bold; letter-spacing: 0.05em; text-transform: uppercase; background: var(--teal); color: var(--white); border-radius: 4px; padding: 3px 9px; margin-bottom: 10px; }
   .link-suggestion { display: inline-block; background: var(--white); border: 1px solid #9DD4CC; border-radius: 6px; padding: 6px 12px; font-size: 13px; margin: 4px 6px 4px 0; color: var(--teal); }
 
   table.ref-table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 14px 0; overflow-x: auto; display: block; }
-  table.ref-table th { background: var(--ink); color: var(--paper); padding: 10px 14px; text-align: left; font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 13.5px; white-space: nowrap; }
+  table.ref-table th { background: var(--ink); color: var(--paper); padding: 10px 14px; text-align: left; font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 13.5px; white-space: nowrap; }
   table.ref-table td { padding: 10px 14px; border-bottom: 1px solid var(--paper-line); vertical-align: top; }
   table.ref-table tr:nth-child(even) td { background: var(--paper); }
 
   .wrapup { background: var(--ink); color: var(--paper); border-radius: 10px; padding: 24px 28px; margin-top: 40px; }
-  .wrapup h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; color: var(--chalk-yellow); margin: 0 0 10px; font-size: 18px; }
+  .wrapup h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; color: var(--chalk-yellow); margin: 0 0 10px; font-size: 18px; }
   .wrapup li { margin-bottom: 6px; }
 
   .progress-track { position: sticky; top: 0; height: 5px; background: var(--paper-line); z-index: 50; }
@@ -215,11 +218,140 @@
     .rc-compare, .vocab-grid, .match-grid, .connector-grid { grid-template-columns: 1fr; }
     .toc ol { columns: 1; }
   }
+
+/* ============================================================
+   SITE FRAME (added): fixed top nav + progress bar, slide-out
+   contents panel with creator branding, sticky section headers,
+   responsive & overflow fixes, footer, speaking/listening cards
+   ============================================================ */
+:root{--navh:52px;}
+html{scroll-behavior:smooth;}
+body{overflow-x:hidden;padding-top:calc(var(--navh) + 4px);}
+[id]{scroll-margin-top:calc(var(--navh) + 20px);}
+img,svg,table{max-width:100%;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{overflow-wrap:break-word;word-break:break-word;}
+.masthead{margin-left:0;margin-right:0;}
+.debate-band{margin-left:0;margin-right:0;}
+
+/* Progress bar: fixed, always visible below the nav */
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;z-index:120;}
+
+/* Top navigation bar */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--teal);color:#FFFFFF;display:flex;align-items:center;gap:10px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);}
+.nav-btn{min-width:44px;min-height:44px;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;transition:background .15s;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.75;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+/* Slide-out contents panel */
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:135;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:0;bottom:0;left:0;width:min(330px,88vw);background:#FFFFFF;z-index:140;transform:translateX(-103%);transition:transform .28s ease;display:flex;flex-direction:column;box-shadow:6px 0 28px rgba(0,0,0,.22);}
+.nav-panel.open{transform:translateX(0);}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--paper-line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{flex:1;overflow-y:auto;padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--paper);color:var(--teal);}
+/* Branding zone: visually separated from navigation */
+.nav-panel-brand{border-top:2px solid var(--paper-line);background:var(--paper);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--teal);text-decoration:none;font-weight:600;}
+.nav-panel-brand a:hover{text-decoration:underline;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:11.5px;color:var(--ink-soft);}
+
+/* Sticky section headers: current section title stays visible */
+.tab-header{position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--paper);padding:10px 0 8px;}
+
+/* Scrollable table wrapper with mobile hint */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;}
+.table-scroll table{max-width:none;}
+.table-scroll.has-overflow{background:linear-gradient(to left,rgba(0,0,0,.12),rgba(0,0,0,0) 26px) right center / 26px 100% no-repeat;}
+.table-scroll.has-overflow::before{content:'scroll \2192';display:block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--ink-soft);text-align:right;padding:0 6px 4px;}
+
+/* Speaking & Listening sections */
+.tb-speak{background:var(--teal);color:#FFFFFF;}
+.tb-listen{background:var(--amber);color:#FFFFFF;}
+.section-intro{font-family:'Inter',Arial,sans-serif;font-size:14.5px;color:var(--ink-soft);margin:0 0 18px;line-height:1.65;}
+.speak-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--teal);}
+.speak-type{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:8px;}
+.speak-card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0 0 10px;color:var(--ink);}
+.speak-card p{margin:0 0 10px;}
+.speak-card ul{margin:0 0 10px 20px;padding:0;}
+.speak-card li{margin-bottom:6px;}
+.speak-how{background:var(--paper);border-radius:8px;padding:12px 16px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:12px;}
+.media-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--amber);}
+.media-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px;}
+.media-head h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0;color:var(--ink);}
+.media-platform{font-family:'Inter',Arial,sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--amber);}
+.media-card p{margin:0 0 10px;}
+.media-task{border-left:3px solid var(--amber);background:var(--paper);padding:10px 14px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:10px;border-radius:0 8px 8px 0;}
+.tip-box{border:2px dashed var(--teal);border-radius:10px;padding:18px 22px;background:#FFFFFF;margin-top:6px;}
+.tip-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;margin:0 0 10px;color:var(--teal);}
+.tip-box ul{margin:0 0 0 20px;padding:0;}
+.tip-box li{margin-bottom:6px;font-size:14.5px;}
+
+/* Footer */
+.site-footer{background:var(--teal);color:#FFFFFF;margin-top:56px;padding:34px 24px 40px;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;opacity:.88;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-links a:hover{border-bottom-color:#FFFFFF;}
+.footer-dot{opacity:.5;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.72;margin:0;}
+
+/* Mobile refinements (375px-safe) */
+@media(max-width:600px){
+  .wrap{padding-left:18px;padding-right:18px;}
+  .masthead{padding:34px 20px 28px;}
+  .grammar-box,.card{padding:20px 18px;}
+  .oped-body{padding:20px 18px;}
+  .speak-card,.media-card{padding:18px 16px;}
+  .check-btn,.reveal-btn,.rev-btn,.poll-opt{min-height:44px;}
+  .vs-table{grid-template-columns:1fr;}
+  .vs-divider{display:none;}
+  table.rule-table{font-size:13.5px;}
+  .nav-top{font-size:12px;}
+  .site-footer{padding:28px 18px 34px;}
+}
+
+@media(max-width:600px){.check-slider-btn,.toc a{min-height:44px;}}
+
 </style>
 </head>
 <body>
+
+<!-- SECTION: Top Navigation Bar -->
+<header class="nav-bar" id="navBar">
+  <button class="nav-btn nav-hamburger" id="navHamburger" aria-label="Open contents menu" aria-expanded="false">&#9776;</button>
+  <div class="nav-brand">
+    <span class="nav-brand-week">Grade 7 · Week 4</span>
+    <span class="nav-brand-title">Relative Clauses & Coherence</span>
+  </div>
+  <button class="nav-btn nav-top" id="navTopBtn" aria-label="Back to top">&#8593; Top</button>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+<aside class="nav-panel" id="navPanel" aria-hidden="true">
+  <div class="nav-panel-head"><span>On this page</span><button class="nav-btn nav-close" id="navClose" aria-label="Close menu">&#10005;</button></div>
+  <nav class="nav-panel-links" id="navPanelLinks"></nav>
+  <!-- Creator & branding section of the menu -->
+  <div class="nav-panel-brand">
+    <div class="brand-name">Bahar Esmaeelzadeh</div>
+    <div class="brand-line">Designed and created for English learners by Bahar Esmaeelzadeh.</div>
+    <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+    <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn &mdash; Bahar Esmaeelzadeh</a>
+    <div class="brand-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</div>
+  </div>
+</aside>
+
 <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
 
+<!-- SECTION: Masthead / Header -->
 <div class="masthead">
   <div class="masthead-inner">
     <p class="eyebrow">Grade 7 &middot; Week 4 &middot; Complete Reference &amp; Pre-Class Material</p>
@@ -234,6 +366,7 @@
 </div>
 
 <div class="wrap">
+  <!-- SECTION: Table of Contents -->
   <div class="toc">
     <h2>On this page</h2>
     <ol>
@@ -251,13 +384,15 @@
       <li><a href="#pronunciation">12. Pronunciation focus</a></li>
       <li><a href="#vocab">13. Vocabulary: festivals &amp; accidents</a></li>
       <li><a href="#exercises">14. Practice exercises</a></li>
-      <li><a href="#autonomy">15. Explore on your own</a></li>
-      <li><a href="#activate">16. A taste of Activate</a></li>
-      <li><a href="#reference">17. Quick-reference summary</a></li>
+      <li><a href="#speaking">15. Speaking practice</a></li>
+      <li><a href="#listening">16. Listening &amp; watching</a></li>
+      <li><a href="#autonomy">17. Explore on your own</a></li>
+      <li><a href="#activate">18. A taste of Activate</a></li>
+      <li><a href="#reference">19. Quick-reference summary</a></li>
     </ol>
   </div>
 
-  <!-- ============ ENGAGE ============ -->
+  <!-- SECTION: Fix the festival announcement -->
   <div class="tab-section" id="engage">
     <div class="tab-header">
       <span class="tab-num">ENGAGE</span>
@@ -294,7 +429,7 @@
     </div>
   </div>
 
-  <!-- ============ CONTEXT 1: FESTIVAL ARTICLE ============ -->
+  <!-- SECTION: Read first: the festival article -->
   <div class="tab-section" id="context1">
     <div class="tab-header study">
       <span class="tab-num">CONTEXT</span>
@@ -334,7 +469,7 @@
     </div>
   </div>
 
-  <!-- ============ NOTICE 1 ============ -->
+  <!-- SECTION: Four types of clause &mdash; what do you notice? -->
   <div class="tab-section" id="notice1">
     <div class="tab-header study">
       <span class="tab-num">NOTICE &amp; DISCOVER</span>
@@ -365,7 +500,7 @@
     </div>
   </div>
 
-  <!-- ============ STUDY 1: DEFINING RC ============ -->
+  <!-- SECTION: 1. Defining relative clauses -->
   <div class="tab-section" id="study1">
     <div class="tab-header study">
       <span class="tab-num">STUDY</span>
@@ -394,13 +529,13 @@
         </div>
       </div>
 
-      <table class="conj-table" style="margin-top:16px;">
+      <div class="table-scroll"><table class="conj-table" style="margin-top:16px;">
         <tr><th>Refers to</th><th>Defining pronoun</th><th>Example</th></tr>
         <tr><td>A person</td><td>who / that</td><td>The volunteer <strong>who arrived late</strong> missed the briefing.</td></tr>
         <tr><td>A thing / event / organisation</td><td>which / that</td><td>The tent <strong>that collapsed</strong> has been removed.</td></tr>
         <tr><td>A place</td><td>where</td><td>The field <strong>where the market is held</strong> can hold 500 stalls.</td></tr>
         <tr><td>A time</td><td>when</td><td>Friday <strong>when the gates open</strong> is usually the quietest day.</td></tr>
-      </table>
+      </table></div>
 
       <p style="margin-top:14px; font-weight:bold; color:var(--teal);">Object relative clauses: the pronoun can be omitted</p>
       <p>When the relative pronoun is the <em>object</em> of the clause (not the subject), it can be dropped in informal English:</p>
@@ -419,7 +554,7 @@
     </div>
   </div>
 
-  <!-- ============ STUDY 2: NON-DEFINING RC ============ -->
+  <!-- SECTION: 2. Non-defining relative clauses -->
   <div class="tab-section" id="study2">
     <div class="tab-header study">
       <span class="tab-num">STUDY</span>
@@ -464,7 +599,7 @@
     </div>
   </div>
 
-  <!-- ============ STUDY 3: WHOSE ============ -->
+  <!-- SECTION: 3. Whose — the possessive relative -->
   <div class="tab-section" id="study3">
     <div class="tab-header study">
       <span class="tab-num">STUDY</span>
@@ -516,7 +651,7 @@
     </div>
   </div>
 
-  <!-- ============ STUDY 4: SUPPOSED TO ============ -->
+  <!-- SECTION: 4. Supposed to: obligation, expectation & failure -->
   <div class="tab-section" id="study4">
     <div class="tab-header study">
       <span class="tab-num">STUDY</span>
@@ -528,7 +663,7 @@
       <h3>Supposed to: three uses</h3>
       <p class="grammar-sub"><em>Supposed to</em> is one of the most useful and natural ways to express obligation, expectation, or the fact that something was planned but didn&rsquo;t happen. It often implies a degree of responsibility or accountability.</p>
 
-      <table class="conj-table">
+      <div class="table-scroll"><table class="conj-table">
         <tr><th>Use</th><th>Form</th><th>What it means</th><th>Example</th></tr>
         <tr>
           <td><strong>Current obligation/expectation</strong></td>
@@ -548,7 +683,7 @@
           <td>Something was planned or expected but did NOT happen</td>
           <td>I <strong>was supposed to receive</strong> the checklist. (But I didn&rsquo;t.)</td>
         </tr>
-      </table>
+      </table></div>
 
       <div class="example-row" style="margin-top:14px;">
         <span class="mark">✓</span>
@@ -572,7 +707,7 @@
     </div>
   </div>
 
-  <!-- ============ CONTEXT 2: INCIDENT REPORT ============ -->
+  <!-- SECTION: Read next: the incident report -->
   <div class="tab-section" id="context2">
     <div class="tab-header study">
       <span class="tab-num">CONTEXT</span>
@@ -610,7 +745,7 @@
     </div>
   </div>
 
-  <!-- ============ NOTICE 2 ============ -->
+  <!-- SECTION: Discourse connectors &mdash; cause, contrast, and consequence -->
   <div class="tab-section" id="notice2">
     <div class="tab-header study">
       <span class="tab-num">NOTICE &amp; DISCOVER</span>
@@ -635,7 +770,7 @@
     </div>
   </div>
 
-  <!-- ============ STUDY 5: DISCOURSE COHERENCE ============ -->
+  <!-- SECTION: 5. Discourse coherence devices -->
   <div class="tab-section" id="study5">
     <div class="tab-header study">
       <span class="tab-num">STUDY</span>
@@ -691,7 +826,7 @@
     </div>
   </div>
 
-  <!-- ============ DIALOGUE ============ -->
+  <!-- SECTION: Hear it in conversation -->
   <div class="tab-section" id="dialogue">
     <div class="tab-header study">
       <span class="tab-num">DIALOGUE</span>
@@ -706,7 +841,7 @@
     <div class="dlg-block">
       <div class="dlg-header">
         <span class="dlg-tag">Dialogue</span>
-        <span style="font-family:'Bookman Old Style',serif; font-size:16px; color:var(--white);">Two volunteers after their shift &mdash; Harrowfield Festival</span>
+        <span style="font-family:'Playfair Display','Bookman Old Style',serif; font-size:16px; color:var(--white);">Two volunteers after their shift &mdash; Harrowfield Festival</span>
       </div>
 
       <div class="dlg-turn">
@@ -758,7 +893,7 @@
     </div>
   </div>
 
-  <!-- ============ PRONUNCIATION ============ -->
+  <!-- SECTION: Reducing relative clauses in speech -->
   <div class="tab-section" id="pronunciation">
     <div class="tab-header study">
       <span class="tab-num">PRONUNCIATION</span>
@@ -769,17 +904,17 @@
     <div class="grammar-box">
       <h3>Spoken English: two reduction patterns</h3>
       <p class="grammar-sub">In fast connected speech, relative clauses often sound very different from their written form. Two patterns are worth knowing.</p>
-      <table class="conj-table">
+      <div class="table-scroll"><table class="conj-table">
         <tr><th>Written form</th><th>Natural spoken form</th><th>What reduces</th></tr>
         <tr><td>the barrier that was checked</td><td>the barrier <strong>checked</strong> <span style="font-size:12px; color:var(--ink-soft);">/ðə ˈbæriə tʃɛkt/</span></td><td>Reduced relative: <em>that was</em> dropped entirely</td></tr>
         <tr><td>the person who is responsible</td><td>the person <strong>responsible</strong></td><td>Adjective phrase replaces relative clause</td></tr>
         <tr><td>supposed to</td><td><span style="font-family:Courier New;">/səˈpəʊstə/</span> — &ldquo;suh-pohz-tuh&rdquo;</td><td><em>to</em> reduces to /tə/; final /d/ in &ldquo;supposed&rdquo; merges with /t/</td></tr>
-      </table>
+      </table></div>
       <p style="margin-top:12px; font-size:14.5px;">The third pattern is the most important: learners often say <em>/səˈpəʊzd tuː/</em> (both syllables full) — but native speakers say <em>/səˈpəʊstə/</em> in normal pace. Practise the reduced form.</p>
     </div>
   </div>
 
-  <!-- ============ VOCABULARY ============ -->
+  <!-- SECTION: Festivals & accident-related vocabulary -->
   <div class="tab-section" id="vocab">
     <div class="tab-header vocab">
       <span class="tab-num">VOCABULARY</span>
@@ -822,7 +957,7 @@
     </div>
   </div>
 
-  <!-- ============ EXERCISES ============ -->
+  <!-- SECTION: Now practise what you&rsquo;ve discovered -->
   <div class="tab-section" id="exercises">
     <div class="tab-header study">
       <span class="tab-num">PRACTICE</span>
@@ -889,6 +1024,80 @@
   </div>
 
   <!-- ============ AUTONOMY ============ -->
+
+  <!-- SECTION: Speaking Practice -->
+  <div class="tab-section" id="speaking">
+    <div class="tab-header"><span class="tab-badge tb-speak">SPEAKING PRACTICE</span><h2 class="tab-title">Who, which, whose &mdash; spoken</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">After the incident at Harrowfield, everyone had to be precise: <em>the barrier that failed, the vendor whose stall was damaged, the crew who were supposed to check it.</em> Relative clauses are how speech points at exactly the right thing. Voice memo app ready.</p>
+
+    <div class="speak-card">
+      <span class="speak-type">Roleplay scenario</span>
+      <h3>The investigator and the organiser</h3>
+      <p><strong>Role A &mdash; Safety investigator:</strong> Interview the festival organiser about the incident. Every question should pin something down with a relative clause: <em>"Who was the contractor that installed the barrier? The staff who were supposed to inspect it &mdash; where were they?"</em></p>
+      <p><strong>Role B &mdash; Organiser:</strong> Answer carefully. Use <em>supposed to</em> for what should have happened: <em>"The checks were supposed to be done on Friday&hellip; the crew whose job that was had been reassigned."</em></p>
+      <div class="speak-how"><strong>How:</strong> With a partner, or both roles yourself; record 3&ndash;4 minutes. <strong>When you listen back, check:</strong> <em>who</em> for people, <em>which/that</em> for things, <em>whose</em> for possession &mdash; and no doubled pronoun (<em>"the man who he saw"</em> is the error to hunt).</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Retell task</span>
+      <h3>The incident, in one minute</h3>
+      <p>Re-read the incident report in the Context section. Close it. Retell what happened at Harrowfield in <strong>60 seconds</strong>, from memory, for someone who wasn't there. You'll need relative clauses to identify people and things without names &mdash; and this week's coherence devices (<em>as a result, meanwhile, following this</em>) to keep the sequence clear.</p>
+      <div class="speak-how"><strong>How:</strong> Record once, listen, re-record tighter. <strong>When you listen back, check:</strong> could a stranger follow who did what? If any sentence needs a second listen, it needs a relative clause or a connector.</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Sentence challenge</span>
+      <h3>Six terms, sixty seconds each</h3>
+      <p>Use each of these items from this week's vocabulary in a spoken sentence &mdash; about Harrowfield or any real event you've attended. <strong>60 seconds per item</strong>:</p>
+      <ul>
+        <li><em>a vendor</em></li>
+        <li><em>crowd management</em></li>
+        <li><em>to sustain an injury</em></li>
+        <li><em>negligence</em></li>
+        <li><em>a protocol</em></li>
+        <li><em>to comply (with)</em></li>
+      </ul>
+      <div class="speak-how"><strong>How:</strong> One continuous recording, timer on. <strong>When you listen back, check:</strong> at least two sentences should contain a relative clause &mdash; if none do, redo two: <em>"the protocol that everyone ignored&hellip;"</em></div>
+    </div>
+
+    <div class="tip-box">
+      <h3>Technique: the spoken relative clause</h3>
+      <ul>
+        <li>In speech, defining clauses run straight on with no pause: <em>"the barrier-that-collapsed"</em> is one breath. Non-defining clauses get a real pause where the commas are: <em>"The headliner &mdash; who arrived late anyway &mdash; refused to comment."</em> The pause IS the comma.</li>
+        <li><em>Supposed to</em> is pronounced /səˈpoʊstə/ &mdash; the <em>d</em> vanishes. Say it five times fast.</li>
+        <li>Dropping the pronoun is natural where grammar allows: <em>"the stall (that) he runs"</em>. Try both versions aloud and keep the one that flows.</li>
+      </ul>
+    </div>
+  </div>
+
+
+  <!-- SECTION: Listening & Watching -->
+  <div class="tab-section" id="listening">
+    <div class="tab-header"><span class="tab-badge tb-listen">LISTENING &amp; WATCHING</span><h2 class="tab-title">Events, crowds &amp; what was supposed to happen</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">Festivals, accidents, and investigations generate exactly this week's language &mdash; precise identification and clear sequencing. These sources match this level; each comes with a specific task.</p>
+
+    <div class="media-card">
+      <div class="media-head"><h3>BBC 6 Minute English</h3><span class="media-platform">Podcast &middot; YouTube &middot; bbc.co.uk/learningenglish</span></div>
+      <p><strong>Why this week:</strong> The archive has episodes on music festivals, live events, and public safety &mdash; six minutes of structured discussion with transcripts, full of the identifying language this week trains: <em>the people who organise&hellip;, events which attract&hellip;</em></p>
+      <div class="media-task"><strong>Your task:</strong> Pick an episode on festivals or events. Listen once without the transcript, then with it. Write down five relative clauses you hear, and label each: defining or non-defining? The transcript's commas will settle any argument.</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>TED-Ed</h3><span class="media-platform">YouTube &middot; ed.ted.com</span></div>
+      <p><strong>Why this week:</strong> Animated explainers on crowd behaviour and how large events are kept safe &mdash; the science behind Harrowfield's <em>crowd management</em> failure, narrated clearly over animation that carries the technical load.</p>
+      <div class="media-task"><strong>Your task:</strong> Watch one episode on crowds or event safety, once without subtitles, once with. Note 3 new words. Then summarise it aloud in 2&ndash;3 sentences using at least three items from this week's vocabulary (<em>protocol, comply, negligence&hellip;</em>).</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>Thinking in English</h3><span class="media-platform">Podcast &middot; Tom Wilkinson</span></div>
+      <p><strong>Why this week:</strong> Learner-paced discussions of culture and society &mdash; including festivals, traditions, and how public events work in different countries. The host builds long, connected explanations: a live model of this week's discourse coherence devices.</p>
+      <div class="media-task"><strong>Your task:</strong> Choose an episode on culture, events, or traditions. For ten minutes, note every sequencing/connecting phrase the host uses (<em>as a result, on top of that, following this&hellip;</em>). Steal two, and use them in your Retell task above &mdash; second take.</div>
+    </div>
+  </div>
+
+  <!-- SECTION: Go further: research tasks -->
   <div class="tab-section" id="autonomy">
     <div class="tab-header autonomy">
       <span class="tab-num">EXPLORE ON YOUR OWN</span>
@@ -916,7 +1125,7 @@
     </div>
   </div>
 
-  <!-- ============ LIGHT ACTIVATE ============ -->
+  <!-- SECTION: Try it yourself &mdash; before class -->
   <div class="tab-section" id="activate">
     <div class="tab-header activate">
       <span class="tab-num">A TASTE OF ACTIVATE</span>
@@ -944,7 +1153,7 @@
     </div>
   </div>
 
-  <!-- ============ QUICK REFERENCE ============ -->
+  <!-- SECTION: Everything from this week, on one page -->
   <div class="tab-section" id="reference">
     <div class="tab-header vocab">
       <span class="tab-num">QUICK REFERENCE</span>
@@ -953,7 +1162,7 @@
     <hr class="tab-rule">
 
     <div class="card">
-      <table class="ref-table">
+      <div class="table-scroll"><table class="ref-table">
         <tr><th>Structure</th><th>Form</th><th>Key rules</th><th>Example</th></tr>
         <tr><td><strong>Defining RC</strong></td><td>who / which / that / where / when + clause</td><td>No commas; that is allowed; pronoun can be dropped if object</td><td>The tent that collapsed has been removed.</td></tr>
         <tr><td><strong>Non-defining RC</strong></td><td>, who / , which / , whose + clause ,</td><td>Always commas; never that; who=people, which=things</td><td>The festival, which started in 2004, drew 45,000 visitors.</td></tr>
@@ -962,7 +1171,7 @@
         <tr><td><strong>As a result / Consequently</strong></td><td>Sentence. Connector, new clause.</td><td>Consequence: cause → effect; consequently is more formal</td><td>The barriers failed. As a result, the zone was closed.</td></tr>
         <tr><td><strong>On the other hand</strong></td><td>Sentence. On the other hand, clause.</td><td>Contrast: second viewpoint or counterpoint</td><td>Attendance was up. On the other hand, traffic was terrible.</td></tr>
         <tr><td><strong>In contrast (to)</strong></td><td>In contrast to + noun phrase, clause.</td><td>Direct comparison between two specific things</td><td>In contrast to last year, this event was tightly controlled.</td></tr>
-      </table>
+      </table></div>
     </div>
 
     <div class="card">
@@ -992,6 +1201,21 @@
     </ul>
   </div>
 </div>
+
+
+<!-- SECTION: Footer - Creator & Copyright -->
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p class="footer-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</p>
+    <p class="footer-line">Designed and created for English learners by Bahar Esmaeelzadeh.</p>
+    <p class="footer-links">
+      <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+      <span class="footer-dot">&middot;</span>
+      <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn</a>
+    </p>
+    <p class="footer-note">If you found this helpful, feel free to get in touch.</p>
+  </div>
+</footer>
 
 <script>
   window.addEventListener('scroll', () => {
@@ -1074,6 +1298,35 @@
     const words = e.target.value.trim().split(/\s+/).filter(w => w.length > 0);
     document.getElementById('wordCount').textContent = (e.target.value.trim() === '' ? 0 : words.length) + ' words';
   });
+
+/* Site frame (added): contents panel, back-to-top, table scroll hints */
+(function(){
+  var panel=document.getElementById('navPanel'),ov=document.getElementById('navOverlay'),
+      ham=document.getElementById('navHamburger'),closeB=document.getElementById('navClose'),
+      links=document.getElementById('navPanelLinks');
+  document.querySelectorAll('.toc a').forEach(function(a){
+    var n=document.createElement('a');
+    n.href=a.getAttribute('href');
+    n.textContent=a.textContent.replace(/^\s*\d+[a-z]?\.\s*/,'');
+    links.appendChild(n);
+  });
+  function openP(){panel.classList.add('open');ov.classList.add('open');ham.setAttribute('aria-expanded','true');panel.setAttribute('aria-hidden','false');}
+  function closeP(){panel.classList.remove('open');ov.classList.remove('open');ham.setAttribute('aria-expanded','false');panel.setAttribute('aria-hidden','true');}
+  ham.addEventListener('click',function(){panel.classList.contains('open')?closeP():openP();});
+  closeB.addEventListener('click',closeP);
+  ov.addEventListener('click',closeP);
+  links.addEventListener('click',function(e){if(e.target.tagName==='A')closeP();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeP();});
+  document.getElementById('navTopBtn').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  function hints(){document.querySelectorAll('.table-scroll').forEach(function(w){
+    if(w.scrollWidth>w.clientWidth+2){w.classList.add('has-overflow');}else{w.classList.remove('has-overflow');}
+  });}
+  window.addEventListener('resize',hints);window.addEventListener('load',hints);hints();
+  document.querySelectorAll('.table-scroll').forEach(function(w){
+    w.addEventListener('scroll',function(){if(w.scrollLeft>12)w.classList.remove('has-overflow');},{passive:true});
+  });
+})();
+
 </script>
 </body>
 </html>

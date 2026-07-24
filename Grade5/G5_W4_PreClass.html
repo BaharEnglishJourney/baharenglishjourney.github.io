@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,700&display=swap" rel="stylesheet">
 <title>Grade 5 · Week 4 — The Renovation Diary</title>
 <style>
   :root{
@@ -26,7 +29,7 @@
   html{scroll-behavior:smooth;}
   body{
     margin:0;
-    font-family:"Bookman Old Style","Century Schoolbook","Georgia",serif;
+    font-family:'Inter',Calibri,Arial,sans-serif;
     color:var(--ink);
     background:
       repeating-linear-gradient(0deg, rgba(0,0,0,0.015) 0px, rgba(0,0,0,0.015) 1px, transparent 1px, transparent 3px),
@@ -246,9 +249,146 @@
     nav.toc ol{ columns:1; }
     .match-wrap{ grid-template-columns:1fr; }
   }
+
+/* ============================================================
+   SITE FRAME (added): fixed top nav + progress bar, slide-out
+   contents panel with creator branding, sticky section headers,
+   responsive & overflow fixes, footer, speaking/listening cards
+   ============================================================ */
+:root{--navh:52px;}
+html{scroll-behavior:smooth;}
+body{overflow-x:hidden;padding-top:calc(var(--navh) + 4px);}
+[id]{scroll-margin-top:calc(var(--navh) + 20px);}
+img,svg,table{max-width:100%;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{overflow-wrap:break-word;word-break:break-word;}
+.masthead{margin-left:0;margin-right:0;}
+.debate-band{margin-left:0;margin-right:0;}
+
+/* Progress bar: fixed, always visible below the nav */
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;z-index:120;}
+
+/* Top navigation bar */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--brick-dark);color:#FFFFFF;display:flex;align-items:center;gap:10px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);}
+.nav-btn{min-width:44px;min-height:44px;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;transition:background .15s;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.75;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+/* Slide-out contents panel */
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:135;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:0;bottom:0;left:0;width:min(330px,88vw);background:#FFFFFF;z-index:140;transform:translateX(-103%);transition:transform .28s ease;display:flex;flex-direction:column;box-shadow:6px 0 28px rgba(0,0,0,.22);}
+.nav-panel.open{transform:translateX(0);}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{flex:1;overflow-y:auto;padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--paper);color:var(--brick);}
+/* Branding zone: visually separated from navigation */
+.nav-panel-brand{border-top:2px solid var(--line);background:var(--paper);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--brick);text-decoration:none;font-weight:600;}
+.nav-panel-brand a:hover{text-decoration:underline;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:11.5px;color:var(--ink-soft);}
+
+/* Sticky section headers: current section title stays visible */
+.tab-header{position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--paper);padding:10px 0 8px;}
+
+/* Scrollable table wrapper with mobile hint */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;}
+.table-scroll table{max-width:none;}
+.table-scroll.has-overflow{background:linear-gradient(to left,rgba(0,0,0,.12),rgba(0,0,0,0) 26px) right center / 26px 100% no-repeat;}
+.table-scroll.has-overflow::before{content:'scroll \2192';display:block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--ink-soft);text-align:right;padding:0 6px 4px;}
+
+/* Speaking & Listening sections */
+.tb-speak{background:var(--sage-dark);color:#FFFFFF;}
+.tb-listen{background:var(--brick-dark);color:#FFFFFF;}
+.section-intro{font-family:'Inter',Arial,sans-serif;font-size:14.5px;color:var(--ink-soft);margin:0 0 18px;line-height:1.65;}
+.speak-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--sage-dark);}
+.speak-type{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--sage-dark);margin-bottom:8px;}
+.speak-card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0 0 10px;color:var(--ink);}
+.speak-card p{margin:0 0 10px;}
+.speak-card ul{margin:0 0 10px 20px;padding:0;}
+.speak-card li{margin-bottom:6px;}
+.speak-how{background:var(--paper);border-radius:8px;padding:12px 16px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:12px;}
+.media-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--brick-dark);}
+.media-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px;}
+.media-head h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0;color:var(--ink);}
+.media-platform{font-family:'Inter',Arial,sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--brick-dark);}
+.media-card p{margin:0 0 10px;}
+.media-task{border-left:3px solid var(--brick-dark);background:var(--paper);padding:10px 14px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:10px;border-radius:0 8px 8px 0;}
+.tip-box{border:2px dashed var(--sage-dark);border-radius:10px;padding:18px 22px;background:#FFFFFF;margin-top:6px;}
+.tip-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;margin:0 0 10px;color:var(--sage-dark);}
+.tip-box ul{margin:0 0 0 20px;padding:0;}
+.tip-box li{margin-bottom:6px;font-size:14.5px;}
+
+/* Footer */
+.site-footer{background:var(--brick-dark);color:#FFFFFF;margin-top:56px;padding:34px 24px 40px;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;opacity:.88;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-links a:hover{border-bottom-color:#FFFFFF;}
+.footer-dot{opacity:.5;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.72;margin:0;}
+
+/* Mobile refinements (375px-safe) */
+@media(max-width:600px){
+  .wrap{padding-left:18px;padding-right:18px;}
+  .masthead{padding:34px 20px 28px;}
+  .grammar-box,.card{padding:20px 18px;}
+  .oped-body{padding:20px 18px;}
+  .speak-card,.media-card{padding:18px 16px;}
+  .check-btn,.reveal-btn,.rev-btn,.poll-opt{min-height:44px;}
+  .vs-table{grid-template-columns:1fr;}
+  .vs-divider{display:none;}
+  table.rule-table{font-size:13.5px;}
+  .nav-top{font-size:12px;}
+  .site-footer{padding:28px 18px 34px;}
+}
+
+/* Hero-skeleton frame adjustments */
+#progress{top:var(--navh);}
+h1,h2,h3{font-family:'Playfair Display',"Bookman Old Style","Century Schoolbook",Georgia,serif;}
+.sec-num{font-family:'Inter',Calibri,Arial,sans-serif;}
+.sec-head{position:sticky;top:calc(var(--navh) + 6px);background:var(--paper);z-index:60;padding:6px 0;}
+section{scroll-margin-top:calc(var(--navh) + 20px);}
+main p,main li,main td,main th{overflow-wrap:break-word;word-break:break-word;}
+.method-note{max-width:960px;margin:30px auto 0;padding:0 6vw;font-size:12.5px;
+  color:var(--ink-soft);text-align:center;font-family:'Inter',Calibri,Arial,sans-serif;}
+@media(max-width:600px){.reveal,.fill-input{min-height:44px;}}
+
 </style>
 </head>
 <body>
+
+<!-- SECTION: Top Navigation Bar -->
+<header class="nav-bar" id="navBar">
+  <button class="nav-btn nav-hamburger" id="navHamburger" aria-label="Open contents menu" aria-expanded="false">&#9776;</button>
+  <div class="nav-brand">
+    <span class="nav-brand-week">Grade 5 · Week 4</span>
+    <span class="nav-brand-title">The Renovation Diary</span>
+  </div>
+  <button class="nav-btn nav-top" id="navTopBtn" aria-label="Back to top">&#8593; Top</button>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+<aside class="nav-panel" id="navPanel" aria-hidden="true">
+  <div class="nav-panel-head"><span>On this page</span><button class="nav-btn nav-close" id="navClose" aria-label="Close menu">&#10005;</button></div>
+  <nav class="nav-panel-links" id="navPanelLinks"></nav>
+  <!-- Creator & branding section of the menu -->
+  <div class="nav-panel-brand">
+    <div class="brand-name">Bahar Esmaeelzadeh</div>
+    <div class="brand-line">Designed and created for English learners by Bahar Esmaeelzadeh.</div>
+    <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+    <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn &mdash; Bahar Esmaeelzadeh</a>
+    <div class="brand-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</div>
+  </div>
+</aside>
+
 <div id="progress"></div>
 
 <header class="hero">
@@ -279,16 +419,19 @@
     <li><a href="#sec9"><span class="n">9</span> Practice — Match the Collocations</a></li>
     <li><a href="#sec10"><span class="n">10</span> Practice — Multiple Choice</a></li>
     <li><a href="#sec11"><span class="n">11</span> Practice — Fix the Errors</a></li>
-    <li><a href="#sec12"><span class="n">12</span> Skills — Listening: The Voicemail</a></li>
-    <li><a href="#sec13"><span class="n">13</span> Skills — Writing: Incident Report</a></li>
-    <li><a href="#sec14"><span class="n">14</span> Explore More — Independent Learning</a></li>
-    <li><a href="#sec15"><span class="n">15</span> Week Summary</a></li>
-    <li><a href="#sec16"><span class="n">16</span> Self-Check</a></li>
-    <li><a href="#sec17"><span class="n">17</span> Before Next Class</a></li>
+    <li><a href="#speaking"><span class="n">12</span> Speaking Practice</a></li>
+    <li><a href="#sec12"><span class="n">13</span> Skills — Listening: The Voicemail</a></li>
+    <li><a href="#sec13"><span class="n">14</span> Skills — Writing: Incident Report</a></li>
+    <li><a href="#listening"><span class="n">15</span> Listening &amp; Watching</a></li>
+    <li><a href="#sec14"><span class="n">16</span> Explore More — Independent Learning</a></li>
+    <li><a href="#sec15"><span class="n">17</span> Week Summary</a></li>
+    <li><a href="#sec16"><span class="n">18</span> Self-Check</a></li>
+    <li><a href="#sec17"><span class="n">19</span> Before Next Class</a></li>
   </ol>
 </nav>
 
 <!-- 1 -->
+<!-- SECTION: The Renovation Diary -->
 <section id="sec1">
   <div class="sec-head"><div class="sec-num">1</div><h2>The Renovation Diary</h2></div>
   <p class="tag">Read first. Don't worry about grammar yet — just find out what happened to Lukas and Nora.</p>
@@ -363,6 +506,7 @@
 </section>
 
 <!-- 2 -->
+<!-- SECTION: Notice the Pattern -->
 <section id="sec2">
   <div class="sec-head"><div class="sec-num">2</div><h2>Notice the Pattern</h2></div>
   <p>Go back to the diary. Look closely at the <mark class="hl">yellow</mark> and <mark class="hl2">green</mark> highlights before reading on.</p>
@@ -382,6 +526,7 @@
 </section>
 
 <!-- 3 -->
+<!-- SECTION: Grammar Focus — Present Perfect -->
 <section id="sec3">
   <div class="sec-head"><div class="sec-num">3</div><h2>Grammar Focus — Present Perfect</h2></div>
   <p class="tag">for · since · already · yet · just</p>
@@ -394,11 +539,11 @@
 
   <h3>3.1 For vs. Since — talking about duration</h3>
   <p>We use the present perfect to connect the past to the present: an action or state that started before now and is still relevant, true, or continuing.</p>
-  <table>
+  <div class="table-scroll"><table>
     <tr><th>Word</th><th>Used with</th><th>Example from the diary</th></tr>
     <tr><td><strong>for</strong></td><td>a <em>period</em> of time (how long)</td><td>We've been renovating this flat <em>for six weeks</em>.</td></tr>
     <tr><td><strong>since</strong></td><td>a <em>point</em> in time (when it started)</td><td>The kitchen hasn't been touched <em>since the 1980s</em>.</td></tr>
-  </table>
+  </table></div>
   <p><strong>Quick test:</strong> if you can answer the question "How long?" with your time expression, use <em>for</em>. If it answers "Since when?", use <em>since</em>.</p>
   <div class="timeline" style="border-color:var(--sage-dark);">
     <div class="t-item" style="margin-bottom:0;"><div class="t-date">1 Feb (start) ————— since here —————&gt; 20 March (now)</div>
@@ -406,12 +551,12 @@
   </div>
 
   <h3>3.2 Already, Yet, Just — talking about recent or expected events</h3>
-  <table>
+  <div class="table-scroll"><table>
     <tr><th>Word</th><th>Meaning</th><th>Position</th><th>Sentence type</th></tr>
     <tr><td><strong>already</strong></td><td>sooner than expected; before now</td><td>mid-position, between have/has and the participle</td><td>affirmative — <em>We've already finished the electrics.</em></td></tr>
     <tr><td><strong>yet</strong></td><td>not now, but expected soon</td><td>end of the sentence</td><td>negatives and questions — <em>We haven't chosen the tiles yet. Have you finished yet?</em></td></tr>
     <tr><td><strong>just</strong></td><td>a very short time ago</td><td>mid-position, between have/has and the participle</td><td>affirmative — <em>The electrician has just left.</em></td></tr>
-  </table>
+  </table></div>
   <div class="rule-box">
     <h4>Corpus note (EGP frequency order)</h4>
     <p>Learners usually meet these three words in the order <strong>for → since → already → yet → just</strong> because that's roughly how often they appear in real spoken and written English at B1. If you can use "already" and "yet" comfortably, "just" tends to follow quickly — the three share the same grammatical slot.</p>
@@ -419,11 +564,11 @@
 
   <h3>3.3 A quick contrast: Present Perfect vs. Simple Past</h3>
   <p>You met the simple past in Grade 4. The present perfect is <em>not</em> about finishing a story — it's about the connection to <strong>now</strong>.</p>
-  <table>
+  <div class="table-scroll"><table>
     <tr><th></th><th>Simple Past</th><th>Present Perfect</th></tr>
     <tr><td>Focus</td><td>a finished moment in the past, often with a specific time</td><td>the result now, or an unfinished period up to now</td></tr>
     <tr><td>Example</td><td>Lukas cut himself <em>on 10 February</em>.</td><td>Lukas <em>has</em> cut himself — his hand is still bandaged.</td></tr>
-  </table>
+  </table></div>
 
   <button class="reveal" onclick="toggleAnswer('g1')">Try it: choose for or since</button>
   <div class="answer" id="g1">
@@ -435,6 +580,7 @@
 </section>
 
 <!-- 4 -->
+<!-- SECTION: Grammar Focus — Reflexive Pronouns -->
 <section id="sec4">
   <div class="sec-head"><div class="sec-num">4</div><h2>Grammar Focus — Reflexive Pronouns</h2></div>
   <p class="tag">myself · yourself · himself · herself (singular first)</p>
@@ -444,7 +590,7 @@
     <p>Subject pronoun + <strong>-self</strong> (singular) or <strong>-selves</strong> (plural)</p>
   </div>
 
-  <table>
+  <div class="table-scroll"><table>
     <tr><th>Subject</th><th>Reflexive pronoun</th></tr>
     <tr><td>I</td><td><strong>myself</strong></td></tr>
     <tr><td>you (singular)</td><td><strong>yourself</strong></td></tr>
@@ -454,7 +600,7 @@
     <tr><td>we</td><td>ourselves</td></tr>
     <tr><td>you (plural)</td><td>yourselves</td></tr>
     <tr><td>they</td><td>themselves</td></tr>
-  </table>
+  </table></div>
   <p style="font-size:14px;color:var(--ink-soft);">We focus on the singular forms this week — <em>myself, yourself, himself, herself</em> — because learner data shows these cause the most confusion when speakers default to object pronouns instead (<em>"he hurt him"</em> instead of <em>"he hurt himself"</em>). The plural forms follow the same pattern.</p>
 
   <h3>4.1 When the subject and object are the same person</h3>
@@ -478,14 +624,14 @@
   <p style="font-size:14px;color:var(--ink-soft);">Notice the difference in position: the true reflexive sits right after the verb (<em>cut himself</em>); the emphatic reflexive often moves to the end of the clause and can usually be removed without changing the core meaning.</p>
 
   <h3>4.3 Common expressions with reflexive pronouns</h3>
-  <table>
+  <div class="table-scroll"><table>
     <tr><th>Expression</th><th>Meaning</th></tr>
     <tr><td>enjoy yourself / myself / himself...</td><td>have a good time</td></tr>
     <tr><td>help yourself</td><td>serve yourself (food, tools, etc.)</td></tr>
     <tr><td>behave yourself</td><td>act politely / correctly</td></tr>
     <tr><td>by myself / by himself</td><td>alone, without company or help</td></tr>
     <tr><td>talk to yourself</td><td>speak aloud with no listener</td></tr>
-  </table>
+  </table></div>
 
   <button class="reveal" onclick="toggleAnswer('g2')">Try it: pronoun or reflexive pronoun?</button>
   <div class="answer" id="g2">
@@ -497,6 +643,7 @@
 </section>
 
 <!-- 5 -->
+<!-- SECTION: Vocabulary — Renovation & Construction -->
 <section id="sec5">
   <div class="sec-head"><div class="sec-num">5</div><h2>Vocabulary — Renovation &amp; Construction</h2></div>
   <p class="tag">Every word below appeared in Section 1. Read the example from the story before the definition — figure out the meaning from context first.</p>
@@ -570,17 +717,18 @@
   </div>
 
   <h3 style="margin-top:26px;">Language on the Renovation Site — What to Say</h3>
-  <table>
+  <div class="table-scroll"><table>
     <tr><th>Situation</th><th>Useful phrases (from the dialogue)</th></tr>
     <tr><td><strong>Updating someone</strong></td><td><em>Do you have a minute? I want to walk you through what's happened. / I just wanted to update you first.</em></td></tr>
     <tr><td><strong>Reassuring someone</strong></td><td><em>Don't worry. / They're both fine. / He didn't hurt himself badly.</em></td></tr>
     <tr><td><strong>Asking about progress</strong></td><td><em>Have you already reported it? / Has the plumber started the new pipes yet?</em></td></tr>
     <tr><td><strong>Explaining next steps</strong></td><td><em>From now on, the team lifts heavy objects in pairs. / I've reminded everyone this morning.</em></td></tr>
     <tr><td><strong>Giving a timeframe</strong></td><td><em>Not yet — I'll call them this afternoon. / He said he'd finish everything by Friday.</em></td></tr>
-  </table>
+  </table></div>
 </section>
 
 <!-- 6 -->
+<!-- SECTION: Vocabulary — Injuries & Safety -->
 <section id="sec6">
   <div class="sec-head"><div class="sec-num">6</div><h2>Vocabulary — Injuries &amp; Safety</h2></div>
   <p class="tag">Read the story example first, then the definition. Notice which verbs are almost always followed by a reflexive pronoun.</p>
@@ -649,6 +797,7 @@
 </section>
 
 <!-- 7 -->
+<!-- SECTION: Practice — Complete the Dialogue -->
 <section id="sec7">
   <div class="sec-head"><div class="sec-num">7</div><h2>Practice — Complete the Dialogue</h2></div>
   <p>Go back to the full transcript in Section 1 if you need to check. Fill each gap with the missing word from the real conversation, then click "Check my answers."</p>
@@ -668,6 +817,7 @@
 </section>
 
 <!-- 8 -->
+<!-- SECTION: Practice — True or False -->
 <section id="sec8">
   <div class="sec-head"><div class="sec-num">8</div><h2>Practice — True or False</h2></div>
   <p>Based on the diary in Section 1.</p>
@@ -709,6 +859,7 @@
 </section>
 
 <!-- 9 -->
+<!-- SECTION: Practice — Match the Collocations -->
 <section id="sec9">
   <div class="sec-head"><div class="sec-num">9</div><h2>Practice — Match the Collocations</h2></div>
   <p>Click a word on the left, then its partner on the right.</p>
@@ -734,6 +885,7 @@
 </section>
 
 <!-- 10 -->
+<!-- SECTION: Practice — Multiple Choice -->
 <section id="sec10">
   <div class="sec-head"><div class="sec-num">10</div><h2>Practice — Multiple Choice</h2></div>
   <div class="quiz-item">
@@ -784,6 +936,7 @@
 </section>
 
 <!-- 11 -->
+<!-- SECTION: Practice — Fix the Errors -->
 <section id="sec11">
   <div class="sec-head"><div class="sec-num">11</div><h2>Practice — Fix the Errors</h2></div>
   <p>Five sentences below. <strong>One of them is already correct</strong> — don't "fix" a sentence that has nothing wrong with it. Click reveal to check your work.</p>
@@ -803,8 +956,60 @@
 </section>
 
 <!-- 12 -->
+
+<!-- SECTION: Speaking Practice -->
+<section id="speaking">
+  <div class="sec-head"><div class="sec-num">12</div><h2>Speaking Practice</h2></div>
+  <p class="section-intro">Lukas and Nora's renovation is full of things to say out loud: what they've done so far, who got hurt and how, and what still isn't finished. These tasks put this week's grammar in your voice. All you need is your phone's voice memo app.</p>
+
+  <div class="speak-card">
+    <span class="speak-type">Retell task</span>
+    <h3>The diary, spoken</h3>
+    <p>Re-read the Renovation Diary. Close it. Now tell the story of the week in <strong>60&ndash;90 seconds</strong>, as if you were Lukas leaving a voice message for a friend: what you've already finished, what you haven't done yet, and what went wrong. The Present Perfect carries the progress report: <em>"We've painted the hallway&hellip; we haven't tiled the bathroom yet&hellip; Nora's hurt herself again&hellip;"</em></p>
+    <div class="speak-how"><strong>How:</strong> Record it like a real voice message &mdash; one take, natural speed. <strong>When you listen back, check:</strong> progress up to now = Present Perfect (<em>we've finished</em>); finished-time details = Past Simple (<em>she cut her hand on Tuesday</em>).</div>
+  </div>
+
+  <div class="speak-card">
+    <span class="speak-type">Sentence challenge</span>
+    <h3>Six words, sixty seconds each</h3>
+    <p>Use each of these items from this week's vocabulary in a spoken sentence about a real (or invented) home project. <strong>60 seconds per word</strong> &mdash; and notice how many need a reflexive pronoun:</p>
+    <ul>
+      <li><em>to renovate</em></li>
+      <li><em>scaffolding</em></li>
+      <li><em>to hurt yourself</em></li>
+      <li><em>a bruise</em></li>
+      <li><em>a first-aid kit</em></li>
+      <li><em>to do it yourself</em></li>
+    </ul>
+    <div class="speak-how"><strong>How:</strong> One continuous recording, timer running. <strong>When you listen back, check the reflexives:</strong> <em>I hurt myself, she cut herself, we did it ourselves</em> &mdash; the pronoun must match the subject.</div>
+  </div>
+
+  <div class="speak-card">
+    <span class="speak-type">Discussion questions</span>
+    <h3>For a partner &mdash; or the microphone</h3>
+    <p>Discuss with a partner, or record spoken answers (about 60 seconds each). Choose two:</p>
+    <ul>
+      <li>Have you ever renovated, repaired, or built something yourself? How did it go &mdash; honestly?</li>
+      <li>DIY or professionals: which would you choose for your own home, and why?</li>
+      <li>Have you ever hurt yourself doing something at home? What happened?</li>
+      <li>Lukas and Nora are renovating a guesthouse together. Could you work on a big project with your partner or best friend &mdash; or would it end the relationship?</li>
+    </ul>
+    <div class="speak-how"><strong>How:</strong> One question per recording. <strong>When you listen back, check:</strong> every "Have you ever&hellip;?" answer should open in the Present Perfect and switch to Past Simple for the story.</div>
+  </div>
+
+  <div class="tip-box">
+    <h3>Technique: the progress report shape</h3>
+    <ul>
+      <li>All progress reports have the same three-part shape: done (<em>we've finished&hellip;</em>), not done (<em>we haven't&hellip; yet</em>), problem (<em>and unfortunately&hellip;</em>). Learn the shape once; fill it forever.</li>
+      <li>Reflexives are rhythm words: <em>hurt-my-SELF, by-them-SELVES</em>. Stress the <em>self</em>.</li>
+      <li><em>Yet</em> lives at the end of the sentence: <em>"We haven't finished the kitchen yet."</em> Park it there every time.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- SECTION: Skills — Listening: The Voicemail -->
 <section id="sec12">
-  <div class="sec-head"><div class="sec-num">12</div><h2>Skills — Listening: The Voicemail</h2></div>
+  <div class="sec-head"><div class="sec-num">13</div><h2>Skills — Listening: The Voicemail</h2></div>
   <p class="tag">Transcript-based listening task — read the transcript aloud with a partner, or record yourselves reading it, then answer.</p>
   <div class="doc" data-doctype="Voicemail transcript">
     <div class="doc-meta">From: Marek (contractor) → To: Nora — 21 March, 08:15</div>
@@ -828,8 +1033,9 @@
 </section>
 
 <!-- 13 -->
+<!-- SECTION: Skills — Writing: Incident Report -->
 <section id="sec13">
-  <div class="sec-head"><div class="sec-num">13</div><h2>Skills — Writing: Incident Report</h2></div>
+  <div class="sec-head"><div class="sec-num">14</div><h2>Skills — Writing: Incident Report</h2></div>
   <p>Imagine you are the site supervisor. Write a short <strong>incident report</strong> (80–120 words) about something that has happened on the renovation site this week. Use at least:</p>
   <ul>
     <li>two present perfect forms with <em>for</em> or <em>since</em></li>
@@ -841,8 +1047,34 @@
 </section>
 
 <!-- 14 -->
+
+<!-- SECTION: Listening & Watching -->
+<section id="listening">
+  <div class="sec-head"><div class="sec-num">15</div><h2>Listening &amp; Watching</h2></div>
+  <p class="section-intro">Real sources, clear speech, and one small task each &mdash; so you're listening <em>for</em> something, not just listening.</p>
+
+  <div class="media-card">
+    <div class="media-head"><h3>English with Lucy</h3><span class="media-platform">YouTube</span></div>
+    <p><strong>Why this week:</strong> Clear, well-paced lessons with on-screen examples &mdash; including full lessons on the Present Perfect, this week's main grammar, and on house and home vocabulary.</p>
+    <div class="media-task"><strong>Your task:</strong> Find her lesson on the Present Perfect. Watch once without subtitles, once with. Pause at three examples and repeat each aloud. Then give your own three-line progress report on anything in your life: <em>done, not done yet, problem.</em></div>
+  </div>
+
+  <div class="media-card">
+    <div class="media-head"><h3>BBC Learning English &mdash; The English We Speak</h3><span class="media-platform">Podcast &middot; YouTube</span></div>
+    <p><strong>Why this week:</strong> Three-minute episodes on everyday expressions &mdash; short, slow, and clear. The archive includes plenty of phrases about work, effort, and things going wrong &mdash; renovation life in miniature.</p>
+    <div class="media-task"><strong>Your task:</strong> Listen to one episode twice, second time with the transcript. Note the phrase and 2 more new words. Then use the phrase in one sentence about Lukas and Nora's week &mdash; say it aloud and record it.</div>
+  </div>
+
+  <div class="media-card">
+    <div class="media-head"><h3>Culips ESL Podcast</h3><span class="media-platform">Podcast &middot; culips.com</span></div>
+    <p><strong>Why this week:</strong> Slow, natural conversations for learners about everyday life &mdash; including home, moving, and fixing things. You'll hear real people describing what they've done and haven't done yet, at a friendly pace.</p>
+    <div class="media-task"><strong>Your task:</strong> Pick an episode about home or daily life. Note 3 new words and every Present Perfect you catch in ten minutes. Then shadow the hosts for 30 seconds &mdash; copy their rhythm and intonation exactly.</div>
+  </div>
+</section>
+
+<!-- SECTION: Explore More — Independent Learning -->
 <section id="sec14">
-  <div class="sec-head"><div class="sec-num">14</div><h2>Explore More — Independent Learning</h2></div>
+  <div class="sec-head"><div class="sec-num">16</div><h2>Explore More — Independent Learning</h2></div>
   <p>Grammar and vocabulary are bigger than one worksheet. Choose at least two of these before next class and bring back one thing you discovered.</p>
   <div class="explore-grid">
     <div class="explore-card">
@@ -873,8 +1105,9 @@
 </section>
 
 <!-- 15 -->
+<!-- SECTION: Week Summary -->
 <section id="sec15">
-  <div class="sec-head"><div class="sec-num">15</div><h2>Week Summary</h2></div>
+  <div class="sec-head"><div class="sec-num">17</div><h2>Week Summary</h2></div>
   <div class="summary-grid">
     <div class="summary-card"><span class="icon">🕰️</span><h5>For / Since</h5><p>for = a length of time; since = a starting point.</p></div>
     <div class="summary-card"><span class="icon">✅</span><h5>Already</h5><p>before now, sooner than expected — mid-position, affirmative.</p></div>
@@ -887,8 +1120,9 @@
 </section>
 
 <!-- 16 -->
+<!-- SECTION: Self-Check -->
 <section id="sec16">
-  <div class="sec-head"><div class="sec-num">16</div><h2>Self-Check</h2></div>
+  <div class="sec-head"><div class="sec-num">18</div><h2>Self-Check</h2></div>
   <p>Can you do the following? Be honest — this guides your own revision, not a grade.</p>
   <div class="checklist">
     <label><input type="checkbox"> I can explain the difference between <em>for</em> and <em>since</em> without looking at the table.</label>
@@ -902,8 +1136,9 @@
 </section>
 
 <!-- 17 -->
+<!-- SECTION: Before Next Class -->
 <section id="sec17">
-  <div class="sec-head"><div class="sec-num">17</div><h2>Before Next Class</h2></div>
+  <div class="sec-head"><div class="sec-num">19</div><h2>Before Next Class</h2></div>
   <div class="card">
     <ul>
       <li>Finish and save your Incident Report (Section 13) — bring it to class.</li>
@@ -916,7 +1151,22 @@
 
 </main>
 
-<footer>Grade 5 · Week 4 · The Renovation Diary — Flipped-classroom reference (ESA / Post-method / Task-based / CLT)</footer>
+<div class="method-note">Grade 5 · Week 4 · The Renovation Diary — Flipped-classroom reference (ESA / Post-method / Task-based / CLT)</div>
+
+<!-- SECTION: Footer - Creator & Copyright -->
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p class="footer-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</p>
+    <p class="footer-line">Designed and created for English learners by Bahar Esmaeelzadeh.</p>
+    <p class="footer-links">
+      <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+      <span class="footer-dot">&middot;</span>
+      <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn</a>
+    </p>
+    <p class="footer-note">If you found this helpful, feel free to get in touch.</p>
+  </div>
+</footer>
+
 
 <script>
   // progress bar
@@ -1019,6 +1269,35 @@
     if(words >= 80 && words <= 130) counter.classList.add('ok');
     else if(words > 0) counter.classList.add('low');
   });
+
+/* Site frame (added): contents panel, back-to-top, table scroll hints */
+(function(){
+  var panel=document.getElementById('navPanel'),ov=document.getElementById('navOverlay'),
+      ham=document.getElementById('navHamburger'),closeB=document.getElementById('navClose'),
+      links=document.getElementById('navPanelLinks');
+  document.querySelectorAll('.toc a').forEach(function(a){
+    var n=document.createElement('a');
+    n.href=a.getAttribute('href');
+    n.textContent=a.textContent.replace(/^\s*\d+[a-z]?\.?\s+/,'');
+    links.appendChild(n);
+  });
+  function openP(){panel.classList.add('open');ov.classList.add('open');ham.setAttribute('aria-expanded','true');panel.setAttribute('aria-hidden','false');}
+  function closeP(){panel.classList.remove('open');ov.classList.remove('open');ham.setAttribute('aria-expanded','false');panel.setAttribute('aria-hidden','true');}
+  ham.addEventListener('click',function(){panel.classList.contains('open')?closeP():openP();});
+  closeB.addEventListener('click',closeP);
+  ov.addEventListener('click',closeP);
+  links.addEventListener('click',function(e){if(e.target.tagName==='A')closeP();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeP();});
+  document.getElementById('navTopBtn').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  function hints(){document.querySelectorAll('.table-scroll').forEach(function(w){
+    if(w.scrollWidth>w.clientWidth+2){w.classList.add('has-overflow');}else{w.classList.remove('has-overflow');}
+  });}
+  window.addEventListener('resize',hints);window.addEventListener('load',hints);hints();
+  document.querySelectorAll('.table-scroll').forEach(function(w){
+    w.addEventListener('scroll',function(){if(w.scrollLeft>12)w.classList.remove('has-overflow');},{passive:true});
+  });
+})();
+
 </script>
 
 </body>

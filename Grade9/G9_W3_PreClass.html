@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,700&display=swap" rel="stylesheet">
 <title>Grade 9 · Week 3 — Astrology &amp; Making Predictions | Full Reference</title>
 <style>
 :root {
@@ -22,7 +25,7 @@
   --ink:        #1B1A3A;
 }
 *{box-sizing:border-box;margin:0;padding:0;}
-body{background:var(--paper);color:var(--ink);font-family:Cambria,Georgia,serif;font-size:16.5px;line-height:1.78;}
+body{background:var(--paper);color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:16.5px;line-height:1.78;}
 .wrap{max-width:940px;margin:0 auto;padding:0 24px 80px;}
 .progress-track{position:sticky;top:0;height:4px;background:var(--paper-line);z-index:100;}
 .progress-fill{height:100%;width:0;background:var(--gold);transition:width .1s;}
@@ -33,26 +36,26 @@ body{background:var(--paper);color:var(--ink);font-family:Cambria,Georgia,serif;
 .star{position:absolute;border-radius:50%;background:var(--gold);opacity:.55;}
 .masthead::after{content:'';position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(to right,var(--violet),var(--gold),var(--violet));}
 .masthead-inner{max-width:892px;margin:0 auto;position:relative;z-index:1;}
-.eyebrow{font-family:Arial,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 12px;font-weight:bold;}
-h1.title{font-family:Cambria,Georgia,serif;font-size:34px;line-height:1.12;color:var(--white);margin:0 0 16px;max-width:680px;}
-.masthead-meta{display:flex;gap:28px;flex-wrap:wrap;font-family:Arial,sans-serif;font-size:13px;color:var(--silver);margin-top:14px;}
+.eyebrow{font-family:'Inter',Arial,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 12px;font-weight:bold;}
+h1.title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:34px;line-height:1.12;color:var(--white);margin:0 0 16px;max-width:680px;}
+.masthead-meta{display:flex;gap:28px;flex-wrap:wrap;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--silver);margin-top:14px;}
 .masthead-meta span{color:var(--white);font-weight:bold;}
 .podcast-badge{position:absolute;right:28px;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.06);border:1px solid rgba(200,196,216,.2);border-radius:12px;padding:12px 18px;text-align:center;z-index:1;}
-.podcast-badge .pb-title{font-family:Cambria,serif;font-size:13px;color:var(--gold);font-weight:bold;}
-.podcast-badge .pb-ep{font-family:Arial,sans-serif;font-size:11px;color:var(--silver);margin-top:4px;}
+.podcast-badge .pb-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:13px;color:var(--gold);font-weight:bold;}
+.podcast-badge .pb-ep{font-family:'Inter',Arial,sans-serif;font-size:11px;color:var(--silver);margin-top:4px;}
 
 /* TOC */
 .toc{background:var(--white);border-radius:10px;margin-top:-6px;padding:22px 28px;box-shadow:0 4px 20px rgba(27,26,58,.13);position:relative;z-index:2;}
-.toc h2{font-family:Arial,sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--concrete);margin:0 0 12px;}
+.toc h2{font-family:'Inter',Arial,sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--concrete);margin:0 0 12px;}
 .toc ol{margin:0;padding-left:18px;columns:2;column-gap:32px;font-size:14px;line-height:1.65;}
 .toc li{margin-bottom:5px;}
-.toc a{color:var(--navy);text-decoration:none;font-weight:bold;font-family:Arial,sans-serif;}
+.toc a{color:var(--navy);text-decoration:none;font-weight:bold;font-family:'Inter',Arial,sans-serif;}
 .toc a:hover{color:var(--gold-deep);text-decoration:underline;}
 
 /* SECTIONS */
 .tab-section{margin-top:50px;}
 .tab-header{display:flex;align-items:center;gap:14px;margin-bottom:6px;flex-wrap:wrap;}
-.tab-badge{font-family:Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.1em;text-transform:uppercase;border-radius:5px;padding:5px 12px;white-space:nowrap;}
+.tab-badge{font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.1em;text-transform:uppercase;border-radius:5px;padding:5px 12px;white-space:nowrap;}
 .tb-engage{background:var(--indigo);color:var(--white);}
 .tb-context{background:var(--navy);color:var(--white);}
 .tb-notice{background:var(--navy-mid);color:var(--white);}
@@ -63,25 +66,25 @@ h1.title{font-family:Cambria,Georgia,serif;font-size:34px;line-height:1.12;color
 .tb-together{background:var(--gold-deep);color:var(--white);}
 .tb-explore{background:#2A6B4A;color:var(--white);}
 .tb-ref{background:var(--indigo);color:var(--white);}
-h2.tab-title{font-family:Cambria,Georgia,serif;font-size:22px;color:var(--ink);}
+h2.tab-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:22px;color:var(--ink);}
 .tab-rule{border:none;border-top:1.5px solid var(--paper-line);margin:12px 0 22px;}
 
 /* CARDS */
 .card{background:var(--white);border-radius:10px;padding:22px 26px;margin-bottom:20px;box-shadow:0 2px 10px rgba(27,26,58,.07);}
-.card h3{font-family:Cambria,serif;font-size:17px;margin:0 0 10px;color:var(--ink);}
+.card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:17px;margin:0 0 10px;color:var(--ink);}
 
 /* PODCAST */
 .podcast{border-radius:12px;overflow:hidden;margin-bottom:22px;box-shadow:0 4px 16px rgba(27,26,58,.12);}
-.podcast-header{background:var(--indigo);padding:14px 24px;font-family:Arial,sans-serif;display:flex;align-items:center;gap:16px;}
+.podcast-header{background:var(--indigo);padding:14px 24px;font-family:'Inter',Arial,sans-serif;display:flex;align-items:center;gap:16px;}
 .podcast-dot{width:10px;height:10px;border-radius:50%;background:var(--gold);}
 .podcast-info .ep{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:3px;}
-.podcast-info .name{font-size:15px;font-weight:bold;color:var(--white);font-family:Cambria,serif;}
+.podcast-info .name{font-size:15px;font-weight:bold;color:var(--white);font-family:'Playfair Display',Cambria,Georgia,serif;}
 .podcast-info .hosts{font-size:12px;color:var(--silver);}
 .podcast-body{background:var(--white);padding:24px 28px;}
-.podcast-section{font-family:Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.1em;text-transform:uppercase;color:var(--violet);margin:16px 0 8px;border-bottom:1px solid var(--paper-line);padding-bottom:4px;}
+.podcast-section{font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.1em;text-transform:uppercase;color:var(--violet);margin:16px 0 8px;border-bottom:1px solid var(--paper-line);padding-bottom:4px;}
 .podcast-body p{margin:0 0 13px;font-size:15.5px;line-height:1.78;}
 .podcast-body p:last-child{margin:0;}
-.speaker{font-family:Arial,sans-serif;font-weight:bold;font-size:13px;letter-spacing:.04em;text-transform:uppercase;margin-right:6px;}
+.speaker{font-family:'Inter',Arial,sans-serif;font-weight:bold;font-size:13px;letter-spacing:.04em;text-transform:uppercase;margin-right:6px;}
 .sp-yuna{color:var(--violet);}
 .sp-rafael{color:var(--gold-deep);}
 .sp-listener{color:var(--navy);}
@@ -93,22 +96,22 @@ h2.tab-title{font-family:Cambria,Georgia,serif;font-size:22px;color:var(--ink);}
 
 /* NOTICE */
 .notice-box{background:#FFFBF0;border:2px dashed var(--gold);border-radius:10px;padding:22px 26px;margin-bottom:20px;}
-.notice-box h3{font-family:Cambria,serif;font-size:18px;color:var(--gold-deep);margin:0 0 14px;}
+.notice-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;color:var(--gold-deep);margin:0 0 14px;}
 .notice-q{margin-bottom:14px;padding-left:30px;position:relative;font-size:15.5px;}
-.notice-q::before{content:'?';position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--gold-deep);color:var(--white);font-size:13px;font-weight:bold;text-align:center;line-height:20px;font-family:Arial,sans-serif;}
-.reveal-btn{display:inline-block;margin-top:6px;background:none;border:1px solid var(--gold-deep);color:var(--gold-deep);border-radius:5px;padding:3px 10px;font-size:12px;cursor:pointer;font-family:Arial,sans-serif;transition:all .15s;}
+.notice-q::before{content:'?';position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--gold-deep);color:var(--white);font-size:13px;font-weight:bold;text-align:center;line-height:20px;font-family:'Inter',Arial,sans-serif;}
+.reveal-btn{display:inline-block;margin-top:6px;background:none;border:1px solid var(--gold-deep);color:var(--gold-deep);border-radius:5px;padding:3px 10px;font-size:12px;cursor:pointer;font-family:'Inter',Arial,sans-serif;transition:all .15s;}
 .reveal-btn:hover{background:var(--gold-deep);color:var(--white);}
 .notice-reveal{margin-top:8px;font-size:14px;color:var(--navy);font-style:italic;border-left:3px solid var(--gold-deep);padding-left:10px;display:none;}
 
 /* GRAMMAR */
 .grammar-box{background:var(--white);border-radius:10px;padding:26px 30px;margin-bottom:24px;box-shadow:0 2px 10px rgba(27,26,58,.07);}
-.grammar-box h3{font-family:Cambria,serif;font-size:21px;margin:0 0 6px;}
+.grammar-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:21px;margin:0 0 6px;}
 .grammar-box h3.violet{color:var(--violet);}
 .grammar-box h3.gold{color:var(--gold-deep);}
-.grammar-sub{font-family:Arial,sans-serif;font-size:14px;color:var(--concrete);margin:0 0 18px;font-style:italic;}
+.grammar-sub{font-family:'Inter',Arial,sans-serif;font-size:14px;color:var(--concrete);margin:0 0 18px;font-style:italic;}
 
 /* TABLES */
-table.rule-table{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:14.5px;font-family:Arial,sans-serif;}
+table.rule-table{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:14.5px;font-family:'Inter',Arial,sans-serif;}
 table.rule-table th{background:var(--indigo);color:var(--white);padding:9px 13px;text-align:left;font-size:13px;}
 table.rule-table td{padding:9px 13px;border-bottom:1px solid var(--paper-line);vertical-align:top;}
 table.rule-table tr:nth-child(even) td{background:var(--violet-pale);}
@@ -117,22 +120,22 @@ table.rule-table tr:nth-child(even) td{background:var(--violet-pale);}
 .prep-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0;}
 .prep-card{background:var(--white);border-radius:10px;padding:16px 18px;border-top:4px solid var(--violet);box-shadow:0 2px 8px rgba(27,26,58,.07);}
 .prep-card.gold{border-top-color:var(--gold-deep);}
-.prep-card .phrase{font-family:Cambria,serif;font-weight:bold;font-size:16px;color:var(--ink);margin:0 0 6px;}
-.prep-card .meaning{font-family:Arial,sans-serif;font-size:13px;color:var(--concrete);margin:0 0 10px;}
+.prep-card .phrase{font-family:'Playfair Display',Cambria,Georgia,serif;font-weight:bold;font-size:16px;color:var(--ink);margin:0 0 6px;}
+.prep-card .meaning{font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--concrete);margin:0 0 10px;}
 .prep-card .ex{font-size:14px;font-style:italic;margin:0 0 8px;}
-.prep-card .pattern{font-family:Arial,sans-serif;font-size:12px;color:var(--violet);background:var(--violet-pale);border-radius:4px;padding:4px 8px;display:inline-block;margin-top:4px;}
+.prep-card .pattern{font-family:'Inter',Arial,sans-serif;font-size:12px;color:var(--violet);background:var(--violet-pale);border-radius:4px;padding:4px 8px;display:inline-block;margin-top:4px;}
 .prep-card.gold .pattern{color:var(--gold-deep);background:var(--gold-pale);}
 
 /* EXAMPLE ROWS */
 .example-row{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;margin-bottom:10px;padding:10px 14px;background:var(--paper);border-radius:8px;}
 .mark.ok{color:var(--violet);font-weight:bold;font-size:18px;}
 .mark.bad{color:var(--gold-deep);font-weight:bold;font-size:18px;}
-.gloss{display:block;font-family:Arial,sans-serif;font-size:13px;color:var(--concrete);margin-top:3px;}
-.note{display:block;font-family:Arial,sans-serif;font-size:12.5px;color:var(--gold-deep);margin-top:3px;font-weight:bold;}
+.gloss{display:block;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--concrete);margin-top:3px;}
+.note{display:block;font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--gold-deep);margin-top:3px;font-weight:bold;}
 
 /* CHIP ROWS */
 .chip-row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;}
-.chip{background:var(--paper);border:1px solid var(--paper-line);border-radius:999px;padding:5px 14px;font-family:Arial,sans-serif;font-size:13.5px;color:var(--ink);}
+.chip{background:var(--paper);border:1px solid var(--paper-line);border-radius:999px;padding:5px 14px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;color:var(--ink);}
 .chip.violet{background:var(--violet-pale);border-color:var(--violet);color:var(--violet);}
 .chip.gold{background:var(--gold-pale);border-color:var(--gold-deep);color:var(--gold-deep);}
 .chip.nav{background:#EAEFF8;border-color:var(--navy);color:var(--navy);}
@@ -142,75 +145,208 @@ table.rule-table tr:nth-child(even) td{background:var(--violet-pale);}
 .vocab-card{background:var(--white);border-radius:8px;padding:14px 16px;border-left:4px solid var(--violet);box-shadow:0 2px 8px rgba(27,26,58,.06);}
 .vocab-card.gold{border-left-color:var(--gold-deep);}
 .vocab-card.nav{border-left-color:var(--navy);}
-.vocab-card .word{font-family:Cambria,serif;font-weight:bold;color:var(--ink);font-size:16px;}
-.vocab-card .pos{font-family:Arial,sans-serif;font-size:11px;color:var(--concrete);text-transform:uppercase;margin-left:6px;}
-.vocab-card .pron{font-family:Arial,sans-serif;font-size:13px;color:var(--concrete);margin-top:3px;}
+.vocab-card .word{font-family:'Playfair Display',Cambria,Georgia,serif;font-weight:bold;color:var(--ink);font-size:16px;}
+.vocab-card .pos{font-family:'Inter',Arial,sans-serif;font-size:11px;color:var(--concrete);text-transform:uppercase;margin-left:6px;}
+.vocab-card .pron{font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--concrete);margin-top:3px;}
 .vocab-card .def{font-size:14px;margin-top:5px;}
-.vocab-card .ex{font-family:Arial,sans-serif;font-size:13px;color:var(--concrete);margin-top:5px;font-style:italic;}
+.vocab-card .ex{font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--concrete);margin-top:5px;font-style:italic;}
 
 /* EXERCISES */
 .exercise{background:var(--white);border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(27,26,58,.07);}
-.ex-label{display:inline-block;font-family:Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;border-radius:4px;padding:3px 10px;margin-bottom:10px;}
+.ex-label{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;border-radius:4px;padding:3px 10px;margin-bottom:10px;}
 .ex-label.violet{background:var(--violet);color:var(--white);}
 .ex-label.gold{background:var(--gold-deep);color:var(--white);}
 .ex-label.nav{background:var(--navy);color:var(--white);}
-.exercise h4{font-family:Cambria,serif;font-size:18px;margin:0 0 12px;color:var(--ink);}
-.exercise .instr{font-family:Arial,sans-serif;font-size:13.5px;color:var(--concrete);margin-bottom:14px;font-style:italic;}
+.exercise h4{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0 0 12px;color:var(--ink);}
+.exercise .instr{font-family:'Inter',Arial,sans-serif;font-size:13.5px;color:var(--concrete);margin-bottom:14px;font-style:italic;}
 .q-row{display:flex;align-items:baseline;gap:10px;margin-bottom:11px;flex-wrap:wrap;}
-.q-num{font-family:Arial,sans-serif;font-weight:bold;color:var(--gold-deep);min-width:22px;}
-.blank-input{border:none;border-bottom:2px solid var(--gold-deep);background:var(--paper);font-family:Cambria,serif;font-size:15px;padding:3px 8px;width:260px;color:var(--ink);}
+.q-num{font-family:'Inter',Arial,sans-serif;font-weight:bold;color:var(--gold-deep);min-width:22px;}
+.blank-input{border:none;border-bottom:2px solid var(--gold-deep);background:var(--paper);font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;padding:3px 8px;width:260px;color:var(--ink);}
 .blank-input:focus{outline:none;border-color:var(--violet);}
 .wide-input{width:100%;margin-top:6px;}
-.check-btn{background:var(--navy);color:var(--white);border:none;border-radius:6px;padding:9px 22px;font-family:Arial,sans-serif;font-weight:bold;font-size:14px;cursor:pointer;margin-top:10px;transition:background .15s;}
+.check-btn{background:var(--navy);color:var(--white);border:none;border-radius:6px;padding:9px 22px;font-family:'Inter',Arial,sans-serif;font-weight:bold;font-size:14px;cursor:pointer;margin-top:10px;transition:background .15s;}
 .check-btn:hover{background:var(--indigo);}
-.feedback{margin-top:12px;font-family:Arial,sans-serif;font-size:14px;border-radius:6px;padding:10px 14px;display:none;}
+.feedback{margin-top:12px;font-family:'Inter',Arial,sans-serif;font-size:14px;border-radius:6px;padding:10px 14px;display:none;}
 .feedback.show{display:block;}
 .feedback.good{background:var(--violet-pale);color:var(--violet);}
 .feedback.bad{background:var(--gold-pale);color:var(--gold-deep);}
-textarea.response-box{width:100%;min-height:110px;border-radius:8px;border:2px solid var(--paper-line);padding:12px 14px;font-family:Cambria,serif;font-size:15px;resize:vertical;background:var(--white);color:var(--ink);line-height:1.65;}
+textarea.response-box{width:100%;min-height:110px;border-radius:8px;border:2px solid var(--paper-line);padding:12px 14px;font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;resize:vertical;background:var(--white);color:var(--ink);line-height:1.65;}
 textarea.response-box:focus{outline:none;border-color:var(--violet);}
-.word-count{font-family:Arial,sans-serif;font-size:12px;color:var(--concrete);margin-top:5px;text-align:right;}
+.word-count{font-family:'Inter',Arial,sans-serif;font-size:12px;color:var(--concrete);margin-top:5px;text-align:right;}
 
 /* ACTIVATE */
 .activate-box{background:var(--indigo);border-radius:10px;padding:26px 30px;margin-bottom:20px;border-bottom:4px solid var(--gold);}
-.activate-box h3{font-family:Cambria,serif;font-size:20px;color:var(--gold);margin:0 0 12px;}
+.activate-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:20px;color:var(--gold);margin:0 0 12px;}
 .activate-box p{color:var(--silver);margin:0 0 10px;font-size:15.5px;}
 
 /* EXPLORE */
 .explore-card{background:#EEF8F4;border:1px solid #B0DBC8;border-radius:10px;padding:22px 26px;margin-bottom:18px;}
-.explore-card h3{font-family:Cambria,serif;font-size:17px;color:#2A6B4A;margin:0 0 10px;}
-.explore-tag{display:inline-block;font-family:Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;background:#2A6B4A;color:var(--white);border-radius:4px;padding:3px 9px;margin-bottom:10px;}
+.explore-card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:17px;color:#2A6B4A;margin:0 0 10px;}
+.explore-tag{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;background:#2A6B4A;color:var(--white);border-radius:4px;padding:3px 9px;margin-bottom:10px;}
 .explore-card ul{padding-left:20px;margin:10px 0 0;font-size:15px;}
 .explore-card li{margin-bottom:7px;}
 
 /* ANSWER KEY */
 .answer-key{background:var(--white);border-radius:10px;padding:26px 30px;margin-top:48px;border:2px solid var(--gold-deep);box-shadow:0 4px 16px rgba(27,26,58,.10);}
-.ak-title{font-family:Cambria,serif;font-size:22px;color:var(--ink);margin:0 0 6px;}
-.ak-sub{font-family:Arial,sans-serif;font-size:13.5px;color:var(--concrete);margin:0 0 20px;font-style:italic;}
+.ak-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:22px;color:var(--ink);margin:0 0 6px;}
+.ak-sub{font-family:'Inter',Arial,sans-serif;font-size:13.5px;color:var(--concrete);margin:0 0 20px;font-style:italic;}
 .ak-section{margin-bottom:20px;}
-.ak-section h4{font-family:Arial,sans-serif;font-size:13px;font-weight:bold;letter-spacing:.07em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 10px;border-bottom:1px solid var(--paper-line);padding-bottom:6px;}
+.ak-section h4{font-family:'Inter',Arial,sans-serif;font-size:13px;font-weight:bold;letter-spacing:.07em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 10px;border-bottom:1px solid var(--paper-line);padding-bottom:6px;}
 .ak-item{display:grid;grid-template-columns:28px 1fr 1fr;gap:8px;padding:8px 4px;border-bottom:1px solid var(--paper-line);font-size:14px;}
 .ak-item:last-child{border-bottom:none;}
-.an{font-family:Arial,sans-serif;font-weight:bold;color:var(--gold-deep);}
+.an{font-family:'Inter',Arial,sans-serif;font-weight:bold;color:var(--gold-deep);}
 .av{font-weight:bold;color:var(--violet);}
-.anote{font-family:Arial,sans-serif;font-size:13px;color:var(--concrete);font-style:italic;}
+.anote{font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--concrete);font-style:italic;}
 
-table.ref-table{width:100%;border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px;}
+/* INLINE ANSWER PANELS */
+.ak-inline{margin-top:12px;}
+.ak-toggle{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:bold;color:#8d7026;background:transparent;border:1.5px solid #8d7026;border-radius:6px;padding:9px 16px;cursor:pointer;min-height:40px;}
+.ak-toggle:hover{background:#8d7026;color:var(--white);}
+.ak-panel{margin-top:10px;background:var(--white);border:1.5px solid #8d7026;border-radius:8px;padding:12px 16px;}
+.ak-panel .ak-item{font-size:14px;}
+
+table.ref-table{width:100%;border-collapse:collapse;font-family:'Inter',Arial,sans-serif;font-size:14px;}
 table.ref-table th{background:var(--indigo);color:var(--white);padding:10px 14px;text-align:left;font-size:13px;}
 table.ref-table td{padding:10px 14px;border-bottom:1px solid var(--paper-line);vertical-align:top;}
 table.ref-table tr:nth-child(even) td{background:var(--paper);}
 
 .wrapup{background:var(--indigo);color:var(--white);border-radius:10px;padding:26px 30px;margin-top:40px;border-bottom:4px solid var(--gold);}
-.wrapup h3{font-family:Cambria,serif;color:var(--gold);margin:0 0 12px;font-size:18px;}
+.wrapup h3{font-family:'Playfair Display',Cambria,Georgia,serif;color:var(--gold);margin:0 0 12px;font-size:18px;}
 .wrapup ul{padding-left:20px;margin:0;}
 .wrapup li{margin-bottom:7px;font-size:15px;color:var(--silver);}
 
 @media(max-width:600px){h1.title{font-size:24px;}.vocab-grid{grid-template-columns:1fr;}.prep-grid{grid-template-columns:1fr;}.toc ol{columns:1;}.ak-item{grid-template-columns:28px 1fr;}.ak-item .anote{grid-column:2;}.podcast-badge{display:none;}}
+
+/* ============================================================
+   SITE FRAME (added): fixed top nav + progress bar, slide-out
+   contents panel with creator branding, sticky section headers,
+   responsive & overflow fixes, footer, speaking/listening cards
+   ============================================================ */
+:root{--navh:52px;}
+html{scroll-behavior:smooth;}
+html{overflow-x:hidden;}
+body{overflow-x:hidden;padding-top:calc(var(--navh) + 4px);}
+[id]{scroll-margin-top:calc(var(--navh) + 20px);}
+img,svg,table{max-width:100%;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{overflow-wrap:break-word;word-break:break-word;}
+.debate-band{margin-left:0;margin-right:0;}
+
+/* Progress bar: fixed, always visible below the nav */
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;z-index:120;}
+
+/* Top navigation bar */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--navy);color:#FFFFFF;display:flex;align-items:center;gap:10px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);}
+.nav-btn{min-width:44px;min-height:44px;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;transition:background .15s;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.75;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+/* Slide-out contents panel */
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:135;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:0;bottom:0;left:0;width:min(330px,88vw);background:#FFFFFF;z-index:140;transform:translateX(-103%);transition:transform .28s ease;display:flex;flex-direction:column;box-shadow:6px 0 28px rgba(0,0,0,.22);}
+.nav-panel.open{transform:translateX(0);}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--concrete);border-bottom:1px solid var(--paper-line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{flex:1;overflow-y:auto;padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--paper);color:var(--violet);}
+/* Branding zone: visually separated from navigation */
+.nav-panel-brand{border-top:2px solid var(--paper-line);background:var(--paper);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--concrete);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--violet);text-decoration:none;font-weight:600;}
+.nav-panel-brand a:hover{text-decoration:underline;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:11.5px;color:var(--concrete);}
+
+/* Sticky section headers: current section title stays visible */
+.tab-header{position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--paper);padding:10px 0 8px;}
+
+/* Scrollable table wrapper with mobile hint */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;}
+.table-scroll table{max-width:none;}
+.table-scroll.has-overflow{background:linear-gradient(to left,rgba(0,0,0,.12),rgba(0,0,0,0) 26px) right center / 26px 100% no-repeat;}
+.table-scroll.has-overflow::before{content:'scroll \2192';display:block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--concrete);text-align:right;padding:0 6px 4px;}
+
+/* Speaking & Listening sections */
+.tb-speak{background:var(--violet);color:#FFFFFF;}
+.tb-listen{background:#8d7026;color:#FFFFFF;}
+.section-intro{font-family:'Inter',Arial,sans-serif;font-size:14.5px;color:var(--concrete);margin:0 0 18px;line-height:1.65;}
+.speak-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--violet);}
+.speak-type{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--violet);margin-bottom:8px;}
+.speak-card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0 0 10px;color:var(--ink);}
+.speak-card p{margin:0 0 10px;}
+.speak-card ul{margin:0 0 10px 20px;padding:0;}
+.speak-card li{margin-bottom:6px;}
+.speak-how{background:var(--paper);border-radius:8px;padding:12px 16px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:12px;}
+.media-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid #8d7026;}
+.media-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px;}
+.media-head h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0;color:var(--ink);}
+.media-platform{font-family:'Inter',Arial,sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#8d7026;}
+.media-card p{margin:0 0 10px;}
+.media-task{border-left:3px solid #8d7026;background:var(--paper);padding:10px 14px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:10px;border-radius:0 8px 8px 0;}
+.tip-box{border:2px dashed var(--violet);border-radius:10px;padding:18px 22px;background:#FFFFFF;margin-top:6px;}
+.tip-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;margin:0 0 10px;color:var(--violet);}
+.tip-box ul{margin:0 0 0 20px;padding:0;}
+.tip-box li{margin-bottom:6px;font-size:14.5px;}
+
+/* Footer */
+.site-footer{background:var(--navy);color:#FFFFFF;margin-top:56px;padding:34px 24px 40px;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;opacity:.88;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-links a:hover{border-bottom-color:#FFFFFF;}
+.footer-dot{opacity:.5;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.72;margin:0;}
+
+/* Mobile refinements (375px-safe) */
+@media(max-width:600px){
+  .masthead{padding:34px 20px 28px;}
+  .grammar-box,.card{padding:20px 18px;}
+  .oped-body{padding:20px 18px;}
+  .speak-card,.media-card{padding:18px 16px;}
+  .check-btn,.reveal-btn,.rev-btn,.poll-opt{min-height:44px;}
+  .vs-table{grid-template-columns:1fr;}
+  .vs-divider{display:none;}
+  table.rule-table{font-size:13.5px;}
+  .nav-top{font-size:12px;}
+  .site-footer{padding:28px 18px 34px;}
+}
+
 </style>
 </head>
 <body>
+
+<!-- SECTION: Top Navigation Bar -->
+<header class="nav-bar" id="navBar">
+  <button class="nav-btn nav-hamburger" id="navHamburger" aria-label="Open contents menu" aria-expanded="false">&#9776;</button>
+  <div class="nav-brand">
+    <span class="nav-brand-week">Grade 9 · Week 3</span>
+    <span class="nav-brand-title">Astrology & Making Predictions</span>
+  </div>
+  <button class="nav-btn nav-top" id="navTopBtn" aria-label="Back to top">&#8593; Top</button>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+<aside class="nav-panel" id="navPanel" aria-hidden="true">
+  <div class="nav-panel-head"><span>On this page</span><button class="nav-btn nav-close" id="navClose" aria-label="Close menu">&#10005;</button></div>
+  <nav class="nav-panel-links" id="navPanelLinks"></nav>
+  <!-- Creator & branding section of the menu -->
+  <div class="nav-panel-brand">
+    <div class="brand-name">Bahar Esmaeelzadeh</div>
+    <div class="brand-line">Designed and created for English learners by Bahar Esmaeelzadeh.</div>
+    <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+    <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn &mdash; Bahar Esmaeelzadeh</a>
+    <div class="brand-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</div>
+  </div>
+</aside>
+
 <div class="progress-track"><div class="progress-fill" id="pf"></div></div>
 
+<!-- SECTION: Masthead / Header -->
 <div class="masthead" id="masthead">
   <div class="stars" id="starField"></div>
   <div class="podcast-badge">
@@ -230,6 +366,7 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
 </div>
 
 <div class="wrap">
+  <!-- SECTION: Table of Contents -->
   <div class="toc">
     <h2>On this page</h2>
     <ol>
@@ -242,16 +379,17 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
       <li><a href="#s2">7. Study: Prepositional phrase collocations</a></li>
       <li><a href="#p2">8. Practice: prepositional phrases</a></li>
       <li><a href="#vocab">9. Vocabulary: astrology &amp; superstition</a></li>
-      <li><a href="#vocab2">9b. Vocabulary: pseudoscience &amp; scientific literacy</a></li>
-      <li><a href="#vp">10. Practice: vocabulary</a></li>
-      <li><a href="#together">11. Putting it together</a></li>
-      <li><a href="#explore">12. Explore on your own</a></li>
-      <li><a href="#ref">13. Quick reference</a></li>
-      <li><a href="#ak">14. Answer key</a></li>
+      <li><a href="#vocab2">10. Vocabulary: pseudoscience &amp; scientific literacy</a></li>
+      <li><a href="#vp">11. Practice: vocabulary</a></li>
+      <li><a href="#speaking">12. Speaking practice</a></li>
+      <li><a href="#together">13. Putting it together</a></li>
+      <li><a href="#listening">14. Listening &amp; watching</a></li>
+      <li><a href="#explore">15. Explore on your own</a></li>
+      <li><a href="#ref">16. Quick reference</a></li>
     </ol>
   </div>
 
-  <!-- 1. ENGAGE -->
+  <!-- SECTION: Before we start: where do you stand? -->
   <div class="tab-section" id="engage">
     <div class="tab-header"><span class="tab-badge tb-engage">ENGAGE</span><h2 class="tab-title">Before we start: where do you stand?</h2></div>
     <hr class="tab-rule">
@@ -271,7 +409,7 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
         <button class="reveal-btn" style="border-color:var(--gold-deep);color:var(--gold-deep);" onclick="this.style.background='var(--gold-deep)';this.style.color='#fff';">Yes — but I know it was coincidence</button>
         <button class="reveal-btn" onclick="this.style.background='var(--navy)';this.style.color='#fff';this.style.borderColor='var(--navy)';">No — never</button>
       </div>
-      <p style="margin-top:14px;font-family:Arial,sans-serif;font-size:13.5px;color:var(--concrete);">Bring your answers to Session 1 — we open the class by comparing positions. Neither answer is more intelligent than the other; both are linguistically productive.</p>
+      <p style="margin-top:14px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;color:var(--concrete);">Bring your answers to Session 1 — we open the class by comparing positions. Neither answer is more intelligent than the other; both are linguistically productive.</p>
     </div>
     <div class="card">
       <h3>Colour code for this week</h3>
@@ -279,7 +417,7 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
     </div>
   </div>
 
-  <!-- 2. CONTEXT: PODCAST -->
+  <!-- SECTION: Read first: The Celestial Sceptic — Episode 47 -->
   <div class="tab-section" id="ctx1">
     <div class="tab-header"><span class="tab-badge tb-context">CONTEXT</span><h2 class="tab-title">Read first: The Celestial Sceptic — Episode 47</h2></div>
     <hr class="tab-rule">
@@ -323,7 +461,7 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
     </div>
   </div>
 
-  <!-- 3. NOTICE: FUTURE PROGRESSIVE -->
+  <!-- SECTION: Look at the violet phrases — what do they have in common? -->
   <div class="tab-section" id="nd1">
     <div class="tab-header"><span class="tab-badge tb-notice">NOTICE &amp; DISCOVER</span><h2 class="tab-title">Look at the violet phrases — what do they have in common?</h2></div>
     <hr class="tab-rule">
@@ -350,7 +488,7 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
     </div>
   </div>
 
-  <!-- 4. STUDY: FUTURE PROGRESSIVE -->
+  <!-- SECTION: Future Progressive — Form, Meaning, and When to Use It -->
   <div class="tab-section" id="s1">
     <div class="tab-header"><span class="tab-badge tb-study">STUDY</span><h2 class="tab-title">Future Progressive — Form, Meaning, and When to Use It</h2></div>
     <hr class="tab-rule">
@@ -359,23 +497,23 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
       <p class="grammar-sub">Two forms — both describe an action that will be in progress at or around a future point. The key contrast is with the simple future.</p>
 
       <p><strong>Forms:</strong></p>
-      <table class="rule-table">
+      <div class="table-scroll"><table class="rule-table">
         <tr><th>Form</th><th>Structure</th><th>Example</th></tr>
         <tr><td><strong>will be + -ing</strong></td><td>subject + will be + verb-ing</td><td><em>"Mercury <span class="hl-violet">will be moving</span> through Scorpio for the next three weeks."</em></td></tr>
         <tr><td><strong>going to be + -ing</strong></td><td>subject + am/is/are going to be + verb-ing</td><td><em>"We <span class="hl-violet">are going to be feeling</span> the effects well into November."</em></td></tr>
         <tr><td><strong>Negative</strong></td><td>subject + won't be + verb-ing</td><td><em>"Astrology <span class="hl-violet">won't be making</span> falsifiable claims anytime soon."</em></td></tr>
         <tr><td><strong>Question</strong></td><td>Will + subject + be + verb-ing?</td><td><em>"<span class="hl-violet">Will you be attending</span> the astrology conference next month?"</em></td></tr>
-      </table>
+      </table></div>
 
       <p style="margin-top:20px;"><strong>Five main uses — all from the podcast context:</strong></p>
-      <table class="rule-table">
+      <div class="table-scroll"><table class="rule-table">
         <tr><th>#</th><th>Use</th><th>Example</th><th>Why not simple future?</th></tr>
         <tr><td><strong>1</strong></td><td><strong>In-progress future</strong><br>An action in progress at a specific future time</td><td><em>"At midnight, Mercury <span class="hl-violet">will be entering</span> Scorpio."</em></td><td>"Will enter" = simple event. "Will be entering" = the transition is in motion at that moment.</td></tr>
         <tr><td><strong>2</strong></td><td><strong>Gradual process / extended period</strong><br>Describes something unfolding over time</td><td><em>"We <span class="hl-violet">will be feeling</span> its effects for three weeks."</em></td><td>"Will feel" sounds like a single future moment. "Will be feeling" = ongoing, spread across time.</td></tr>
         <tr><td><strong>3</strong></td><td><strong>Planned / expected future event</strong><br>Something already arranged or predictable</td><td><em>"She <span class="hl-violet">was going to be meeting</span> lots of people in December anyway."</em></td><td>"Going to be meeting" emphasises the arrangement was already in place before any horoscope.</td></tr>
         <tr><td><strong>4</strong></td><td><strong>Polite enquiry about plans</strong><br>Asking about future arrangements without presupposing</td><td><em>"<span class="hl-violet">Will you be coming</span> to next week's recording?"</em></td><td>"Will you come?" sounds like a request or invitation. "Will you be coming?" is softer — just asking about plans.</td></tr>
         <tr><td><strong>5</strong></td><td><strong>Simultaneous future actions</strong><br>Two things happening at the same future time</td><td><em>"While Rafael <span class="hl-violet">will be reading</span> the chart, Yuna <span class="hl-violet">will be checking</span> the statistics."</em></td><td>Simple future here would sound like two separate completed events, not simultaneous processes.</td></tr>
-      </table>
+      </table></div>
 
       <p style="margin-top:20px;"><strong>Future progressive vs. simple future — the key contrast:</strong></p>
       <div class="example-row"><span class="mark ok">will + inf.</span><span><em>"Mercury will enter Scorpio on Thursday."</em><span class="gloss">Simple event — completed at a point in time. Like a switch being flipped.</span></span></div>
@@ -394,7 +532,7 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
     </div>
   </div>
 
-  <!-- 5. PRACTICE: FUTURE PROGRESSIVE -->
+  <!-- SECTION: Try it: future progressive -->
   <div class="tab-section" id="p1">
     <div class="tab-header"><span class="tab-badge tb-practice">PRACTICE</span><h2 class="tab-title">Try it: future progressive</h2></div>
     <hr class="tab-rule">
@@ -413,6 +551,17 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
         <input type="text" class="blank-input wide-input" id="e1e" data-answer="will you be appearing" placeholder="Will you appear / Will you be appearing…"></div>
       <button class="check-btn" onclick="checkEx1()">Check my answers</button>
       <div class="feedback" id="fb-ex1"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">will move (simple event) OR will be moving (if emphasising the transit as a gradual process)</span><span class="anote">Both are grammatically possible. "Will move into Capricorn" = moment of entry. "Will be moving into Capricorn" = transition in progress. In astrology, the progressive is common because transits are gradual.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">will be keeping</span><span class="anote">Ongoing precaution during the retrograde period — progressive emphasises the continuous action across time, not a single act of backing up.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">will be travelling</span><span class="anote">In-progress at a specific future moment (the new moon). At that point in time, the travel will be happening — not completed.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">will understand</span><span class="anote">Stative verb — "understand" cannot take progressive aspect. Use simple future: "will understand."</span></div>
+      <div class="ak-item"><span class="an">5.</span><span class="av">Will you be appearing</span><span class="anote">Polite enquiry about plans. "Will you appear?" sounds like a direct request or invitation; "Will you be appearing?" is softer — merely asking about arrangements.</span></div>
+    
+        </div>
+      </div>
     </div>
 
     <div class="exercise">
@@ -429,6 +578,18 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
       <input type="text" class="blank-input wide-input" id="e2f" data-answer="will be drawn" placeholder="your attention…" style="margin-top:6px;">
       <button class="check-btn" onclick="checkEx2()">Check my answers</button>
       <div class="feedback" id="fb-ex2"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1a.</span><span class="av">will be forming</span><span class="anote">Gradual astronomical process over a fortnight — progressive appropriate.</span></div>
+      <div class="ak-item"><span class="an">1b.</span><span class="av">will be reconsidering</span><span class="anote">Ongoing mental process, spread across time — progressive appropriate.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">will be navigating</span><span class="anote">"Navigate a period" = extended process throughout the lunar cycle. Progressive.</span></div>
+      <div class="ak-item"><span class="an">3a.</span><span class="av">will be transiting</span><span class="anote">Venus transiting = gradual movement through a house — in-progress across a period.</span></div>
+      <div class="ak-item"><span class="an">3b.</span><span class="av">won't be focusing / will not be focusing</span><span class="anote">Negative future progressive. Note: "won't be focus" is wrong — needs -ing.</span></div>
+      <div class="ak-item"><span class="an">3c.</span><span class="av">will be drawn</span><span class="anote">Passive future progressive — "attention will be drawn" (be-passive, future progressive form).</span></div>
+    
+        </div>
+      </div>
     </div>
 
     <div class="exercise">
@@ -444,10 +605,20 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
       <input type="text" class="blank-input wide-input" id="e3d" data-answer="will you believe in astrology differently after reading yuna's sceptic column" placeholder="Corrected…">
       <button class="check-btn" onclick="checkEx3()">Check my answers</button>
       <div class="feedback" id="fb-ex3"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">The stars will be moving into a rare configuration on the winter solstice.</span><span class="anote">"will moving" → "will be moving." Missing "be" in the future progressive structure.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">At exactly midnight on New Year's Day, Jupiter will be entering Aquarius.</span><span class="anote">"will be enter" → "will be entering." After "will be," the verb must be in -ing form.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">I will know my birth chart by heart after this course.</span><span class="anote">"will be knowing" → "will know." "Know" is a stative verb — no progressive form.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">Will you believe in astrology differently after reading Yuna's sceptic column?</span><span class="anote">"will you be believe" → "will you believe." "Believe" is stative — no progressive. Also: "be believe" is grammatically impossible regardless.</span></div>
+    
+        </div>
+      </div>
     </div>
   </div>
 
-  <!-- 6. NOTICE: PREPOSITIONAL PHRASES -->
+  <!-- SECTION: Look at the gold phrases — how do they function? -->
   <div class="tab-section" id="nd2">
     <div class="tab-header"><span class="tab-badge tb-notice">NOTICE &amp; DISCOVER</span><h2 class="tab-title">Look at the gold phrases — how do they function?</h2></div>
     <hr class="tab-rule">
@@ -474,7 +645,7 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
     </div>
   </div>
 
-  <!-- 7. STUDY: PREPOSITIONAL PHRASES -->
+  <!-- SECTION: Prepositional Phrase Collocations — The C1 Fluency Markers -->
   <div class="tab-section" id="s2">
     <div class="tab-header"><span class="tab-badge tb-study2">STUDY</span><h2 class="tab-title">Prepositional Phrase Collocations — The C1 Fluency Markers</h2></div>
     <hr class="tab-rule">
@@ -551,7 +722,7 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
     </div>
   </div>
 
-  <!-- 8. PRACTICE: PREPOSITIONAL PHRASES -->
+  <!-- SECTION: Try it: prepositional phrases -->
   <div class="tab-section" id="p2">
     <div class="tab-header"><span class="tab-badge tb-practice">PRACTICE</span><h2 class="tab-title">Try it: prepositional phrases</h2></div>
     <hr class="tab-rule">
@@ -573,6 +744,18 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
         <input type="text" class="blank-input wide-input" id="e4f" data-answer="on the basis of" placeholder="phrase…"></div>
       <button class="check-btn" onclick="checkEx4()">Check my answers</button>
       <div class="feedback" id="fb-ex4"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">In the light of</span><span class="anote">New evidence (a new study) prompts reconsideration — "in the light of" introduces new information that changes the picture.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">In terms of</span><span class="anote">Empirical validity is the specific dimension being evaluated — "in terms of" introduces the frame of assessment.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">In the context of / As a result of</span><span class="anote">Both work: "in the context of the Barnum effect" = against the background of that phenomenon; "as a result of" = because of. Both defensible. "In the context of" is slightly more precise here.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">With regard to</span><span class="anote">Introducing a topic for discussion — "with regard to responsible practice" shifts to the question of what astrologers should do.</span></div>
+      <div class="ak-item"><span class="an">5.</span><span class="av">as a result of</span><span class="anote">"As a result of the reading" — the reading is the cause; the attitudinal change is the effect in the main clause.</span></div>
+      <div class="ak-item"><span class="an">6.</span><span class="av">on the basis of</span><span class="anote">"On the basis of an astrological reading alone" — the reading is the grounds being warned against. "On the basis of" = using as evidence or justification for a decision.</span></div>
+    
+        </div>
+      </div>
     </div>
 
     <div class="exercise">
@@ -588,7 +771,7 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
     </div>
   </div>
 
-  <!-- 9. VOCABULARY -->
+  <!-- SECTION: Astrology & Superstition — The Full Word Set -->
   <div class="tab-section" id="vocab">
     <div class="tab-header"><span class="tab-badge tb-vocab">VOCABULARY</span><h2 class="tab-title">Astrology &amp; Superstition — The Full Word Set</h2></div>
     <hr class="tab-rule">
@@ -662,7 +845,7 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
     </div>
   </div>
 
-  <!-- 10. VOCAB PRACTICE -->
+  <!-- SECTION: Try it: vocabulary -->
   <div class="tab-section" id="vp">
     <div class="tab-header"><span class="tab-badge tb-vocab">PRACTICE</span><h2 class="tab-title">Try it: vocabulary</h2></div>
     <hr class="tab-rule">
@@ -685,6 +868,19 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
         <input type="text" class="blank-input wide-input" id="e6g" data-answer="confirmation bias" placeholder="phrase…"></div>
       <button class="check-btn" onclick="checkEx6()">Check my answers</button>
       <div class="feedback" id="fb-ex6"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">falsifiable</span><span class="anote">Popper's criterion: a claim is scientific only if it could be disproven.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">natal chart</span><span class="anote">More detailed than a horoscope — maps all planet positions at birth.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">Barnum effect</span><span class="anote">General statements feel personally specific — the mechanism behind horoscope credibility.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">self-fulfilling prophecy</span><span class="anote">Belief in the prediction changes behaviour → outcome matches prediction.</span></div>
+      <div class="ak-item"><span class="an">5a.</span><span class="av">sceptic / skeptic</span><span class="anote">Yuna demands evidence before accepting any claim.</span></div>
+      <div class="ak-item"><span class="an">5b.</span><span class="av">retrograde</span><span class="anote">Mercury retrograde = the apparent backward movement of Mercury.</span></div>
+      <div class="ak-item"><span class="an">6.</span><span class="av">confirmation bias</span><span class="anote">We remember hits, forget misses — makes vague systems seem accurate.</span></div>
+    
+        </div>
+      </div>
     </div>
 
     <div class="exercise">
@@ -709,6 +905,20 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
       <input type="text" class="blank-input wide-input" id="e6bh" data-answer="anecdotal evidence" placeholder="term…">
       <button class="check-btn" onclick="checkEx6b()">Check my answers</button>
       <div class="feedback" id="fb-ex6b"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">cherry-picking</span><span class="anote">Counting confirming instances (helpful readings) while ignoring disconfirming ones (unhelpful ones). A core flaw in anecdotal reasoning.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">placebo effect</span><span class="anote">The benefit is real — but it's caused by belief and attention, not the crystal itself. Important nuance: placebo effect doesn't make a practice scientific.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">correlation ≠ causation</span><span class="anote">Birth-month personality correlations might exist for many reasons — school year effects, vitamin D, parental age — with no planetary mechanism needed.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">apophenia</span><span class="anote">The brain finds patterns in random noise — adaptive for survival, misleading for epistemology. Explains why planetary timing seems meaningful even to trained scientists like Rafael.</span></div>
+      <div class="ak-item"><span class="an">5.</span><span class="av">Occam's razor</span><span class="anote">The simpler explanation (Barnum effect + confirmation bias) should be preferred over the more complex one (celestial causal mechanism). Parsimony as a methodological principle.</span></div>
+      <div class="ak-item"><span class="an">6.</span><span class="av">double-blind trial</span><span class="anote">Neither participants nor researchers know who received the real treatment — eliminates expectation bias on both sides. The gold standard that pseudoscientific claims typically cannot meet.</span></div>
+      <div class="ak-item"><span class="an">7.</span><span class="av">pseudoscience</span><span class="anote">Imitates science in form (predictions, patterns, categories) but fails the methodological tests: falsifiability, replication, peer review, controlled study.</span></div>
+      <div class="ak-item"><span class="an">8.</span><span class="av">anecdotal evidence</span><span class="anote">Individual client testimonials — compelling as narrative, but cannot establish causation and subject to cherry-picking, Barnum effect, and confirmation bias simultaneously.</span></div>
+    
+        </div>
+      </div>
     </div>
 
     <div class="exercise">
@@ -717,11 +927,62 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
       <p class="instr">Example: "In terms of the Barnum effect, researchers will be exploring whether astrological predictions are structurally indistinguishable from cold-reading techniques."</p>
       <textarea class="response-box" id="e7a" placeholder="Your integrated sentence…" style="min-height:80px;"></textarea>
       <textarea class="response-box" id="e7b" placeholder="A second one (try a different prepositional phrase)…" style="min-height:80px;margin-top:10px;"></textarea>
-      <p style="font-family:Arial,sans-serif;font-size:13.5px;color:var(--concrete);margin-top:10px;font-style:italic;">Open-ended — bring to class for peer review in Session 2.</p>
+      <p style="font-family:'Inter',Arial,sans-serif;font-size:13.5px;color:var(--concrete);margin-top:10px;font-style:italic;">Open-ended — bring to class for peer review in Session 2.</p>
     </div>
   </div>
 
   <!-- 11. PUTTING IT TOGETHER -->
+
+  <!-- SECTION: Speaking Practice -->
+  <div class="tab-section" id="speaking">
+    <div class="tab-header"><span class="tab-badge tb-speak">SPEAKING PRACTICE</span><h2 class="tab-title">Predictions, scepticism &mdash; spoken</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">Yuna and Rafael's debate works because it's spoken &mdash; hedged, rhythmic, and full of this week's prepositional collocations. These tasks put you in the studio with them. All you need is your phone's voice recorder.</p>
+
+    <div class="speak-card">
+      <span class="speak-type">Describe &amp; compare</span>
+      <h3>The horoscope and the weather forecast</h3>
+      <p>Find (or recall) two short predictive texts: a horoscope for your sign, and today's weather forecast. Speak for <strong>2 minutes</strong> comparing <em>how</em> each one predicts: How specific is each? How falsifiable? Which future forms does each use &mdash; and where would <em>will be doing</em> (future progressive) sound natural?</p>
+      <p>Use at least three of this week's frames: <em>in terms of&hellip;, with regard to&hellip;, as a result of&hellip;, on the basis of&hellip;</em></p>
+      <div class="speak-how"><strong>How:</strong> Record on your phone. <strong>When you listen back, check:</strong> Did the prepositional frames come out complete (<em>"in terms of accuracy"</em>), or did you drop the preposition under pressure? Mark each incomplete one and re-say it.</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Shadowing drill</span>
+      <h3>In the studio with Yuna and Rafael</h3>
+      <p>Go back to <strong>Part 1</strong> of the Context transcript &mdash; the exchange beginning with Rafael's <em>"Right, so we will be kicking off today&hellip;"</em> and ending with Yuna's <em>"That's a very elegant way of not answering it."</em> Read it aloud <strong>three times</strong>:</p>
+      <ul>
+        <li>Once slowly, pronouncing every word deliberately;</li>
+        <li>once at normal conversational pace;</li>
+        <li>once as naturally as you can &mdash; acting both hosts, with Yuna's dry scepticism and Rafael's defensiveness.</li>
+      </ul>
+      <div class="speak-how"><strong>How:</strong> Record the third read only. <strong>When you listen back, check:</strong> the rhythm of the future progressive chunks (<em>"we will be feeling its effects"</em>) &mdash; native speakers compress <em>will be</em> to /wəl bi/. Did you?</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Discussion questions</span>
+      <h3>Why do intelligent people believe?</h3>
+      <p>Discuss with a partner, or record spoken answers (60&ndash;90 seconds each). Use this week's vocabulary where it fits: <em>confirmation bias, falsifiable, self-fulfilling prophecy, anecdotal evidence, pseudoscience.</em></p>
+      <ul>
+        <li>Priya's story: her reading "came true." Was that prediction, coincidence, or a self-fulfilling prophecy? Defend your interpretation.</li>
+        <li>Rafael claims astrology can be <em>useful</em> even if it isn't <em>true</em>. Can something be valuable and false at the same time?</li>
+        <li>What is the most respectable superstition in your own culture &mdash; and why does it survive?</li>
+        <li>Where will astrology be in twenty years? (Try a full sentence with the future progressive: <em>"People will still be reading&hellip;"</em>)</li>
+      </ul>
+      <div class="speak-how"><strong>How:</strong> Record at least two answers. <strong>When you listen back, count:</strong> how many of the five target vocabulary items you used &mdash; and whether each was used accurately, not just dropped in.</div>
+    </div>
+
+    <div class="tip-box">
+      <h3>Technique: borrowing a voice</h3>
+      <ul>
+        <li>When shadowing, exaggerate the speaker's intonation by about 20%. What feels theatrical to you usually sounds merely natural on the recording.</li>
+        <li>Sceptical hedging has a melody: <em>"That's interesting, actually&hellip;"</em> falls then rises. Copy the melody, not just the words.</li>
+        <li>Record in a quiet room, phone 20&ndash;30 cm from your mouth &mdash; you'll hear your own consonants far more honestly.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- SECTION: Write a short analytical response -->
   <div class="tab-section" id="together">
     <div class="tab-header"><span class="tab-badge tb-together">PUTTING IT TOGETHER</span><h2 class="tab-title">Write a short analytical response</h2></div>
     <hr class="tab-rule">
@@ -745,6 +1006,33 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
   </div>
 
   <!-- 12. EXPLORE -->
+
+  <!-- SECTION: Listening & Watching -->
+  <div class="tab-section" id="listening">
+    <div class="tab-header"><span class="tab-badge tb-listen">LISTENING &amp; WATCHING</span><h2 class="tab-title">Sceptics, scientists &amp; believers</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">The Celestial Sceptic is fictional &mdash; these three sources are real, free, and cover the same territory: how experts talk about belief, evidence, and prediction. Each comes with a specific listening task.</p>
+
+    <div class="media-card">
+      <div class="media-head"><h3>In Our Time (BBC Radio 4)</h3><span class="media-platform">Podcast &middot; bbc.co.uk</span></div>
+      <p><strong>Why this week:</strong> The archive is full of episodes on the history of science, astronomy, and belief &mdash; real academics doing, at full speed, exactly what Yuna does: qualifying claims, demanding evidence, disagreeing politely. Dense C1&ndash;C2 listening.</p>
+      <div class="media-task"><strong>Your task:</strong> Choose an episode on astronomy or the history of science. In the first 15 minutes, note every phrase an academic uses to <em>qualify</em> a claim (<em>"as far as we know," "the evidence would suggest"</em>). Note 3 unknown words. Which speaker hedges most &mdash; and does that make them sound weaker or more credible?</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>TED Talks</h3><span class="media-platform">ted.com &middot; YouTube</span></div>
+      <p><strong>Why this week:</strong> Search for a full-length TED talk on critical thinking, why people believe strange things, or the psychology of belief. These talks use this week's exact vocabulary &mdash; <em>confirmation bias, anecdotal evidence, falsifiable</em> &mdash; at natural academic pace.</p>
+      <div class="media-task"><strong>Your task:</strong> Listen once without subtitles, once with the transcript. (1) Note every prepositional frame from this week (<em>in terms of, with regard to, as a result of, on the basis of</em>) &mdash; how many appear? (2) Summarise the talk in 2&ndash;3 sentences using at least three words from this week's word set.</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>Thinking in English (Tom Wilkinson)</h3><span class="media-platform">Podcast &middot; YouTube</span></div>
+      <p><strong>Why this week:</strong> Regular episodes on culture, psychology, and why people believe what they believe &mdash; presented for B1&ndash;C1 learners, so it's the gentlest of the three sources and a good first listen before the BBC material.</p>
+      <div class="media-task"><strong>Your task:</strong> Pick an episode on a cultural or psychological topic. Shadow the host for 30 seconds, copying rhythm and intonation exactly. Then note one expression he uses that you'd like to move into your active vocabulary &mdash; and use it in tomorrow's speaking task.</div>
+    </div>
+  </div>
+
+  <!-- SECTION: Go further -->
   <div class="tab-section" id="explore">
     <div class="tab-header"><span class="tab-badge tb-explore">EXPLORE ON YOUR OWN</span><h2 class="tab-title">Go further</h2></div>
     <hr class="tab-rule">
@@ -795,22 +1083,22 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
     </div>
   </div>
 
-  <!-- 13. QUICK REFERENCE -->
+  <!-- SECTION: Everything on one page -->
   <div class="tab-section" id="ref">
     <div class="tab-header"><span class="tab-badge tb-ref">QUICK REFERENCE</span><h2 class="tab-title">Everything on one page</h2></div>
     <hr class="tab-rule">
     <div style="overflow-x:auto;">
-      <table class="ref-table">
+      <div class="table-scroll"><table class="ref-table">
         <tr><th>Form</th><th>Structure</th><th>Key use</th><th>Example</th></tr>
         <tr><td><strong>Future Progressive (will)</strong></td><td>will be + verb-ing</td><td>In-progress at future time; gradual process; simultaneous future actions</td><td><em>"Mercury will be moving through Scorpio for three weeks."</em></td></tr>
         <tr><td><strong>Future Progressive (going to)</strong></td><td>am/is/are going to be + verb-ing</td><td>Arranged/expected future in progress</td><td><em>"She was going to be meeting people in December anyway."</em></td></tr>
         <tr><td><strong>Negative</strong></td><td>won't be + verb-ing</td><td>Future action that will not be in progress</td><td><em>"Astrology won't be making falsifiable claims anytime soon."</em></td></tr>
         <tr><td><strong>Polite enquiry</strong></td><td>Will + subject + be + verb-ing?</td><td>Asking about plans without presupposing</td><td><em>"Will you be appearing on the next episode?"</em></td></tr>
         <tr><td><strong>Stative verb warning</strong></td><td>Stative verbs → no progressive</td><td>believe, know, understand, seem → use simple will</td><td><em>"I will know / will believe" — NOT "will be knowing"</em></td></tr>
-      </table>
+      </table></div>
     </div>
     <div style="overflow-x:auto;margin-top:20px;">
-      <table class="ref-table">
+      <div class="table-scroll"><table class="ref-table">
         <tr><th>Phrase</th><th>Function</th><th>Pattern</th><th>Example</th></tr>
         <tr><td><strong>in terms of</strong></td><td>Specifying a dimension or area of evaluation</td><td>in terms of + NP</td><td><em>"In terms of predictive accuracy, astrology has no empirical basis."</em></td></tr>
         <tr><td><strong>with regard to</strong></td><td>Introducing or shifting to a topic</td><td>with regard to + NP (no article omission)</td><td><em>"With regard to responsible practice, astrologers must be clear."</em></td></tr>
@@ -818,73 +1106,7 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
         <tr><td><strong>in the context of</strong></td><td>Against the background of</td><td>in the context of + NP</td><td><em>"In the context of rising anxiety, astrology's appeal is understandable."</em></td></tr>
         <tr><td><strong>on the basis of</strong></td><td>Using as evidence or grounds for a decision</td><td>on the basis of + NP</td><td><em>"No major decision should be made on the basis of a horoscope."</em></td></tr>
         <tr><td><strong>in the light of</strong></td><td>Taking into account new information</td><td>in the light of + NP</td><td><em>"In the light of the evidence, the claim requires revision."</em></td></tr>
-      </table>
-    </div>
-  </div>
-
-  <!-- 14. ANSWER KEY -->
-  <div class="answer-key" id="ak">
-    <div class="ak-title">Answer Key</div>
-    <p class="ak-sub">Exercises 5, 7, and Putting It Together are open-ended — review in class.</p>
-
-    <div class="ak-section">
-      <h4>Exercise 1 — Will be -ing or will + infinitive?</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">will move (simple event) OR will be moving (if emphasising the transit as a gradual process)</span><span class="anote">Both are grammatically possible. "Will move into Capricorn" = moment of entry. "Will be moving into Capricorn" = transition in progress. In astrology, the progressive is common because transits are gradual.</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">will be keeping</span><span class="anote">Ongoing precaution during the retrograde period — progressive emphasises the continuous action across time, not a single act of backing up.</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">will be travelling</span><span class="anote">In-progress at a specific future moment (the new moon). At that point in time, the travel will be happening — not completed.</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">will understand</span><span class="anote">Stative verb — "understand" cannot take progressive aspect. Use simple future: "will understand."</span></div>
-      <div class="ak-item"><span class="an">5.</span><span class="av">Will you be appearing</span><span class="anote">Polite enquiry about plans. "Will you appear?" sounds like a direct request or invitation; "Will you be appearing?" is softer — merely asking about arrangements.</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 2 — Complete the prediction</h4>
-      <div class="ak-item"><span class="an">1a.</span><span class="av">will be forming</span><span class="anote">Gradual astronomical process over a fortnight — progressive appropriate.</span></div>
-      <div class="ak-item"><span class="an">1b.</span><span class="av">will be reconsidering</span><span class="anote">Ongoing mental process, spread across time — progressive appropriate.</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">will be navigating</span><span class="anote">"Navigate a period" = extended process throughout the lunar cycle. Progressive.</span></div>
-      <div class="ak-item"><span class="an">3a.</span><span class="av">will be transiting</span><span class="anote">Venus transiting = gradual movement through a house — in-progress across a period.</span></div>
-      <div class="ak-item"><span class="an">3b.</span><span class="av">won't be focusing / will not be focusing</span><span class="anote">Negative future progressive. Note: "won't be focus" is wrong — needs -ing.</span></div>
-      <div class="ak-item"><span class="an">3c.</span><span class="av">will be drawn</span><span class="anote">Passive future progressive — "attention will be drawn" (be-passive, future progressive form).</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 3 — Error correction</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">The stars will be moving into a rare configuration on the winter solstice.</span><span class="anote">"will moving" → "will be moving." Missing "be" in the future progressive structure.</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">At exactly midnight on New Year's Day, Jupiter will be entering Aquarius.</span><span class="anote">"will be enter" → "will be entering." After "will be," the verb must be in -ing form.</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">I will know my birth chart by heart after this course.</span><span class="anote">"will be knowing" → "will know." "Know" is a stative verb — no progressive form.</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">Will you believe in astrology differently after reading Yuna's sceptic column?</span><span class="anote">"will you be believe" → "will you believe." "Believe" is stative — no progressive. Also: "be believe" is grammatically impossible regardless.</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 4 — Prepositional phrase gap-fill</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">In the light of</span><span class="anote">New evidence (a new study) prompts reconsideration — "in the light of" introduces new information that changes the picture.</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">In terms of</span><span class="anote">Empirical validity is the specific dimension being evaluated — "in terms of" introduces the frame of assessment.</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">In the context of / As a result of</span><span class="anote">Both work: "in the context of the Barnum effect" = against the background of that phenomenon; "as a result of" = because of. Both defensible. "In the context of" is slightly more precise here.</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">With regard to</span><span class="anote">Introducing a topic for discussion — "with regard to responsible practice" shifts to the question of what astrologers should do.</span></div>
-      <div class="ak-item"><span class="an">5.</span><span class="av">as a result of</span><span class="anote">"As a result of the reading" — the reading is the cause; the attitudinal change is the effect in the main clause.</span></div>
-      <div class="ak-item"><span class="an">6.</span><span class="av">on the basis of</span><span class="anote">"On the basis of an astrological reading alone" — the reading is the grounds being warned against. "On the basis of" = using as evidence or justification for a decision.</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 6 — Vocabulary gap-fill</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">falsifiable</span><span class="anote">Popper's criterion: a claim is scientific only if it could be disproven.</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">natal chart</span><span class="anote">More detailed than a horoscope — maps all planet positions at birth.</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">Barnum effect</span><span class="anote">General statements feel personally specific — the mechanism behind horoscope credibility.</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">self-fulfilling prophecy</span><span class="anote">Belief in the prediction changes behaviour → outcome matches prediction.</span></div>
-      <div class="ak-item"><span class="an">5a.</span><span class="av">sceptic / skeptic</span><span class="anote">Yuna demands evidence before accepting any claim.</span></div>
-      <div class="ak-item"><span class="an">5b.</span><span class="av">retrograde</span><span class="anote">Mercury retrograde = the apparent backward movement of Mercury.</span></div>
-      <div class="ak-item"><span class="an">6.</span><span class="av">confirmation bias</span><span class="anote">We remember hits, forget misses — makes vague systems seem accurate.</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 6b — Pseudoscience vocabulary</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">cherry-picking</span><span class="anote">Counting confirming instances (helpful readings) while ignoring disconfirming ones (unhelpful ones). A core flaw in anecdotal reasoning.</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">placebo effect</span><span class="anote">The benefit is real — but it's caused by belief and attention, not the crystal itself. Important nuance: placebo effect doesn't make a practice scientific.</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">correlation ≠ causation</span><span class="anote">Birth-month personality correlations might exist for many reasons — school year effects, vitamin D, parental age — with no planetary mechanism needed.</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">apophenia</span><span class="anote">The brain finds patterns in random noise — adaptive for survival, misleading for epistemology. Explains why planetary timing seems meaningful even to trained scientists like Rafael.</span></div>
-      <div class="ak-item"><span class="an">5.</span><span class="av">Occam's razor</span><span class="anote">The simpler explanation (Barnum effect + confirmation bias) should be preferred over the more complex one (celestial causal mechanism). Parsimony as a methodological principle.</span></div>
-      <div class="ak-item"><span class="an">6.</span><span class="av">double-blind trial</span><span class="anote">Neither participants nor researchers know who received the real treatment — eliminates expectation bias on both sides. The gold standard that pseudoscientific claims typically cannot meet.</span></div>
-      <div class="ak-item"><span class="an">7.</span><span class="av">pseudoscience</span><span class="anote">Imitates science in form (predictions, patterns, categories) but fails the methodological tests: falsifiability, replication, peer review, controlled study.</span></div>
-      <div class="ak-item"><span class="an">8.</span><span class="av">anecdotal evidence</span><span class="anote">Individual client testimonials — compelling as narrative, but cannot establish causation and subject to cherry-picking, Barnum effect, and confirmation bias simultaneously.</span></div>
+      </table></div>
     </div>
   </div>
 
@@ -902,6 +1124,21 @@ table.ref-table tr:nth-child(even) td{background:var(--paper);}
     </ul>
   </div>
 </div>
+
+
+<!-- SECTION: Footer - Creator & Copyright -->
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p class="footer-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</p>
+    <p class="footer-line">Designed and created for English learners by Bahar Esmaeelzadeh.</p>
+    <p class="footer-links">
+      <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+      <span class="footer-dot">&middot;</span>
+      <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn</a>
+    </p>
+    <p class="footer-note">If you found this helpful, feel free to get in touch.</p>
+  </div>
+</footer>
 
 <script>
 // Stars
@@ -939,7 +1176,7 @@ function checkGroup(ids,answers,fbId){
   });
   const fb=document.getElementById(fbId);fb.classList.add('show');
   if(ok===ids.length){fb.classList.remove('bad');fb.classList.add('good');fb.textContent='All correct!';}
-  else{fb.classList.remove('good');fb.classList.add('bad');fb.textContent=ok+' of '+ids.length+' correct — check amber borders. See answer key below.';}
+  else{fb.classList.remove('good');fb.classList.add('bad');fb.textContent=ok+' of '+ids.length+' correct — check amber borders. Then open “Show answers &amp; explanations” for the full key.';}
 }
 function checkEx1(){checkGroup(['e1a','e1b','e1c','e1d','e1e'],['will move|will be moving|both','will be keeping','will be travelling|will be traveling','will understand','will you be appearing'],'fb-ex1');}
 function checkEx2(){checkGroup(['e2a','e2b','e2c','e2d','e2e','e2f'],['will be forming','will be reconsidering','will be navigating','will be transiting','won\'t be focusing|will not be focusing','will be drawn'],'fb-ex2');}
@@ -949,6 +1186,37 @@ function checkEx6b(){checkGroup(['e6ba','e6bb','e6bc','e6bd','e6be','e6bf','e6bg
 function checkEx6(){checkGroup(['e6a','e6b','e6c','e6d','e6e','e6f','e6g'],['falsifiable','natal chart','barnum effect','self-fulfilling prophecy','sceptic|skeptic','retrograde','confirmation bias'],'fb-ex6');}
 const box=document.getElementById('togetherBox'),cnt=document.getElementById('togetherCount');
 if(box&&cnt) box.addEventListener('input',()=>{const w=box.value.trim().split(/\s+/).filter(x=>x.length>0);cnt.textContent=(box.value.trim()===''?0:w.length)+' words';});
+
+/* Site frame (added): contents panel, back-to-top, table scroll hints */
+(function(){
+  var panel=document.getElementById('navPanel'),ov=document.getElementById('navOverlay'),
+      ham=document.getElementById('navHamburger'),closeB=document.getElementById('navClose'),
+      links=document.getElementById('navPanelLinks');
+  document.querySelectorAll('.toc a').forEach(function(a){
+    var n=document.createElement('a');
+    n.href=a.getAttribute('href');
+    n.textContent=a.textContent.replace(/^\s*\d+[a-z]?\.\s*/,'');
+    links.appendChild(n);
+  });
+  function openP(){panel.classList.add('open');ov.classList.add('open');ham.setAttribute('aria-expanded','true');panel.setAttribute('aria-hidden','false');}
+  function closeP(){panel.classList.remove('open');ov.classList.remove('open');ham.setAttribute('aria-expanded','false');panel.setAttribute('aria-hidden','true');}
+  ham.addEventListener('click',function(){panel.classList.contains('open')?closeP():openP();});
+  closeB.addEventListener('click',closeP);
+  ov.addEventListener('click',closeP);
+  links.addEventListener('click',function(e){if(e.target.tagName==='A')closeP();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeP();});
+  document.getElementById('navTopBtn').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  function hints(){document.querySelectorAll('.table-scroll').forEach(function(w){
+    if(w.scrollWidth>w.clientWidth+2){w.classList.add('has-overflow');}else{w.classList.remove('has-overflow');}
+  });}
+  window.addEventListener('resize',hints);window.addEventListener('load',hints);hints();
+  document.querySelectorAll('.table-scroll').forEach(function(w){
+    w.addEventListener('scroll',function(){if(w.scrollLeft>12)w.classList.remove('has-overflow');},{passive:true});
+  });
+})();
+
+
+function toggleAK(btn){var p=btn.nextElementSibling;if(p.hasAttribute('hidden')){p.removeAttribute('hidden');btn.setAttribute('aria-expanded','true');btn.textContent=btn.textContent.replace(/^Show/,'Hide');}else{p.setAttribute('hidden','');btn.setAttribute('aria-expanded','false');btn.textContent=btn.textContent.replace(/^Hide/,'Show');}}
 </script>
 </body>
 </html>

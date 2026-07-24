@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,700&display=swap" rel="stylesheet">
 <title>Grade 8 · Week 2 — Before It All Went Wrong | Full Reference</title>
 <style>
   :root {
@@ -27,7 +30,7 @@
   body {
     background: var(--paper);
     color: var(--ink);
-    font-family: Georgia, 'Times New Roman', serif;
+    font-family:'Inter',Arial,sans-serif;
     font-size: 16.5px;
     line-height: 1.75;
   }
@@ -62,24 +65,24 @@
     border-radius: 12px;
   }
   .masthead-inner { max-width: 872px; margin: 0 auto; position: relative; z-index: 1; }
-  .eyebrow { font-family: Arial, sans-serif; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin: 0 0 12px; font-weight: bold; }
-  h1.title { font-family: Cambria, Georgia, serif; font-size: 38px; line-height: 1.15; color: var(--white); margin: 0 0 16px; max-width: 640px; }
-  .masthead-meta { display: flex; gap: 28px; flex-wrap: wrap; font-family: Arial, sans-serif; font-size: 13px; color: #A8ACCC; margin-top: 14px; }
+  .eyebrow { font-family:'Inter',Arial,sans-serif; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin: 0 0 12px; font-weight: bold; }
+  h1.title { font-family:'Playfair Display',Cambria,Georgia,serif; font-size: 38px; line-height: 1.15; color: var(--white); margin: 0 0 16px; max-width: 640px; }
+  .masthead-meta { display: flex; gap: 28px; flex-wrap: wrap; font-family:'Inter',Arial,sans-serif; font-size: 13px; color: #A8ACCC; margin-top: 14px; }
   .masthead-meta span { color: var(--white); font-weight: bold; }
 
   /* ── TOC ── */
   .toc { background: var(--white); border-radius: 10px; margin-top: -20px; padding: 22px 28px; box-shadow: 0 4px 20px rgba(45,53,97,0.13); position: relative; z-index: 2; }
-  .toc h2 { font-family: Arial, sans-serif; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--slate-soft); margin: 0 0 12px; }
+  .toc h2 { font-family:'Inter',Arial,sans-serif; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--slate-soft); margin: 0 0 12px; }
   .toc ol { margin: 0; padding-left: 18px; columns: 2; column-gap: 32px; font-size: 14px; line-height: 1.6; }
   .toc li { margin-bottom: 5px; }
-  .toc a { color: var(--indigo-mid); text-decoration: none; font-weight: bold; font-family: Arial, sans-serif; }
+  .toc a { color: var(--indigo-mid); text-decoration: none; font-weight: bold; font-family:'Inter',Arial,sans-serif; }
   .toc a:hover { text-decoration: underline; }
 
   /* ── SECTION HEADERS ── */
   .tab-section { margin-top: 48px; }
   .tab-header { display: flex; align-items: center; gap: 14px; margin-bottom: 6px; flex-wrap: wrap; }
   .tab-badge {
-    font-family: Arial, sans-serif; font-size: 11px; font-weight: bold; letter-spacing: 0.1em; text-transform: uppercase;
+    font-family:'Inter',Arial,sans-serif; font-size: 11px; font-weight: bold; letter-spacing: 0.1em; text-transform: uppercase;
     background: var(--indigo); color: var(--white); border-radius: 5px; padding: 5px 12px; white-space: nowrap;
   }
   .tab-badge.context  { background: var(--slate); }
@@ -89,37 +92,37 @@
   .tab-badge.activate { background: var(--gold-deep); color: var(--ink); }
   .tab-badge.explore  { background: #5C3D8A; }
   .tab-badge.reference{ background: var(--indigo); }
-  h2.tab-title { font-family: Cambria, Georgia, serif; font-size: 23px; color: var(--ink); }
+  h2.tab-title { font-family:'Playfair Display',Cambria,Georgia,serif; font-size: 23px; color: var(--ink); }
   .tab-rule { border: none; border-top: 1.5px solid var(--paper-line); margin: 12px 0 22px; }
 
   /* ── CARDS ── */
   .card { background: var(--white); border-radius: 10px; padding: 22px 26px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(45,53,97,0.07); }
-  .card h3 { font-family: Cambria, Georgia, serif; font-size: 18px; margin: 0 0 10px; color: var(--indigo); }
+  .card h3 { font-family:'Playfair Display',Cambria,Georgia,serif; font-size: 18px; margin: 0 0 10px; color: var(--indigo); }
   .card p  { margin: 0 0 10px; }
   .card p:last-child { margin-bottom: 0; }
 
   /* ── HOOK ── */
   .hook-box { background: var(--indigo); color: var(--white); border-radius: 10px; padding: 28px 30px; margin-bottom: 20px; }
-  .hook-box h3 { font-family: Cambria, serif; font-size: 19px; color: var(--gold); margin: 0 0 12px; }
+  .hook-box h3 { font-family:'Playfair Display',Cambria,serif; font-size: 19px; color: var(--gold); margin: 0 0 12px; }
   .hook-box p  { color: #B8BCDA; margin: 0 0 10px; }
   .poll { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
-  .poll-opt { border: 2px solid var(--gold); color: var(--gold); border-radius: 999px; padding: 8px 18px; font-size: 13px; font-weight: bold; cursor: pointer; background: transparent; font-family: Arial, sans-serif; transition: all 0.15s; }
+  .poll-opt { border: 2px solid var(--gold); color: var(--gold); border-radius: 999px; padding: 8px 18px; font-size: 13px; font-weight: bold; cursor: pointer; background: transparent; font-family:'Inter',Arial,sans-serif; transition: all 0.15s; }
   .poll-opt:hover, .poll-opt.selected { background: var(--gold); color: var(--indigo); }
-  .poll-result { margin-top: 12px; font-size: 13.5px; color: #8890BA; display: none; font-family: Arial, sans-serif; }
+  .poll-result { margin-top: 12px; font-size: 13.5px; color: #8890BA; display: none; font-family:'Inter',Arial,sans-serif; }
 
   /* ── DM THREAD ── */
   .dm-thread { background: var(--white); border-radius: 10px; overflow: hidden; border: 1px solid var(--paper-line); margin-bottom: 22px; box-shadow: 0 4px 16px rgba(45,53,97,0.09); }
-  .dm-header { background: var(--indigo); color: var(--white); padding: 12px 22px; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; letter-spacing: 0.05em; display: flex; align-items: center; gap: 10px; }
+  .dm-header { background: var(--indigo); color: var(--white); padding: 12px 22px; font-family:'Inter',Arial,sans-serif; font-size: 13px; font-weight: bold; letter-spacing: 0.05em; display: flex; align-items: center; gap: 10px; }
   .dm-header .dm-avatar { width: 28px; height: 28px; border-radius: 50%; background: var(--gold); display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: bold; color: var(--indigo); flex-shrink: 0; }
   .dm-bubble-wrap { padding: 18px 22px; }
   .dm-row { display: flex; gap: 10px; margin-bottom: 14px; align-items: flex-end; }
   .dm-row.out { flex-direction: row-reverse; }
-  .dm-av { width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: Arial, sans-serif; font-size: 11px; font-weight: bold; flex-shrink: 0; }
+  .dm-av { width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family:'Inter',Arial,sans-serif; font-size: 11px; font-weight: bold; flex-shrink: 0; }
   .dm-av.cyan  { background: #4AC9D8; color: var(--indigo); }
   .dm-av.rose  { background: var(--rose); color: var(--white); }
   .dm-bubble {
     max-width: 70%; border-radius: 14px; padding: 10px 14px; font-size: 15px; line-height: 1.5;
-    font-family: Arial, sans-serif;
+    font-family:'Inter',Arial,sans-serif;
   }
   .dm-bubble.in  { background: var(--indigo-light); color: var(--ink); border-bottom-left-radius: 4px; }
   .dm-bubble.out { background: var(--indigo); color: var(--white); border-bottom-right-radius: 4px; }
@@ -127,8 +130,8 @@
 
   /* ── COMMENT THREAD ── */
   .comment-thread { background: var(--white); border-radius: 10px; overflow: hidden; border: 1px solid var(--paper-line); margin-bottom: 22px; box-shadow: 0 4px 16px rgba(45,53,97,0.09); }
-  .comment-header { background: var(--slate); color: var(--white); padding: 12px 22px; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; }
-  .comment { padding: 14px 22px; border-bottom: 1px solid var(--paper-line); font-family: Arial, sans-serif; font-size: 15px; display: flex; gap: 12px; }
+  .comment-header { background: var(--slate); color: var(--white); padding: 12px 22px; font-family:'Inter',Arial,sans-serif; font-size: 13px; font-weight: bold; }
+  .comment { padding: 14px 22px; border-bottom: 1px solid var(--paper-line); font-family:'Inter',Arial,sans-serif; font-size: 15px; display: flex; gap: 12px; }
   .comment:last-child { border-bottom: none; }
   .c-av { width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: bold; flex-shrink: 0; }
   .c-name { font-weight: bold; font-size: 13px; color: var(--ink); }
@@ -141,147 +144,147 @@
 
   /* ── NOTICE & DISCOVER ── */
   .notice-box { background: #FFF8E8; border: 2px dashed var(--gold-deep); border-radius: 10px; padding: 22px 26px; margin-bottom: 20px; }
-  .notice-box h3 { font-family: Cambria, serif; font-size: 18px; color: var(--gold-deep); margin: 0 0 14px; }
+  .notice-box h3 { font-family:'Playfair Display',Cambria,serif; font-size: 18px; color: var(--gold-deep); margin: 0 0 14px; }
   .notice-q { margin-bottom: 14px; padding-left: 30px; position: relative; font-size: 15.5px; }
-  .notice-q::before { content: '?'; position: absolute; left: 0; top: 0; width: 20px; height: 20px; border-radius: 50%; background: var(--gold-deep); color: var(--white); font-size: 13px; font-weight: bold; text-align: center; line-height: 20px; font-family: Arial, sans-serif; }
-  .reveal-btn { display: inline-block; margin-top: 6px; background: none; border: 1px solid var(--gold-deep); color: var(--gold-deep); border-radius: 5px; padding: 3px 10px; font-size: 12px; cursor: pointer; font-family: Arial, sans-serif; transition: all 0.15s; }
+  .notice-q::before { content: '?'; position: absolute; left: 0; top: 0; width: 20px; height: 20px; border-radius: 50%; background: var(--gold-deep); color: var(--white); font-size: 13px; font-weight: bold; text-align: center; line-height: 20px; font-family:'Inter',Arial,sans-serif; }
+  .reveal-btn { display: inline-block; margin-top: 6px; background: none; border: 1px solid var(--gold-deep); color: var(--gold-deep); border-radius: 5px; padding: 3px 10px; font-size: 12px; cursor: pointer; font-family:'Inter',Arial,sans-serif; transition: all 0.15s; }
   .reveal-btn:hover { background: var(--gold-deep); color: var(--white); }
   .notice-reveal { margin-top: 8px; font-size: 14px; color: var(--slate); font-style: italic; border-left: 3px solid var(--gold-deep); padding-left: 10px; display: none; }
 
   /* ── GRAMMAR BOXES ── */
   .grammar-box { background: var(--white); border-radius: 10px; padding: 26px 30px; margin-bottom: 24px; box-shadow: 0 2px 10px rgba(45,53,97,0.07); }
-  .grammar-box h3 { font-family: Cambria, Georgia, serif; font-size: 21px; color: var(--rose-deep); margin: 0 0 6px; }
-  .grammar-sub { font-family: Arial, sans-serif; font-size: 14px; color: var(--slate-soft); margin: 0 0 18px; font-style: italic; }
+  .grammar-box h3 { font-family:'Playfair Display',Cambria,Georgia,serif; font-size: 21px; color: var(--rose-deep); margin: 0 0 6px; }
+  .grammar-sub { font-family:'Inter',Arial,sans-serif; font-size: 14px; color: var(--slate-soft); margin: 0 0 18px; font-style: italic; }
 
   .example-row { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start; margin-bottom: 10px; padding: 10px 14px; background: var(--paper); border-radius: 8px; }
   .example-row .mark { font-weight: bold; font-size: 18px; }
   .example-row .mark.ok  { color: var(--indigo-mid); }
   .example-row .mark.bad { color: var(--rose-deep); }
   .example-row .txt strong { color: var(--indigo); }
-  .example-row .gloss { display: block; font-family: Arial, sans-serif; font-size: 13px; color: var(--slate-soft); margin-top: 3px; }
-  .example-row .note  { display: block; font-family: Arial, sans-serif; font-size: 12.5px; color: var(--rose-deep); margin-top: 3px; font-weight: bold; }
+  .example-row .gloss { display: block; font-family:'Inter',Arial,sans-serif; font-size: 13px; color: var(--slate-soft); margin-top: 3px; }
+  .example-row .note  { display: block; font-family:'Inter',Arial,sans-serif; font-size: 12.5px; color: var(--rose-deep); margin-top: 3px; font-weight: bold; }
 
-  table.rule-table { width: 100%; border-collapse: collapse; margin: 16px 0 8px; font-size: 14.5px; font-family: Arial, sans-serif; }
+  table.rule-table { width: 100%; border-collapse: collapse; margin: 16px 0 8px; font-size: 14.5px; font-family:'Inter',Arial,sans-serif; }
   table.rule-table th { background: var(--indigo); color: var(--white); padding: 9px 13px; text-align: left; font-size: 13px; }
   table.rule-table td { padding: 9px 13px; border-bottom: 1px solid var(--paper-line); vertical-align: top; }
   table.rule-table tr:nth-child(even) td { background: var(--indigo-pale); }
 
-  .rule-pill { display: inline-block; background: var(--gold); color: var(--ink); font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px; border-radius: 5px; padding: 3px 10px; margin: 3px 5px 3px 0; }
+  .rule-pill { display: inline-block; background: var(--gold); color: var(--ink); font-family:'Inter',Arial,sans-serif; font-weight: bold; font-size: 12.5px; border-radius: 5px; padding: 3px 10px; margin: 3px 5px 3px 0; }
   .rule-pill.blue { background: var(--indigo-light); color: var(--indigo); }
 
   /* ── TIMELINE ── */
   .timeline-wrap { margin: 18px 0 10px; }
-  .timeline-label { font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: var(--slate-soft); margin-bottom: 7px; }
+  .timeline-label { font-family:'Inter',Arial,sans-serif; font-size: 13px; font-weight: bold; color: var(--slate-soft); margin-bottom: 7px; }
   .timeline-bar { position: relative; height: 88px; background: var(--paper); border-radius: 8px; padding: 14px 20px 0; display: flex; align-items: flex-start; }
   .tl-line { position: absolute; left: 20px; right: 20px; top: 21px; height: 3px; background: var(--slate-soft); }
   .tl-point { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; }
   .tl-dot { width: 14px; height: 14px; border-radius: 50%; background: var(--rose); margin-top: 0; }
   .tl-dot.now { background: var(--indigo); width: 18px; height: 18px; margin-top: -2px; }
   .tl-dot.pp  { background: var(--indigo-mid); }
-  .tl-tag { font-family: Arial, sans-serif; font-size: 11px; margin-top: 8px; color: var(--slate-soft); white-space: nowrap; text-align: center; }
+  .tl-tag { font-family:'Inter',Arial,sans-serif; font-size: 11px; margin-top: 8px; color: var(--slate-soft); white-space: nowrap; text-align: center; }
 
   /* ── VERB PATTERNS GRID ── */
   .vp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 14px 0; }
   .vp-card { background: var(--paper); border-radius: 8px; padding: 14px 18px; border: 1px solid var(--paper-line); }
-  .vp-card h4 { font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.07em; color: var(--indigo-mid); margin: 0 0 8px; }
-  .vp-card ul { padding-left: 16px; font-family: Arial, sans-serif; font-size: 14px; margin: 0; }
+  .vp-card h4 { font-family:'Inter',Arial,sans-serif; font-size: 12px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.07em; color: var(--indigo-mid); margin: 0 0 8px; }
+  .vp-card ul { padding-left: 16px; font-family:'Inter',Arial,sans-serif; font-size: 14px; margin: 0; }
   .vp-card li { margin-bottom: 5px; }
   .vp-card .ex { font-size: 13px; font-style: italic; color: var(--slate-soft); margin-top: 6px; border-top: 1px solid var(--paper-line); padding-top: 6px; }
 
   /* ── COLLOCATION TABLE ── */
   .coll-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 14px 0; }
-  .coll-card { background: var(--indigo-pale); border-radius: 8px; padding: 10px 14px; font-family: Arial, sans-serif; font-size: 13.5px; text-align: center; }
+  .coll-card { background: var(--indigo-pale); border-radius: 8px; padding: 10px 14px; font-family:'Inter',Arial,sans-serif; font-size: 13.5px; text-align: center; }
   .coll-card .adj { font-weight: bold; color: var(--rose-deep); font-size: 15px; }
   .coll-card .noun { color: var(--indigo); font-size: 13px; margin-top: 2px; }
 
   /* ── VOCAB ── */
   .vocab-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 14px 0; }
   .vocab-card { background: var(--white); border-radius: 8px; padding: 14px 16px; border: 1px solid var(--paper-line); }
-  .vocab-card .word { font-family: Cambria, Georgia, serif; font-weight: bold; color: var(--indigo); font-size: 16px; }
-  .vocab-card .pos  { font-family: Arial, sans-serif; font-size: 11px; color: var(--slate-soft); text-transform: uppercase; margin-left: 6px; }
-  .vocab-card .pron { font-family: Arial, sans-serif; font-size: 13px; color: var(--slate-soft); margin-top: 3px; }
+  .vocab-card .word { font-family:'Playfair Display',Cambria,Georgia,serif; font-weight: bold; color: var(--indigo); font-size: 16px; }
+  .vocab-card .pos  { font-family:'Inter',Arial,sans-serif; font-size: 11px; color: var(--slate-soft); text-transform: uppercase; margin-left: 6px; }
+  .vocab-card .pron { font-family:'Inter',Arial,sans-serif; font-size: 13px; color: var(--slate-soft); margin-top: 3px; }
   .vocab-card .def  { font-size: 14px; margin-top: 5px; }
-  .vocab-card .ex   { font-family: Arial, sans-serif; font-size: 13px; color: var(--slate-soft); margin-top: 5px; font-style: italic; }
+  .vocab-card .ex   { font-family:'Inter',Arial,sans-serif; font-size: 13px; color: var(--slate-soft); margin-top: 5px; font-style: italic; }
 
   .chip-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
-  .chip { background: var(--paper); border: 1px solid var(--paper-line); border-radius: 999px; padding: 5px 14px; font-family: Arial, sans-serif; font-size: 13.5px; color: var(--ink); }
+  .chip { background: var(--paper); border: 1px solid var(--paper-line); border-radius: 999px; padding: 5px 14px; font-family:'Inter',Arial,sans-serif; font-size: 13.5px; color: var(--ink); }
   .chip strong { color: var(--rose-deep); }
 
-  .word-family-table { width: 100%; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px; margin: 12px 0; }
+  .word-family-table { width: 100%; border-collapse: collapse; font-family:'Inter',Arial,sans-serif; font-size: 14px; margin: 12px 0; }
   .word-family-table th { background: var(--indigo-mid); color: var(--white); padding: 8px 12px; text-align: left; font-size: 12.5px; }
   .word-family-table td { padding: 8px 12px; border-bottom: 1px solid var(--paper-line); }
   .word-family-table tr:nth-child(even) td { background: var(--indigo-pale); }
 
   /* ── EXERCISES ── */
   .exercise { background: var(--white); border-radius: 10px; padding: 22px 26px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(45,53,97,0.07); }
-  .ex-label { display: inline-block; font-family: Arial, sans-serif; font-size: 11px; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase; background: var(--indigo); color: var(--white); border-radius: 4px; padding: 3px 10px; margin-bottom: 10px; }
+  .ex-label { display: inline-block; font-family:'Inter',Arial,sans-serif; font-size: 11px; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase; background: var(--indigo); color: var(--white); border-radius: 4px; padding: 3px 10px; margin-bottom: 10px; }
   .ex-label.vocab { background: var(--indigo-mid); }
-  .exercise h4 { font-family: Cambria, Georgia, serif; font-size: 17px; margin: 0 0 12px; color: var(--ink); }
-  .exercise .instr { font-family: Arial, sans-serif; font-size: 13.5px; color: var(--slate-soft); margin-bottom: 14px; font-style: italic; }
+  .exercise h4 { font-family:'Playfair Display',Cambria,Georgia,serif; font-size: 17px; margin: 0 0 12px; color: var(--ink); }
+  .exercise .instr { font-family:'Inter',Arial,sans-serif; font-size: 13.5px; color: var(--slate-soft); margin-bottom: 14px; font-style: italic; }
 
   .q-row { display: flex; align-items: baseline; gap: 10px; margin-bottom: 11px; flex-wrap: wrap; }
-  .q-num { font-family: Arial, sans-serif; font-weight: bold; color: var(--rose-deep); min-width: 22px; }
+  .q-num { font-family:'Inter',Arial,sans-serif; font-weight: bold; color: var(--rose-deep); min-width: 22px; }
   .q-text { flex: 1; min-width: 220px; }
-  .blank-input { border: none; border-bottom: 2px solid var(--gold-deep); background: var(--paper); font-family: Georgia, serif; font-size: 15px; padding: 3px 8px; width: 200px; color: var(--ink); }
+  .blank-input { border: none; border-bottom: 2px solid var(--gold-deep); background: var(--paper); font-family:'Playfair Display',Georgia,serif; font-size: 15px; padding: 3px 8px; width: 200px; color: var(--ink); }
   .blank-input:focus { outline: none; border-color: var(--rose-deep); }
 
-  .mc-opt { display: block; background: var(--paper); border: 2px solid var(--paper-line); border-radius: 8px; padding: 10px 14px; margin-bottom: 8px; cursor: pointer; font-size: 15px; transition: border-color 0.15s; font-family: Georgia, serif; }
+  .mc-opt { display: block; background: var(--paper); border: 2px solid var(--paper-line); border-radius: 8px; padding: 10px 14px; margin-bottom: 8px; cursor: pointer; font-size: 15px; transition: border-color 0.15s; font-family:'Playfair Display',Georgia,serif; }
   .mc-opt:hover { border-color: var(--gold-deep); }
   .mc-opt input { margin-right: 10px; }
   .mc-opt.correct-flash { border-color: var(--indigo-mid); background: var(--indigo-light); }
   .mc-opt.wrong-flash   { border-color: var(--rose-deep); background: #FCEAEF; }
 
   .match-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }
-  .match-item { background: var(--paper); border-radius: 8px; padding: 10px 14px; font-family: Arial, sans-serif; font-size: 14px; cursor: pointer; border: 2px solid transparent; transition: all 0.15s; }
+  .match-item { background: var(--paper); border-radius: 8px; padding: 10px 14px; font-family:'Inter',Arial,sans-serif; font-size: 14px; cursor: pointer; border: 2px solid transparent; transition: all 0.15s; }
   .match-item.selected { border-color: var(--gold-deep); }
   .match-item.matched  { border-color: var(--indigo-mid); background: var(--indigo-light); }
 
-  .check-btn { background: var(--gold); color: var(--ink); border: none; border-radius: 6px; padding: 9px 22px; font-family: Arial, sans-serif; font-weight: bold; font-size: 14px; cursor: pointer; margin-top: 10px; transition: background 0.15s; }
+  .check-btn { background: var(--gold); color: var(--ink); border: none; border-radius: 6px; padding: 9px 22px; font-family:'Inter',Arial,sans-serif; font-weight: bold; font-size: 14px; cursor: pointer; margin-top: 10px; transition: background 0.15s; }
   .check-btn:hover { background: var(--gold-deep); color: var(--white); }
-  .feedback { margin-top: 12px; font-family: Arial, sans-serif; font-size: 14px; border-radius: 6px; padding: 10px 14px; display: none; }
+  .feedback { margin-top: 12px; font-family:'Inter',Arial,sans-serif; font-size: 14px; border-radius: 6px; padding: 10px 14px; display: none; }
   .feedback.show { display: block; }
   .feedback.good { background: var(--indigo-light); color: var(--indigo); }
   .feedback.bad  { background: #FCEAEF; color: var(--rose-deep); }
 
-  textarea.response-box { width: 100%; min-height: 110px; border-radius: 8px; border: 2px solid var(--paper-line); padding: 12px 14px; font-family: Georgia, serif; font-size: 15px; resize: vertical; background: var(--white); color: var(--ink); line-height: 1.65; }
+  textarea.response-box { width: 100%; min-height: 110px; border-radius: 8px; border: 2px solid var(--paper-line); padding: 12px 14px; font-family:'Playfair Display',Georgia,serif; font-size: 15px; resize: vertical; background: var(--white); color: var(--ink); line-height: 1.65; }
   textarea.response-box:focus { outline: none; border-color: var(--indigo-mid); }
-  .word-count { font-family: Arial, sans-serif; font-size: 12px; color: var(--slate-soft); margin-top: 5px; text-align: right; }
+  .word-count { font-family:'Inter',Arial,sans-serif; font-size: 12px; color: var(--slate-soft); margin-top: 5px; text-align: right; }
 
   /* ── ACTIVATE ── */
   .activate-box { background: var(--gold); border-radius: 10px; padding: 26px 30px; margin-bottom: 20px; }
-  .activate-box h3 { font-family: Cambria, Georgia, serif; font-size: 19px; color: var(--ink); margin: 0 0 12px; }
+  .activate-box h3 { font-family:'Playfair Display',Cambria,Georgia,serif; font-size: 19px; color: var(--ink); margin: 0 0 12px; }
   .activate-box p  { color: var(--ink); margin: 0 0 10px; font-size: 15.5px; }
 
   /* ── EXPLORE ── */
   .explore-card { background: #F3EDF8; border: 1px solid #D5C0E8; border-radius: 10px; padding: 22px 26px; margin-bottom: 18px; }
-  .explore-card h3 { font-family: Cambria, Georgia, serif; font-size: 17px; color: #5C3D8A; margin: 0 0 10px; }
-  .explore-tag { display: inline-block; font-family: Arial, sans-serif; font-size: 11px; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase; background: #5C3D8A; color: var(--white); border-radius: 4px; padding: 3px 9px; margin-bottom: 10px; }
+  .explore-card h3 { font-family:'Playfair Display',Cambria,Georgia,serif; font-size: 17px; color: #5C3D8A; margin: 0 0 10px; }
+  .explore-tag { display: inline-block; font-family:'Inter',Arial,sans-serif; font-size: 11px; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase; background: #5C3D8A; color: var(--white); border-radius: 4px; padding: 3px 9px; margin-bottom: 10px; }
   .explore-card ul { padding-left: 20px; margin: 10px 0 0; font-size: 15px; }
   .explore-card li { margin-bottom: 7px; }
-  .link-sug { display: inline-block; background: var(--white); border: 1px solid #D5C0E8; border-radius: 6px; padding: 5px 12px; font-family: Arial, sans-serif; font-size: 12.5px; color: #5C3D8A; margin: 6px 6px 0 0; }
+  .link-sug { display: inline-block; background: var(--white); border: 1px solid #D5C0E8; border-radius: 6px; padding: 5px 12px; font-family:'Inter',Arial,sans-serif; font-size: 12.5px; color: #5C3D8A; margin: 6px 6px 0 0; }
 
   /* ── ANSWER KEY ── */
   .answer-key { background: var(--white); border-radius: 10px; padding: 26px 30px; margin-top: 48px; border: 2px solid var(--indigo-mid); box-shadow: 0 4px 16px rgba(45,53,97,0.10); }
-  .ak-title { font-family: Cambria, Georgia, serif; font-size: 22px; color: var(--indigo); margin: 0 0 6px; }
-  .ak-sub   { font-family: Arial, sans-serif; font-size: 13.5px; color: var(--slate-soft); margin: 0 0 20px; font-style: italic; }
+  .ak-title { font-family:'Playfair Display',Cambria,Georgia,serif; font-size: 22px; color: var(--indigo); margin: 0 0 6px; }
+  .ak-sub   { font-family:'Inter',Arial,sans-serif; font-size: 13.5px; color: var(--slate-soft); margin: 0 0 20px; font-style: italic; }
   .ak-section { margin-bottom: 20px; }
-  .ak-section h4 { font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; letter-spacing: 0.07em; text-transform: uppercase; color: var(--indigo-mid); margin: 0 0 10px; border-bottom: 1px solid var(--paper-line); padding-bottom: 6px; }
+  .ak-section h4 { font-family:'Inter',Arial,sans-serif; font-size: 13px; font-weight: bold; letter-spacing: 0.07em; text-transform: uppercase; color: var(--indigo-mid); margin: 0 0 10px; border-bottom: 1px solid var(--paper-line); padding-bottom: 6px; }
   .ak-item { display: grid; grid-template-columns: 28px 1fr 1fr; gap: 8px; padding: 8px 4px; border-bottom: 1px solid var(--paper-line); font-size: 14px; }
   .ak-item:last-child { border-bottom: none; }
-  .an { font-family: Arial, sans-serif; font-weight: bold; color: var(--rose-deep); }
+  .an { font-family:'Inter',Arial,sans-serif; font-weight: bold; color: var(--rose-deep); }
   .av { font-weight: bold; color: var(--indigo); }
-  .anote { font-family: Arial, sans-serif; font-size: 13px; color: var(--slate-soft); font-style: italic; }
+  .anote { font-family:'Inter',Arial,sans-serif; font-size: 13px; color: var(--slate-soft); font-style: italic; }
 
   /* ── REF TABLE ── */
   .ref-table-wrap { overflow-x: auto; }
-  table.ref-table { width: 100%; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px; }
+  table.ref-table { width: 100%; border-collapse: collapse; font-family:'Inter',Arial,sans-serif; font-size: 14px; }
   table.ref-table th { background: var(--ink); color: var(--paper); padding: 10px 14px; text-align: left; font-size: 13px; }
   table.ref-table td { padding: 10px 14px; border-bottom: 1px solid var(--paper-line); vertical-align: top; }
   table.ref-table tr:nth-child(even) td { background: var(--paper); }
 
   /* ── WRAPUP ── */
   .wrapup { background: var(--slate); color: var(--white); border-radius: 10px; padding: 26px 30px; margin-top: 40px; }
-  .wrapup h3 { font-family: Cambria, Georgia, serif; color: var(--gold); margin: 0 0 12px; font-size: 18px; }
+  .wrapup h3 { font-family:'Playfair Display',Cambria,Georgia,serif; color: var(--gold); margin: 0 0 12px; font-size: 18px; }
   .wrapup ul { padding-left: 20px; margin: 0; }
   .wrapup li { margin-bottom: 7px; font-size: 15px; }
 
@@ -292,12 +295,147 @@
     .ak-item { grid-template-columns: 28px 1fr; }
     .ak-item .anote { grid-column: 2; }
   }
+
+/* ============================================================
+   SITE FRAME (added): fixed top nav + progress bar, slide-out
+   contents panel with creator branding, sticky section headers,
+   responsive & overflow fixes, footer, speaking/listening cards
+   ============================================================ */
+:root{--navh:52px;}
+html{scroll-behavior:smooth;}
+body{overflow-x:hidden;padding-top:calc(var(--navh) + 4px);}
+[id]{scroll-margin-top:calc(var(--navh) + 20px);}
+img,svg,table{max-width:100%;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{overflow-wrap:break-word;word-break:break-word;}
+.masthead{margin-left:0;margin-right:0;}
+.debate-band{margin-left:0;margin-right:0;}
+
+/* Progress bar: fixed, always visible below the nav */
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;z-index:120;}
+
+/* Top navigation bar */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--indigo);color:#FFFFFF;display:flex;align-items:center;gap:10px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);}
+.nav-btn{min-width:44px;min-height:44px;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;transition:background .15s;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.75;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+/* Slide-out contents panel */
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:135;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:0;bottom:0;left:0;width:min(330px,88vw);background:#FFFFFF;z-index:140;transform:translateX(-103%);transition:transform .28s ease;display:flex;flex-direction:column;box-shadow:6px 0 28px rgba(0,0,0,.22);}
+.nav-panel.open{transform:translateX(0);}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--slate-soft);border-bottom:1px solid var(--paper-line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{flex:1;overflow-y:auto;padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--paper);color:var(--rose);}
+/* Branding zone: visually separated from navigation */
+.nav-panel-brand{border-top:2px solid var(--paper-line);background:var(--paper);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--slate-soft);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--rose);text-decoration:none;font-weight:600;}
+.nav-panel-brand a:hover{text-decoration:underline;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:11.5px;color:var(--slate-soft);}
+
+/* Sticky section headers: current section title stays visible */
+.tab-header{position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--paper);padding:10px 0 8px;}
+
+/* Scrollable table wrapper with mobile hint */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;}
+.table-scroll table{max-width:none;}
+.table-scroll.has-overflow{background:linear-gradient(to left,rgba(0,0,0,.12),rgba(0,0,0,0) 26px) right center / 26px 100% no-repeat;}
+.table-scroll.has-overflow::before{content:'scroll \2192';display:block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--slate-soft);text-align:right;padding:0 6px 4px;}
+
+/* Speaking & Listening sections */
+.tb-speak{background:var(--indigo-mid);color:#FFFFFF;}
+.tb-listen{background:var(--rose-deep);color:#FFFFFF;}
+.section-intro{font-family:'Inter',Arial,sans-serif;font-size:14.5px;color:var(--slate-soft);margin:0 0 18px;line-height:1.65;}
+.speak-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--indigo-mid);}
+.speak-type{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--indigo-mid);margin-bottom:8px;}
+.speak-card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0 0 10px;color:var(--ink);}
+.speak-card p{margin:0 0 10px;}
+.speak-card ul{margin:0 0 10px 20px;padding:0;}
+.speak-card li{margin-bottom:6px;}
+.speak-how{background:var(--paper);border-radius:8px;padding:12px 16px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:12px;}
+.media-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--rose-deep);}
+.media-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px;}
+.media-head h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0;color:var(--ink);}
+.media-platform{font-family:'Inter',Arial,sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--rose-deep);}
+.media-card p{margin:0 0 10px;}
+.media-task{border-left:3px solid var(--rose-deep);background:var(--paper);padding:10px 14px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:10px;border-radius:0 8px 8px 0;}
+.tip-box{border:2px dashed var(--indigo-mid);border-radius:10px;padding:18px 22px;background:#FFFFFF;margin-top:6px;}
+.tip-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;margin:0 0 10px;color:var(--indigo-mid);}
+.tip-box ul{margin:0 0 0 20px;padding:0;}
+.tip-box li{margin-bottom:6px;font-size:14.5px;}
+
+/* Footer */
+.site-footer{background:var(--indigo);color:#FFFFFF;margin-top:56px;padding:34px 24px 40px;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;opacity:.88;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-links a:hover{border-bottom-color:#FFFFFF;}
+.footer-dot{opacity:.5;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.72;margin:0;}
+
+/* Mobile refinements (375px-safe) */
+@media(max-width:600px){
+  .wrap{padding-left:18px;padding-right:18px;}
+  .masthead{padding:34px 20px 28px;}
+  .grammar-box,.card{padding:20px 18px;}
+  .oped-body{padding:20px 18px;}
+  .speak-card,.media-card{padding:18px 16px;}
+  .check-btn,.reveal-btn,.rev-btn,.poll-opt{min-height:44px;}
+  .vs-table{grid-template-columns:1fr;}
+  .vs-divider{display:none;}
+  table.rule-table{font-size:13.5px;}
+  .nav-top{font-size:12px;}
+  .site-footer{padding:28px 18px 34px;}
+}
+
+@media(max-width:600px){.chk-btn,.mc-opt,.ak-toggle,.toc a{min-height:44px;}.mc-opt{display:flex;align-items:center;}}
+
+
+/* INLINE ANSWER PANELS */
+.ak-inline{margin-top:12px;}
+.ak-toggle{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:bold;color:var(--indigo-mid);background:transparent;border:1.5px solid var(--indigo-mid);border-radius:6px;padding:9px 16px;cursor:pointer;min-height:40px;}
+.ak-toggle:hover{background:var(--indigo-mid);color:var(--white);}
+.ak-panel{margin-top:10px;background:var(--white);border:1.5px solid var(--indigo-mid);border-radius:8px;padding:12px 16px;}
+.ak-panel .ak-item{font-size:14px;}
 </style>
 </head>
 <body>
 
+<!-- SECTION: Top Navigation Bar -->
+<header class="nav-bar" id="navBar">
+  <button class="nav-btn nav-hamburger" id="navHamburger" aria-label="Open contents menu" aria-expanded="false">&#9776;</button>
+  <div class="nav-brand">
+    <span class="nav-brand-week">Grade 8 · Week 2</span>
+    <span class="nav-brand-title">Before It All Went Wrong</span>
+  </div>
+  <button class="nav-btn nav-top" id="navTopBtn" aria-label="Back to top">&#8593; Top</button>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+<aside class="nav-panel" id="navPanel" aria-hidden="true">
+  <div class="nav-panel-head"><span>On this page</span><button class="nav-btn nav-close" id="navClose" aria-label="Close menu">&#10005;</button></div>
+  <nav class="nav-panel-links" id="navPanelLinks"></nav>
+  <!-- Creator & branding section of the menu -->
+  <div class="nav-panel-brand">
+    <div class="brand-name">Bahar Esmaeelzadeh</div>
+    <div class="brand-line">Designed and created for English learners by Bahar Esmaeelzadeh.</div>
+    <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+    <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn &mdash; Bahar Esmaeelzadeh</a>
+    <div class="brand-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</div>
+  </div>
+</aside>
+
 <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
 
+<!-- SECTION: Masthead / Header -->
 <div class="masthead">
   <div class="masthead-inner">
     <p class="eyebrow">Grade 8 &middot; Week 2 &middot; Complete Reference &amp; Pre-Class Material</p>
@@ -312,6 +450,7 @@
 </div>
 
 <div class="wrap">
+  <!-- SECTION: Table of Contents -->
   <div class="toc">
     <h2>On this page</h2>
     <ol>
@@ -328,14 +467,15 @@
       <li><a href="#vocab">11. Vocabulary: social media</a></li>
       <li><a href="#vocab-cyber">12. Vocabulary: cyber, idioms &amp; phrases</a></li>
       <li><a href="#vocab-practice">13. Practice: vocabulary</a></li>
-      <li><a href="#together">14. Putting it together</a></li>
-      <li><a href="#explore">15. Explore on your own</a></li>
-      <li><a href="#reference">16. Quick-reference summary</a></li>
-      <li><a href="#answer-key">17. Answer key</a></li>
+      <li><a href="#speaking">14. Speaking practice</a></li>
+      <li><a href="#together">15. Putting it together</a></li>
+      <li><a href="#listening">16. Listening &amp; watching</a></li>
+      <li><a href="#explore">17. Explore on your own</a></li>
+      <li><a href="#reference">18. Quick-reference summary</a></li>
     </ol>
   </div>
 
-  <!-- ═══ ENGAGE ═══ -->
+  <!-- SECTION: Have you ever regretted something you posted online? -->
   <div class="tab-section" id="engage">
     <div class="tab-header">
       <span class="tab-badge">ENGAGE</span>
@@ -361,7 +501,7 @@
     </div>
   </div>
 
-  <!-- ═══ CONTEXT 1: DM THREAD ═══ -->
+  <!-- SECTION: Read first: the DM thread -->
   <div class="tab-section" id="context1">
     <div class="tab-header">
       <span class="tab-badge context">CONTEXT</span>
@@ -430,7 +570,7 @@
     </div>
   </div>
 
-  <!-- ═══ NOTICE 1 ═══ -->
+  <!-- SECTION: Look at the rose phrases — what are they doing? -->
   <div class="tab-section" id="notice1">
     <div class="tab-header">
       <span class="tab-badge study">NOTICE &amp; DISCOVER</span>
@@ -460,7 +600,7 @@
     </div>
   </div>
 
-  <!-- ═══ STUDY 1: PAST PERFECT ═══ -->
+  <!-- SECTION: Past Perfect — the rule behind what you found -->
   <div class="tab-section" id="study1">
     <div class="tab-header">
       <span class="tab-badge study">STUDY</span>
@@ -473,12 +613,12 @@
       <p class="grammar-sub">You found the pattern in the DM thread. Here is the complete rule.</p>
 
       <p><strong>Form:</strong></p>
-      <table class="rule-table">
+      <div class="table-scroll"><table class="rule-table">
         <tr><th>Subject</th><th>Auxiliary</th><th>Past participle</th><th>Example from the DMs</th></tr>
         <tr><td>all subjects</td><td>had</td><td>deleted, seen, tried…</td><td>I <strong>had already deleted</strong> it.</td></tr>
         <tr><td>Negative</td><td>had not / hadn't</td><td>thought, told, meant…</td><td>I <strong>hadn't thought</strong> about that.</td></tr>
         <tr><td>Question</td><td>Had + subject</td><td>past participle</td><td><strong>Had</strong> she <strong>seen</strong> it by then?</td></tr>
-      </table>
+      </table></div>
 
       <p style="margin-top:16px;"><strong>What it means — two main uses:</strong></p>
       <div class="example-row">
@@ -536,7 +676,7 @@
     </div>
   </div>
 
-  <!-- ═══ PRACTICE 1: PAST PERFECT ═══ -->
+  <!-- SECTION: Try it: Past Perfect -->
   <div class="tab-section" id="practice1">
     <div class="tab-header">
       <span class="tab-badge practice">PRACTICE</span>
@@ -581,6 +721,20 @@
       </div>
       <button class="check-btn" onclick="checkPairs()">Check my answers</button>
       <div class="feedback" id="fb-ex1"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1a.</span><span class="av">saw</span><span class="anote">Simple Past — the later event (Priya's seeing).</span></div>
+      <div class="ak-item"><span class="an">1b.</span><span class="av">had already liked</span><span class="anote">Past Perfect — happened first, before Priya saw the post.</span></div>
+      <div class="ak-item"><span class="an">2a.</span><span class="av">hadn't realised</span><span class="anote">Past Perfect negative — prior state before the action of pressing "share."</span></div>
+      <div class="ak-item"><span class="an">2b.</span><span class="av">pressed</span><span class="anote">Simple Past — the action itself.</span></div>
+      <div class="ak-item"><span class="an">3a.</span><span class="av">checked</span><span class="anote">Simple Past — the moment of discovery.</span></div>
+      <div class="ak-item"><span class="an">3b.</span><span class="av">had already left</span><span class="anote">Past Perfect — the voicemails existed before the phone check.</span></div>
+      <div class="ak-item"><span class="an">4a.</span><span class="av">had screenshotted</span><span class="anote">Past Perfect — screenshot happened before the deletion attempt.</span></div>
+      <div class="ak-item"><span class="an">4b.</span><span class="av">had</span><span class="anote">Simple Past — the natural form in "had a chance to."</span></div>
+    
+        </div>
+      </div>
     </div>
 
     <div class="exercise">
@@ -594,10 +748,18 @@
       <label class="mc-opt"><input type="radio" name="mc-b" value="wrong"> a) She posted the story before she had discussed it with Priya, which had caused the argument.</label>
       <label class="mc-opt"><input type="radio" name="mc-b" value="right"> b) She posted the story before she had discussed it with Priya, which caused the argument.</label>
       <div class="feedback" id="fb-mcb"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">A.</span><span class="av">(b) is correct</span><span class="anote">"Still was upset" is incorrect word order. "Was still upset" is the natural English order (adverb before adjective/verb).</span></div>
+      <div class="ak-item"><span class="an">B.</span><span class="av">(b) is correct</span><span class="anote">In (a), "which had caused the argument" incorrectly makes the posting a further-back event. The posting itself caused the argument — Simple Past is correct for the relative clause.</span></div>
+    
+        </div>
+      </div>
     </div>
   </div>
 
-  <!-- ═══ CONTEXT 2: COMMENT THREAD ═══ -->
+  <!-- SECTION: Read next: the comment thread -->
   <div class="tab-section" id="context2">
     <div class="tab-header">
       <span class="tab-badge context">CONTEXT</span>
@@ -649,7 +811,7 @@
     </div>
   </div>
 
-  <!-- ═══ NOTICE 2: VERB PATTERNS ═══ -->
+  <!-- SECTION: Look at the indigo phrases — what follows each verb? -->
   <div class="tab-section" id="notice2">
     <div class="tab-header">
       <span class="tab-badge study">NOTICE &amp; DISCOVER</span>
@@ -679,7 +841,7 @@
     </div>
   </div>
 
-  <!-- ═══ STUDY 2: VERB PATTERNS ═══ -->
+  <!-- SECTION: Verb Patterns — three types, clear rules -->
   <div class="tab-section" id="study2">
     <div class="tab-header">
       <span class="tab-badge study">STUDY</span>
@@ -734,16 +896,16 @@
       </div>
 
       <p style="margin-top:14px;"><strong>The try / remember / stop distinction — meaning changes with pattern:</strong></p>
-      <table class="rule-table">
+      <div class="table-scroll"><table class="rule-table">
         <tr><th>Verb</th><th>+ to + infinitive</th><th>+ -ing</th></tr>
         <tr><td><strong>try</strong></td><td>attempt (may not succeed): <em>"I tried to call her."</em></td><td>experiment with: <em>"I tried calling — she didn't pick up."</em></td></tr>
         <tr><td><strong>remember</strong></td><td>before the action: <em>"Remember to call her."</em></td><td>after the action: <em>"I remember calling — she was cold."</em></td></tr>
         <tr><td><strong>stop</strong></td><td>stop in order to: <em>"She stopped to read the message."</em></td><td>stop the activity: <em>"She stopped messaging him."</em></td></tr>
-      </table>
+      </table></div>
     </div>
   </div>
 
-  <!-- ═══ STUDY 3: ADJ+NOUN COLLOCATIONS ═══ -->
+  <!-- SECTION: Adjective + Noun Collocations — the strand continues -->
   <div class="tab-section" id="study3">
     <div class="tab-header">
       <span class="tab-badge study">STUDY</span>
@@ -790,7 +952,7 @@
     </div>
   </div>
 
-  <!-- ═══ PRACTICE 2 ═══ -->
+  <!-- SECTION: Try it: Verb patterns & Collocations -->
   <div class="tab-section" id="practice2">
     <div class="tab-header">
       <span class="tab-badge practice">PRACTICE</span>
@@ -833,6 +995,18 @@
       </div>
       <button class="check-btn" onclick="checkFillIn('ex3', ['checking','to send','giving','that she hadn\'t handled the situation,that she had not handled the situation','to know','re-reading,rereading'])">Check my answers</button>
       <div class="feedback" id="fb-ex3"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">checking</span><span class="anote">"Avoid" always takes -ing.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">to send</span><span class="anote">"Decide" takes to + infinitive.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">giving</span><span class="anote">"Suggest" takes -ing (also accepts that-clause: "I suggest that you give").</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">that she hadn't handled the situation</span><span class="anote">"Admit" takes a that-clause for full propositions.</span></div>
+      <div class="ak-item"><span class="an">5.</span><span class="av">to know</span><span class="anote">"Want + object + to + infinitive" pattern.</span></div>
+      <div class="ak-item"><span class="an">6.</span><span class="av">re-reading</span><span class="anote">"Keep" takes -ing.</span></div>
+    
+        </div>
+      </div>
     </div>
 
     <div class="exercise">
@@ -865,10 +1039,21 @@
       </div>
       <button class="check-btn" onclick="checkFillIn('ex4', ['public','strong','heavy','mutual','direct'])">Check my answers</button>
       <div class="feedback" id="fb-ex4"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">public</span><span class="anote">"Public apology" — the key is that it's on social media, visible to all.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">strong</span><span class="anote">"Strong bond" — not "big bond" or "heavy bond."</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">heavy</span><span class="anote">"Heavy criticism" — the standard collocation in English.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">mutual</span><span class="anote">"Mutual friend" — shared by two parties. "Joint" is for projects/ventures, not people.</span></div>
+      <div class="ak-item"><span class="an">5.</span><span class="av">direct</span><span class="anote">"Direct message" (DM) — also "direct approach." Not "straight message."</span></div>
+    
+        </div>
+      </div>
     </div>
   </div>
 
-  <!-- ═══ VOCABULARY ═══ -->
+  <!-- SECTION: Social media & online relationships — full word set -->
   <div class="tab-section" id="vocab">
     <div class="tab-header">
       <span class="tab-badge vocab">VOCABULARY</span>
@@ -986,14 +1171,14 @@
 
     <div class="card">
       <h3>Word family: COMMUNICATE</h3>
-      <table class="word-family-table">
+      <div class="table-scroll"><table class="word-family-table">
         <tr><th>Verb</th><th>Noun</th><th>Adjective</th><th>Example</th></tr>
         <tr><td>communicate</td><td>communication</td><td>communicative</td><td>They failed to communicate their feelings clearly.</td></tr>
         <tr><td>apologise</td><td>apology</td><td>apologetic</td><td>She made a genuine apology. He was unapologetic.</td></tr>
         <tr><td>misunderstand</td><td>misunderstanding</td><td>—</td><td>A misunderstanding had led to the whole argument.</td></tr>
         <tr><td>reconcile</td><td>reconciliation</td><td>reconciled</td><td>After weeks of conflict, they finally reconciled.</td></tr>
         <tr><td>accuse</td><td>accusation</td><td>accusatory</td><td>She denied the accusation. His tone was accusatory.</td></tr>
-      </table>
+      </table></div>
     </div>
 
     <div class="card">
@@ -1011,7 +1196,7 @@
     </div>
   </div>
 
-  <!-- ═══ VOCAB EXPANSION: CYBERSECURITY ═══ -->
+  <!-- SECTION: Cybersecurity & online safety — words you need to know -->
   <div class="tab-section" id="vocab-cyber">
     <div class="tab-header">
       <span class="tab-badge vocab">VOCABULARY</span>
@@ -1293,7 +1478,7 @@
     <div class="grammar-box">
       <h3>Extra word families</h3>
       <p class="grammar-sub">These extend the COMMUNICATE family and add two new roots that appear across the week's vocabulary.</p>
-      <table class="word-family-table">
+      <div class="table-scroll"><table class="word-family-table">
         <tr><th>Verb</th><th>Noun</th><th>Adjective / Adverb</th><th>In context</th></tr>
         <tr><td>harass</td><td>harassment, harasser</td><td>harassing</td><td><em>"She had been harassed online for weeks. The harassment had been reported to the platform."</em></td></tr>
         <tr><td>expose</td><td>exposure, exposé</td><td>exposed, exposing</td><td><em>"The post had exposed private information. The exposure caused serious damage."</em></td></tr>
@@ -1301,7 +1486,7 @@
         <tr><td>publicise</td><td>publicity, publication</td><td>public, publicised</td><td><em>"She had publicised the argument without realising how much publicity it would attract."</em></td></tr>
         <tr><td>deceive</td><td>deception, deceiver</td><td>deceptive, deceitful</td><td><em>"The catfish had deceived her completely. The deception lasted months."</em></td></tr>
         <tr><td>verify</td><td>verification</td><td>verified, verifiable</td><td><em>"Always verify before you share. Two-factor verification is essential."</em></td></tr>
-      </table>
+      </table></div>
     </div>
 
     <div class="grammar-box">
@@ -1326,7 +1511,7 @@
     <div class="grammar-box">
       <h3>Register register: formal vs. informal online English</h3>
       <p class="grammar-sub">Many online topics can be discussed formally (in journalism, reports, or professional contexts) or informally (in comment threads and chat). Knowing both registers is essential at B2+.</p>
-      <table class="rule-table">
+      <div class="table-scroll"><table class="rule-table">
         <tr><th>Informal / slang</th><th>Neutral / formal equivalent</th><th>Context</th></tr>
         <tr><td>to be dragged</td><td>to face heavy public criticism</td><td>online reaction to a controversial post</td></tr>
         <tr><td>a hot take</td><td>a controversial or provocative opinion</td><td>quick, unreflective online commentary</td></tr>
@@ -1336,11 +1521,11 @@
         <tr><td>to slide into DMs</td><td>to contact privately / to send a direct message</td><td>initiating private contact uninvited</td></tr>
         <tr><td>to be cancelled</td><td>to face widespread public boycott or censure</td><td>social consequences for perceived wrongdoing</td></tr>
         <tr><td>a pile-on</td><td>coordinated public criticism by many users</td><td>mass online attack on one person</td></tr>
-      </table>
+      </table></div>
     </div>
   </div>
 
-  <!-- ═══ VOCAB PRACTICE ═══ -->
+  <!-- SECTION: Try it: social media vocabulary -->
   <div class="tab-section" id="vocab-practice">
     <div class="tab-header">
       <span class="tab-badge vocab">PRACTICE</span>
@@ -1362,6 +1547,16 @@
         <div class="match-item" data-pair="2">owning responsibility for your actions</div>
       </div>
       <div class="feedback" id="fb-match"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">to ghost → disappear without explanation</span><span class="anote">Informal but very common in B2+ digital English.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">accountability → owning responsibility</span><span class="anote">Note: "accountability" is uncountable in English — no "an accountability."</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">digital footprint → everything you've done online</span><span class="anote">Used in both professional and everyday digital wellbeing contexts.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">passive-aggressive → hiding negativity behind vague posts</span><span class="anote">The hyphen is important in written English — "passive aggressive" (no hyphen) is also accepted.</span></div>
+    
+        </div>
+      </div>
     </div>
 
     <div class="exercise">
@@ -1400,6 +1595,18 @@
       </div>
       <button class="check-btn" onclick="checkFillIn('ex6', ['viral','cryptic','overshare','mutual','reconcile','reach out'])">Check my answers</button>
       <div class="feedback" id="fb-ex6"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">viral</span><span class="anote">"Go viral" is a fixed phrase — don't say "went popular."</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">cryptic</span><span class="anote">Means deliberately obscure or hidden — often used of posts or messages.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">overshare</span><span class="anote">To overshare = to share too much personal information, typically online.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">mutual</span><span class="anote">"Mutual friend" — someone both parties know.</span></div>
+      <div class="ak-item"><span class="an">5.</span><span class="av">reconcile</span><span class="anote">Intransitive here: "to reconcile" = to make peace. Transitive: "to reconcile the two sides."</span></div>
+      <div class="ak-item"><span class="an">6.</span><span class="av">reach out</span><span class="anote">Two words as a phrasal verb; "reach out to someone" = make contact.</span></div>
+    
+        </div>
+      </div>
     </div>
 
     <div class="exercise">
@@ -1443,6 +1650,19 @@
       </div>
       <button class="check-btn" onclick="checkFillIn('ex7', ['phishing','pile-on','catfishing','data breach','doxxing','trolling','cancel culture'])">Check my answers</button>
       <div class="feedback" id="fb-ex7"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">phishing</span><span class="anote">A phishing attempt mimics a trusted source to steal credentials. Common signal: urgency + suspicious link.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">pile-on</span><span class="anote">A pile-on = mass simultaneous criticism. Different from cyberbullying (which is repeated targeting of one person).</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">catfishing</span><span class="anote">Catfishing = fake identity, usually for emotional manipulation. From the 2010 documentary "Catfish."</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">data breach</span><span class="anote">Two-word noun phrase. Not "data leak" (informal) or "data hack" — "breach" is the standard formal term.</span></div>
+      <div class="ak-item"><span class="an">5.</span><span class="av">doxxing</span><span class="anote">From "dropping dox" (documents). Publishing someone's address, phone number, or employer without consent.</span></div>
+      <div class="ak-item"><span class="an">6.</span><span class="av">trolling</span><span class="anote">Trolling = provocative posts to upset people. Distinguished from harassment (which is targeted) — trolling is often indiscriminate.</span></div>
+      <div class="ak-item"><span class="an">7.</span><span class="av">cancel culture</span><span class="anote">Contested term — some see it as accountability, others as disproportionate punishment. Good debate topic.</span></div>
+    
+        </div>
+      </div>
     </div>
 
     <div class="exercise">
@@ -1479,10 +1699,66 @@
       </div>
       <button class="check-btn" onclick="checkRegister()">Check my answers</button>
       <div class="feedback" id="fb-ex8"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">She faced heavy public criticism after the post went viral.</span><span class="anote">"Face criticism" is the formal collocate. "Heavy" = formal adjective for intense criticism.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">He posted an extended, emotional response in the thread.</span><span class="anote">"Extended emotional response" replaces "went off." Neutral and factual.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">After the incident, she ceased all communication without explanation.</span><span class="anote">"Cease communication" = formal. "Without explanation" captures the ghost element.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">He chose to publicly criticise / expose her rather than contacting her privately.</span><span class="anote">Multiple formal versions are acceptable. Key: the public vs. private contrast must be preserved.</span></div>
+    
+        </div>
+      </div>
     </div>
   </div>
 
   <!-- ═══ PUTTING IT TOGETHER ═══ -->
+
+  <!-- SECTION: Speaking Practice -->
+  <div class="tab-section" id="speaking">
+    <div class="tab-header"><span class="tab-badge tb-speak">SPEAKING PRACTICE</span><h2 class="tab-title">Backstory &mdash; spoken</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">Priya and Jade's whole conflict is about backstory &mdash; what had already happened before each message was sent. Telling that kind of story out loud is a core B2 skill. Use your phone's voice memo app.</p>
+
+    <div class="speak-card">
+      <span class="speak-type">Retell task</span>
+      <h3>Tell the whole story &mdash; in order and out of order</h3>
+      <p>Re-read the DM thread and the comment thread. Then close them and retell the Priya&ndash;Jade story aloud from memory in about <strong>90 seconds</strong> &mdash; but start from the moment Jade saw the post. That forces the Past Perfect: <em>"By the time Jade saw it, Priya had already posted&hellip; she hadn't realised that&hellip;"</em></p>
+      <div class="speak-how"><strong>How:</strong> Record without looking at the text. <strong>When you listen back, count:</strong> your Past Perfect forms. Every "before" moment should have one. If your whole retell is in the Simple Past, do it again starting even later in the story.</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Opinion card</span>
+      <h3>Agree or disagree?</h3>
+      <p><em>"Screenshotting a private conversation and showing it to someone else is always a betrayal &mdash; whatever the reason."</em></p>
+      <p>Speak for <strong>90 seconds</strong>. Take a clear position, then defend it. Use at least three items from this week's vocabulary (<em>to overshare, digital footprint, accountability, to reach out, passive-aggressive&hellip;</em>) and at least one verb pattern from the Study section (<em>regret doing, decide to do, accuse someone of doing</em>).</p>
+      <div class="speak-how"><strong>How:</strong> Record it in one take. <strong>When you listen back, check:</strong> did you actually answer the statement, or drift into telling a story? B2 speakers hold a position; the story is only evidence.</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Discussion questions</span>
+      <h3>For a partner &mdash; or the microphone</h3>
+      <p>Discuss with a partner, or record spoken answers (60&ndash;90 seconds each). Choose two:</p>
+      <ul>
+        <li>Have you ever misread a message because you didn't know what had happened before it was sent? What had you missed?</li>
+        <li>Is it ever right to "ghost" someone instead of confronting them? Where's the line?</li>
+        <li>Priya deleted the post, but Jade had already seen it. Online, can anything really be undone?</li>
+        <li>Who should reach out first after a fight &mdash; the person who caused it, or the person who's least angry?</li>
+      </ul>
+      <div class="speak-how"><strong>How:</strong> Voice memo, one question per recording. <strong>When you listen back, check:</strong> Did you give backstory with the Past Perfect where it belonged &mdash; <em>"I thought she was ignoring me, but her phone had died"</em>?</div>
+    </div>
+
+    <div class="tip-box">
+      <h3>Technique: had &mdash; small word, heavy lifting</h3>
+      <ul>
+        <li>In natural speech, <em>had</em> shrinks to <em>'d</em>: <em>"She'd already seen it."</em> Practise the contraction out loud &mdash; the full form sounds like reading.</li>
+        <li>One Past Perfect anchor is often enough to set the backstory; then Simple Past carries the rest. Don't chain five <em>had done</em>s in a row.</li>
+        <li>When you disagree in a discussion, concede first, then push: <em>"Fair enough, but by that point she had already&hellip;"</em></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- SECTION: Combine everything from this week -->
   <div class="tab-section" id="together">
     <div class="tab-header">
       <span class="tab-badge activate">PUTTING IT TOGETHER</span>
@@ -1508,6 +1784,33 @@
   </div>
 
   <!-- ═══ EXPLORE ═══ -->
+
+  <!-- SECTION: Listening & Watching -->
+  <div class="tab-section" id="listening">
+    <div class="tab-header"><span class="tab-badge tb-listen">LISTENING &amp; WATCHING</span><h2 class="tab-title">Online life, offline fallout</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">Social media, friendship, and digital conflict are everywhere in real English audio &mdash; which makes this week's vocabulary easy to meet in the wild. These sources match B2 level; each has a specific task.</p>
+
+    <div class="media-card">
+      <div class="media-head"><h3>TED-Ed</h3><span class="media-platform">YouTube &middot; ed.ted.com</span></div>
+      <p><strong>Why this week:</strong> Clear, animated episodes on how social media affects the brain, why misunderstandings happen online, and how rumours spread &mdash; the science behind Priya and Jade's fallout, narrated at a pace B2 listeners can follow.</p>
+      <div class="media-task"><strong>Your task:</strong> Watch one episode about social media, once without subtitles and once with. Note 3 words you didn't know. Then record a 60-second answer: <em>Does anything in the video explain what went wrong between Priya and Jade?</em></div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>All Ears English</h3><span class="media-platform">Podcast &middot; allearsenglish.com</span></div>
+      <p><strong>Why this week:</strong> Two hosts in natural, fast-ish American conversation about everyday life &mdash; including texting culture, friendship, and awkward social situations. This is what the informal register from Exercise 8 sounds like at full speed.</p>
+      <div class="media-task"><strong>Your task:</strong> Pick any episode about friendship or communication. Note one informal expression the hosts use that you'd like to make active &mdash; then say its formal equivalent out loud, the way this week's register section does (<em>reach out &rarr; contact</em>).</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>BBC 6 Minute English</h3><span class="media-platform">Podcast &middot; YouTube &middot; bbc.co.uk/learningenglish</span></div>
+      <p><strong>Why this week:</strong> The archive has episodes on social media, online privacy, and digital wellbeing &mdash; six structured minutes each, with transcripts, at a measured natural pace. The hosts define key vocabulary as they go.</p>
+      <div class="media-task"><strong>Your task:</strong> Choose an episode on social media or privacy. Listen once without the transcript, then again with it. Shadow one 30-second exchange between the two hosts &mdash; copy the rhythm of question and answer. Note every verb pattern you spot (<em>decide to, keep doing, avoid doing</em>).</div>
+    </div>
+  </div>
+
+  <!-- SECTION: Go further — independent research tasks -->
   <div class="tab-section" id="explore">
     <div class="tab-header">
       <span class="tab-badge explore">EXPLORE ON YOUR OWN</span>
@@ -1557,7 +1860,7 @@
     </div>
   </div>
 
-  <!-- ═══ REFERENCE ═══ -->
+  <!-- SECTION: Everything from this week on one page -->
   <div class="tab-section" id="reference">
     <div class="tab-header">
       <span class="tab-badge reference">QUICK REFERENCE</span>
@@ -1566,7 +1869,7 @@
     <hr class="tab-rule">
 
     <div class="ref-table-wrap">
-      <table class="ref-table">
+      <div class="table-scroll"><table class="ref-table">
         <tr><th>Item</th><th>Form</th><th>Use when…</th><th>From this week</th></tr>
         <tr><td><strong>Past Perfect</strong></td><td>had + past participle</td><td>Marking the earlier of two past events; providing backstory before a narrative past event</td><td><em>Jade had already deleted the post by the time Priya saw it.</em></td></tr>
         <tr><td><strong>Past Perfect Negative</strong></td><td>hadn't + past participle</td><td>Explaining what hadn't happened yet — context for a reaction or decision</td><td><em>I hadn't meant to hurt you. You hadn't told me.</em></td></tr>
@@ -1574,7 +1877,7 @@
         <tr><td><strong>Verb + to + inf.</strong></td><td>decide / want / need / hope + to + infinitive</td><td>These specific verbs take infinitive</td><td><em>She decided to send a voice message. I need to think.</em></td></tr>
         <tr><td><strong>Verb + that-clause</strong></td><td>admit / believe / find / notice + that + sentence</td><td>For reporting thoughts, perceptions, and findings</td><td><em>I admit that I handled it badly.</em></td></tr>
         <tr><td><strong>Adj + Noun collocations</strong></td><td>strong opinion / close friend / heavy criticism / mutual friend / genuine apology</td><td>Fixed pairings — the wrong adjective sounds unnatural</td><td><em>They had a strong bond. He made a genuine apology.</em></td></tr>
-      </table>
+      </table></div>
     </div>
 
     <div class="card" style="margin-top:18px;">
@@ -1598,86 +1901,6 @@
     </div>
   </div>
 
-  <!-- ═══ ANSWER KEY ═══ -->
-  <div class="answer-key" id="answer-key">
-    <div class="ak-title">Answer Key</div>
-    <p class="ak-sub">Try every exercise first. Free-writing tasks (Exercise 4 sentence writing, Putting It Together) are reviewed in class.</p>
-
-    <div class="ak-section">
-      <h4>Exercise 1 — Past Perfect sequencing</h4>
-      <div class="ak-item"><span class="an">1a.</span><span class="av">saw</span><span class="anote">Simple Past — the later event (Priya's seeing).</span></div>
-      <div class="ak-item"><span class="an">1b.</span><span class="av">had already liked</span><span class="anote">Past Perfect — happened first, before Priya saw the post.</span></div>
-      <div class="ak-item"><span class="an">2a.</span><span class="av">hadn't realised</span><span class="anote">Past Perfect negative — prior state before the action of pressing "share."</span></div>
-      <div class="ak-item"><span class="an">2b.</span><span class="av">pressed</span><span class="anote">Simple Past — the action itself.</span></div>
-      <div class="ak-item"><span class="an">3a.</span><span class="av">checked</span><span class="anote">Simple Past — the moment of discovery.</span></div>
-      <div class="ak-item"><span class="an">3b.</span><span class="av">had already left</span><span class="anote">Past Perfect — the voicemails existed before the phone check.</span></div>
-      <div class="ak-item"><span class="an">4a.</span><span class="av">had screenshotted</span><span class="anote">Past Perfect — screenshot happened before the deletion attempt.</span></div>
-      <div class="ak-item"><span class="an">4b.</span><span class="av">had</span><span class="anote">Simple Past — the natural form in "had a chance to."</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 2 — Error spot</h4>
-      <div class="ak-item"><span class="an">A.</span><span class="av">(b) is correct</span><span class="anote">"Still was upset" is incorrect word order. "Was still upset" is the natural English order (adverb before adjective/verb).</span></div>
-      <div class="ak-item"><span class="an">B.</span><span class="av">(b) is correct</span><span class="anote">In (a), "which had caused the argument" incorrectly makes the posting a further-back event. The posting itself caused the argument — Simple Past is correct for the relative clause.</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 3 — Verb patterns</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">checking</span><span class="anote">"Avoid" always takes -ing.</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">to send</span><span class="anote">"Decide" takes to + infinitive.</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">giving</span><span class="anote">"Suggest" takes -ing (also accepts that-clause: "I suggest that you give").</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">that she hadn't handled the situation</span><span class="anote">"Admit" takes a that-clause for full propositions.</span></div>
-      <div class="ak-item"><span class="an">5.</span><span class="av">to know</span><span class="anote">"Want + object + to + infinitive" pattern.</span></div>
-      <div class="ak-item"><span class="an">6.</span><span class="av">re-reading</span><span class="anote">"Keep" takes -ing.</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 4 — Collocations</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">public</span><span class="anote">"Public apology" — the key is that it's on social media, visible to all.</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">strong</span><span class="anote">"Strong bond" — not "big bond" or "heavy bond."</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">heavy</span><span class="anote">"Heavy criticism" — the standard collocation in English.</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">mutual</span><span class="anote">"Mutual friend" — shared by two parties. "Joint" is for projects/ventures, not people.</span></div>
-      <div class="ak-item"><span class="an">5.</span><span class="av">direct</span><span class="anote">"Direct message" (DM) — also "direct approach." Not "straight message."</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 5 — Matching</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">to ghost → disappear without explanation</span><span class="anote">Informal but very common in B2+ digital English.</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">accountability → owning responsibility</span><span class="anote">Note: "accountability" is uncountable in English — no "an accountability."</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">digital footprint → everything you've done online</span><span class="anote">Used in both professional and everyday digital wellbeing contexts.</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">passive-aggressive → hiding negativity behind vague posts</span><span class="anote">The hyphen is important in written English — "passive aggressive" (no hyphen) is also accepted.</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 6 — Gap-fill vocabulary</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">viral</span><span class="anote">"Go viral" is a fixed phrase — don't say "went popular."</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">cryptic</span><span class="anote">Means deliberately obscure or hidden — often used of posts or messages.</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">overshare</span><span class="anote">To overshare = to share too much personal information, typically online.</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">mutual</span><span class="anote">"Mutual friend" — someone both parties know.</span></div>
-      <div class="ak-item"><span class="an">5.</span><span class="av">reconcile</span><span class="anote">Intransitive here: "to reconcile" = to make peace. Transitive: "to reconcile the two sides."</span></div>
-      <div class="ak-item"><span class="an">6.</span><span class="av">reach out</span><span class="anote">Two words as a phrasal verb; "reach out to someone" = make contact.</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 7 — Cyber vocabulary gap-fill</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">phishing</span><span class="anote">A phishing attempt mimics a trusted source to steal credentials. Common signal: urgency + suspicious link.</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">pile-on</span><span class="anote">A pile-on = mass simultaneous criticism. Different from cyberbullying (which is repeated targeting of one person).</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">catfishing</span><span class="anote">Catfishing = fake identity, usually for emotional manipulation. From the 2010 documentary "Catfish."</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">data breach</span><span class="anote">Two-word noun phrase. Not "data leak" (informal) or "data hack" — "breach" is the standard formal term.</span></div>
-      <div class="ak-item"><span class="an">5.</span><span class="av">doxxing</span><span class="anote">From "dropping dox" (documents). Publishing someone's address, phone number, or employer without consent.</span></div>
-      <div class="ak-item"><span class="an">6.</span><span class="av">trolling</span><span class="anote">Trolling = provocative posts to upset people. Distinguished from harassment (which is targeted) — trolling is often indiscriminate.</span></div>
-      <div class="ak-item"><span class="an">7.</span><span class="av">cancel culture</span><span class="anote">Contested term — some see it as accountability, others as disproportionate punishment. Good debate topic.</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 8 — Register rewrite (suggested formal versions)</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">She faced heavy public criticism after the post went viral.</span><span class="anote">"Face criticism" is the formal collocate. "Heavy" = formal adjective for intense criticism.</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">He posted an extended, emotional response in the thread.</span><span class="anote">"Extended emotional response" replaces "went off." Neutral and factual.</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">After the incident, she ceased all communication without explanation.</span><span class="anote">"Cease communication" = formal. "Without explanation" captures the ghost element.</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">He chose to publicly criticise / expose her rather than contacting her privately.</span><span class="anote">Multiple formal versions are acceptable. Key: the public vs. private contrast must be preserved.</span></div>
-    </div>
-  </div>
-
   <div class="wrapup">
     <h3>Before Session 1, make sure you can&hellip;</h3>
     <ul>
@@ -1694,6 +1917,21 @@
   </div>
 
 </div>
+
+
+<!-- SECTION: Footer - Creator & Copyright -->
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p class="footer-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</p>
+    <p class="footer-line">Designed and created for English learners by Bahar Esmaeelzadeh.</p>
+    <p class="footer-links">
+      <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+      <span class="footer-dot">&middot;</span>
+      <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn</a>
+    </p>
+    <p class="footer-note">If you found this helpful, feel free to get in touch.</p>
+  </div>
+</footer>
 
 <script>
   window.addEventListener('scroll', () => {
@@ -1803,12 +2041,43 @@
     fb.classList.add('show');
     if (filled === inputs.length) {
       fb.classList.remove('bad'); fb.classList.add('good');
-      fb.textContent = 'Good — check your versions against the suggested formal rewrites in the Answer Key. There is more than one acceptable answer for each sentence.';
+      fb.textContent = 'Good — check your versions against the suggested formal rewrites under “Show answers & explanations” below. There is more than one acceptable answer for each sentence.';
     } else {
       fb.classList.remove('good'); fb.classList.add('bad');
       fb.textContent = 'Some boxes look empty — try writing a formal version for each sentence first.';
     }
   }
+
+/* Site frame (added): contents panel, back-to-top, table scroll hints */
+(function(){
+  var panel=document.getElementById('navPanel'),ov=document.getElementById('navOverlay'),
+      ham=document.getElementById('navHamburger'),closeB=document.getElementById('navClose'),
+      links=document.getElementById('navPanelLinks');
+  document.querySelectorAll('.toc a').forEach(function(a){
+    var n=document.createElement('a');
+    n.href=a.getAttribute('href');
+    n.textContent=a.textContent.replace(/^\s*\d+[a-z]?\.\s*/,'');
+    links.appendChild(n);
+  });
+  function openP(){panel.classList.add('open');ov.classList.add('open');ham.setAttribute('aria-expanded','true');panel.setAttribute('aria-hidden','false');}
+  function closeP(){panel.classList.remove('open');ov.classList.remove('open');ham.setAttribute('aria-expanded','false');panel.setAttribute('aria-hidden','true');}
+  ham.addEventListener('click',function(){panel.classList.contains('open')?closeP():openP();});
+  closeB.addEventListener('click',closeP);
+  ov.addEventListener('click',closeP);
+  links.addEventListener('click',function(e){if(e.target.tagName==='A')closeP();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeP();});
+  document.getElementById('navTopBtn').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  function hints(){document.querySelectorAll('.table-scroll').forEach(function(w){
+    if(w.scrollWidth>w.clientWidth+2){w.classList.add('has-overflow');}else{w.classList.remove('has-overflow');}
+  });}
+  window.addEventListener('resize',hints);window.addEventListener('load',hints);hints();
+  document.querySelectorAll('.table-scroll').forEach(function(w){
+    w.addEventListener('scroll',function(){if(w.scrollLeft>12)w.classList.remove('has-overflow');},{passive:true});
+  });
+})();
+
+
+function toggleAK(btn){var p=btn.nextElementSibling;if(p.hasAttribute('hidden')){p.removeAttribute('hidden');btn.setAttribute('aria-expanded','true');btn.textContent=btn.textContent.replace(/^Show/,'Hide');}else{p.setAttribute('hidden','');btn.setAttribute('aria-expanded','false');btn.textContent=btn.textContent.replace(/^Hide/,'Show');}}
 </script>
 </body>
 </html>

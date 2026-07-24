@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,700&display=swap" rel="stylesheet">
 <title>Grade 4 · Week 4 — Making Comparisons: Sport & Fitness</title>
 <style>
   :root{
@@ -23,7 +26,7 @@
     --card-shadow: 0 2px 0 rgba(43,38,32,0.06), 0 8px 18px rgba(43,38,32,0.08);
   }
   *{box-sizing:border-box;}
-  h1,h2,h3,h4,h5{font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;}
+  h1,h2,h3,h4,h5{font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;}
   html{scroll-behavior:smooth;}
   body{
     margin:0;
@@ -32,7 +35,7 @@
       radial-gradient(ellipse at bottom right, rgba(201,97,28,0.05), transparent 40%),
       var(--paper);
     color:var(--ink);
-    font-family:Calibri,"Segoe UI",Arial,sans-serif;
+    font-family:'Inter',Calibri,Arial,sans-serif;
     line-height:1.6;
     padding-bottom:80px;
   }
@@ -52,10 +55,10 @@
     box-shadow:var(--card-shadow);
   }
   header.hero .eyebrow{
-    font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;
+    font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;
     text-transform:uppercase;letter-spacing:2px;font-size:12.5px;color:#cfe6d6;font-weight:bold;
   }
-  header.hero h1{font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;font-size:32px;margin:8px 0 6px;line-height:1.25;}
+  header.hero h1{font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;font-size:32px;margin:8px 0 6px;line-height:1.25;}
   header.hero p.sub{color:#e6f0e9;font-size:16px;margin:0 0 4px;font-style:italic;}
   header.hero .storyline{
     margin-top:16px;padding:12px 16px;background:rgba(255,255,255,0.09);border-radius:10px;font-size:14.5px;color:#f2ede0;
@@ -73,13 +76,13 @@
 
   h2.sec-title{
     display:flex;align-items:center;gap:12px;
-    font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;
+    font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;
     font-size:23px;margin:0 0 16px;color:var(--ink);
   }
   .tab-num{
     flex:0 0 auto;width:38px;height:38px;border-radius:50%;
     display:flex;align-items:center;justify-content:center;
-    font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;
+    font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;
     color:#fff;font-weight:bold;font-size:16px;box-shadow:0 2px 4px rgba(0,0,0,0.15);
   }
   .c1 .tab-num{background:var(--green);} .c2 .tab-num{background:var(--orange);}
@@ -93,7 +96,7 @@
   .overview-grid .item{
     background:var(--green-soft);border-radius:10px;padding:14px 16px;font-size:14.5px;
   }
-  .overview-grid .item b{font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;display:block;color:var(--green);font-size:13px;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:4px;}
+  .overview-grid .item b{font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;display:block;color:var(--green);font-size:13px;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:4px;}
 
   /* TOC */
   .toc-grid{
@@ -107,7 +110,7 @@
   .toc-grid a:hover{background:var(--paper-line);}
   .toc-num{
     flex:0 0 auto;width:26px;height:26px;border-radius:50%;color:#fff;font-size:12.5px;font-weight:bold;
-    font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;
+    font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;
     display:flex;align-items:center;justify-content:center;
   }
   .toc-grid a:nth-child(1) .toc-num{background:var(--green);}
@@ -131,10 +134,10 @@
   }
   .realia .doc-tag{
     position:absolute;top:-11px;left:16px;background:var(--blue);color:#fff;font-size:11.5px;
-    font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;
+    font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;
     padding:3px 10px;border-radius:20px;letter-spacing:0.5px;text-transform:uppercase;font-weight:bold;
   }
-  .blogpost h4{font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;margin:6px 0 2px;color:var(--green);font-size:19px;}
+  .blogpost h4{font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;margin:6px 0 2px;color:var(--green);font-size:19px;}
   .blogpost .byline{font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;font-style:italic;}
   .blogpost table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;}
   .blogpost table th, .blogpost table td{border:1px solid var(--paper-line);padding:7px 10px;text-align:left;}
@@ -159,12 +162,12 @@
   table.rules tr:nth-child(even) td{background:#faf7ee;}
 
   .error-box{background:var(--plum-soft);border-radius:10px;padding:16px 20px;margin:16px 0;}
-  .error-box h4{font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;color:var(--plum);margin:0 0 8px;}
+  .error-box h4{font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;color:var(--plum);margin:0 0 8px;}
 
   /* vocab cards */
   .vocab-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:10px;}
   .vocab-card{background:var(--orange-soft);border-radius:10px;padding:12px 15px;font-size:14.5px;}
-  .vocab-card b{font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;color:var(--orange);display:block;font-size:15.5px;}
+  .vocab-card b{font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;color:var(--orange);display:block;font-size:15.5px;}
 
   .collo-row{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0;}
   .collo-chip{background:var(--blue-soft);color:var(--blue);padding:6px 14px;border-radius:20px;font-size:14px;font-weight:bold;}
@@ -224,7 +227,7 @@
     box-shadow:var(--card-shadow);
   }
   .summary-card .icon{font-size:28px;margin-bottom:6px;}
-  .summary-card h5{font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;margin:4px 0;color:var(--green);font-size:14.5px;}
+  .summary-card h5{font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;margin:4px 0;color:var(--green);font-size:14.5px;}
   .summary-card p{font-size:12.5px;color:var(--ink-soft);margin:0;}
 
   .checklist{list-style:none;padding:0;}
@@ -236,9 +239,145 @@
   @media(max-width:640px){
     .toc-grid, .overview-grid, .vocab-grid, .match-grid, .summary-grid{grid-template-columns:1fr;}
   }
+
+/* ============================================================
+   SITE FRAME (added): fixed top nav + progress bar, slide-out
+   contents panel with creator branding, sticky section headers,
+   responsive & overflow fixes, footer, speaking/listening cards
+   ============================================================ */
+:root{--navh:52px;}
+html{scroll-behavior:smooth;}
+body{overflow-x:hidden;padding-top:calc(var(--navh) + 4px);}
+[id]{scroll-margin-top:calc(var(--navh) + 20px);}
+img,svg,table{max-width:100%;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{overflow-wrap:break-word;word-break:break-word;}
+.masthead{margin-left:0;margin-right:0;}
+.debate-band{margin-left:0;margin-right:0;}
+
+/* Progress bar: fixed, always visible below the nav */
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;z-index:120;}
+
+/* Top navigation bar */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--green);color:#FFFFFF;display:flex;align-items:center;gap:10px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);}
+.nav-btn{min-width:44px;min-height:44px;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;transition:background .15s;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.75;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+/* Slide-out contents panel */
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:135;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:0;bottom:0;left:0;width:min(330px,88vw);background:#FFFFFF;z-index:140;transform:translateX(-103%);transition:transform .28s ease;display:flex;flex-direction:column;box-shadow:6px 0 28px rgba(0,0,0,.22);}
+.nav-panel.open{transform:translateX(0);}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--paper-line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{flex:1;overflow-y:auto;padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--paper);color:var(--orange);}
+/* Branding zone: visually separated from navigation */
+.nav-panel-brand{border-top:2px solid var(--paper-line);background:var(--paper);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--orange);text-decoration:none;font-weight:600;}
+.nav-panel-brand a:hover{text-decoration:underline;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:11.5px;color:var(--ink-soft);}
+
+/* Sticky section headers: current section title stays visible */
+.tab-header{position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--paper);padding:10px 0 8px;}
+
+/* Scrollable table wrapper with mobile hint */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;}
+.table-scroll table{max-width:none;}
+.table-scroll.has-overflow{background:linear-gradient(to left,rgba(0,0,0,.12),rgba(0,0,0,0) 26px) right center / 26px 100% no-repeat;}
+.table-scroll.has-overflow::before{content:'scroll \2192';display:block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--ink-soft);text-align:right;padding:0 6px 4px;}
+
+/* Speaking & Listening sections */
+.tb-speak{background:var(--blue);color:#FFFFFF;}
+.tb-listen{background:var(--plum);color:#FFFFFF;}
+.section-intro{font-family:'Inter',Arial,sans-serif;font-size:14.5px;color:var(--ink-soft);margin:0 0 18px;line-height:1.65;}
+.speak-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--blue);}
+.speak-type{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:8px;}
+.speak-card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0 0 10px;color:var(--ink);}
+.speak-card p{margin:0 0 10px;}
+.speak-card ul{margin:0 0 10px 20px;padding:0;}
+.speak-card li{margin-bottom:6px;}
+.speak-how{background:var(--paper);border-radius:8px;padding:12px 16px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:12px;}
+.media-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--plum);}
+.media-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px;}
+.media-head h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0;color:var(--ink);}
+.media-platform{font-family:'Inter',Arial,sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--plum);}
+.media-card p{margin:0 0 10px;}
+.media-task{border-left:3px solid var(--plum);background:var(--paper);padding:10px 14px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:10px;border-radius:0 8px 8px 0;}
+.tip-box{border:2px dashed var(--blue);border-radius:10px;padding:18px 22px;background:#FFFFFF;margin-top:6px;}
+.tip-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;margin:0 0 10px;color:var(--blue);}
+.tip-box ul{margin:0 0 0 20px;padding:0;}
+.tip-box li{margin-bottom:6px;font-size:14.5px;}
+
+/* Footer */
+.site-footer{background:var(--green);color:#FFFFFF;margin-top:56px;padding:34px 24px 40px;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;opacity:.88;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-links a:hover{border-bottom-color:#FFFFFF;}
+.footer-dot{opacity:.5;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.72;margin:0;}
+
+/* Mobile refinements (375px-safe) */
+@media(max-width:600px){
+  .wrap{padding-left:18px;padding-right:18px;}
+  .masthead{padding:34px 20px 28px;}
+  .grammar-box,.card{padding:20px 18px;}
+  .oped-body{padding:20px 18px;}
+  .speak-card,.media-card{padding:18px 16px;}
+  .check-btn,.reveal-btn,.rev-btn,.poll-opt{min-height:44px;}
+  .vs-table{grid-template-columns:1fr;}
+  .vs-divider{display:none;}
+  table.rule-table{font-size:13.5px;}
+  .nav-top{font-size:12px;}
+  .site-footer{padding:28px 18px 34px;}
+}
+
+/* Box-skeleton frame adjustments */
+#progress-wrap{top:var(--navh);}
+h1,h2,h3{font-family:'Playfair Display',"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;}
+.tab-num,.toc-num{font-family:'Inter',Calibri,Arial,sans-serif;}
+h2.sec-title{position:sticky;top:calc(var(--navh) + 8px);background:var(--paper);z-index:60;padding:6px 0;}
+section{scroll-margin-top:calc(var(--navh) + 24px);}
+main p,main li,main td,main th,section p,section li,section td,section th{overflow-wrap:break-word;word-break:break-word;}
+.method-note{max-width:960px;margin:30px auto 0;padding:0 5vw;font-size:12.5px;
+  color:var(--ink-soft);text-align:center;font-family:'Inter',Calibri,Arial,sans-serif;}
+@media(max-width:600px){.reveal-btn,.fill-input,.toc-grid a{min-height:44px;}}
+
 </style>
 </head>
 <body>
+
+<!-- SECTION: Top Navigation Bar -->
+<header class="nav-bar" id="navBar">
+  <button class="nav-btn nav-hamburger" id="navHamburger" aria-label="Open contents menu" aria-expanded="false">&#9776;</button>
+  <div class="nav-brand">
+    <span class="nav-brand-week">Grade 4 · Week 4</span>
+    <span class="nav-brand-title">Sport & Fitness — Comparisons</span>
+  </div>
+  <button class="nav-btn nav-top" id="navTopBtn" aria-label="Back to top">&#8593; Top</button>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+<aside class="nav-panel" id="navPanel" aria-hidden="true">
+  <div class="nav-panel-head"><span>On this page</span><button class="nav-btn nav-close" id="navClose" aria-label="Close menu">&#10005;</button></div>
+  <nav class="nav-panel-links" id="navPanelLinks"></nav>
+  <!-- Creator & branding section of the menu -->
+  <div class="nav-panel-brand">
+    <div class="brand-name">Bahar Esmaeelzadeh</div>
+    <div class="brand-line">Designed and created for English learners by Bahar Esmaeelzadeh.</div>
+    <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+    <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn &mdash; Bahar Esmaeelzadeh</a>
+    <div class="brand-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</div>
+  </div>
+</aside>
 
 <div id="progress-wrap"><div id="progress-bar"></div></div>
 
@@ -261,6 +400,7 @@
   </div>
 </section>
 
+<!-- SECTION: On This Page -->
 <section id="toc">
   <div class="box">
     <h2 class="sec-title"><span class="tab-num" style="background:var(--orange)">≡</span>On This Page</h2>
@@ -272,6 +412,8 @@
       <a href="#practice"><span class="toc-num">5</span>Practice Zone</a>
       <a href="#errorclinic"><span class="toc-num">6</span>Error Clinic</a>
       <a href="#writing"><span class="toc-num">7</span>Your Turn: Writing Task</a>
+      <a href="#speaking"><span class="toc-num">&#128483;</span>Speaking Practice</a>
+      <a href="#listening"><span class="toc-num">&#127911;</span>Listening &amp; Watching</a>
       <a href="#research"><span class="toc-num">8</span>Explore More (Autonomy)</a>
       <a href="#summary"><span class="toc-num">9</span>Summary &amp; Self-Check</a>
     </div>
@@ -279,6 +421,7 @@
 </section>
 
 <!-- 1: CONTEXT -->
+<!-- SECTION: Context First: Read Before You Study Any Rule -->
 <section id="context" class="c1">
   <h2 class="sec-title"><span class="tab-num">1</span>Context First: Read Before You Study Any Rule</h2>
   <p>Before we name a single grammar term, read these two real-life style texts exactly as Alex and Priya read them. Try to understand the <em>meaning</em> of the underlined comparisons first — we'll come back to the grammar afterwards.</p>
@@ -291,7 +434,7 @@
     <p>FitCity is <span class="highlight">cheaper</span> than Iron Works — $45 a month compared to $65 — and it's also <span class="highlight">closer</span> to the train station, which matters if you're commuting straight from work. However, Iron Works is <span class="highlight">bigger</span>, with 90 machines instead of 60, and it's open 24 hours, which makes it <span class="highlight">more convenient</span> for shift workers and night owls.</p>
     <p>In terms of atmosphere, FitCity felt <span class="highlight">busier</span> and honestly a bit <span class="highlight">more crowded</span> in the evening — you might wait for a treadmill. Iron Works felt <span class="highlight">quieter</span>, but some readers have told us it's also <span class="highlight">less friendly</span> for total beginners, since the machines are aimed at serious lifters.</p>
     <p>Our verdict? If price and location matter most to you, FitCity is the <span class="highlight">more practical</span> choice. But if you want the <span class="highlight">most modern</span> equipment and don't mind the price, Iron Works is worth the extra money. Of every gym we've reviewed downtown this year, Iron Works remains the <span class="highlight">most expensive</span> — but also, according to member surveys, the <span class="highlight">best</span> equipped.</p>
-    <table>
+    <div class="table-scroll"><table>
       <tr><th></th><th>FitCity Fitness</th><th>Iron Works Gym</th></tr>
       <tr><td>Monthly price</td><td>$45</td><td>$65</td></tr>
       <tr><td>Machines</td><td>60</td><td>90</td></tr>
@@ -299,7 +442,7 @@
       <tr><td>Classes per week</td><td>25</td><td>40</td></tr>
       <tr><td>Distance from downtown</td><td>1.2 miles</td><td>3.5 miles</td></tr>
       <tr><td>Member rating</td><td>4.3 / 5</td><td>4.8 / 5</td></tr>
-    </table>
+    </table></div>
   </div>
 
   <div class="realia">
@@ -318,6 +461,7 @@
 </section>
 
 <!-- 2: NOTICE -->
+<!-- SECTION: Notice the Language (Before Any Rule) -->
 <section id="notice" class="c2">
   <h2 class="sec-title"><span class="tab-num">2</span>Notice the Language (Before Any Rule)</h2>
   <p>Look again at the highlighted words in the blog post and think about the questions below. Don't worry about grammar terms yet — just look for patterns.</p>
@@ -329,47 +473,49 @@
 </section>
 
 <!-- 3: GRAMMAR -->
+<!-- SECTION: Grammar Focus: Comparatives & Superlatives -->
 <section id="grammar" class="c3">
   <h2 class="sec-title"><span class="tab-num">3</span>Grammar Focus: Comparatives &amp; Superlatives</h2>
   <p>Now that you've noticed the patterns yourself, here is the full reference. This is exactly what governs every highlighted word in Section 1.</p>
 
   <h3 style="color:var(--blue);">3.1 — Forming the Comparative (comparing two things)</h3>
-  <table class="rules">
+  <div class="table-scroll"><table class="rules">
     <tr><th>Adjective type</th><th>Rule</th><th>Examples</th></tr>
     <tr><td>1 syllable</td><td>add <b>-er</b></td><td>cheap → cheap<b>er</b>, fast → fast<b>er</b>, near → near<b>er</b></td></tr>
     <tr><td>1 syllable ending consonant-vowel-consonant</td><td>double final consonant + <b>-er</b></td><td>big → big<b>ger</b>, fit → fit<b>ter</b></td></tr>
     <tr><td>2 syllables ending in <b>-y</b></td><td>y → <b>i</b> + <b>-er</b></td><td>busy → bus<b>ier</b>, easy → eas<b>ier</b>, friendly → friendl<b>ier</b></td></tr>
     <tr><td>2+ syllables (most others)</td><td><b>more / less</b> + adjective</td><td>more convenient, more crowded, less friendly, more expensive</td></tr>
     <tr><td>irregular</td><td>completely different word</td><td>good → <b>better</b>, bad → <b>worse</b>, far → <b>further/farther</b></td></tr>
-  </table>
+  </table></div>
   <p>All comparatives are followed by <b>than</b> when we mention both things being compared: <em>"FitCity is cheaper <b>than</b> Iron Works."</em> "Than" can be dropped only when the second item is obvious from context (as Priya does in speech).</p>
 
   <h3 style="color:var(--blue);">3.2 — Forming the Superlative (comparing three or more things — the extreme)</h3>
-  <table class="rules">
+  <div class="table-scroll"><table class="rules">
     <tr><th>Adjective type</th><th>Rule</th><th>Examples</th></tr>
     <tr><td>1 syllable</td><td><b>the</b> + adjective + <b>-est</b></td><td>the cheap<b>est</b>, the fast<b>est</b></td></tr>
     <tr><td>1 syllable, consonant-vowel-consonant</td><td>double consonant + <b>-est</b></td><td>the big<b>gest</b>, the hot<b>test</b></td></tr>
     <tr><td>2 syllables ending in <b>-y</b></td><td>y → <b>i</b> + <b>-est</b></td><td>the bus<b>iest</b>, the eas<b>iest</b></td></tr>
     <tr><td>2+ syllables</td><td><b>the most / least</b> + adjective</td><td>the most expensive, the most modern, the least friendly</td></tr>
     <tr><td>irregular</td><td>completely different word</td><td>good → <b>the best</b>, bad → <b>the worst</b>, far → <b>the furthest</b></td></tr>
-  </table>
+  </table></div>
   <p>Superlatives almost always take the article <b>the</b> — this is the single word that answers Notice Question 3 above. We also often add a group for comparison: <em>"the best gym <b>in the city</b>"</em>, <em>"the fastest runner <b>of the three</b>"</em>, <em>"the most expensive gym <b>we've reviewed this year</b>."</em></p>
 
   <div class="error-box">
     <h4>⚠️ The #1 Corpus-Confirmed Error at This Level</h4>
     <p>Learner corpus data (LINDSEI/ICLE) shows that B1 learners massively overuse <b>more + adjective</b>, even with short adjectives that should take <b>-er</b>. This is the single most common comparative error at this level.</p>
-    <table class="rules">
+    <div class="table-scroll"><table class="rules">
       <tr><th>❌ Incorrect (overused)</th><th>✅ Correct</th></tr>
       <tr><td>more happy</td><td>happier</td></tr>
       <tr><td>more fast</td><td>faster</td></tr>
       <tr><td>more big</td><td>bigger</td></tr>
       <tr><td>more near</td><td>nearer</td></tr>
-    </table>
+    </table></div>
     <p style="margin-bottom:0;"><b>Rule of thumb:</b> if the adjective has only one syllable — or two syllables ending in -y — do NOT use "more". Add the ending instead. Save "more/most" for longer adjectives (convenient, expensive, comfortable, popular, exciting…).</p>
   </div>
 </section>
 
 <!-- 4: VOCAB -->
+<!-- SECTION: Sport & Fitness Vocabulary -->
 <section id="vocab" class="c4">
   <h2 class="sec-title"><span class="tab-num">4</span>Sport &amp; Fitness Vocabulary</h2>
   <p>These words appear throughout this week's texts and tasks. Learn them in the context of gyms, running and competitive sport.</p>
@@ -413,6 +559,7 @@
 </section>
 
 <!-- 5: PRACTICE -->
+<!-- SECTION: Practice Zone -->
 <section id="practice" class="c5">
   <h2 class="sec-title"><span class="tab-num">5</span>Practice Zone</h2>
 
@@ -444,6 +591,7 @@
 </section>
 
 <!-- 6: ERROR CLINIC -->
+<!-- SECTION: Error Clinic -->
 <section id="errorclinic" class="c6">
   <h2 class="sec-title"><span class="tab-num">6</span>Error Clinic</h2>
   <p>Amateur runner forum posts often contain exactly the kind of errors corpus research predicts. Read each sentence below. Some are wrong — fix them. <b>One sentence is already correct — do not "fix" it if it isn't broken.</b></p>
@@ -459,6 +607,7 @@
 </section>
 
 <!-- 7: WRITING -->
+<!-- SECTION: Your Turn: Writing Task -->
 <section id="writing" class="c7">
   <h2 class="sec-title"><span class="tab-num">7</span>Your Turn: Writing Task</h2>
   <p>Write a short comparison paragraph (<b>80–120 words</b>) about two gyms, sports clubs or fitness apps you know (real or invented). Use at least <b>4 comparatives</b> and <b>2 superlatives</b>. Try to include one sentence with "than" dropped naturally, the way Priya does in the chat.</p>
@@ -467,7 +616,79 @@
   <div class="notice-q" style="margin-top:14px;"><b>Self-check before you submit:</b> Did you use "more/most" only with longer adjectives? Did you avoid "more happy"-type errors? Did you use "the" before every superlative?</div>
 </section>
 
+
+<!-- SECTION: Speaking Practice -->
+<section id="speaking">
+  <h2 class="sec-title"><span class="tab-num" style="background:var(--blue)">&#128483;</span>Speaking Practice</h2>
+  <p class="section-intro">FitCity or Iron Works? Cheaper or better? Comparing out loud is one of the most useful speaking skills at this level &mdash; you do it every time you choose anything. Voice memo app ready!</p>
+
+  <div class="speak-card">
+    <span class="speak-type">Describe &amp; compare</span>
+    <h3>Two places you know</h3>
+    <p>Choose two real places you know well &mdash; two gyms, two caf&eacute;s, two supermarkets, two parks. Compare them aloud for <strong>60&ndash;90 seconds</strong>: <em>"X is cheaper than Y, but Y is more convenient&hellip; X is the most crowded place in my area&hellip;"</em> Finish with your choice: which one wins, and why?</p>
+    <div class="speak-how"><strong>How:</strong> Record it in one take. <strong>When you listen back, check:</strong> short adjectives take <em>-er/-est</em> (<em>cheaper</em>), long ones take <em>more/most</em> (<em>more convenient</em>) &mdash; never both (<em>"more cheaper"</em> is the one to hunt!).</div>
+  </div>
+
+  <div class="speak-card">
+    <span class="speak-type">Opinion card</span>
+    <h3>Agree or disagree?</h3>
+    <p><em>"Exercising with other people is better than exercising alone."</em></p>
+    <p>Speak for <strong>60 seconds</strong>. Say your opinion, give one example, and use at least three words from this week's vocabulary (<em>stamina, pace, to warm up, competitive, membership fee, personal best&hellip;</em>).</p>
+    <div class="speak-how"><strong>How:</strong> One take, recorded. <strong>When you listen back, check:</strong> at least two comparisons &mdash; an opinion about "better" needs a <em>than</em> somewhere!</div>
+  </div>
+
+  <div class="speak-card">
+    <span class="speak-type">Sentence challenge</span>
+    <h3>Six words, one sentence each</h3>
+    <p>Say one sentence with each item &mdash; about sport in your own life. Up to <strong>60 seconds per item</strong>:</p>
+    <ul>
+      <li><em>to warm up</em></li>
+      <li><em>pace</em></li>
+      <li><em>stamina</em></li>
+      <li><em>competitive</em></li>
+      <li><em>crowded</em></li>
+      <li><em>a personal best</em></li>
+    </ul>
+    <div class="speak-how"><strong>How:</strong> One recording, timer on. <strong>When you listen back, check:</strong> word stress &mdash; <em>comPETitive, conVENient, STAmina.</em> Say any wrong one five times correctly.</div>
+  </div>
+
+  <div class="tip-box">
+    <h3>Tips: comparing like a native</h3>
+    <ul>
+      <li><em>Than</em> is tiny in real speech &mdash; it sounds like /&eth;&#601;n/: <em>"cheaper th'n mine."</em> Don't give it a full vowel.</li>
+      <li>Soften comparisons with <em>a bit / much / far</em>: <em>"a bit cheaper, much more convenient."</em> Instant upgrade.</li>
+      <li>One superlative is a strong finish: <em>"&hellip;and that's the best reason of all."</em></li>
+    </ul>
+  </div>
+</section>
+
+
+<!-- SECTION: Listening & Watching -->
+<section id="listening">
+  <h2 class="sec-title"><span class="tab-num" style="background:var(--plum)">&#127911;</span>Listening &amp; Watching</h2>
+  <p class="section-intro">Comparing things is everywhere in real English &mdash; reviews, sport, shopping. These clear sources come with one small task each.</p>
+
+  <div class="media-card">
+    <div class="media-head"><h3>English with Lucy</h3><span class="media-platform">YouTube</span></div>
+    <p><strong>Why this week:</strong> Clear lessons with words on screen &mdash; including lessons on comparatives and superlatives, this week's exact grammar, with lots of spoken examples to copy.</p>
+    <div class="media-task"><strong>Your task:</strong> Find her lesson on comparatives and superlatives. Watch once without subtitles, once with. Repeat five example sentences aloud. Then compare two things in your own home &mdash; record two sentences.</div>
+  </div>
+
+  <div class="media-card">
+    <div class="media-head"><h3>Culips ESL Podcast</h3><span class="media-platform">Podcast &middot; culips.com</span></div>
+    <p><strong>Why this week:</strong> Slow, natural conversations for learners &mdash; including episodes about sport, exercise, and staying healthy. Real people comparing real things at a speed you can follow.</p>
+    <div class="media-task"><strong>Your task:</strong> Pick an episode about sport, exercise, or health. Note 3 new words &mdash; and every comparison you hear (<em>better, easier, more fun</em>). Then answer aloud: do the hosts agree with each other?</div>
+  </div>
+
+  <div class="media-card">
+    <div class="media-head"><h3>BBC Learning English &mdash; The English We Speak</h3><span class="media-platform">Podcast &middot; YouTube</span></div>
+    <p><strong>Why this week:</strong> Three slow, clear minutes, one everyday phrase per episode &mdash; and the archive has plenty of sport and effort expressions, the world of FitCity and Iron Works.</p>
+    <div class="media-task"><strong>Your task:</strong> Find an episode with a sport or effort phrase. Listen twice, second time with the transcript. Write the phrase and 2 new words. Then use the phrase in one sentence about your own exercise habits &mdash; aloud, recorded.</div>
+  </div>
+</section>
+
 <!-- 8: RESEARCH -->
+<!-- SECTION: Explore More: Build Your Own Independence -->
 <section id="research" class="c8">
   <h2 class="sec-title"><span class="tab-num">8</span>Explore More: Build Your Own Independence</h2>
   <p>Corpus-informed learning doesn't stop with this page. Use these tasks to keep noticing comparatives and superlatives in real English this week — no answer key needed, this is about building your own research habits.</p>
@@ -481,6 +702,7 @@
 </section>
 
 <!-- 9: SUMMARY -->
+<!-- SECTION: Summary & Self-Check -->
 <section id="summary" class="c9">
   <h2 class="sec-title"><span class="tab-num">9</span>Summary &amp; Self-Check</h2>
   <div class="summary-grid">
@@ -505,7 +727,22 @@
 
 </div>
 
-<footer>Grade 4 · Week 4 · Sport &amp; Fitness — Flipped Learning Reference · Study this page fully before your next class.</footer>
+<div class="method-note">Grade 4 · Week 4 · Sport &amp; Fitness — Flipped Learning Reference · Study this page fully before your next class.</div>
+
+<!-- SECTION: Footer - Creator & Copyright -->
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p class="footer-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</p>
+    <p class="footer-line">Designed and created for English learners by Bahar Esmaeelzadeh.</p>
+    <p class="footer-links">
+      <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+      <span class="footer-dot">&middot;</span>
+      <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn</a>
+    </p>
+    <p class="footer-note">If you found this helpful, feel free to get in touch.</p>
+  </div>
+</footer>
+
 
 <script>
 // progress bar
@@ -656,6 +893,35 @@ document.getElementById('writing-box').addEventListener('input', function(){
   el.textContent = count + ' words';
   el.style.color = (count >= 80 && count <= 120) ? '#14532d' : '#5c5346';
 });
+
+/* Site frame (added): contents panel, back-to-top, table scroll hints */
+(function(){
+  var panel=document.getElementById('navPanel'),ov=document.getElementById('navOverlay'),
+      ham=document.getElementById('navHamburger'),closeB=document.getElementById('navClose'),
+      links=document.getElementById('navPanelLinks');
+  document.querySelectorAll('#toc a, .toc a').forEach(function(a){
+    var n=document.createElement('a');
+    n.href=a.getAttribute('href');
+    n.textContent=a.textContent.replace(/^[^A-Za-z]+/,'');
+    links.appendChild(n);
+  });
+  function openP(){panel.classList.add('open');ov.classList.add('open');ham.setAttribute('aria-expanded','true');panel.setAttribute('aria-hidden','false');}
+  function closeP(){panel.classList.remove('open');ov.classList.remove('open');ham.setAttribute('aria-expanded','false');panel.setAttribute('aria-hidden','true');}
+  ham.addEventListener('click',function(){panel.classList.contains('open')?closeP():openP();});
+  closeB.addEventListener('click',closeP);
+  ov.addEventListener('click',closeP);
+  links.addEventListener('click',function(e){if(e.target.tagName==='A')closeP();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeP();});
+  document.getElementById('navTopBtn').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  function hints(){document.querySelectorAll('.table-scroll').forEach(function(w){
+    if(w.scrollWidth>w.clientWidth+2){w.classList.add('has-overflow');}else{w.classList.remove('has-overflow');}
+  });}
+  window.addEventListener('resize',hints);window.addEventListener('load',hints);hints();
+  document.querySelectorAll('.table-scroll').forEach(function(w){
+    w.addEventListener('scroll',function(){if(w.scrollLeft>12)w.classList.remove('has-overflow');},{passive:true});
+  });
+})();
+
 </script>
 
 </body>

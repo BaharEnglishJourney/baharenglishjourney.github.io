@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,700&display=swap" rel="stylesheet">
 <title>Grade 5 · Week 5 — The Bank Appointment</title>
 <style>
   :root{
@@ -29,7 +32,7 @@
   html{scroll-behavior:smooth;}
   body{
     margin:0;
-    font-family:"Bookman Old Style","Century Schoolbook","Georgia",serif;
+    font-family:'Inter',Calibri,Arial,sans-serif;
     color:var(--ink);
     background:
       repeating-linear-gradient(0deg, rgba(0,0,0,0.015) 0px, rgba(0,0,0,0.015) 1px, transparent 1px, transparent 3px),
@@ -256,9 +259,146 @@
     .match-wrap{ grid-template-columns:1fr; }
     .direct-vs-reported{ grid-template-columns:1fr; }
   }
+
+/* ============================================================
+   SITE FRAME (added): fixed top nav + progress bar, slide-out
+   contents panel with creator branding, sticky section headers,
+   responsive & overflow fixes, footer, speaking/listening cards
+   ============================================================ */
+:root{--navh:52px;}
+html{scroll-behavior:smooth;}
+body{overflow-x:hidden;padding-top:calc(var(--navh) + 4px);}
+[id]{scroll-margin-top:calc(var(--navh) + 20px);}
+img,svg,table{max-width:100%;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{overflow-wrap:break-word;word-break:break-word;}
+.masthead{margin-left:0;margin-right:0;}
+.debate-band{margin-left:0;margin-right:0;}
+
+/* Progress bar: fixed, always visible below the nav */
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;z-index:120;}
+
+/* Top navigation bar */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--navy);color:#FFFFFF;display:flex;align-items:center;gap:10px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);}
+.nav-btn{min-width:44px;min-height:44px;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;transition:background .15s;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.75;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+/* Slide-out contents panel */
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:135;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:0;bottom:0;left:0;width:min(330px,88vw);background:#FFFFFF;z-index:140;transform:translateX(-103%);transition:transform .28s ease;display:flex;flex-direction:column;box-shadow:6px 0 28px rgba(0,0,0,.22);}
+.nav-panel.open{transform:translateX(0);}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{flex:1;overflow-y:auto;padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--paper);color:var(--gold-dark);}
+/* Branding zone: visually separated from navigation */
+.nav-panel-brand{border-top:2px solid var(--line);background:var(--paper);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--gold-dark);text-decoration:none;font-weight:600;}
+.nav-panel-brand a:hover{text-decoration:underline;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:11.5px;color:var(--ink-soft);}
+
+/* Sticky section headers: current section title stays visible */
+.tab-header{position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--paper);padding:10px 0 8px;}
+
+/* Scrollable table wrapper with mobile hint */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;}
+.table-scroll table{max-width:none;}
+.table-scroll.has-overflow{background:linear-gradient(to left,rgba(0,0,0,.12),rgba(0,0,0,0) 26px) right center / 26px 100% no-repeat;}
+.table-scroll.has-overflow::before{content:'scroll \2192';display:block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--ink-soft);text-align:right;padding:0 6px 4px;}
+
+/* Speaking & Listening sections */
+.tb-speak{background:var(--navy);color:#FFFFFF;}
+.tb-listen{background:var(--gold-dark);color:#FFFFFF;}
+.section-intro{font-family:'Inter',Arial,sans-serif;font-size:14.5px;color:var(--ink-soft);margin:0 0 18px;line-height:1.65;}
+.speak-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--navy);}
+.speak-type{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);margin-bottom:8px;}
+.speak-card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0 0 10px;color:var(--ink);}
+.speak-card p{margin:0 0 10px;}
+.speak-card ul{margin:0 0 10px 20px;padding:0;}
+.speak-card li{margin-bottom:6px;}
+.speak-how{background:var(--paper);border-radius:8px;padding:12px 16px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:12px;}
+.media-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--gold-dark);}
+.media-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px;}
+.media-head h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0;color:var(--ink);}
+.media-platform{font-family:'Inter',Arial,sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--gold-dark);}
+.media-card p{margin:0 0 10px;}
+.media-task{border-left:3px solid var(--gold-dark);background:var(--paper);padding:10px 14px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:10px;border-radius:0 8px 8px 0;}
+.tip-box{border:2px dashed var(--navy);border-radius:10px;padding:18px 22px;background:#FFFFFF;margin-top:6px;}
+.tip-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;margin:0 0 10px;color:var(--navy);}
+.tip-box ul{margin:0 0 0 20px;padding:0;}
+.tip-box li{margin-bottom:6px;font-size:14.5px;}
+
+/* Footer */
+.site-footer{background:var(--navy);color:#FFFFFF;margin-top:56px;padding:34px 24px 40px;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;opacity:.88;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-links a:hover{border-bottom-color:#FFFFFF;}
+.footer-dot{opacity:.5;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.72;margin:0;}
+
+/* Mobile refinements (375px-safe) */
+@media(max-width:600px){
+  .wrap{padding-left:18px;padding-right:18px;}
+  .masthead{padding:34px 20px 28px;}
+  .grammar-box,.card{padding:20px 18px;}
+  .oped-body{padding:20px 18px;}
+  .speak-card,.media-card{padding:18px 16px;}
+  .check-btn,.reveal-btn,.rev-btn,.poll-opt{min-height:44px;}
+  .vs-table{grid-template-columns:1fr;}
+  .vs-divider{display:none;}
+  table.rule-table{font-size:13.5px;}
+  .nav-top{font-size:12px;}
+  .site-footer{padding:28px 18px 34px;}
+}
+
+/* Hero-skeleton frame adjustments */
+#progress{top:var(--navh);}
+h1,h2,h3{font-family:'Playfair Display',"Bookman Old Style","Century Schoolbook",Georgia,serif;}
+.sec-num{font-family:'Inter',Calibri,Arial,sans-serif;}
+.sec-head{position:sticky;top:calc(var(--navh) + 6px);background:var(--paper);z-index:60;padding:6px 0;}
+section{scroll-margin-top:calc(var(--navh) + 20px);}
+main p,main li,main td,main th{overflow-wrap:break-word;word-break:break-word;}
+.method-note{max-width:960px;margin:30px auto 0;padding:0 6vw;font-size:12.5px;
+  color:var(--ink-soft);text-align:center;font-family:'Inter',Calibri,Arial,sans-serif;}
+@media(max-width:600px){.reveal,.fill-input{min-height:44px;}}
+
 </style>
 </head>
 <body>
+
+<!-- SECTION: Top Navigation Bar -->
+<header class="nav-bar" id="navBar">
+  <button class="nav-btn nav-hamburger" id="navHamburger" aria-label="Open contents menu" aria-expanded="false">&#9776;</button>
+  <div class="nav-brand">
+    <span class="nav-brand-week">Grade 5 · Week 5</span>
+    <span class="nav-brand-title">The Bank Appointment</span>
+  </div>
+  <button class="nav-btn nav-top" id="navTopBtn" aria-label="Back to top">&#8593; Top</button>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+<aside class="nav-panel" id="navPanel" aria-hidden="true">
+  <div class="nav-panel-head"><span>On this page</span><button class="nav-btn nav-close" id="navClose" aria-label="Close menu">&#10005;</button></div>
+  <nav class="nav-panel-links" id="navPanelLinks"></nav>
+  <!-- Creator & branding section of the menu -->
+  <div class="nav-panel-brand">
+    <div class="brand-name">Bahar Esmaeelzadeh</div>
+    <div class="brand-line">Designed and created for English learners by Bahar Esmaeelzadeh.</div>
+    <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+    <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn &mdash; Bahar Esmaeelzadeh</a>
+    <div class="brand-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</div>
+  </div>
+</aside>
+
 <div id="progress"></div>
 
 <header class="hero">
@@ -292,16 +432,19 @@
     <li><a href="#sec11"><span class="n">11</span> Practice — Match the Collocations</a></li>
     <li><a href="#sec12"><span class="n">12</span> Practice — Multiple Choice</a></li>
     <li><a href="#sec13"><span class="n">13</span> Practice — Fix the Errors</a></li>
-    <li><a href="#sec14"><span class="n">14</span> Skills — Listening: The Bank's Voicemail</a></li>
-    <li><a href="#sec15"><span class="n">15</span> Skills — Writing: Report the Meeting</a></li>
-    <li><a href="#sec16"><span class="n">16</span> Explore More — Independent Learning</a></li>
-    <li><a href="#sec17"><span class="n">17</span> Week Summary</a></li>
-    <li><a href="#sec18"><span class="n">18</span> Self-Check</a></li>
-    <li><a href="#sec19"><span class="n">19</span> Before Next Class</a></li>
+    <li><a href="#speaking"><span class="n">14</span> Speaking Practice</a></li>
+    <li><a href="#sec14"><span class="n">15</span> Skills — Listening: The Bank's Voicemail</a></li>
+    <li><a href="#sec15"><span class="n">16</span> Skills — Writing: Report the Meeting</a></li>
+    <li><a href="#listening"><span class="n">17</span> Listening &amp; Watching</a></li>
+    <li><a href="#sec16"><span class="n">18</span> Explore More — Independent Learning</a></li>
+    <li><a href="#sec17"><span class="n">19</span> Week Summary</a></li>
+    <li><a href="#sec18"><span class="n">20</span> Self-Check</a></li>
+    <li><a href="#sec19"><span class="n">21</span> Before Next Class</a></li>
   </ol>
 </nav>
 
 <!-- 1 -->
+<!-- SECTION: The Bank Appointment — Documents -->
 <section id="sec1">
   <div class="sec-head"><div class="sec-num">1</div><h2>The Bank Appointment — Documents</h2></div>
   <p class="tag">Read first. Don't worry about grammar yet — just find out what Lukas and Nora decide.</p>
@@ -325,13 +468,13 @@
 
   <div class="doc" data-doctype="Bank leaflet — Loan Comparison">
     <div class="doc-meta">Alpen Bank Wien — Renovation Loan Options</div>
-    <table>
+    <div class="table-scroll"><table>
       <tr><th></th><th>Loan A — Fixed Rate</th><th>Loan B — Variable Rate</th></tr>
       <tr><td>Interest rate (Year 1)</td><td>3.4%</td><td>2.9%</td></tr>
       <tr><td>Monthly repayment</td><td>€612</td><td>€598</td></tr>
       <tr><td>Total cost over 5 years</td><td>€36,720</td><td>roughly the same, but can rise or fall</td></tr>
       <tr><td>Risk</td><td>Low — payment never changes</td><td>Higher — payment can increase</td></tr>
-    </table>
+    </table></div>
     <p style="font-family:Arial,sans-serif;font-size:13px;color:var(--ink-soft);">Note from the advisor, handwritten on the leaflet: "Over five years, Loan A is almost as expensive as Loan B — but Loan A is far less risky."</p>
   </div>
 
@@ -366,6 +509,7 @@
 </section>
 
 <!-- 2 -->
+<!-- SECTION: Notice the Pattern -->
 <section id="sec2">
   <div class="sec-head"><div class="sec-num">2</div><h2>Notice the Pattern</h2></div>
   <p>Go back to the documents. Look closely before reading on.</p>
@@ -386,16 +530,17 @@
 </section>
 
 <!-- 3 -->
+<!-- SECTION: Grammar Focus — Prefer / Would Rather -->
 <section id="sec3">
   <div class="sec-head"><div class="sec-num">3</div><h2>Grammar Focus — Prefer / Would Rather</h2></div>
   <p class="tag">Expressing preferences</p>
 
-  <table>
+  <div class="table-scroll"><table>
     <tr><th>Expression</th><th>Followed by</th><th>Comparing two things</th><th>Example</th></tr>
     <tr><td><strong>prefer</strong></td><td>noun / -ing form</td><td>prefer X <strong>to</strong> Y</td><td>I prefer fixed rates to variable ones.</td></tr>
     <tr><td><strong>would prefer</strong></td><td>to + infinitive</td><td>would prefer to X rather than Y</td><td>I'd prefer to wait rather than rush the decision.</td></tr>
     <tr><td><strong>would rather</strong></td><td>base form (no "to")</td><td>would rather X <strong>than</strong> Y</td><td>I'd rather have a fixed rate than a variable one.</td></tr>
-  </table>
+  </table></div>
 
   <div class="rule-box">
     <h4>The most common learner error</h4>
@@ -421,17 +566,18 @@
 </section>
 
 <!-- 4 -->
+<!-- SECTION: Grammar Focus — Modal Verbs for Advice -->
 <section id="sec4">
   <div class="sec-head"><div class="sec-num">4</div><h2>Grammar Focus — Modal Verbs for Advice</h2></div>
   <p class="tag">should · ought to · must · have to · could (extended)</p>
 
-  <table>
+  <div class="table-scroll"><table>
     <tr><th>Modal</th><th>Strength</th><th>Meaning</th><th>Example</th></tr>
     <tr><td><strong>should / ought to</strong></td><td>Recommendation</td><td>a good idea, but not obligatory</td><td>You should keep a reserve fund.</td></tr>
     <tr><td><strong>must</strong></td><td>Strong obligation</td><td>a rule, often from the speaker's authority or a real requirement</td><td>You must submit the registration by Friday.</td></tr>
     <tr><td><strong>have to</strong></td><td>Strong obligation</td><td>a requirement, often from an outside rule or system (not the speaker personally)</td><td>New businesses have to provide two years of projected income.</td></tr>
     <tr><td><strong>could</strong></td><td>A suggestion / possibility</td><td>one option among several — softer than should</td><td>You could also consider a smaller loan.</td></tr>
-  </table>
+  </table></div>
 
   <div class="rule-box">
     <h4>Must vs. have to — a subtle but useful distinction</h4>
@@ -459,6 +605,7 @@
 </section>
 
 <!-- 5 -->
+<!-- SECTION: Grammar Focus — As + Adjective + As -->
 <section id="sec5">
   <div class="sec-head"><div class="sec-num">5</div><h2>Grammar Focus — As + Adjective + As</h2></div>
   <p class="tag">Comparing two things that are equal, or nearly equal</p>
@@ -468,12 +615,12 @@
     <p><strong>as + adjective + as</strong> (equal) &nbsp;·&nbsp; <strong>not as + adjective + as</strong> (unequal, first thing is less)</p>
   </div>
 
-  <table>
+  <div class="table-scroll"><table>
     <tr><th>Pattern</th><th>Meaning</th><th>Example</th></tr>
     <tr><td>as X as</td><td>equal / the same degree</td><td>Loan A is almost as expensive as Loan B.</td></tr>
     <tr><td>not as X as</td><td>the first thing is less X than the second</td><td>The variable rate isn't as safe as the fixed rate.</td></tr>
     <tr><td>just as X as</td><td>emphasises true equality</td><td>A small loan can be just as useful as a large one.</td></tr>
-  </table>
+  </table></div>
 
   <p><strong>Quick note:</strong> "not as...as" is far more common in real spoken English than its logical opposite "less...than," which sounds more formal. Corpus data shows native speakers prefer "not as safe as" over "less safe than" in everyday conversation.</p>
 
@@ -486,6 +633,7 @@
 </section>
 
 <!-- 6 -->
+<!-- SECTION: Grammar Focus — Reported Speech (Preview) -->
 <section id="sec6">
   <div class="sec-head"><div class="sec-num">6</div><h2>Grammar Focus — Reported Speech (Preview)</h2></div>
   <p class="tag">say / tell + that-clause — a first look, full rules coming in Grade 6</p>
@@ -508,14 +656,14 @@
     <div class="dvr-box reported">She <strong>said</strong> she <strong>would</strong> send us the offer the next day.</div>
   </div>
 
-  <table>
+  <div class="table-scroll"><table>
     <tr><th>Direct speech</th><th>Reported speech</th></tr>
     <tr><td>am / is / are</td><td>was / were</td></tr>
     <tr><td>will</td><td>would</td></tr>
     <tr><td>must</td><td>had to</td></tr>
     <tr><td>can</td><td>could</td></tr>
     <tr><td>today / tomorrow</td><td>that day / the next day</td></tr>
-  </table>
+  </table></div>
 
   <div class="rule-box">
     <h4>Say vs. Tell</h4>
@@ -534,6 +682,7 @@
 </section>
 
 <!-- 7 -->
+<!-- SECTION: Vocabulary — At the Bank -->
 <section id="sec7">
   <div class="sec-head"><div class="sec-num">7</div><h2>Vocabulary — At the Bank</h2></div>
   <p class="tag">Every word below appeared in Section 1. Read the example from the story before the definition — figure out the meaning from context first.</p>
@@ -619,7 +768,7 @@
   </div>
 
   <h3 style="margin-top:26px;">Language at the Bank — What to Say</h3>
-  <table>
+  <div class="table-scroll"><table>
     <tr><th>Situation</th><th>Useful phrases (from the dialogue)</th></tr>
     <tr><td><strong>Opening a meeting</strong></td><td><em>Good morning, please sit down. / So, you're looking for... / Congratulations on the progress so far.</em></td></tr>
     <tr><td><strong>Comparing options</strong></td><td><em>Let me show you two options. / Loan A is almost as expensive as Loan B. / The payment never changes / can rise or fall.</em></td></tr>
@@ -627,10 +776,11 @@
     <tr><td><strong>Giving advice</strong></td><td><em>I'd recommend... / You should consider... / You could also... / I ought to mention...</em></td></tr>
     <tr><td><strong>Discussing paperwork &amp; deadlines</strong></td><td><em>You must submit... by Friday. / You don't have to decide today. / The offer expires in...</em></td></tr>
     <tr><td><strong>Closing a meeting</strong></td><td><em>Thank you so much for your time. / My pleasure. / I'll send you... by email tomorrow.</em></td></tr>
-  </table>
+  </table></div>
 </section>
 
 <!-- 8 -->
+<!-- SECTION: Vocabulary — Reporting Verbs -->
 <section id="sec8">
   <div class="sec-head"><div class="sec-num">8</div><h2>Vocabulary — Reporting Verbs</h2></div>
   <p class="tag">The verbs we use to report what someone said — each has its own grammar pattern, so learn the pattern together with the word.</p>
@@ -693,6 +843,7 @@
 </section>
 
 <!-- 9 -->
+<!-- SECTION: Practice — Complete the Dialogue -->
 <section id="sec9">
   <div class="sec-head"><div class="sec-num">9</div><h2>Practice — Complete the Dialogue</h2></div>
   <p>Go back to the full transcript in Section 1 if you need to check. Fill each gap with the missing word(s) from the real conversation, then click "Check my answers."</p>
@@ -712,6 +863,7 @@
 </section>
 
 <!-- 10 -->
+<!-- SECTION: Practice — True or False -->
 <section id="sec10">
   <div class="sec-head"><div class="sec-num">10</div><h2>Practice — True or False</h2></div>
   <p>Based on the documents in Section 1.</p>
@@ -743,6 +895,7 @@
 </section>
 
 <!-- 11 -->
+<!-- SECTION: Practice — Match the Collocations -->
 <section id="sec11">
   <div class="sec-head"><div class="sec-num">11</div><h2>Practice — Match the Collocations</h2></div>
   <p>Click a word on the left, then its partner on the right.</p>
@@ -768,6 +921,7 @@
 </section>
 
 <!-- 12 -->
+<!-- SECTION: Practice — Multiple Choice -->
 <section id="sec12">
   <div class="sec-head"><div class="sec-num">12</div><h2>Practice — Multiple Choice</h2></div>
   <div class="quiz-item">
@@ -818,6 +972,7 @@
 </section>
 
 <!-- 13 -->
+<!-- SECTION: Practice — Fix the Errors -->
 <section id="sec13">
   <div class="sec-head"><div class="sec-num">13</div><h2>Practice — Fix the Errors</h2></div>
   <p>Five sentences below. <strong>One of them is already correct</strong> — don't "fix" a sentence that has nothing wrong with it.</p>
@@ -837,8 +992,53 @@
 </section>
 
 <!-- 14 -->
+
+<!-- SECTION: Speaking Practice -->
+<section id="speaking">
+  <div class="sec-head"><div class="sec-num">14</div><h2>Speaking Practice</h2></div>
+  <p class="section-intro">A bank appointment is a speaking exam with money attached: you compare options, state preferences, and ask for advice &mdash; then report it all to someone afterwards. Exactly this week's grammar. Voice memo app ready.</p>
+
+  <div class="speak-card">
+    <span class="speak-type">Roleplay scenario</span>
+    <h3>The loan appointment</h3>
+    <p><strong>Role A &mdash; Customer (like Lukas or Nora):</strong> You need a loan to finish a project. Explain what for, and state your preferences: <em>"I'd rather pay it back over five years&hellip; I'd prefer a fixed rate&hellip;"</em> Ask for advice: <em>"What would you recommend?"</em></p>
+    <p><strong>Role B &mdash; Bank adviser:</strong> Ask about the project and the budget, compare two options using <em>as&hellip;as</em> (<em>"The monthly payment isn't as high as you think"</em>), and give advice with <em>should / could</em>.</p>
+    <div class="speak-how"><strong>How:</strong> With a partner, or both roles yourself; record 3 minutes. <strong>When you listen back, check:</strong> <em>would rather</em> + base verb (<em>I'd rather pay</em>, not <em>to pay</em>); <em>prefer</em> + noun or <em>-ing</em>.</div>
+  </div>
+
+  <div class="speak-card">
+    <span class="speak-type">Opinion card</span>
+    <h3>Agree or disagree?</h3>
+    <p><em>"It's better to borrow money and start now than to wait and save for years."</em></p>
+    <p>Speak for <strong>60&ndash;90 seconds</strong>. Give your opinion with a real or imagined example. Use at least three items from this week's bank vocabulary (<em>a loan, interest, an instalment, to pay back, a budget&hellip;</em>) and at least one <em>as&hellip;as</em> comparison.</p>
+    <div class="speak-how"><strong>How:</strong> One take, recorded. <strong>When you listen back, check:</strong> advice and opinion modals at the right strength &mdash; <em>should</em> for advice, <em>could</em> for options, <em>must</em> only for real necessity.</div>
+  </div>
+
+  <div class="speak-card">
+    <span class="speak-type">Shadowing drill</span>
+    <h3>The bank dialogue, three ways</h3>
+    <p>Go back to the appointment dialogue in this unit and choose 4&ndash;5 lines &mdash; including one <em>would rather</em> sentence and one piece of advice. Read the lines aloud <strong>three times</strong>:</p>
+    <ul>
+      <li>Once slowly and clearly;</li>
+      <li>once at normal conversational speed;</li>
+      <li>once as politely and confidently as you can &mdash; this is your money, after all.</li>
+    </ul>
+    <div class="speak-how"><strong>How:</strong> Record the third read. <strong>When you listen back, check the contractions:</strong> <em>I'd rather</em> is two smooth syllables (<em>I'd-RAther</em>), and <em>you should</em> has a weak <em>should</em>. If every word is full strength, go again faster.</div>
+  </div>
+
+  <div class="tip-box">
+    <h3>Technique: preferences without apology</h3>
+    <ul>
+      <li>State preferences cleanly: <em>"I'd rather X than Y."</em> One sentence, no sorry. Politeness lives in the tone, not in extra words.</li>
+      <li>Reporting a meeting afterwards? You only need three verbs to start: <em>said, told, asked</em>. <em>"She said the rate was fixed. She told us to bring the documents."</em></li>
+      <li>Numbers kill fluency at the bank. Practise your key numbers out loud before any real appointment: amounts, years, percentages.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- SECTION: Skills — Listening: The Bank's Voicemail -->
 <section id="sec14">
-  <div class="sec-head"><div class="sec-num">14</div><h2>Skills — Listening: The Bank's Voicemail</h2></div>
+  <div class="sec-head"><div class="sec-num">15</div><h2>Skills — Listening: The Bank's Voicemail</h2></div>
   <p class="tag">Transcript-based listening task — read aloud with a partner or record yourselves, then answer.</p>
   <div class="doc" data-doctype="Voicemail transcript">
     <div class="doc-meta">From: Frau Huber (Alpen Bank Wien) → To: Nora — 24 March, 09:40</div>
@@ -862,8 +1062,9 @@
 </section>
 
 <!-- 15 -->
+<!-- SECTION: Skills — Writing: Report the Meeting -->
 <section id="sec15">
-  <div class="sec-head"><div class="sec-num">15</div><h2>Skills — Writing: Report the Meeting</h2></div>
+  <div class="sec-head"><div class="sec-num">16</div><h2>Skills — Writing: Report the Meeting</h2></div>
   <p>Imagine you are Nora. Write a short message (80–120 words) to a friend, reporting what happened at the bank and what Frau Huber said. Use at least:</p>
   <ul>
     <li>one sentence with <em>prefer</em> or <em>would rather</em></li>
@@ -876,8 +1077,34 @@
 </section>
 
 <!-- 16 -->
+
+<!-- SECTION: Listening & Watching -->
+<section id="listening">
+  <div class="sec-head"><div class="sec-num">17</div><h2>Listening &amp; Watching</h2></div>
+  <p class="section-intro">Money talk is everywhere in real English &mdash; and it's full of this week's advice modals and preferences. Each source below comes with one small task.</p>
+
+  <div class="media-card">
+    <div class="media-head"><h3>BBC 6 Minute English</h3><span class="media-platform">Podcast &middot; YouTube &middot; bbc.co.uk/learningenglish</span></div>
+    <p><strong>Why this week:</strong> The archive has episodes on money, saving, borrowing, and banks &mdash; this week's exact world, discussed for six structured minutes at a measured pace, with free transcripts.</p>
+    <div class="media-task"><strong>Your task:</strong> Pick an episode about money or saving. Listen once without the transcript, then with it. Note 3 new words &mdash; and every piece of advice you hear (<em>should, ought to, could</em>). Which advice would you actually take? Say why, aloud, in two sentences.</div>
+  </div>
+
+  <div class="media-card">
+    <div class="media-head"><h3>Culips ESL Podcast</h3><span class="media-platform">Podcast &middot; culips.com</span></div>
+    <p><strong>Why this week:</strong> Slow, natural learner-paced conversations about everyday life &mdash; including money, shopping, and making decisions. Real preference language (<em>I'd rather&hellip;, I prefer&hellip;</em>) at a speed you can catch.</p>
+    <div class="media-task"><strong>Your task:</strong> Pick an episode about money, shopping, or decisions. Note 3 new words and every preference phrase you hear. Then record 30 seconds of your own preferences about money: cash or card? Save or spend? <em>I'd rather&hellip;</em></div>
+  </div>
+
+  <div class="media-card">
+    <div class="media-head"><h3>Espresso English Podcast</h3><span class="media-platform">Podcast &middot; espressoenglish.net</span></div>
+    <p><strong>Why this week:</strong> Short, focused episodes on grammar in context &mdash; including modal verbs for advice and <em>would rather / prefer</em>, this week's two speaking tools, explained clearly with fresh examples.</p>
+    <div class="media-task"><strong>Your task:</strong> Find an episode on modal verbs or on expressing preferences. Shadow the host for 30 seconds, copying rhythm and stress. Note one example sentence and rebuild it aloud about the loan decision in this week's story.</div>
+  </div>
+</section>
+
+<!-- SECTION: Explore More — Independent Learning -->
 <section id="sec16">
-  <div class="sec-head"><div class="sec-num">16</div><h2>Explore More — Independent Learning</h2></div>
+  <div class="sec-head"><div class="sec-num">18</div><h2>Explore More — Independent Learning</h2></div>
   <p>Choose at least two of these before next class and bring back one thing you discovered.</p>
   <div class="explore-grid">
     <div class="explore-card">
@@ -908,8 +1135,9 @@
 </section>
 
 <!-- 17 -->
+<!-- SECTION: Week Summary -->
 <section id="sec17">
-  <div class="sec-head"><div class="sec-num">17</div><h2>Week Summary</h2></div>
+  <div class="sec-head"><div class="sec-num">19</div><h2>Week Summary</h2></div>
   <div class="summary-grid">
     <div class="summary-card"><span class="icon">⚖️</span><h5>Prefer / Would Rather</h5><p>prefer + noun/-ing + to; would rather + base verb + than.</p></div>
     <div class="summary-card"><span class="icon">📋</span><h5>Modal Verbs for Advice</h5><p>should/ought to = recommend; must/have to = obligation; could = a softer option.</p></div>
@@ -921,8 +1149,9 @@
 </section>
 
 <!-- 18 -->
+<!-- SECTION: Self-Check -->
 <section id="sec18">
-  <div class="sec-head"><div class="sec-num">18</div><h2>Self-Check</h2></div>
+  <div class="sec-head"><div class="sec-num">20</div><h2>Self-Check</h2></div>
   <p>Can you do the following? Be honest — this guides your own revision, not a grade.</p>
   <div class="checklist">
     <label><input type="checkbox"> I can use "would rather" without adding "to" by mistake.</label>
@@ -937,8 +1166,9 @@
 </section>
 
 <!-- 19 -->
+<!-- SECTION: Before Next Class -->
 <section id="sec19">
-  <div class="sec-head"><div class="sec-num">19</div><h2>Before Next Class</h2></div>
+  <div class="sec-head"><div class="sec-num">21</div><h2>Before Next Class</h2></div>
   <div class="card">
     <ul>
       <li>Finish and save your message reporting the bank meeting (Section 15) — bring it to class.</li>
@@ -951,7 +1181,22 @@
 
 </main>
 
-<footer>Grade 5 · Week 5 · The Bank Appointment — Flipped-classroom reference (ESA / Post-method / Task-based / CLT)</footer>
+<div class="method-note">Grade 5 · Week 5 · The Bank Appointment — Flipped-classroom reference (ESA / Post-method / Task-based / CLT)</div>
+
+<!-- SECTION: Footer - Creator & Copyright -->
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p class="footer-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</p>
+    <p class="footer-line">Designed and created for English learners by Bahar Esmaeelzadeh.</p>
+    <p class="footer-links">
+      <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+      <span class="footer-dot">&middot;</span>
+      <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn</a>
+    </p>
+    <p class="footer-note">If you found this helpful, feel free to get in touch.</p>
+  </div>
+</footer>
+
 
 <script>
   window.addEventListener('scroll', () => {
@@ -1051,6 +1296,35 @@
     if(words >= 80 && words <= 130) counter.classList.add('ok');
     else if(words > 0) counter.classList.add('low');
   });
+
+/* Site frame (added): contents panel, back-to-top, table scroll hints */
+(function(){
+  var panel=document.getElementById('navPanel'),ov=document.getElementById('navOverlay'),
+      ham=document.getElementById('navHamburger'),closeB=document.getElementById('navClose'),
+      links=document.getElementById('navPanelLinks');
+  document.querySelectorAll('.toc a').forEach(function(a){
+    var n=document.createElement('a');
+    n.href=a.getAttribute('href');
+    n.textContent=a.textContent.replace(/^\s*\d+[a-z]?\.?\s+/,'');
+    links.appendChild(n);
+  });
+  function openP(){panel.classList.add('open');ov.classList.add('open');ham.setAttribute('aria-expanded','true');panel.setAttribute('aria-hidden','false');}
+  function closeP(){panel.classList.remove('open');ov.classList.remove('open');ham.setAttribute('aria-expanded','false');panel.setAttribute('aria-hidden','true');}
+  ham.addEventListener('click',function(){panel.classList.contains('open')?closeP():openP();});
+  closeB.addEventListener('click',closeP);
+  ov.addEventListener('click',closeP);
+  links.addEventListener('click',function(e){if(e.target.tagName==='A')closeP();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeP();});
+  document.getElementById('navTopBtn').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  function hints(){document.querySelectorAll('.table-scroll').forEach(function(w){
+    if(w.scrollWidth>w.clientWidth+2){w.classList.add('has-overflow');}else{w.classList.remove('has-overflow');}
+  });}
+  window.addEventListener('resize',hints);window.addEventListener('load',hints);hints();
+  document.querySelectorAll('.table-scroll').forEach(function(w){
+    w.addEventListener('scroll',function(){if(w.scrollLeft>12)w.classList.remove('has-overflow');},{passive:true});
+  });
+})();
+
 </script>
 
 </body>

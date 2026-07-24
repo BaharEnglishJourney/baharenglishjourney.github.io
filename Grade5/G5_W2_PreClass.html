@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,700&display=swap" rel="stylesheet">
 <title>Grade 5 · Week 2 · Present Perfect, Enough/Too & Verb+Gerund</title>
 <style>
   :root {
@@ -28,7 +31,7 @@
   body {
     margin: 0; background: var(--paper);
     background-image: repeating-linear-gradient(transparent, transparent 35px, var(--paper-line) 35px, var(--paper-line) 36px);
-    color: var(--ink); font-family: Calibri, "Segoe UI", Arial, sans-serif; font-size: 17px; line-height: 1.65;
+    color: var(--ink); font-family:'Inter',Calibri,Arial,sans-serif; font-size: 17px; line-height: 1.65;
   }
   .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px 80px; }
 
@@ -39,16 +42,16 @@
   /* MASTHEAD */
   .masthead { background: var(--chalk-green); color: var(--paper); margin: 0 -24px 0; padding: 38px 24px 30px; position: relative; overflow: hidden; }
   .masthead::after { content: ""; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%; background: var(--chalk-green-light); opacity: 0.5; }
-  .masthead::before { content: "Have you ever…"; position: absolute; right: 20px; bottom: -10px; font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 72px; font-weight: bold; color: rgba(255,255,255,0.04); white-space: nowrap; pointer-events: none; }
+  .masthead::before { content: "Have you ever…"; position: absolute; right: 20px; bottom: -10px; font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 72px; font-weight: bold; color: rgba(255,255,255,0.04); white-space: nowrap; pointer-events: none; }
   .masthead-inner { max-width: 872px; margin: 0 auto; position: relative; z-index: 1; }
-  .eyebrow { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--chalk-yellow); margin: 0 0 10px; }
-  h1.title { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 36px; line-height: 1.2; margin: 0 0 14px; max-width: 640px; }
+  .eyebrow { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--chalk-yellow); margin: 0 0 10px; }
+  h1.title { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 36px; line-height: 1.2; margin: 0 0 14px; max-width: 640px; }
   .masthead-meta { display: flex; gap: 24px; flex-wrap: wrap; font-size: 14px; color: #D9E5DC; margin-top: 16px; }
   .masthead-meta span { font-weight: bold; color: var(--paper); }
 
   /* TOC */
   .toc { background: var(--white); border-radius: 10px; margin-top: -18px; padding: 20px 26px; box-shadow: 0 4px 16px rgba(40,52,74,0.12); position: relative; z-index: 2; }
-  .toc h2 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 16px; margin: 0 0 10px; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.06em; }
+  .toc h2 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 16px; margin: 0 0 10px; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.06em; }
   .toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 30px; font-size: 14px; }
   .toc li { margin-bottom: 6px; }
   .toc a { color: var(--coral-deep); text-decoration: none; font-weight: bold; }
@@ -57,24 +60,24 @@
   /* TAB SECTIONS */
   .tab-section { margin-top: 46px; }
   .tab-header { display: flex; align-items: center; gap: 14px; margin-bottom: 4px; flex-wrap: wrap; }
-  .tab-num { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 14px; font-weight: bold; color: var(--white); background: var(--chalk-green); border-radius: 6px; padding: 6px 14px; white-space: nowrap; }
+  .tab-num { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 14px; font-weight: bold; color: var(--white); background: var(--chalk-green); border-radius: 6px; padding: 6px 14px; white-space: nowrap; }
   .tab-header.study .tab-num { background: var(--coral-deep); }
   .tab-header.vocab .tab-num { background: var(--blue-deep); }
   .tab-header.exercise .tab-num { background: var(--chalk-yellow-deep); color: var(--ink); }
   .tab-header.autonomy .tab-num { background: var(--purple); }
   .tab-header.activate .tab-num { background: #2A5040; }
   .tab-header.summary-hd .tab-num { background: var(--teal); }
-  h2.tab-title { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 24px; margin: 0; color: var(--ink); }
+  h2.tab-title { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 24px; margin: 0; color: var(--ink); }
   .tab-rule { border: none; border-top: 2px solid var(--paper-line); margin: 14px 0 22px; }
 
   /* CARDS */
   .card { background: var(--white); border-radius: 10px; padding: 22px 26px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(40,52,74,0.08); }
-  .card h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 19px; margin: 0 0 10px; color: var(--chalk-green); }
+  .card h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 19px; margin: 0 0 10px; color: var(--chalk-green); }
   .card p { margin: 0 0 10px; } .card p:last-child { margin-bottom: 0; }
 
   /* HOOK BOX */
   .hook-box { background: var(--chalk-green); color: var(--paper); border-radius: 10px; padding: 26px 28px; margin-bottom: 20px; }
-  .hook-box h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; margin: 0 0 12px; color: var(--chalk-yellow); font-size: 19px; }
+  .hook-box h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; margin: 0 0 12px; color: var(--chalk-yellow); font-size: 19px; }
   .hook-box p { margin: 0 0 10px; color: #E7EFE9; font-size: 16px; }
 
   /* T/F */
@@ -82,7 +85,7 @@
   .tf-card { background: var(--chalk-green-light); border-radius: 8px; padding: 16px 18px; }
   .tf-statement { margin: 0 0 12px; font-size: 14.5px; color: var(--paper); }
   .tf-buttons { display: flex; gap: 10px; }
-  .tf-btn { flex: 1; border: 2px solid var(--chalk-yellow); color: var(--chalk-yellow); background: transparent; border-radius: 6px; padding: 7px 0; font-size: 13px; font-weight: bold; cursor: pointer; transition: all 0.15s ease; font-family: Calibri, sans-serif; }
+  .tf-btn { flex: 1; border: 2px solid var(--chalk-yellow); color: var(--chalk-yellow); background: transparent; border-radius: 6px; padding: 7px 0; font-size: 13px; font-weight: bold; cursor: pointer; transition: all 0.15s ease; font-family:'Inter',Calibri,sans-serif; }
   .tf-btn:hover { background: var(--chalk-yellow); color: var(--chalk-green); }
   .tf-btn.correct-guess { background: #4F7A5E; border-color: #4F7A5E; color: var(--white); }
   .tf-btn.wrong-guess { background: var(--coral); border-color: var(--coral); color: var(--white); }
@@ -97,7 +100,7 @@
   .realia-header.coral-hd { background: var(--coral-deep); }
   .realia-header.teal-hd { background: var(--teal); }
   .realia-header .doctype { font-size: 11px; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase; background: rgba(255,255,255,0.2); border-radius: 4px; padding: 3px 9px; }
-  .realia-header .docname { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 17px; }
+  .realia-header .docname { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 17px; }
   .realia-body { padding: 22px 28px; font-size: 15.5px; line-height: 1.75; }
   .chat-thread { padding: 0; }
   .chat-msg { padding: 12px 24px; display: flex; gap: 12px; border-bottom: 1px solid var(--paper-line); align-items: flex-start; }
@@ -117,24 +120,24 @@
 
   /* NOTICE BOX */
   .notice-box { background: #FFF8E8; border: 2px dashed var(--chalk-yellow-deep); border-radius: 10px; padding: 20px 26px; margin-bottom: 20px; }
-  .notice-box h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 18px; margin: 0 0 12px; color: var(--chalk-yellow-deep); }
+  .notice-box h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 18px; margin: 0 0 12px; color: var(--chalk-yellow-deep); }
   .notice-q { margin-bottom: 14px; padding-left: 30px; position: relative; }
   .notice-q::before { content: "?"; position: absolute; left: 0; top: -2px; width: 20px; height: 20px; border-radius: 50%; background: var(--chalk-yellow-deep); color: var(--white); font-size: 13px; font-weight: bold; text-align: center; line-height: 20px; }
   .notice-reveal { margin-top: 6px; font-size: 14px; color: var(--ink-soft); font-style: italic; border-left: 3px solid var(--chalk-yellow-deep); padding-left: 10px; display: none; }
-  .reveal-btn { background: none; border: 1px solid var(--chalk-yellow-deep); color: var(--chalk-yellow-deep); border-radius: 5px; padding: 3px 10px; font-size: 12px; cursor: pointer; margin-top: 4px; font-family: Calibri, sans-serif; }
+  .reveal-btn { background: none; border: 1px solid var(--chalk-yellow-deep); color: var(--chalk-yellow-deep); border-radius: 5px; padding: 3px 10px; font-size: 12px; cursor: pointer; margin-top: 4px; font-family:'Inter',Calibri,sans-serif; }
   .reveal-btn:hover { background: var(--chalk-yellow-deep); color: var(--white); }
 
   /* GRAMMAR BOX */
   .grammar-box { background: var(--white); border-radius: 10px; padding: 24px 28px; margin-bottom: 22px; box-shadow: 0 2px 10px rgba(40,52,74,0.08); }
-  .grammar-box h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 21px; margin: 0 0 6px; color: var(--coral-deep); }
+  .grammar-box h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 21px; margin: 0 0 6px; color: var(--coral-deep); }
   .grammar-sub { font-size: 14px; color: var(--ink-soft); margin: 0 0 18px; font-style: italic; }
 
   /* FORMULA BOX */
-  .formula-box { background: var(--chalk-green); color: var(--paper); border-radius: 8px; padding: 18px 22px; margin: 16px 0; font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 16px; }
-  .formula-box .f-label { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--chalk-yellow); margin-bottom: 8px; font-family: Calibri, sans-serif; font-weight: bold; }
+  .formula-box { background: var(--chalk-green); color: var(--paper); border-radius: 8px; padding: 18px 22px; margin: 16px 0; font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 16px; }
+  .formula-box .f-label { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--chalk-yellow); margin-bottom: 8px; font-family:'Inter',Calibri,sans-serif; font-weight: bold; }
   .formula-box .f-line { margin-bottom: 6px; }
   .formula-box .f-slot { color: var(--chalk-yellow); font-weight: bold; }
-  .formula-box .f-ex { font-size: 14px; color: #D9E5DC; font-style: italic; margin-top: 10px; font-family: Calibri, sans-serif; }
+  .formula-box .f-ex { font-size: 14px; color: #D9E5DC; font-style: italic; margin-top: 10px; font-family:'Inter',Calibri,sans-serif; }
 
   /* EXAMPLE ROWS */
   .example-row { display: grid; grid-template-columns: 24px 1fr; gap: 10px; align-items: start; margin-bottom: 10px; padding: 10px 14px; background: var(--paper); border-radius: 8px; }
@@ -152,12 +155,12 @@
 
   /* TABLES */
   table.conj-table { width: 100%; border-collapse: collapse; margin: 14px 0 6px; font-size: 15px; }
-  table.conj-table th { background: var(--chalk-green); color: var(--paper); padding: 9px 12px; text-align: left; font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 14px; }
+  table.conj-table th { background: var(--chalk-green); color: var(--paper); padding: 9px 12px; text-align: left; font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 14px; }
   table.conj-table td { padding: 9px 12px; border-bottom: 1px solid var(--paper-line); }
   table.conj-table tr:nth-child(even) td { background: var(--paper); }
   .ref-table-wrap { overflow-x: auto; margin: 14px 0; }
   table.ref-table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
-  table.ref-table th { background: var(--ink); color: var(--paper); padding: 10px 14px; text-align: left; font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 13.5px; }
+  table.ref-table th { background: var(--ink); color: var(--paper); padding: 10px 14px; text-align: left; font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 13.5px; }
   table.ref-table td { padding: 10px 14px; border-bottom: 1px solid var(--paper-line); vertical-align: top; }
   table.ref-table tr:nth-child(even) td { background: var(--paper); }
   table.ref-table .ok { color: var(--chalk-green); font-weight: bold; }
@@ -186,20 +189,20 @@
   /* EXERCISES */
   .exercise { background: var(--white); border-radius: 10px; padding: 22px 26px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(40,52,74,0.08); }
   .exercise-label { display: inline-block; font-size: 12px; font-weight: bold; letter-spacing: 0.06em; text-transform: uppercase; color: var(--white); background: var(--chalk-green); border-radius: 5px; padding: 3px 10px; margin-bottom: 10px; }
-  .exercise h4 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 17px; margin: 0 0 6px; color: var(--ink); }
+  .exercise h4 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 17px; margin: 0 0 6px; color: var(--ink); }
   .exercise .instr { font-size: 14px; color: var(--ink-soft); margin-bottom: 14px; font-style: italic; }
   .q-row { display: flex; align-items: baseline; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
   .q-num { font-weight: bold; color: var(--coral-deep); min-width: 22px; }
   .q-text { flex: 1; min-width: 220px; }
-  .blank-input { border: none; border-bottom: 2px solid var(--chalk-yellow-deep); background: var(--paper); font-family: Calibri, sans-serif; font-size: 15px; padding: 4px 8px; width: 180px; color: var(--ink); }
+  .blank-input { border: none; border-bottom: 2px solid var(--chalk-yellow-deep); background: var(--paper); font-family:'Inter',Calibri,sans-serif; font-size: 15px; padding: 4px 8px; width: 180px; color: var(--ink); }
   .blank-input:focus { outline: none; border-color: var(--coral-deep); }
-  .check-btn { background: var(--chalk-yellow); color: var(--ink); border: none; border-radius: 6px; padding: 9px 20px; font-weight: bold; font-size: 14px; cursor: pointer; margin-top: 8px; font-family: Calibri, sans-serif; }
+  .check-btn { background: var(--chalk-yellow); color: var(--ink); border: none; border-radius: 6px; padding: 9px 20px; font-weight: bold; font-size: 14px; cursor: pointer; margin-top: 8px; font-family:'Inter',Calibri,sans-serif; }
   .check-btn:hover { background: var(--chalk-yellow-deep); }
   .feedback { margin-top: 12px; font-size: 14px; border-radius: 6px; padding: 10px 14px; display: none; }
   .feedback.show { display: block; }
   .feedback.good { background: #E3F0E5; color: var(--chalk-green); }
   .feedback.bad { background: #F8E4DE; color: var(--coral-deep); }
-  .mc-opt { display: block; background: var(--paper); border: 2px solid var(--paper-line); border-radius: 8px; padding: 10px 14px; margin-bottom: 8px; cursor: pointer; font-size: 15px; transition: border-color 0.15s ease; width: 100%; text-align: left; font-family: Calibri, sans-serif; }
+  .mc-opt { display: block; background: var(--paper); border: 2px solid var(--paper-line); border-radius: 8px; padding: 10px 14px; margin-bottom: 8px; cursor: pointer; font-size: 15px; transition: border-color 0.15s ease; width: 100%; text-align: left; font-family:'Inter',Calibri,sans-serif; }
   .mc-opt:hover { border-color: var(--chalk-yellow-deep); }
   .mc-opt.correct-flash { border-color: var(--chalk-green); background: #E3F0E5; }
   .mc-opt.wrong-flash { border-color: var(--coral-deep); background: #F8E4DE; }
@@ -212,15 +215,15 @@
 
   /* ACTIVATE */
   .activate-box { background: var(--chalk-yellow); border-radius: 10px; padding: 26px 28px; margin-bottom: 20px; }
-  .activate-box h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; margin: 0 0 12px; color: var(--ink); font-size: 19px; }
+  .activate-box h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; margin: 0 0 12px; color: var(--ink); font-size: 19px; }
   .activate-box p { color: var(--ink); margin: 0 0 10px; }
-  textarea.response-box { width: 100%; min-height: 110px; border-radius: 8px; border: 2px solid var(--chalk-yellow-deep); padding: 12px 14px; font-family: Calibri, sans-serif; font-size: 15px; resize: vertical; background: var(--white); color: var(--ink); }
+  textarea.response-box { width: 100%; min-height: 110px; border-radius: 8px; border: 2px solid var(--chalk-yellow-deep); padding: 12px 14px; font-family:'Inter',Calibri,sans-serif; font-size: 15px; resize: vertical; background: var(--white); color: var(--ink); }
   textarea.response-box:focus { outline: none; border-color: var(--coral-deep); }
   .word-count { font-size: 12px; color: var(--ink-soft); margin-top: 6px; text-align: right; }
 
   /* RESEARCH */
   .research-card { background: var(--purple-light); border-radius: 10px; padding: 22px 26px; margin-bottom: 18px; border: 1px solid #DCC8EA; }
-  .research-card h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 18px; margin: 0 0 10px; color: var(--purple); }
+  .research-card h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 18px; margin: 0 0 10px; color: var(--purple); }
   .research-card p { margin: 0 0 8px; font-size: 15px; }
   .research-card ul { margin: 8px 0; padding-left: 22px; }
   .research-card li { margin-bottom: 6px; font-size: 15px; }
@@ -228,7 +231,7 @@
 
   /* WRAPUP */
   .wrapup { background: var(--ink); color: var(--paper); border-radius: 10px; padding: 24px 28px; margin-top: 40px; }
-  .wrapup h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; color: var(--chalk-yellow); margin: 0 0 10px; font-size: 18px; }
+  .wrapup h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; color: var(--chalk-yellow); margin: 0 0 10px; font-size: 18px; }
   .wrapup ul { margin: 0; padding-left: 20px; }
   .wrapup li { margin-bottom: 7px; font-size: 15px; }
 
@@ -238,7 +241,7 @@
   .compare-col.col-a { background: #E4F3F3; border: 1px solid #B8DFE0; }
   .compare-col.col-b { background: #FBEDE9; border: 1px solid #F0CABA; }
   .compare-col.col-c { background: #FDF4E0; border: 1px solid #E8D08A; }
-  .compare-col h4 { margin: 0 0 10px; font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 15px; }
+  .compare-col h4 { margin: 0 0 10px; font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 15px; }
   .compare-col.col-a h4 { color: var(--teal); }
   .compare-col.col-b h4 { color: var(--coral-deep); }
   .compare-col.col-c h4 { color: var(--chalk-yellow-deep); }
@@ -256,7 +259,7 @@
 
   /* TIMELINE VISUAL */
   .timeline-visual { margin: 18px 0; padding: 20px 22px; background: var(--white); border-radius: 10px; box-shadow: 0 2px 10px rgba(40,52,74,0.08); }
-  .timeline-visual h4 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 15px; color: var(--ink-soft); margin: 0 0 16px; text-align: center; }
+  .timeline-visual h4 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 15px; color: var(--ink-soft); margin: 0 0 16px; text-align: center; }
   .tl-track { display: flex; align-items: center; gap: 0; position: relative; padding: 0 10px; }
   .tl-line { flex: 1; height: 3px; background: var(--paper-line); }
   .tl-line.filled { background: var(--teal); }
@@ -271,18 +274,18 @@
   .summary-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 18px 0; }
   .sum-card { background: var(--white); border-radius: 10px; padding: 18px 16px; box-shadow: 0 2px 10px rgba(40,52,74,0.08); text-align: center; }
   .sum-card .sum-icon { font-size: 32px; margin-bottom: 8px; }
-  .sum-card h4 { font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 15px; margin: 0 0 6px; color: var(--chalk-green); }
+  .sum-card h4 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 15px; margin: 0 0 6px; color: var(--chalk-green); }
   .sum-card p { font-size: 13px; color: var(--ink-soft); margin: 0; line-height: 1.5; }
 
   /* SELF CHECK */
   .self-check { background: var(--teal-light); border-radius: 10px; padding: 20px 24px; margin: 20px 0; }
-  .self-check h3 { font-family: "Bookman Old Style", Cambria, Georgia, serif; color: var(--teal); margin: 0 0 12px; }
+  .self-check h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; color: var(--teal); margin: 0 0 12px; }
   .check-item { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; font-size: 15px; }
   .check-item input[type=checkbox] { width: 18px; height: 18px; margin-top: 2px; flex-shrink: 0; accent-color: var(--teal); }
 
   /* DOCTOR'S REALIA */
   .doc-prescription { background: var(--white); border: 2px solid var(--teal); border-radius: 10px; padding: 20px 24px; margin-bottom: 20px; font-family: "Courier New", monospace; }
-  .doc-prescription .rx-header { color: var(--teal); font-family: "Bookman Old Style", Cambria, Georgia, serif; font-size: 18px; margin-bottom: 10px; display: flex; align-items: center; gap: 10px; }
+  .doc-prescription .rx-header { color: var(--teal); font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 18px; margin-bottom: 10px; display: flex; align-items: center; gap: 10px; }
   .doc-prescription .rx-row { display: flex; gap: 20px; margin-bottom: 8px; font-size: 14px; flex-wrap: wrap; }
   .doc-prescription .rx-label { color: var(--ink-soft); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 2px; }
 
@@ -296,11 +299,138 @@
     .vocab-grid, .match-grid, .compare-cols, .tf-grid, .summary-grid { grid-template-columns: 1fr; }
     .toc ol { columns: 1; }
   }
+
+/* ============================================================
+   SITE FRAME (added): fixed top nav + progress bar, slide-out
+   contents panel with creator branding, sticky section headers,
+   responsive & overflow fixes, footer, speaking/listening cards
+   ============================================================ */
+:root{--navh:52px;}
+html{scroll-behavior:smooth;}
+body{overflow-x:hidden;padding-top:calc(var(--navh) + 4px);}
+[id]{scroll-margin-top:calc(var(--navh) + 20px);}
+img,svg,table{max-width:100%;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{overflow-wrap:break-word;word-break:break-word;}
+.masthead{margin-left:0;margin-right:0;}
+.debate-band{margin-left:0;margin-right:0;}
+
+/* Progress bar: fixed, always visible below the nav */
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;z-index:120;}
+
+/* Top navigation bar */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--chalk-green);color:#FFFFFF;display:flex;align-items:center;gap:10px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);}
+.nav-btn{min-width:44px;min-height:44px;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;transition:background .15s;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.75;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+/* Slide-out contents panel */
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:135;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:0;bottom:0;left:0;width:min(330px,88vw);background:#FFFFFF;z-index:140;transform:translateX(-103%);transition:transform .28s ease;display:flex;flex-direction:column;box-shadow:6px 0 28px rgba(0,0,0,.22);}
+.nav-panel.open{transform:translateX(0);}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--paper-line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{flex:1;overflow-y:auto;padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--paper);color:var(--teal);}
+/* Branding zone: visually separated from navigation */
+.nav-panel-brand{border-top:2px solid var(--paper-line);background:var(--paper);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--teal);text-decoration:none;font-weight:600;}
+.nav-panel-brand a:hover{text-decoration:underline;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:11.5px;color:var(--ink-soft);}
+
+/* Sticky section headers: current section title stays visible */
+.tab-header{position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--paper);padding:10px 0 8px;}
+
+/* Scrollable table wrapper with mobile hint */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;}
+.table-scroll table{max-width:none;}
+.table-scroll.has-overflow{background:linear-gradient(to left,rgba(0,0,0,.12),rgba(0,0,0,0) 26px) right center / 26px 100% no-repeat;}
+.table-scroll.has-overflow::before{content:'scroll \2192';display:block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--ink-soft);text-align:right;padding:0 6px 4px;}
+
+/* Speaking & Listening sections */
+.tb-speak{background:var(--teal);color:#FFFFFF;}
+.tb-listen{background:var(--coral-deep);color:#FFFFFF;}
+.section-intro{font-family:'Inter',Arial,sans-serif;font-size:14.5px;color:var(--ink-soft);margin:0 0 18px;line-height:1.65;}
+.speak-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--teal);}
+.speak-type{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:8px;}
+.speak-card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0 0 10px;color:var(--ink);}
+.speak-card p{margin:0 0 10px;}
+.speak-card ul{margin:0 0 10px 20px;padding:0;}
+.speak-card li{margin-bottom:6px;}
+.speak-how{background:var(--paper);border-radius:8px;padding:12px 16px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:12px;}
+.media-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--coral-deep);}
+.media-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px;}
+.media-head h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0;color:var(--ink);}
+.media-platform{font-family:'Inter',Arial,sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--coral-deep);}
+.media-card p{margin:0 0 10px;}
+.media-task{border-left:3px solid var(--coral-deep);background:var(--paper);padding:10px 14px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:10px;border-radius:0 8px 8px 0;}
+.tip-box{border:2px dashed var(--teal);border-radius:10px;padding:18px 22px;background:#FFFFFF;margin-top:6px;}
+.tip-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;margin:0 0 10px;color:var(--teal);}
+.tip-box ul{margin:0 0 0 20px;padding:0;}
+.tip-box li{margin-bottom:6px;font-size:14.5px;}
+
+/* Footer */
+.site-footer{background:var(--chalk-green);color:#FFFFFF;margin-top:56px;padding:34px 24px 40px;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;opacity:.88;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-links a:hover{border-bottom-color:#FFFFFF;}
+.footer-dot{opacity:.5;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.72;margin:0;}
+
+/* Mobile refinements (375px-safe) */
+@media(max-width:600px){
+  .wrap{padding-left:18px;padding-right:18px;}
+  .masthead{padding:34px 20px 28px;}
+  .grammar-box,.card{padding:20px 18px;}
+  .oped-body{padding:20px 18px;}
+  .speak-card,.media-card{padding:18px 16px;}
+  .check-btn,.reveal-btn,.rev-btn,.poll-opt{min-height:44px;}
+  .vs-table{grid-template-columns:1fr;}
+  .vs-divider{display:none;}
+  table.rule-table{font-size:13.5px;}
+  .nav-top{font-size:12px;}
+  .site-footer{padding:28px 18px 34px;}
+}
+
 </style>
 </head>
 <body>
+
+<!-- SECTION: Top Navigation Bar -->
+<header class="nav-bar" id="navBar">
+  <button class="nav-btn nav-hamburger" id="navHamburger" aria-label="Open contents menu" aria-expanded="false">&#9776;</button>
+  <div class="nav-brand">
+    <span class="nav-brand-week">Grade 5 · Week 2</span>
+    <span class="nav-brand-title">Present Perfect & At the Doctor's</span>
+  </div>
+  <button class="nav-btn nav-top" id="navTopBtn" aria-label="Back to top">&#8593; Top</button>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+<aside class="nav-panel" id="navPanel" aria-hidden="true">
+  <div class="nav-panel-head"><span>On this page</span><button class="nav-btn nav-close" id="navClose" aria-label="Close menu">&#10005;</button></div>
+  <nav class="nav-panel-links" id="navPanelLinks"></nav>
+  <!-- Creator & branding section of the menu -->
+  <div class="nav-panel-brand">
+    <div class="brand-name">Bahar Esmaeelzadeh</div>
+    <div class="brand-line">Designed and created for English learners by Bahar Esmaeelzadeh.</div>
+    <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+    <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn &mdash; Bahar Esmaeelzadeh</a>
+    <div class="brand-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</div>
+  </div>
+</aside>
+
 <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
 
+<!-- SECTION: Masthead / Header -->
 <div class="masthead">
   <div class="masthead-inner">
     <p class="eyebrow">Grade 5 &middot; Week 2 &middot; B1</p>
@@ -317,6 +447,7 @@
 <div class="wrap">
 
 <!-- TOC -->
+<!-- SECTION: Table of Contents -->
 <div class="toc">
   <h2>&#128218; On this page</h2>
   <ol>
@@ -332,6 +463,8 @@
     <li><a href="#vocab2">Vocabulary &mdash; life experiences &amp; the doctor&rsquo;s</a></li>
     <li><a href="#exercises">Exercises 1&ndash;6</a></li>
     <li><a href="#activate">Activate &mdash; write &amp; respond</a></li>
+    <li><a href="#speaking">Speaking practice</a></li>
+    <li><a href="#listening">Listening &amp; watching</a></li>
     <li><a href="#autonomy">Explore further &mdash; independent learning</a></li>
     <li><a href="#summary">Week summary &amp; self-check</a></li>
   </ol>
@@ -343,7 +476,7 @@
   Read the story first &mdash; meaning before grammar. Every rule in this file grows out of the context you meet below. Do not skip ahead to the study boxes before reading the chat and the doctor&rsquo;s conversation.
 </div>
 
-<!-- ENGAGE -->
+<!-- SECTION: The group chat &mdash; Marco&rsquo;s bad day -->
 <div class="tab-section" id="engage">
   <div class="tab-header">
     <span class="tab-num">ENGAGE</span>
@@ -430,7 +563,7 @@
   Marco went to the clinic. Below is the full conversation with the doctor. Again: read it naturally first. You are listening to a real conversation &mdash; absorb the meaning before anything else.
 </div>
 
-<!-- CONTEXT 1: Doctor's conversation -->
+<!-- SECTION: At the doctor&rsquo;s &mdash; Marco&rsquo;s appointment -->
 <div class="tab-section" id="context1">
   <div class="tab-header">
     <span class="tab-num">CONTEXT</span>
@@ -488,7 +621,7 @@
   You have followed the story. Now look at the orange and teal highlighted phrases again. The notice questions below will help you discover the grammar pattern before reading any rules.
 </div>
 
-<!-- NOTICE 1 -->
+<!-- SECTION: What did you notice? -->
 <div class="tab-section" id="notice1">
   <div class="tab-header">
     <span class="tab-num">NOTICE</span>
@@ -537,7 +670,7 @@
   You have identified the patterns. Now we give them structure: form, meaning, and the precise rules that will prevent the most common B1 errors.
 </div>
 
-<!-- STUDY 1: Present Perfect Form & Meaning -->
+<!-- SECTION: The Present Perfect &mdash; form & meaning -->
 <div class="tab-section" id="study1">
   <div class="tab-header study">
     <span class="tab-num">STUDY 1</span>
@@ -557,11 +690,11 @@
     </div>
 
     <!-- Conjugation table -->
-    <table class="conj-table">
+    <div class="table-scroll"><table class="conj-table">
       <tr><th>Subject</th><th>Positive</th><th>Negative</th><th>Question</th></tr>
       <tr><td>I / You / We / They</td><td>have worked</td><td>haven&rsquo;t worked</td><td>Have you worked?</td></tr>
       <tr><td>He / She / It</td><td>has worked</td><td>hasn&rsquo;t worked</td><td>Has she worked?</td></tr>
-    </table>
+    </table></div>
 
     <h3 style="margin-top:22px;">Four meanings of the present perfect</h3>
     <p class="grammar-sub">The present perfect has one form but four distinct meanings. The context (and key time words) tells you which meaning is being used.</p>
@@ -632,7 +765,7 @@
     <h3>Irregular past participles &mdash; the ones you need now</h3>
     <p class="grammar-sub">Regular verbs: add <strong>-ed</strong> (worked, finished, visited). Irregular verbs must be memorised. These are the most frequent ones in real spoken English (COCA / BNC data).</p>
     <div class="ref-table-wrap">
-      <table class="ref-table">
+      <div class="table-scroll"><table class="ref-table">
         <tr><th>Base form</th><th>Past simple</th><th>Past participle</th><th>Example with present perfect</th></tr>
         <tr><td>be</td><td>was / were</td><td><strong>been</strong></td><td>Have you ever <em>been</em> to Italy?</td></tr>
         <tr><td>have</td><td>had</td><td><strong>had</strong></td><td>I&rsquo;ve <em>had</em> this phone for three years.</td></tr>
@@ -646,7 +779,7 @@
         <tr><td>write</td><td>wrote</td><td><strong>written</strong></td><td>I&rsquo;ve <em>written</em> three emails about this.</td></tr>
         <tr><td>feel</td><td>felt</td><td><strong>felt</strong></td><td>I haven&rsquo;t <em>felt</em> well since Thursday.</td></tr>
         <tr><td>sleep</td><td>slept</td><td><strong>slept</strong></td><td>He hasn&rsquo;t <em>slept</em> properly in days.</td></tr>
-      </table>
+      </table></div>
     </div>
     <div class="callout yellow">
       <strong>&#9888; gone vs been</strong>
@@ -661,7 +794,7 @@
   Now that you have the four meanings, zoom in on the key time adverbs. Each one changes what the present perfect communicates. These are the words that make the difference at B1.
 </div>
 
-<!-- STUDY 2: for/since, already/yet/just -->
+<!-- SECTION: For & since &mdash; already, yet & just -->
 <div class="tab-section" id="study2">
   <div class="tab-header study">
     <span class="tab-num">STUDY 2</span>
@@ -727,7 +860,7 @@
     <p class="grammar-sub">These three adverbs are almost always used with the present perfect. Their position in the sentence matters.</p>
 
     <div class="ref-table-wrap">
-      <table class="ref-table">
+      <div class="table-scroll"><table class="ref-table">
         <tr><th>Adverb</th><th>Meaning</th><th>Used in</th><th>Position</th><th>Example from the story</th></tr>
         <tr>
           <td><span class="rule-pill purple">ALREADY</span></td>
@@ -750,7 +883,7 @@
           <td>Between <em>have</em> and past participle</td>
           <td><em>&ldquo;I <strong>have just had</strong> a really bad cold.&rdquo;</em></td>
         </tr>
-      </table>
+      </table></div>
     </div>
 
     <div class="callout coral">
@@ -767,7 +900,7 @@
   You know the present perfect. But when do you use the <em>past simple</em> instead? This contrast is the number one grammar difficulty at B1 according to learner corpus data. Study it carefully.
 </div>
 
-<!-- STUDY 3: PP vs Past Simple -->
+<!-- SECTION: Present Perfect vs Past Simple &mdash; the key contrast -->
 <div class="tab-section" id="study3">
   <div class="tab-header study">
     <span class="tab-num">STUDY 3</span>
@@ -781,7 +914,7 @@
 
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:10px;overflow:hidden;margin-bottom:18px;">
       <div style="background:var(--teal);color:var(--paper);padding:20px 22px;">
-        <div style="font-family:'Bookman Old Style',Cambria,Georgia,serif;font-size:17px;font-weight:bold;margin-bottom:10px;">&#128336; Present Perfect</div>
+        <div style="font-family:'Playfair Display','Bookman Old Style',Georgia,serif;font-size:17px;font-weight:bold;margin-bottom:10px;">&#128336; Present Perfect</div>
         <div style="font-size:14.5px;line-height:1.7;">Use when there is <strong>NO specific finished time</strong> in the sentence. The connection to the present is what matters.<br><br>
         &#10003; <em>&ldquo;I have seen that film.&rdquo;</em><br>
         &#10003; <em>&ldquo;Have you ever been ill?&rdquo;</em><br>
@@ -789,7 +922,7 @@
         </div>
       </div>
       <div style="background:var(--coral-deep);color:var(--paper);padding:20px 22px;">
-        <div style="font-family:'Bookman Old Style',Cambria,Georgia,serif;font-size:17px;font-weight:bold;margin-bottom:10px;">&#128198; Past Simple</div>
+        <div style="font-family:'Playfair Display','Bookman Old Style',Georgia,serif;font-size:17px;font-weight:bold;margin-bottom:10px;">&#128198; Past Simple</div>
         <div style="font-size:14.5px;line-height:1.7;">Use when there IS a <strong>specific finished time</strong> (last week, in 2019, yesterday, when I was young).<br><br>
         &#10003; <em>&ldquo;I saw that film <strong>last week</strong>.&rdquo;</em><br>
         &#10003; <em>&ldquo;I was ill <strong>when I was sixteen</strong>.&rdquo;</em><br>
@@ -799,7 +932,7 @@
     </div>
 
     <div class="ref-table-wrap">
-      <table class="ref-table">
+      <div class="table-scroll"><table class="ref-table">
         <tr><th>Present Perfect &#10003;</th><th>Past Simple &#10003;</th><th>Why</th></tr>
         <tr>
           <td><em>I <span class="ok">have visited</span> Paris.</em></td>
@@ -821,7 +954,7 @@
           <td><em>I <span class="ok">saw</span> him <strong>yesterday</strong>.</em> ✓</td>
           <td>Yesterday = finished specific time → MUST use past simple</td>
         </tr>
-      </table>
+      </table></div>
     </div>
 
     <div class="callout green">
@@ -850,7 +983,7 @@
   Rasha said Marco was working &ldquo;too hard&rdquo; and not getting &ldquo;enough sleep.&rdquo; The doctor said he needed &ldquo;enough rest.&rdquo; These are degree modifiers &mdash; a completely different grammar point, but woven into the same conversation.
 </div>
 
-<!-- STUDY 4: Enough / Too -->
+<!-- SECTION: Too & Enough &mdash; degree modifiers -->
 <div class="tab-section" id="study4">
   <div class="tab-header study">
     <span class="tab-num">STUDY 4</span>
@@ -889,7 +1022,7 @@
     <p class="grammar-sub">This is where most learners make errors. The position is fixed and different for each word.</p>
 
     <div class="ref-table-wrap">
-      <table class="ref-table">
+      <div class="table-scroll"><table class="ref-table">
         <tr><th>Structure</th><th>Position</th><th>Pattern</th><th>Example</th></tr>
         <tr>
           <td><strong>TOO + adjective</strong></td>
@@ -921,7 +1054,7 @@
           <td>not + enough + noun</td>
           <td><em>He isn&rsquo;t getting <strong>enough sleep</strong>. / There isn&rsquo;t <strong>enough time</strong>.</em></td>
         </tr>
-      </table>
+      </table></div>
     </div>
 
     <div class="callout yellow">
@@ -947,7 +1080,7 @@
   The doctor said: &ldquo;I recommend <em>avoiding</em> cold drinks and <em>finishing</em> the full course.&rdquo; Some verbs must be followed by an -ing form (gerund). Others take a to-infinitive. And a few change meaning depending on which you use. This is verb + gerund.
 </div>
 
-<!-- STUDY 5: Verb + Gerund -->
+<!-- SECTION: Verb + Gerund &mdash; enjoy, avoid, finish, mind, suggest -->
 <div class="tab-section" id="study5">
   <div class="tab-header study">
     <span class="tab-num">STUDY 5</span>
@@ -969,7 +1102,7 @@
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px;">
 
       <div style="background:#E4F3F3;border-radius:10px;padding:18px;">
-        <div style="font-family:'Bookman Old Style',Cambria,Georgia,serif;font-size:18px;color:var(--teal);margin-bottom:6px;">enjoy + -ing</div>
+        <div style="font-family:'Playfair Display','Bookman Old Style',Georgia,serif;font-size:18px;color:var(--teal);margin-bottom:6px;">enjoy + -ing</div>
         <div style="font-size:13.5px;color:var(--ink-soft);margin-bottom:8px;">To get pleasure from doing something.</div>
         <div style="font-size:14px;font-style:italic;color:var(--ink);">
           &ldquo;I enjoy <strong>working</strong>, but I need balance.&rdquo;<br>
@@ -980,7 +1113,7 @@
       </div>
 
       <div style="background:#FBEDE9;border-radius:10px;padding:18px;">
-        <div style="font-family:'Bookman Old Style',Cambria,Georgia,serif;font-size:18px;color:var(--coral-deep);margin-bottom:6px;">avoid + -ing</div>
+        <div style="font-family:'Playfair Display','Bookman Old Style',Georgia,serif;font-size:18px;color:var(--coral-deep);margin-bottom:6px;">avoid + -ing</div>
         <div style="font-size:13.5px;color:var(--ink-soft);margin-bottom:8px;">To deliberately not do something; to stay away from.</div>
         <div style="font-size:14px;font-style:italic;color:var(--ink);">
           &ldquo;The doctor said to avoid <strong>drinking</strong> cold things.&rdquo;<br>
@@ -991,7 +1124,7 @@
       </div>
 
       <div style="background:#FDF4E0;border-radius:10px;padding:18px;">
-        <div style="font-family:'Bookman Old Style',Cambria,Georgia,serif;font-size:18px;color:var(--chalk-yellow-deep);margin-bottom:6px;">finish + -ing</div>
+        <div style="font-family:'Playfair Display','Bookman Old Style',Georgia,serif;font-size:18px;color:var(--chalk-yellow-deep);margin-bottom:6px;">finish + -ing</div>
         <div style="font-size:13.5px;color:var(--ink-soft);margin-bottom:8px;">To complete something you were doing.</div>
         <div style="font-size:14px;font-style:italic;color:var(--ink);">
           &ldquo;Finish <strong>taking</strong> the full course of antibiotics.&rdquo;<br>
@@ -1002,7 +1135,7 @@
       </div>
 
       <div style="background:#F2EBF7;border-radius:10px;padding:18px;">
-        <div style="font-family:'Bookman Old Style',Cambria,Georgia,serif;font-size:18px;color:var(--purple);margin-bottom:6px;">mind + -ing</div>
+        <div style="font-family:'Playfair Display','Bookman Old Style',Georgia,serif;font-size:18px;color:var(--purple);margin-bottom:6px;">mind + -ing</div>
         <div style="font-size:13.5px;color:var(--ink-soft);margin-bottom:8px;">To object to / be bothered by. Used mainly in questions and negatives.</div>
         <div style="font-size:14px;font-style:italic;color:var(--ink);">
           &ldquo;I don&rsquo;t mind <strong>resting</strong> if it helps.&rdquo;<br>
@@ -1015,7 +1148,7 @@
 
     <!-- Suggest gets full-width card -->
     <div style="background:#E3F0E5;border-radius:10px;padding:18px;margin-top:14px;">
-      <div style="font-family:'Bookman Old Style',Cambria,Georgia,serif;font-size:18px;color:var(--chalk-green);margin-bottom:6px;">suggest + -ing <span style="font-size:13px;font-weight:normal;color:var(--ink-soft);">(or + that-clause)</span></div>
+      <div style="font-family:'Playfair Display','Bookman Old Style',Georgia,serif;font-size:18px;color:var(--chalk-green);margin-bottom:6px;">suggest + -ing <span style="font-size:13px;font-weight:normal;color:var(--ink-soft);">(or + that-clause)</span></div>
       <div style="font-size:13.5px;color:var(--ink-soft);margin-bottom:8px;">To put forward an idea for someone to consider. Two structures are possible; gerund is most common in spoken B1.</div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:14px;font-style:italic;color:var(--ink);">
         <div>
@@ -1058,7 +1191,7 @@
   Three grammar structures studied. Now the vocabulary you need to use them in real conversations about health and life experiences. Start with illnesses and symptoms &mdash; the words from Marco&rsquo;s story.
 </div>
 
-<!-- VOCAB 1: Illnesses & Symptoms -->
+<!-- SECTION: Illnesses & symptoms &mdash; the essential set -->
 <div class="tab-section" id="vocab">
   <div class="tab-header vocab">
     <span class="tab-num">VOCABULARY 1</span>
@@ -1171,7 +1304,7 @@
   You can name what is wrong. Now you need the language to talk <em>about</em> it: at the doctor&rsquo;s, at the pharmacy, and with friends discussing life experiences.
 </div>
 
-<!-- VOCAB 2: Life experiences & doctor's language -->
+<!-- SECTION: Life experiences & the doctor&rsquo;s &mdash; functional language -->
 <div class="tab-section" id="vocab2">
   <div class="tab-header vocab">
     <span class="tab-num">VOCABULARY 2</span>
@@ -1182,13 +1315,13 @@
   <div class="grammar-box">
     <h3>At the doctor&rsquo;s &mdash; what to say</h3>
     <div class="ref-table-wrap">
-      <table class="ref-table">
+      <div class="table-scroll"><table class="ref-table">
         <tr><th>Situation</th><th>Useful phrases</th></tr>
         <tr><td><strong>Describing symptoms</strong></td><td><em>I&rsquo;ve had a fever since… / I haven&rsquo;t felt well since… / I have a bad headache / I&rsquo;ve been feeling dizzy / My throat is really sore / I&rsquo;ve been coughing a lot</em></td></tr>
         <tr><td><strong>Saying how long</strong></td><td><em>It started on Monday / I&rsquo;ve had it for three days / It&rsquo;s been getting worse since yesterday / I&rsquo;ve had this before</em></td></tr>
         <tr><td><strong>Answering the doctor</strong></td><td><em>No, I haven&rsquo;t taken anything / I&rsquo;ve already tried paracetamol / I haven&rsquo;t had any other symptoms / I&rsquo;m not allergic to anything</em></td></tr>
         <tr><td><strong>Understanding advice</strong></td><td><em>How long will it take? / When should I start feeling better? / Do I need to come back? / What should I avoid?</em></td></tr>
-      </table>
+      </table></div>
     </div>
 
     <h3 style="margin-top:22px;">Medicine &amp; treatment vocabulary</h3>
@@ -1233,14 +1366,14 @@
     <h3 style="margin-top:22px;">Life experience phrases &mdash; &ldquo;Have you ever&hellip;?&rdquo;</h3>
     <p>The present perfect is the natural grammar for talking about life experiences. These are the most frequent conversation starters in real English (COCA spoken corpus).</p>
     <div class="ref-table-wrap">
-      <table class="ref-table">
+      <div class="table-scroll"><table class="ref-table">
         <tr><th>Question</th><th>Possible answer (positive)</th><th>Possible answer (negative)</th></tr>
         <tr><td><em>Have you ever <strong>been</strong> to hospital?</em></td><td><em>Yes, I have &mdash; once, when I was twelve.</em></td><td><em>No, I&rsquo;ve never been to hospital.</em></td></tr>
         <tr><td><em>Have you ever <strong>had</strong> a serious illness?</em></td><td><em>Yes, I have. I had pneumonia a few years ago.</em></td><td><em>No, I&rsquo;ve been very lucky with my health.</em></td></tr>
         <tr><td><em>Have you ever <strong>broken</strong> a bone?</em></td><td><em>Yes, I have &mdash; I broke my wrist cycling.</em></td><td><em>No, never. Touch wood!</em></td></tr>
         <tr><td><em>Have you ever <strong>lived</strong> abroad?</em></td><td><em>Yes, I lived in Japan for two years.</em></td><td><em>No, I&rsquo;ve always lived here.</em></td></tr>
         <tr><td><em>Have you ever <strong>worked</strong> night shifts?</em></td><td><em>Yes, I have. I worked nights for three months.</em></td><td><em>No, I&rsquo;ve never worked nights.</em></td></tr>
-      </table>
+      </table></div>
     </div>
     <div class="callout yellow">
       <strong>&#128161; Notice the grammar switch</strong>
@@ -1256,7 +1389,7 @@
   Six exercises below test all three grammar points and both vocabulary sets. Attempt each one without looking back at the study sections. Check yourself honestly &mdash; that effort is what makes the language stick.
 </div>
 
-<!-- EXERCISES -->
+<!-- SECTION: Practice &mdash; complete before class -->
 <div class="tab-section" id="exercises">
   <div class="tab-header exercise">
     <span class="tab-num">EXERCISES</span>
@@ -1482,7 +1615,7 @@
   Exercises test recall in fixed contexts. The Activate task below asks you to use the language freely and creatively &mdash; as one of the story characters. This is how the language becomes yours.
 </div>
 
-<!-- ACTIVATE -->
+<!-- SECTION: You are Marco &mdash; write the update -->
 <div class="tab-section" id="activate">
   <div class="tab-header activate">
     <span class="tab-num">ACTIVATE</span>
@@ -1521,6 +1654,80 @@
 </div>
 
 <!-- AUTONOMY -->
+
+  <!-- SECTION: Speaking Practice -->
+  <div class="tab-section" id="speaking">
+    <div class="tab-header"><span class="tab-badge tb-speak">SPEAKING PRACTICE</span><h2 class="tab-title">At the doctor's &mdash; out loud</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">Marco had to describe how he felt, how long it had been going on, and what he'd already tried. That's real speaking under real pressure &mdash; and it's this week's grammar. Voice memo app ready.</p>
+
+    <div class="speak-card">
+      <span class="speak-type">Roleplay scenario</span>
+      <h3>The appointment</h3>
+      <p><strong>Role A &mdash; Patient:</strong> You've had a sore throat and a cough for three days, and you've already taken paracetamol, but you haven't felt any better. Explain it: <em>"I've had this cough since Tuesday&hellip; I've already tried&hellip;"</em></p>
+      <p><strong>Role B &mdash; Doctor (like Dr. Okafor):</strong> Ask the classic questions: <em>"How long have you had it? Have you taken anything yet? Have you ever had this before?"</em> Then give simple advice.</p>
+      <div class="speak-how"><strong>How:</strong> With a partner, or both roles yourself; record 2&ndash;3 minutes. <strong>When you listen back, check:</strong> <em>for</em> + a period (<em>for three days</em>), <em>since</em> + a point (<em>since Tuesday</em>) &mdash; and <em>already / yet / just</em> in the right places.</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Retell task</span>
+      <h3>Tell Marco's story</h3>
+      <p>Re-read Marco's appointment dialogue in the Context section. Close it. Now tell a friend what happened in <strong>45&ndash;60 seconds</strong>, from memory: what was wrong with Marco, how long he'd had it, what he'd already tried, and what the doctor said.</p>
+      <div class="speak-how"><strong>How:</strong> Record once, listen, then re-record it smoother. <strong>When you listen back, check:</strong> the Present Perfect should carry the "up to now" parts &mdash; <em>"He's had a fever since Friday, and he's already taken&hellip;"</em></div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Sentence challenge</span>
+      <h3>Six symptoms, sixty seconds each</h3>
+      <p>Use each of these words from this week's vocabulary in a spoken sentence &mdash; about yourself, someone you know, or an invented patient. <strong>60 seconds per word</strong>:</p>
+      <ul>
+        <li><em>a fever</em></li>
+        <li><em>a sore throat</em></li>
+        <li><em>a cough</em></li>
+        <li><em>dizzy</em></li>
+        <li><em>swollen</em></li>
+        <li><em>an allergy / allergic</em></li>
+      </ul>
+      <div class="speak-how"><strong>How:</strong> One continuous recording, timer running. <strong>When you listen back, check the verbs:</strong> you <em>have</em> a fever, your ankle <em>is</em> swollen, you <em>feel</em> dizzy, you're allergic <em>to</em> something.</div>
+    </div>
+
+    <div class="tip-box">
+      <h3>Technique: the doctor's-office survival kit</h3>
+      <ul>
+        <li>Learn the answers as whole shapes: <em>"I've had it for&hellip; / since&hellip;"</em> &mdash; then only the time changes. Under stress, shapes save you.</li>
+        <li><em>I've</em>, <em>he's</em>, <em>haven't</em> &mdash; contractions make the Present Perfect speakable. Full forms are for writing.</li>
+        <li>If you don't know a symptom word, describe it: <em>"It hurts here when I&hellip;"</em> Pointing and describing is real communication, not failure.</li>
+      </ul>
+    </div>
+  </div>
+
+
+  <!-- SECTION: Listening & Watching -->
+  <div class="tab-section" id="listening">
+    <div class="tab-header"><span class="tab-badge tb-listen">LISTENING &amp; WATCHING</span><h2 class="tab-title">Health English at a friendly pace</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">Health is one of the most useful topics you can train your ears on &mdash; you'll need it in real life exactly when you're least ready. Each source below comes with one small task.</p>
+
+    <div class="media-card">
+      <div class="media-head"><h3>English with Lucy</h3><span class="media-platform">YouTube</span></div>
+      <p><strong>Why this week:</strong> Clear lessons on health vocabulary and "at the doctor's" phrases, with everything written on screen &mdash; a perfect second pass over this week's symptom list, pronounced slowly and correctly.</p>
+      <div class="media-task"><strong>Your task:</strong> Find her lesson on health or illness vocabulary. Watch once without subtitles, once with. Choose five symptom words and say one true-or-invented sentence with each &mdash; record the five sentences as one voice memo.</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>BBC Learning English &mdash; The English We Speak</h3><span class="media-platform">Podcast &middot; YouTube</span></div>
+      <p><strong>Why this week:</strong> Three-minute episodes on everyday expressions &mdash; including plenty of health-flavoured ones like <em>under the weather</em>. Short, slow, and clear: you can listen twice in the time of one song.</p>
+      <div class="media-task"><strong>Your task:</strong> Search their archive for a health expression episode (try "under the weather"). Listen twice, second time with the transcript. Then use the phrase in one spoken sentence about last winter &mdash; record it.</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>Culips ESL Podcast</h3><span class="media-platform">Podcast &middot; culips.com</span></div>
+      <p><strong>Why this week:</strong> Slow, natural conversations for learners &mdash; with episodes about health, feeling sick, and going to the doctor. You'll hear this week's questions (<em>How long have you&hellip;? Have you tried&hellip;?</em>) in real, gentle conversation.</p>
+      <div class="media-task"><strong>Your task:</strong> Pick a health-related episode. Note 3 new words and every Present Perfect question you hear. Then answer two of those questions aloud about yourself &mdash; record your answers.</div>
+    </div>
+  </div>
+
+<!-- SECTION: Independent learning &mdash; go further -->
 <div class="tab-section" id="autonomy">
   <div class="tab-header autonomy">
     <span class="tab-num">EXPLORE ON YOUR OWN</span>
@@ -1601,7 +1808,7 @@
   Everything you have covered this week is summarised below as a one-page reference. Use the self-check to identify your confident areas and the ones you want to revisit before class.
 </div>
 
-<!-- SUMMARY -->
+<!-- SECTION: Week 2 at a glance -->
 <div class="tab-section" id="summary">
   <div class="tab-header summary-hd">
     <span class="tab-num">SUMMARY</span>
@@ -1672,6 +1879,21 @@
 </div>
 
 </div><!-- /wrap -->
+
+
+<!-- SECTION: Footer - Creator & Copyright -->
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p class="footer-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</p>
+    <p class="footer-line">Designed and created for English learners by Bahar Esmaeelzadeh.</p>
+    <p class="footer-links">
+      <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+      <span class="footer-dot">&middot;</span>
+      <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn</a>
+    </p>
+    <p class="footer-note">If you found this helpful, feel free to get in touch.</p>
+  </div>
+</footer>
 
 <script>
   // Progress bar
@@ -1774,6 +1996,35 @@
     const wc = t ? t.split(/\s+/).length : 0;
     document.getElementById("wcDisplay3").textContent = wc + " word" + (wc !== 1 ? "s" : "");
   }
+
+/* Site frame (added): contents panel, back-to-top, table scroll hints */
+(function(){
+  var panel=document.getElementById('navPanel'),ov=document.getElementById('navOverlay'),
+      ham=document.getElementById('navHamburger'),closeB=document.getElementById('navClose'),
+      links=document.getElementById('navPanelLinks');
+  document.querySelectorAll('.toc a').forEach(function(a){
+    var n=document.createElement('a');
+    n.href=a.getAttribute('href');
+    n.textContent=a.textContent.replace(/^\s*\d+[a-z]?\.\s*/,'');
+    links.appendChild(n);
+  });
+  function openP(){panel.classList.add('open');ov.classList.add('open');ham.setAttribute('aria-expanded','true');panel.setAttribute('aria-hidden','false');}
+  function closeP(){panel.classList.remove('open');ov.classList.remove('open');ham.setAttribute('aria-expanded','false');panel.setAttribute('aria-hidden','true');}
+  ham.addEventListener('click',function(){panel.classList.contains('open')?closeP():openP();});
+  closeB.addEventListener('click',closeP);
+  ov.addEventListener('click',closeP);
+  links.addEventListener('click',function(e){if(e.target.tagName==='A')closeP();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeP();});
+  document.getElementById('navTopBtn').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  function hints(){document.querySelectorAll('.table-scroll').forEach(function(w){
+    if(w.scrollWidth>w.clientWidth+2){w.classList.add('has-overflow');}else{w.classList.remove('has-overflow');}
+  });}
+  window.addEventListener('resize',hints);window.addEventListener('load',hints);hints();
+  document.querySelectorAll('.table-scroll').forEach(function(w){
+    w.addEventListener('scroll',function(){if(w.scrollLeft>12)w.classList.remove('has-overflow');},{passive:true});
+  });
+})();
+
 </script>
 </body>
 </html>

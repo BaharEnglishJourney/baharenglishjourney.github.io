@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,700&display=swap" rel="stylesheet">
 <title>Grade 2 · Week 4 — Pablo's Housewarming: Food &amp; Ordering</title>
 <style>
   :root{
@@ -23,7 +26,7 @@
     --card-shadow: 0 2px 0 rgba(43,38,32,0.06), 0 8px 18px rgba(43,38,32,0.08);
   }
   *{box-sizing:border-box;}
-  h1,h2,h3,h4,h5{font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;}
+  h1,h2,h3,h4,h5{font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;}
   html{scroll-behavior:smooth;}
   body{
     margin:0;
@@ -32,7 +35,7 @@
       radial-gradient(ellipse at bottom right, rgba(193,127,89,0.06), transparent 40%),
       var(--paper);
     color:var(--ink);
-    font-family:Calibri,"Segoe UI",Arial,sans-serif;
+    font-family:'Inter',Calibri,Arial,sans-serif;
     line-height:1.6;
     padding-bottom:80px;
   }
@@ -40,14 +43,14 @@
   #progress-bar{height:100%;width:0%;background:linear-gradient(90deg,var(--green),var(--orange));transition:width .1s;}
   .wrap{max-width:920px;margin:0 auto;padding:34px 22px 10px;}
   header.hero{background:linear-gradient(135deg, var(--green) 0%, #2e241c 100%);color:#fbf8f0;padding:38px 30px 30px;border-radius:14px;margin:26px auto 0;max-width:920px;box-shadow:var(--card-shadow);}
-  header.hero .eyebrow{font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;text-transform:uppercase;letter-spacing:2px;font-size:12.5px;color:#ddd0c4;font-weight:bold;}
-  header.hero h1{font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;font-size:32px;margin:8px 0 6px;line-height:1.25;}
+  header.hero .eyebrow{font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;text-transform:uppercase;letter-spacing:2px;font-size:12.5px;color:#ddd0c4;font-weight:bold;}
+  header.hero h1{font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;font-size:32px;margin:8px 0 6px;line-height:1.25;}
   header.hero p.sub{color:#ece4dc;font-size:16px;margin:0 0 4px;font-style:italic;}
   header.hero .storyline{margin-top:16px;padding:12px 16px;background:rgba(255,255,255,0.09);border-radius:10px;font-size:14.5px;color:#f2ede0;}
   section{max-width:920px;margin:26px auto;padding:0 22px;}
   .box{background:#fffdf8;border:1px solid var(--paper-line);border-radius:12px;padding:22px 24px;box-shadow:var(--card-shadow);}
-  h2.sec-title{display:flex;align-items:center;gap:12px;font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;font-size:23px;margin:0 0 16px;color:var(--ink);}
-  .tab-num{flex:0 0 auto;width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;color:#fff;font-weight:bold;font-size:16px;box-shadow:0 2px 4px rgba(0,0,0,0.15);}
+  h2.sec-title{display:flex;align-items:center;gap:12px;font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;font-size:23px;margin:0 0 16px;color:var(--ink);}
+  .tab-num{flex:0 0 auto;width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;color:#fff;font-weight:bold;font-size:16px;box-shadow:0 2px 4px rgba(0,0,0,0.15);}
   .c1 .tab-num{background:var(--green);} .c2 .tab-num{background:var(--orange);}
   .c3 .tab-num{background:var(--blue);} .c4 .tab-num{background:var(--plum);}
   .c5 .tab-num{background:var(--gold);} .c6 .tab-num{background:var(--green);}
@@ -55,11 +58,11 @@
   .c9 .tab-num{background:var(--plum);}
   .overview-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px;}
   .overview-grid .item{background:var(--green-soft);border-radius:10px;padding:14px 16px;font-size:14.5px;}
-  .overview-grid .item b{font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;display:block;color:var(--green);font-size:13px;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:4px;}
+  .overview-grid .item b{font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;display:block;color:var(--green);font-size:13px;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:4px;}
   .toc-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;}
   .toc-grid a{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-size:15px;padding:8px 10px;border-radius:8px;transition:background .15s;}
   .toc-grid a:hover{background:var(--paper-line);}
-  .toc-num{flex:0 0 auto;width:26px;height:26px;border-radius:50%;color:#fff;font-size:12.5px;font-weight:bold;font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;display:flex;align-items:center;justify-content:center;}
+  .toc-num{flex:0 0 auto;width:26px;height:26px;border-radius:50%;color:#fff;font-size:12.5px;font-weight:bold;font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;display:flex;align-items:center;justify-content:center;}
   .toc-grid a:nth-child(1) .toc-num{background:var(--green);}
   .toc-grid a:nth-child(2) .toc-num{background:var(--orange);}
   .toc-grid a:nth-child(3) .toc-num{background:var(--blue);}
@@ -71,8 +74,8 @@
   .toc-grid a:nth-child(9) .toc-num{background:var(--plum);}
   .toc-grid a:nth-child(10) .toc-num{background:var(--gold);}
   .realia{border:1px solid var(--paper-line);border-radius:10px;background:#fffefb;padding:18px 20px;margin:16px 0;position:relative;}
-  .realia .doc-tag{position:absolute;top:-11px;left:16px;background:var(--blue);color:#fff;font-size:11.5px;font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;padding:3px 10px;border-radius:20px;letter-spacing:0.5px;text-transform:uppercase;font-weight:bold;}
-  .blogpost h4{font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;margin:6px 0 2px;color:var(--green);font-size:19px;}
+  .realia .doc-tag{position:absolute;top:-11px;left:16px;background:var(--blue);color:#fff;font-size:11.5px;font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;padding:3px 10px;border-radius:20px;letter-spacing:0.5px;text-transform:uppercase;font-weight:bold;}
+  .blogpost h4{font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;margin:6px 0 2px;color:var(--green);font-size:19px;}
   .blogpost .byline{font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;font-style:italic;}
   .blogpost table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;}
   .blogpost table th, .blogpost table td{border:1px solid var(--paper-line);padding:7px 10px;text-align:left;}
@@ -91,27 +94,27 @@
   table.rules td{padding:9px 12px;border-bottom:1px solid var(--paper-line);}
   table.rules tr:nth-child(even) td{background:#faf7ee;}
   .error-box{background:var(--plum-soft);border-radius:10px;padding:16px 20px;margin:16px 0;}
-  .error-box h4{font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;color:var(--plum);margin:0 0 8px;}
+  .error-box h4{font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;color:var(--plum);margin:0 0 8px;}
   .ccq-box{background:var(--blue-soft);border-radius:10px;padding:14px 20px;margin:14px 0;}
-  .ccq-box h4{font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;color:var(--blue);margin:0 0 10px;font-size:15px;}
+  .ccq-box h4{font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;color:var(--blue);margin:0 0 10px;font-size:15px;}
   .ccq-box .ccq-item{font-size:14px;margin-bottom:8px;}
   .ccq-box .ccq-item b{color:var(--ink);}
   .ccq-box .ccq-item span{color:var(--ink-soft);font-style:italic;}
   .vocab-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:10px;}
   .vocab-card{background:var(--orange-soft);border-radius:10px;padding:12px 15px;font-size:14.5px;display:flex;gap:10px;align-items:flex-start;}
   .vocab-card .emoji{font-size:22px;line-height:1;}
-  .vocab-card b{font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;color:var(--orange);display:block;font-size:15.5px;}
+  .vocab-card b{font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;color:var(--orange);display:block;font-size:15.5px;}
   .collo-row{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0;}
   .collo-chip{background:var(--blue-soft);color:var(--blue);padding:6px 14px;border-radius:20px;font-size:14px;font-weight:bold;}
   .tl-diagram{background:#fffefb;border:1px solid var(--paper-line);border-radius:12px;padding:14px 16px 10px;margin:16px 0;text-align:center;box-shadow:var(--card-shadow);}
   .tl-diagram svg{max-width:100%;height:auto;display:block;margin:0 auto;}
   .tl-caption{font-size:13px;color:var(--ink-soft);margin-top:6px;font-style:italic;}
-  .tl-diagram-title{font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;font-size:14.5px;color:var(--ink);text-align:left;margin:0 0 6px;font-weight:bold;}
+  .tl-diagram-title{font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;font-size:14.5px;color:var(--ink);text-align:left;margin:0 0 6px;font-weight:bold;}
   .sort-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0;}
   .sort-col{border-radius:10px;padding:14px 16px;}
   .sort-col.countable{background:var(--blue-soft);}
   .sort-col.uncountable{background:var(--orange-soft);}
-  .sort-col h4{font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;margin:0 0 8px;font-size:15px;}
+  .sort-col h4{font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;margin:0 0 8px;font-size:15px;}
   .sort-col.countable h4{color:var(--blue);}
   .sort-col.uncountable h4{color:var(--orange);}
   .sort-col .item{font-size:14px;margin-bottom:5px;}
@@ -139,16 +142,152 @@
   .summary-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px;}
   .summary-card{background:#fffefb;border-radius:10px;padding:16px;text-align:center;border:1px solid var(--paper-line);box-shadow:var(--card-shadow);}
   .summary-card .icon{font-size:28px;margin-bottom:6px;}
-  .summary-card h5{font-family:"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;margin:4px 0;color:var(--green);font-size:14.5px;}
+  .summary-card h5{font-family:'Playfair Display',"Bookman Old Style",Cambria,Georgia,serif;margin:4px 0;color:var(--green);font-size:14.5px;}
   .summary-card p{font-size:12.5px;color:var(--ink-soft);margin:0;}
   .checklist{list-style:none;padding:0;}
   .checklist li{padding:8px 4px;font-size:14.5px;display:flex;gap:10px;align-items:flex-start;}
   .checklist input{margin-top:3px;}
   footer{text-align:center;font-size:12.5px;color:var(--ink-soft);margin-top:50px;padding:0 22px;}
   @media(max-width:640px){.toc-grid, .overview-grid, .vocab-grid, .match-grid, .summary-grid, .sort-grid{grid-template-columns:1fr;}}
+
+/* ============================================================
+   SITE FRAME (added): fixed top nav + progress bar, slide-out
+   contents panel with creator branding, sticky section headers,
+   responsive & overflow fixes, footer, speaking/listening cards
+   ============================================================ */
+:root{--navh:52px;}
+html{scroll-behavior:smooth;}
+body{overflow-x:hidden;padding-top:calc(var(--navh) + 4px);}
+[id]{scroll-margin-top:calc(var(--navh) + 20px);}
+img,svg,table{max-width:100%;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{overflow-wrap:break-word;word-break:break-word;}
+.masthead{margin-left:0;margin-right:0;}
+.debate-band{margin-left:0;margin-right:0;}
+
+/* Progress bar: fixed, always visible below the nav */
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;z-index:120;}
+
+/* Top navigation bar */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--green);color:#FFFFFF;display:flex;align-items:center;gap:10px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);}
+.nav-btn{min-width:44px;min-height:44px;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;transition:background .15s;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.75;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+/* Slide-out contents panel */
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:135;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:0;bottom:0;left:0;width:min(330px,88vw);background:#FFFFFF;z-index:140;transform:translateX(-103%);transition:transform .28s ease;display:flex;flex-direction:column;box-shadow:6px 0 28px rgba(0,0,0,.22);}
+.nav-panel.open{transform:translateX(0);}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--paper-line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{flex:1;overflow-y:auto;padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--paper);color:var(--orange);}
+/* Branding zone: visually separated from navigation */
+.nav-panel-brand{border-top:2px solid var(--paper-line);background:var(--paper);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--orange);text-decoration:none;font-weight:600;}
+.nav-panel-brand a:hover{text-decoration:underline;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:11.5px;color:var(--ink-soft);}
+
+/* Sticky section headers: current section title stays visible */
+.tab-header{position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--paper);padding:10px 0 8px;}
+
+/* Scrollable table wrapper with mobile hint */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;}
+.table-scroll table{max-width:none;}
+.table-scroll.has-overflow{background:linear-gradient(to left,rgba(0,0,0,.12),rgba(0,0,0,0) 26px) right center / 26px 100% no-repeat;}
+.table-scroll.has-overflow::before{content:'scroll \2192';display:block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--ink-soft);text-align:right;padding:0 6px 4px;}
+
+/* Speaking & Listening sections */
+.tb-speak{background:var(--blue);color:#FFFFFF;}
+.tb-listen{background:var(--plum);color:#FFFFFF;}
+.section-intro{font-family:'Inter',Arial,sans-serif;font-size:14.5px;color:var(--ink-soft);margin:0 0 18px;line-height:1.65;}
+.speak-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--blue);}
+.speak-type{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:8px;}
+.speak-card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0 0 10px;color:var(--ink);}
+.speak-card p{margin:0 0 10px;}
+.speak-card ul{margin:0 0 10px 20px;padding:0;}
+.speak-card li{margin-bottom:6px;}
+.speak-how{background:var(--paper);border-radius:8px;padding:12px 16px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:12px;}
+.media-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--plum);}
+.media-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px;}
+.media-head h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0;color:var(--ink);}
+.media-platform{font-family:'Inter',Arial,sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--plum);}
+.media-card p{margin:0 0 10px;}
+.media-task{border-left:3px solid var(--plum);background:var(--paper);padding:10px 14px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:10px;border-radius:0 8px 8px 0;}
+.tip-box{border:2px dashed var(--blue);border-radius:10px;padding:18px 22px;background:#FFFFFF;margin-top:6px;}
+.tip-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;margin:0 0 10px;color:var(--blue);}
+.tip-box ul{margin:0 0 0 20px;padding:0;}
+.tip-box li{margin-bottom:6px;font-size:14.5px;}
+
+/* Footer */
+.site-footer{background:var(--green);color:#FFFFFF;margin-top:56px;padding:34px 24px 40px;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;opacity:.88;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-links a:hover{border-bottom-color:#FFFFFF;}
+.footer-dot{opacity:.5;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.72;margin:0;}
+
+/* Mobile refinements (375px-safe) */
+@media(max-width:600px){
+  .wrap{padding-left:18px;padding-right:18px;}
+  .masthead{padding:34px 20px 28px;}
+  .grammar-box,.card{padding:20px 18px;}
+  .oped-body{padding:20px 18px;}
+  .speak-card,.media-card{padding:18px 16px;}
+  .check-btn,.reveal-btn,.rev-btn,.poll-opt{min-height:44px;}
+  .vs-table{grid-template-columns:1fr;}
+  .vs-divider{display:none;}
+  table.rule-table{font-size:13.5px;}
+  .nav-top{font-size:12px;}
+  .site-footer{padding:28px 18px 34px;}
+}
+
+/* Box-skeleton frame adjustments */
+#progress-wrap{top:var(--navh);}
+h1,h2,h3{font-family:'Playfair Display',"Bookman Old Style","Century Schoolbook",Cambria,Georgia,serif;}
+.tab-num,.toc-num{font-family:'Inter',Calibri,Arial,sans-serif;}
+h2.sec-title{position:sticky;top:calc(var(--navh) + 8px);background:var(--paper);z-index:60;padding:6px 0;}
+section{scroll-margin-top:calc(var(--navh) + 24px);}
+main p,main li,main td,main th,section p,section li,section td,section th{overflow-wrap:break-word;word-break:break-word;}
+.method-note{max-width:960px;margin:30px auto 0;padding:0 5vw;font-size:12.5px;
+  color:var(--ink-soft);text-align:center;font-family:'Inter',Calibri,Arial,sans-serif;}
+@media(max-width:600px){.reveal-btn,.fill-input,.toc-grid a{min-height:44px;}}
+
 </style>
 </head>
 <body>
+
+<!-- SECTION: Top Navigation Bar -->
+<header class="nav-bar" id="navBar">
+  <button class="nav-btn nav-hamburger" id="navHamburger" aria-label="Open contents menu" aria-expanded="false">&#9776;</button>
+  <div class="nav-brand">
+    <span class="nav-brand-week">Grade 2 · Week 4</span>
+    <span class="nav-brand-title">Food & Ordering</span>
+  </div>
+  <button class="nav-btn nav-top" id="navTopBtn" aria-label="Back to top">&#8593; Top</button>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+<aside class="nav-panel" id="navPanel" aria-hidden="true">
+  <div class="nav-panel-head"><span>On this page</span><button class="nav-btn nav-close" id="navClose" aria-label="Close menu">&#10005;</button></div>
+  <nav class="nav-panel-links" id="navPanelLinks"></nav>
+  <!-- Creator & branding section of the menu -->
+  <div class="nav-panel-brand">
+    <div class="brand-name">Bahar Esmaeelzadeh</div>
+    <div class="brand-line">Designed and created for English learners by Bahar Esmaeelzadeh.</div>
+    <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+    <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn &mdash; Bahar Esmaeelzadeh</a>
+    <div class="brand-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</div>
+  </div>
+</aside>
 
 <div id="progress-wrap"><div id="progress-bar"></div></div>
 
@@ -171,6 +310,7 @@
   </div>
 </section>
 
+<!-- SECTION: On This Page -->
 <section id="toc">
   <div class="box">
     <h2 class="sec-title"><span class="tab-num" style="background:var(--orange)">≡</span>On This Page</h2>
@@ -183,6 +323,8 @@
       <a href="#practice"><span class="toc-num">6</span>Practice Zone</a>
       <a href="#errorclinic"><span class="toc-num">7</span>Error Clinic</a>
       <a href="#writing"><span class="toc-num">8</span>Your Turn: Writing Task</a>
+      <a href="#speaking"><span class="toc-num">&#128483;</span>Speaking Practice</a>
+      <a href="#listening"><span class="toc-num">&#127911;</span>Listening &amp; Watching</a>
       <a href="#research"><span class="toc-num">9</span>Explore More (Autonomy)</a>
       <a href="#summary"><span class="toc-num">10</span>Summary &amp; Self-Check</a>
     </div>
@@ -190,6 +332,7 @@
 </section>
 
 <!-- 1: CONTEXT -->
+<!-- SECTION: Context First: Read Before Any Rule -->
 <section id="context" class="c1">
   <h2 class="sec-title"><span class="tab-num">1</span>Context First: Read Before Any Rule</h2>
   <p>Read Pablo's chat with Sofia and Jack, then the restaurant menu. Just try to follow the story. We look at the grammar after.</p>
@@ -209,12 +352,12 @@
     <span class="doc-tag">Restaurant Menu</span>
     <h4>Bella Vista — Menu</h4>
     <p class="byline">Starters, Mains &amp; Drinks</p>
-    <table>
+    <div class="table-scroll"><table>
       <tr><th>Starters</th><th>Mains</th><th>Drinks</th></tr>
       <tr><td>Tomato soup</td><td>Margherita pizza</td><td>Water</td></tr>
       <tr><td>Garlic bread</td><td>Spaghetti with tomato sauce</td><td>Orange juice</td></tr>
       <tr><td>A side salad</td><td>Grilled chicken with rice</td><td>Coffee</td></tr>
-    </table>
+    </table></div>
   </div>
 
   <div class="realia">
@@ -234,6 +377,7 @@
 </section>
 
 <!-- 2: NOTICE -->
+<!-- SECTION: Notice the Language (Before Any Rule) -->
 <section id="notice" class="c2">
   <h2 class="sec-title"><span class="tab-num">2</span>Notice the Language (Before Any Rule)</h2>
   <p>Look again at the highlighted words. Talk to a partner about these questions.</p>
@@ -245,6 +389,7 @@
 </section>
 
 <!-- 3: GRAMMAR -->
+<!-- SECTION: Grammar Focus -->
 <section id="grammar" class="c3">
   <h2 class="sec-title"><span class="tab-num">3</span>Grammar Focus</h2>
 
@@ -268,11 +413,11 @@
     </div>
   </div>
 
-  <table class="rules">
+  <div class="table-scroll"><table class="rules">
     <tr><th>Type</th><th>Rule</th><th>Example</th></tr>
     <tr><td>Countable</td><td>a/an + singular; number + plural (-s)</td><td>an egg, three eggs</td></tr>
     <tr><td>Uncountable</td><td>no a/an; no plural; use "some" for a quantity</td><td>some rice, some water</td></tr>
-  </table>
+  </table></div>
 
   <div class="ccq-box">
     <h4>🔎 Check Your Understanding</h4>
@@ -303,10 +448,10 @@
 
   <div class="error-box">
     <h4>⚠️ Watch the Exception!</h4>
-    <table class="rules">
+    <div class="table-scroll"><table class="rules">
       <tr><th>❌ Sounds strange</th><th>✅ Correct</th></tr>
       <tr><td>Would you like any water?</td><td>Would you like <b>some</b> water?</td></tr>
-    </table>
+    </table></div>
     <p style="margin-bottom:0;">When we offer something politely, we use "some" even in a question — it's a friendly exception to the rule.</p>
   </div>
 
@@ -319,21 +464,22 @@
 
   <h3 style="color:var(--blue);">3.3 — Possessive Adjectives (Review)</h3>
   <p>Quick review from Grade 2, Week 1 — these don't change this week, but you'll need them for talking about "my order", "your table", "our dinner".</p>
-  <table class="rules">
+  <div class="table-scroll"><table class="rules">
     <tr><th>I</th><th>you</th><th>he</th><th>she</th><th>we</th><th>they</th></tr>
     <tr><td>my</td><td>your</td><td>his</td><td>her</td><td>our</td><td>their</td></tr>
-  </table>
+  </table></div>
 </section>
 
 <!-- 4: LIKE VS WOULD LIKE -->
+<!-- SECTION: Like vs. Would Like — and Ordering -->
 <section id="ordering" class="c4">
   <h2 class="sec-title"><span class="tab-num">4</span>Like vs. Would Like — and Ordering</h2>
   <p>These two look similar, but they mean different things.</p>
-  <table class="rules">
+  <div class="table-scroll"><table class="rules">
     <tr><th>Expression</th><th>Meaning</th><th>Example</th></tr>
     <tr><td><b>I like</b> + noun</td><td>A general preference (always true)</td><td>I like pasta. (in general, all the time)</td></tr>
     <tr><td><b>I'd like</b> (I would like) + noun</td><td>What you want right now (an order/request)</td><td>I'd like the spaghetti, please. (right now, at the restaurant)</td></tr>
-  </table>
+  </table></div>
 
   <div class="ccq-box">
     <h4>🔎 Check Your Understanding</h4>
@@ -353,6 +499,7 @@
 </section>
 
 <!-- 5: VOCAB -->
+<!-- SECTION: Vocabulary: Food -->
 <section id="vocab" class="c5">
   <h2 class="sec-title"><span class="tab-num">5</span>Vocabulary: Food</h2>
 
@@ -397,6 +544,7 @@
 </section>
 
 <!-- 6: PRACTICE -->
+<!-- SECTION: Practice Zone -->
 <section id="practice" class="c6">
   <h2 class="sec-title"><span class="tab-num">6</span>Practice Zone</h2>
 
@@ -425,6 +573,7 @@
 </section>
 
 <!-- 7: ERROR CLINIC -->
+<!-- SECTION: Error Clinic -->
 <section id="errorclinic" class="c7">
   <h2 class="sec-title"><span class="tab-num">7</span>Error Clinic</h2>
   <p>Read each sentence. Some have mistakes — fix them. <b>One sentence is already correct — do not "fix" it if it isn't broken.</b></p>
@@ -440,6 +589,7 @@
 </section>
 
 <!-- 8: WRITING -->
+<!-- SECTION: Your Turn: Writing Task -->
 <section id="writing" class="c8">
   <h2 class="sec-title"><span class="tab-num">8</span>Your Turn: Writing Task</h2>
   <p>Write a short restaurant conversation (<b>50–70 words</b>) between a waiter and a customer. Use at least <b>2 countable</b> and <b>2 uncountable</b> nouns, <b>some/any</b>, and both <b>like</b> and <b>would like</b>. Remember to punctuate your dialogue correctly (capital letters, question marks, commas).</p>
@@ -448,7 +598,84 @@
   <div class="notice-q" style="margin-top:14px;"><b>Self-check before you submit:</b> Did you use "some" for positives/offers and "any" for negatives/questions? Did you keep uncountable nouns singular (no "-s")? Did every question end with a question mark?</div>
 </section>
 
+
+<!-- SECTION: Speaking Practice -->
+<section id="speaking">
+  <h2 class="sec-title"><span class="tab-num" style="background:var(--blue)">&#128483;</span>Speaking Practice</h2>
+  <p class="section-intro">At Pablo's housewarming, everyone talks about food: what they like, and what they would like right now. Two little words &mdash; <em>like</em> and <em>'d like</em> &mdash; and a big difference. Voice memo app ready!</p>
+
+  <div class="speak-card">
+    <span class="speak-type">Roleplay scenario</span>
+    <h3>What would you like?</h3>
+    <p><strong>Role A &mdash; Host (like Pablo):</strong> Offer food and drinks: <em>"Would you like some pasta? What would you like to drink?"</em></p>
+    <p><strong>Role B &mdash; Guest:</strong> Answer politely &mdash; accept two things, refuse one: <em>"I'd love some, thank you!" / "Just water for me, please." / "No, thank you &mdash; I'm full!"</em> Then change roles.</p>
+    <div class="speak-how"><strong>How:</strong> With a partner, or both roles yourself; record 2 minutes. <strong>When you listen back, check:</strong> <em>Would you like&hellip;?</em> = offering now; <em>Do you like&hellip;?</em> = always. Don't mix the two questions!</div>
+  </div>
+
+  <div class="speak-card">
+    <span class="speak-type">Sentence challenge</span>
+    <h3>Six foods, one sentence each</h3>
+    <p>Say one TRUE sentence with each food &mdash; do you like it? How often do you eat it? Up to <strong>60 seconds each</strong>:</p>
+    <ul>
+      <li><em>rice</em></li>
+      <li><em>cheese</em></li>
+      <li><em>bread</em></li>
+      <li><em>pasta</em></li>
+      <li><em>meat</em></li>
+      <li><em>sugar</em></li>
+    </ul>
+    <div class="speak-how"><strong>How:</strong> One recording, timer on. <strong>When you listen back, check:</strong> these foods have no plural &mdash; <em>"I eat rice,"</em> never <em>"rices."</em> And with amounts: <em>some rice, a lot of cheese.</em></div>
+  </div>
+
+  <div class="speak-card">
+    <span class="speak-type">Shadowing drill</span>
+    <h3>Copy the party dialogue</h3>
+    <p>Choose 4 lines from this week's dialogue &mdash; two offers and two answers. Read them aloud <strong>three times</strong>:</p>
+    <ul>
+      <li>Slowly and clearly;</li>
+      <li>at normal speed;</li>
+      <li>with a warm party voice &mdash; you're the host!</li>
+    </ul>
+    <div class="speak-how"><strong>How:</strong> Record the third time. <strong>When you listen back, check:</strong> <em>"Would you"</em> melts together in real speech &mdash; <em>"Wouldja like&hellip;?"</em> Now you'll hear it everywhere.</div>
+  </div>
+
+  <div class="tip-box">
+    <h3>Tips: food talk is friend talk</h3>
+    <ul>
+      <li>Learn the golden guest pair: <em>"I'd love some!"</em> and <em>"No, thank you &mdash; I'm full."</em> Kind yes, kind no.</li>
+      <li><em>Some</em> for offers and yes-sentences, <em>any</em> for questions and no-sentences: <em>"Would you like some tea? We don't have any milk."</em></li>
+      <li>Name three dishes from your country in English before the next class &mdash; you WILL be asked about them one day.</li>
+    </ul>
+  </div>
+</section>
+
+
+<!-- SECTION: Listening & Watching -->
+<section id="listening">
+  <h2 class="sec-title"><span class="tab-num" style="background:var(--plum)">&#127911;</span>Listening &amp; Watching</h2>
+  <p class="section-intro">Food English is everywhere &mdash; and it's friendly to beginners. Slow, clear sources with one small task each.</p>
+
+  <div class="media-card">
+    <div class="media-head"><h3>English with Lucy</h3><span class="media-platform">YouTube</span></div>
+    <p><strong>Why this week:</strong> Clear, slow lessons with words on screen &mdash; including food vocabulary and polite offers (<em>would like</em>), this week's exact language.</p>
+    <div class="media-task"><strong>Your task:</strong> Find her lesson on food or ordering. Watch once without subtitles, once with. Write five food words and one polite offer. Then offer three things aloud to an imaginary guest &mdash; record it.</div>
+  </div>
+
+  <div class="media-card">
+    <div class="media-head"><h3>BBC Learning English &mdash; The English We Speak</h3><span class="media-platform">Podcast &middot; YouTube</span></div>
+    <p><strong>Why this week:</strong> Three slow minutes, one phrase per episode &mdash; and English is full of food phrases. Perfect small bites for this week's topic.</p>
+    <div class="media-task"><strong>Your task:</strong> Find an episode with a food phrase. Listen twice, second time with the transcript. Write the phrase and 2 new words. Use the phrase once at Pablo's party &mdash; in one spoken sentence.</div>
+  </div>
+
+  <div class="media-card">
+    <div class="media-head"><h3>Culips ESL Podcast</h3><span class="media-platform">Podcast &middot; culips.com</span></div>
+    <p><strong>Why this week:</strong> Slow, friendly conversation for learners &mdash; with episodes about food, cooking, and favourite dishes. Real people offering, accepting, and refusing food kindly.</p>
+    <div class="media-task"><strong>Your task:</strong> Pick a food episode. Note 3 new words &mdash; and one way the hosts say "yes please" and "no thanks." Copy both aloud, with the same friendly voice.</div>
+  </div>
+</section>
+
 <!-- 9: RESEARCH -->
+<!-- SECTION: Explore More: Build Your Own Independence -->
 <section id="research" class="c9">
   <h2 class="sec-title"><span class="tab-num">9</span>Explore More: Build Your Own Independence</h2>
   <p>Use these tasks to notice this week's language in real English before your next class.</p>
@@ -460,6 +687,7 @@
   </ul>
 </section>
 
+<!-- SECTION: Summary & Self-Check -->
 <section id="summary" class="c9">
   <h2 class="sec-title"><span class="tab-num">✓</span>Summary &amp; Self-Check</h2>
   <div class="summary-grid">
@@ -484,7 +712,22 @@
 
 </div>
 
-<footer>Grade 2 · Week 4 · Food — Flipped Learning Reference · Study this page fully before your next class.</footer>
+<div class="method-note">Grade 2 · Week 4 · Food — Flipped Learning Reference · Study this page fully before your next class.</div>
+
+<!-- SECTION: Footer - Creator & Copyright -->
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p class="footer-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</p>
+    <p class="footer-line">Designed and created for English learners by Bahar Esmaeelzadeh.</p>
+    <p class="footer-links">
+      <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+      <span class="footer-dot">&middot;</span>
+      <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn</a>
+    </p>
+    <p class="footer-note">If you found this helpful, feel free to get in touch.</p>
+  </div>
+</footer>
+
 
 <script>
 window.addEventListener('scroll', function(){
@@ -629,6 +872,35 @@ document.getElementById('writing-box').addEventListener('input', function(){
   el.textContent = count + ' words';
   el.style.color = (count >= 50 && count <= 70) ? '#3d6b3d' : '#5c5346';
 });
+
+/* Site frame (added): contents panel, back-to-top, table scroll hints */
+(function(){
+  var panel=document.getElementById('navPanel'),ov=document.getElementById('navOverlay'),
+      ham=document.getElementById('navHamburger'),closeB=document.getElementById('navClose'),
+      links=document.getElementById('navPanelLinks');
+  document.querySelectorAll('#toc a, .toc a').forEach(function(a){
+    var n=document.createElement('a');
+    n.href=a.getAttribute('href');
+    n.textContent=a.textContent.replace(/^[^A-Za-z]+/,'');
+    links.appendChild(n);
+  });
+  function openP(){panel.classList.add('open');ov.classList.add('open');ham.setAttribute('aria-expanded','true');panel.setAttribute('aria-hidden','false');}
+  function closeP(){panel.classList.remove('open');ov.classList.remove('open');ham.setAttribute('aria-expanded','false');panel.setAttribute('aria-hidden','true');}
+  ham.addEventListener('click',function(){panel.classList.contains('open')?closeP():openP();});
+  closeB.addEventListener('click',closeP);
+  ov.addEventListener('click',closeP);
+  links.addEventListener('click',function(e){if(e.target.tagName==='A')closeP();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeP();});
+  document.getElementById('navTopBtn').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  function hints(){document.querySelectorAll('.table-scroll').forEach(function(w){
+    if(w.scrollWidth>w.clientWidth+2){w.classList.add('has-overflow');}else{w.classList.remove('has-overflow');}
+  });}
+  window.addEventListener('resize',hints);window.addEventListener('load',hints);hints();
+  document.querySelectorAll('.table-scroll').forEach(function(w){
+    w.addEventListener('scroll',function(){if(w.scrollLeft>12)w.classList.remove('has-overflow');},{passive:true});
+  });
+})();
+
 </script>
 
 </body>

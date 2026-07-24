@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,700&display=swap" rel="stylesheet">
 <title>Grade 9 · Week 4 — Disasters &amp; Safety: Regret, Contrast &amp; Consequence</title>
 <style>
 :root{
@@ -24,7 +27,7 @@
   --white:    #FFFFFF;
 }
 *{box-sizing:border-box;margin:0;padding:0;}
-body{background:var(--ash);color:var(--slate);font-family:Cambria,Georgia,serif;font-size:16.5px;line-height:1.78;}
+body{background:var(--ash);color:var(--slate);font-family:'Inter',Arial,sans-serif;font-size:16.5px;line-height:1.78;}
 .wrap{max-width:940px;margin:0 auto;padding:0 24px 80px;}
 .progress-track{position:sticky;top:0;height:4px;background:var(--ash-line);z-index:100;}
 .progress-fill{height:100%;width:0;background:var(--red);transition:width .1s;}
@@ -37,25 +40,25 @@ body{background:var(--ash);color:var(--slate);font-family:Cambria,Georgia,serif;
 .timeline-bar span:nth-child(7n){background:var(--amber);}
 .timeline-bar span:nth-child(11n){background:var(--teal);}
 .masthead-inner{max-width:892px;margin:0 auto;padding-bottom:38px;position:relative;z-index:1;}
-.eyebrow{font-family:Arial,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin:0 0 12px;font-weight:bold;}
-h1.title{font-family:Cambria,Georgia,serif;font-size:34px;line-height:1.12;color:var(--white);margin:0 0 16px;max-width:700px;}
-.masthead-meta{display:flex;gap:28px;flex-wrap:wrap;font-family:Arial,sans-serif;font-size:13px;color:var(--concrete);margin-top:14px;}
+.eyebrow{font-family:'Inter',Arial,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin:0 0 12px;font-weight:bold;}
+h1.title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:34px;line-height:1.12;color:var(--white);margin:0 0 16px;max-width:700px;}
+.masthead-meta{display:flex;gap:28px;flex-wrap:wrap;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--concrete);margin-top:14px;}
 .masthead-meta span{color:var(--white);font-weight:bold;}
 .commission-stamp{position:absolute;right:0;top:0;bottom:0;width:200px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-left:1px solid rgba(255,255,255,.08);padding:0 20px;text-align:center;}
-.commission-stamp p{font-family:Arial,sans-serif;font-size:10px;color:rgba(255,255,255,.35);letter-spacing:.1em;text-transform:uppercase;line-height:1.6;}
+.commission-stamp p{font-family:'Inter',Arial,sans-serif;font-size:10px;color:rgba(255,255,255,.35);letter-spacing:.1em;text-transform:uppercase;line-height:1.6;}
 
 /* TOC */
 .toc{background:var(--white);border-radius:10px;margin-top:0;padding:22px 28px;box-shadow:0 4px 20px rgba(28,37,53,.12);position:relative;z-index:2;}
-.toc h2{font-family:Arial,sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--concrete);margin:0 0 12px;}
+.toc h2{font-family:'Inter',Arial,sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--concrete);margin:0 0 12px;}
 .toc ol{margin:0;padding-left:18px;columns:2;column-gap:32px;font-size:14px;line-height:1.65;}
 .toc li{margin-bottom:5px;}
-.toc a{color:var(--slate-soft);text-decoration:none;font-weight:bold;font-family:Arial,sans-serif;}
+.toc a{color:var(--slate-soft);text-decoration:none;font-weight:bold;font-family:'Inter',Arial,sans-serif;}
 .toc a:hover{color:var(--red);text-decoration:underline;}
 
 /* SECTION HEADERS */
 .tab-section{margin-top:50px;}
 .tab-header{display:flex;align-items:center;gap:14px;margin-bottom:6px;flex-wrap:wrap;}
-.tab-badge{font-family:Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.1em;text-transform:uppercase;border-radius:5px;padding:5px 12px;white-space:nowrap;}
+.tab-badge{font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.1em;text-transform:uppercase;border-radius:5px;padding:5px 12px;white-space:nowrap;}
 .tb-engage{background:var(--slate);color:var(--white);}
 .tb-ctx{background:var(--slate-mid);color:var(--white);}
 .tb-notice{background:var(--red-deep);color:var(--white);}
@@ -67,21 +70,21 @@ h1.title{font-family:Cambria,Georgia,serif;font-size:34px;line-height:1.12;color
 .tb-together{background:var(--red-deep);color:var(--white);}
 .tb-explore{background:#5C3070;color:var(--white);}
 .tb-ref{background:var(--slate);color:var(--white);}
-h2.tab-title{font-family:Cambria,Georgia,serif;font-size:22px;color:var(--slate);}
+h2.tab-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:22px;color:var(--slate);}
 .tab-rule{border:none;border-top:1.5px solid var(--ash-line);margin:12px 0 22px;}
 
 /* CARDS */
 .card{background:var(--white);border-radius:10px;padding:22px 26px;margin-bottom:20px;box-shadow:0 2px 10px rgba(28,37,53,.07);}
-.card h3{font-family:Cambria,serif;font-size:17px;margin:0 0 10px;color:var(--slate);}
+.card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:17px;margin:0 0 10px;color:var(--slate);}
 
 /* REPORT */
 .report{border-radius:10px;overflow:hidden;margin-bottom:22px;box-shadow:0 4px 16px rgba(28,37,53,.12);}
 .report-header{background:var(--slate);padding:14px 24px;}
-.report-header .doc-label{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-bottom:4px;font-family:Arial,sans-serif;}
-.report-header .doc-title{font-size:18px;font-weight:bold;color:var(--white);font-family:Cambria,serif;line-height:1.2;}
-.report-header .doc-meta{font-size:12px;color:var(--concrete);margin-top:5px;font-family:Arial,sans-serif;}
+.report-header .doc-label{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-bottom:4px;font-family:'Inter',Arial,sans-serif;}
+.report-header .doc-title{font-size:18px;font-weight:bold;color:var(--white);font-family:'Playfair Display',Cambria,Georgia,serif;line-height:1.2;}
+.report-header .doc-meta{font-size:12px;color:var(--concrete);margin-top:5px;font-family:'Inter',Arial,sans-serif;}
 .report-body{background:var(--white);padding:26px 30px;}
-.report-section{font-family:Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin:18px 0 8px;border-bottom:1px solid var(--ash-line);padding-bottom:4px;}
+.report-section{font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin:18px 0 8px;border-bottom:1px solid var(--ash-line);padding-bottom:4px;}
 .report-body p{margin:0 0 14px;font-size:15.5px;line-height:1.78;}
 .report-body p:last-child{margin:0;}
 
@@ -93,23 +96,23 @@ h2.tab-title{font-family:Cambria,Georgia,serif;font-size:22px;color:var(--slate)
 
 /* NOTICE */
 .notice-box{background:#FFF8F0;border:2px dashed var(--amber);border-radius:10px;padding:22px 26px;margin-bottom:20px;}
-.notice-box h3{font-family:Cambria,serif;font-size:18px;color:var(--amber-deep);margin:0 0 14px;}
+.notice-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;color:var(--amber-deep);margin:0 0 14px;}
 .notice-q{margin-bottom:14px;padding-left:30px;position:relative;font-size:15.5px;}
-.notice-q::before{content:'?';position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--amber-deep);color:var(--white);font-size:13px;font-weight:bold;text-align:center;line-height:20px;font-family:Arial,sans-serif;}
-.reveal-btn{display:inline-block;margin-top:6px;background:none;border:1px solid var(--amber-deep);color:var(--amber-deep);border-radius:5px;padding:3px 10px;font-size:12px;cursor:pointer;font-family:Arial,sans-serif;transition:all .15s;}
+.notice-q::before{content:'?';position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--amber-deep);color:var(--white);font-size:13px;font-weight:bold;text-align:center;line-height:20px;font-family:'Inter',Arial,sans-serif;}
+.reveal-btn{display:inline-block;margin-top:6px;background:none;border:1px solid var(--amber-deep);color:var(--amber-deep);border-radius:5px;padding:3px 10px;font-size:12px;cursor:pointer;font-family:'Inter',Arial,sans-serif;transition:all .15s;}
 .reveal-btn:hover{background:var(--amber-deep);color:var(--white);}
 .notice-reveal{margin-top:8px;font-size:14px;color:var(--slate-soft);font-style:italic;border-left:3px solid var(--amber-deep);padding-left:10px;display:none;}
 
 /* GRAMMAR BOXES */
 .grammar-box{background:var(--white);border-radius:10px;padding:26px 30px;margin-bottom:24px;box-shadow:0 2px 10px rgba(28,37,53,.07);}
-.grammar-box h3{font-family:Cambria,serif;font-size:21px;margin:0 0 6px;}
+.grammar-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:21px;margin:0 0 6px;}
 .grammar-box h3.red{color:var(--red);}
 .grammar-box h3.amber{color:var(--amber-deep);}
 .grammar-box h3.teal{color:var(--teal);}
-.grammar-sub{font-family:Arial,sans-serif;font-size:14px;color:var(--concrete);margin:0 0 18px;font-style:italic;}
+.grammar-sub{font-family:'Inter',Arial,sans-serif;font-size:14px;color:var(--concrete);margin:0 0 18px;font-style:italic;}
 
 /* TABLES */
-table.rule-table{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:14.5px;font-family:Arial,sans-serif;}
+table.rule-table{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:14.5px;font-family:'Inter',Arial,sans-serif;}
 table.rule-table th{background:var(--slate);color:var(--white);padding:9px 13px;text-align:left;font-size:13px;}
 table.rule-table td{padding:9px 13px;border-bottom:1px solid var(--ash-line);vertical-align:top;}
 table.rule-table tr:nth-child(even) td{background:var(--ash);}
@@ -117,7 +120,7 @@ table.rule-table td em{color:var(--slate-mid);}
 table.rule-table td code{background:var(--ash);border-radius:3px;padding:1px 5px;font-family:'Courier New',monospace;font-size:13px;}
 
 /* MODAL COMPARISON TABLE */
-table.modal-table{width:100%;border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px;margin:16px 0;}
+table.modal-table{width:100%;border-collapse:collapse;font-family:'Inter',Arial,sans-serif;font-size:14px;margin:16px 0;}
 table.modal-table th{padding:10px 14px;text-align:left;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--white);}
 table.modal-table th.red{background:var(--red);}
 table.modal-table th.amber{background:var(--amber-deep);}
@@ -129,9 +132,9 @@ table.modal-table tr:nth-child(even) td{background:var(--ash);}
 /* STRENGTH SCALE */
 .scale-wrap{background:var(--ash);border-radius:8px;padding:16px 20px;margin:14px 0;}
 .scale-bar{height:10px;border-radius:5px;background:linear-gradient(to right,var(--teal),var(--amber),var(--red));margin:8px 0 6px;}
-.scale-labels{display:flex;justify-content:space-between;font-family:Arial,sans-serif;font-size:12px;color:var(--concrete);}
+.scale-labels{display:flex;justify-content:space-between;font-family:'Inter',Arial,sans-serif;font-size:12px;color:var(--concrete);}
 .scale-markers{display:flex;justify-content:space-between;margin-top:4px;}
-.scale-markers span{font-family:Arial,sans-serif;font-size:11px;color:var(--slate);text-align:center;flex:1;}
+.scale-markers span{font-family:'Inter',Arial,sans-serif;font-size:11px;color:var(--slate);text-align:center;flex:1;}
 
 /* CORRELATIVE CARDS */
 .corr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0;}
@@ -140,10 +143,10 @@ table.modal-table tr:nth-child(even) td{background:var(--ash);}
 .corr-card .cc-head.teal{background:var(--teal);}
 .corr-card .cc-head.amber{background:var(--amber-deep);}
 .corr-card .cc-head.red{background:var(--red-deep);}
-.corr-card .cc-phrase{font-family:Cambria,serif;font-size:15px;font-weight:bold;color:var(--white);}
-.corr-card .cc-pron{font-family:Arial,sans-serif;font-size:11px;color:rgba(255,255,255,.7);margin-top:2px;}
+.corr-card .cc-phrase{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:bold;color:var(--white);}
+.corr-card .cc-pron{font-family:'Inter',Arial,sans-serif;font-size:11px;color:rgba(255,255,255,.7);margin-top:2px;}
 .corr-card .cc-body{padding:14px 16px;}
-.corr-card .cc-meaning{font-size:13px;font-weight:bold;color:var(--slate);margin-bottom:8px;font-family:Arial,sans-serif;}
+.corr-card .cc-meaning{font-size:13px;font-weight:bold;color:var(--slate);margin-bottom:8px;font-family:'Inter',Arial,sans-serif;}
 .corr-card .cc-note{font-size:13px;color:var(--concrete);margin-bottom:8px;}
 .corr-card .cc-example{font-size:13.5px;color:var(--slate);font-style:italic;border-left:3px solid var(--amber);padding-left:9px;}
 
@@ -151,12 +154,12 @@ table.modal-table tr:nth-child(even) td{background:var(--ash);}
 .example-row{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;margin-bottom:10px;padding:10px 14px;background:var(--ash);border-radius:8px;}
 .mark.ok{color:var(--teal);font-weight:bold;font-size:18px;}
 .mark.bad{color:var(--red);font-weight:bold;font-size:18px;}
-.gloss{display:block;font-family:Arial,sans-serif;font-size:13px;color:var(--concrete);margin-top:3px;}
-.note{display:block;font-family:Arial,sans-serif;font-size:12.5px;color:var(--red);margin-top:3px;font-weight:bold;}
+.gloss{display:block;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--concrete);margin-top:3px;}
+.note{display:block;font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--red);margin-top:3px;font-weight:bold;}
 
 /* CHIPS */
 .chip-row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;}
-.chip{background:var(--ash);border:1px solid var(--ash-line);border-radius:999px;padding:5px 14px;font-family:Arial,sans-serif;font-size:13.5px;color:var(--slate);}
+.chip{background:var(--ash);border:1px solid var(--ash-line);border-radius:999px;padding:5px 14px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;color:var(--slate);}
 .chip.red{background:var(--red-pale);border-color:var(--red);color:var(--red-deep);}
 .chip.amber{background:var(--amber-pale);border-color:var(--amber-deep);color:var(--amber-deep);}
 .chip.teal{background:var(--teal-pale);border-color:var(--teal);color:var(--teal-deep);}
@@ -167,76 +170,209 @@ table.modal-table tr:nth-child(even) td{background:var(--ash);}
 .vocab-card.red{border-left-color:var(--red);}
 .vocab-card.amber{border-left-color:var(--amber-deep);}
 .vocab-card.teal{border-left-color:var(--teal);}
-.vocab-card .word{font-family:Cambria,serif;font-weight:bold;color:var(--slate);font-size:16px;}
-.vocab-card .pos{font-family:Arial,sans-serif;font-size:11px;color:var(--concrete);text-transform:uppercase;margin-left:6px;}
-.vocab-card .pron{font-family:Arial,sans-serif;font-size:13px;color:var(--concrete);margin-top:3px;}
+.vocab-card .word{font-family:'Playfair Display',Cambria,Georgia,serif;font-weight:bold;color:var(--slate);font-size:16px;}
+.vocab-card .pos{font-family:'Inter',Arial,sans-serif;font-size:11px;color:var(--concrete);text-transform:uppercase;margin-left:6px;}
+.vocab-card .pron{font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--concrete);margin-top:3px;}
 .vocab-card .def{font-size:14px;margin-top:5px;}
-.vocab-card .ex{font-family:Arial,sans-serif;font-size:13px;color:var(--concrete);margin-top:5px;font-style:italic;}
+.vocab-card .ex{font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--concrete);margin-top:5px;font-style:italic;}
 
 /* EXERCISES */
 .exercise{background:var(--white);border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(28,37,53,.07);}
-.ex-label{display:inline-block;font-family:Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;border-radius:4px;padding:3px 10px;margin-bottom:10px;}
+.ex-label{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;border-radius:4px;padding:3px 10px;margin-bottom:10px;}
 .ex-label.red{background:var(--red);color:var(--white);}
 .ex-label.amber{background:var(--amber-deep);color:var(--white);}
 .ex-label.teal{background:var(--teal);color:var(--white);}
 .ex-label.slate{background:var(--slate);color:var(--white);}
-.exercise h4{font-family:Cambria,serif;font-size:18px;margin:0 0 12px;color:var(--slate);}
-.exercise .instr{font-family:Arial,sans-serif;font-size:13.5px;color:var(--concrete);margin-bottom:14px;font-style:italic;}
+.exercise h4{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0 0 12px;color:var(--slate);}
+.exercise .instr{font-family:'Inter',Arial,sans-serif;font-size:13.5px;color:var(--concrete);margin-bottom:14px;font-style:italic;}
 .q-row{display:flex;align-items:baseline;gap:10px;margin-bottom:11px;flex-wrap:wrap;}
-.q-num{font-family:Arial,sans-serif;font-weight:bold;color:var(--red);min-width:22px;}
-.blank-input{border:none;border-bottom:2px solid var(--amber-deep);background:var(--ash);font-family:Cambria,serif;font-size:15px;padding:3px 8px;width:260px;color:var(--slate);}
+.q-num{font-family:'Inter',Arial,sans-serif;font-weight:bold;color:var(--red);min-width:22px;}
+.blank-input{border:none;border-bottom:2px solid var(--amber-deep);background:var(--ash);font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;padding:3px 8px;width:260px;color:var(--slate);}
 .blank-input:focus{outline:none;border-color:var(--teal);}
 .wide-input{width:100%;margin-top:6px;}
-.check-btn{background:var(--slate-mid);color:var(--white);border:none;border-radius:6px;padding:9px 22px;font-family:Arial,sans-serif;font-weight:bold;font-size:14px;cursor:pointer;margin-top:10px;transition:background .15s;}
+.check-btn{background:var(--slate-mid);color:var(--white);border:none;border-radius:6px;padding:9px 22px;font-family:'Inter',Arial,sans-serif;font-weight:bold;font-size:14px;cursor:pointer;margin-top:10px;transition:background .15s;}
 .check-btn:hover{background:var(--slate);}
-.feedback{margin-top:12px;font-family:Arial,sans-serif;font-size:14px;border-radius:6px;padding:10px 14px;display:none;}
+.feedback{margin-top:12px;font-family:'Inter',Arial,sans-serif;font-size:14px;border-radius:6px;padding:10px 14px;display:none;}
 .feedback.show{display:block;}
 .feedback.good{background:var(--teal-pale);color:var(--teal-deep);}
 .feedback.bad{background:var(--red-pale);color:var(--red-deep);}
-textarea.response-box{width:100%;min-height:110px;border-radius:8px;border:2px solid var(--ash-line);padding:12px 14px;font-family:Cambria,serif;font-size:15px;resize:vertical;background:var(--white);color:var(--slate);line-height:1.65;}
+textarea.response-box{width:100%;min-height:110px;border-radius:8px;border:2px solid var(--ash-line);padding:12px 14px;font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;resize:vertical;background:var(--white);color:var(--slate);line-height:1.65;}
 textarea.response-box:focus{outline:none;border-color:var(--teal);}
-.word-count{font-family:Arial,sans-serif;font-size:12px;color:var(--concrete);margin-top:5px;text-align:right;}
+.word-count{font-family:'Inter',Arial,sans-serif;font-size:12px;color:var(--concrete);margin-top:5px;text-align:right;}
 
 /* ACTIVATE BOX */
 .activate-box{background:var(--slate);border-radius:10px;padding:26px 30px;margin-bottom:20px;border-bottom:4px solid var(--amber);}
-.activate-box h3{font-family:Cambria,serif;font-size:20px;color:var(--amber);margin:0 0 12px;}
+.activate-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:20px;color:var(--amber);margin:0 0 12px;}
 .activate-box p{color:#A0B0C0;margin:0 0 10px;font-size:15.5px;}
 
 /* EXPLORE */
 .explore-card{background:#F2EBF8;border:1px solid #D0B0E8;border-radius:10px;padding:22px 26px;margin-bottom:18px;}
-.explore-card h3{font-family:Cambria,serif;font-size:17px;color:#5C3070;margin:0 0 10px;}
-.explore-tag{display:inline-block;font-family:Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;background:#5C3070;color:var(--white);border-radius:4px;padding:3px 9px;margin-bottom:10px;}
+.explore-card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:17px;color:#5C3070;margin:0 0 10px;}
+.explore-tag{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;background:#5C3070;color:var(--white);border-radius:4px;padding:3px 9px;margin-bottom:10px;}
 .explore-card ul{padding-left:20px;margin:10px 0 0;font-size:15px;}
 .explore-card li{margin-bottom:7px;}
 
 /* ANSWER KEY */
 .answer-key{background:var(--white);border-radius:10px;padding:26px 30px;margin-top:48px;border:2px solid var(--amber-deep);box-shadow:0 4px 16px rgba(28,37,53,.10);}
-.ak-title{font-family:Cambria,serif;font-size:22px;color:var(--slate);margin:0 0 6px;}
-.ak-sub{font-family:Arial,sans-serif;font-size:13.5px;color:var(--concrete);margin:0 0 20px;font-style:italic;}
+.ak-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:22px;color:var(--slate);margin:0 0 6px;}
+.ak-sub{font-family:'Inter',Arial,sans-serif;font-size:13.5px;color:var(--concrete);margin:0 0 20px;font-style:italic;}
 .ak-section{margin-bottom:20px;}
-.ak-section h4{font-family:Arial,sans-serif;font-size:13px;font-weight:bold;letter-spacing:.07em;text-transform:uppercase;color:var(--amber-deep);margin:0 0 10px;border-bottom:1px solid var(--ash-line);padding-bottom:6px;}
+.ak-section h4{font-family:'Inter',Arial,sans-serif;font-size:13px;font-weight:bold;letter-spacing:.07em;text-transform:uppercase;color:var(--amber-deep);margin:0 0 10px;border-bottom:1px solid var(--ash-line);padding-bottom:6px;}
 .ak-item{display:grid;grid-template-columns:28px 1fr 1fr;gap:8px;padding:8px 4px;border-bottom:1px solid var(--ash-line);font-size:14px;}
 .ak-item:last-child{border-bottom:none;}
-.an{font-family:Arial,sans-serif;font-weight:bold;color:var(--amber-deep);}
+.an{font-family:'Inter',Arial,sans-serif;font-weight:bold;color:var(--amber-deep);}
 .av{font-weight:bold;color:var(--teal-deep);}
-.anote{font-family:Arial,sans-serif;font-size:13px;color:var(--concrete);font-style:italic;}
+.anote{font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--concrete);font-style:italic;}
 
-table.ref-table{width:100%;border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px;}
+/* INLINE ANSWER PANELS */
+.ak-inline{margin-top:12px;}
+.ak-toggle{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:bold;color:#af5d18;background:transparent;border:1.5px solid #af5d18;border-radius:6px;padding:9px 16px;cursor:pointer;min-height:40px;}
+.ak-toggle:hover{background:#af5d18;color:var(--white);}
+.ak-panel{margin-top:10px;background:var(--white);border:1.5px solid #af5d18;border-radius:8px;padding:12px 16px;}
+.ak-panel .ak-item{font-size:14px;}
+
+table.ref-table{width:100%;border-collapse:collapse;font-family:'Inter',Arial,sans-serif;font-size:14px;}
 table.ref-table th{background:var(--slate);color:var(--white);padding:10px 14px;text-align:left;font-size:13px;}
 table.ref-table td{padding:10px 14px;border-bottom:1px solid var(--ash-line);vertical-align:top;}
 table.ref-table tr:nth-child(even) td{background:var(--ash);}
 
 .wrapup{background:var(--slate);color:var(--white);border-radius:10px;padding:26px 30px;margin-top:40px;border-bottom:4px solid var(--amber);}
-.wrapup h3{font-family:Cambria,serif;color:var(--amber);margin:0 0 12px;font-size:18px;}
+.wrapup h3{font-family:'Playfair Display',Cambria,Georgia,serif;color:var(--amber);margin:0 0 12px;font-size:18px;}
 .wrapup ul{padding-left:20px;margin:0;}
 .wrapup li{margin-bottom:7px;font-size:15px;color:#A0B0C0;}
 
 @media(max-width:600px){h1.title{font-size:24px;}.vocab-grid{grid-template-columns:1fr;}.corr-grid{grid-template-columns:1fr;}.toc ol{columns:1;}.ak-item{grid-template-columns:28px 1fr;}.ak-item .anote{grid-column:2;}}
+
+/* ============================================================
+   SITE FRAME (added): fixed top nav + progress bar, slide-out
+   contents panel with creator branding, sticky section headers,
+   responsive & overflow fixes, footer, speaking/listening cards
+   ============================================================ */
+:root{--navh:52px;}
+html{scroll-behavior:smooth;}
+html{overflow-x:hidden;}
+body{overflow-x:hidden;padding-top:calc(var(--navh) + 4px);}
+[id]{scroll-margin-top:calc(var(--navh) + 20px);}
+img,svg,table{max-width:100%;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{overflow-wrap:break-word;word-break:break-word;}
+.debate-band{margin-left:0;margin-right:0;}
+
+/* Progress bar: fixed, always visible below the nav */
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;z-index:120;}
+
+/* Top navigation bar */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--slate);color:#FFFFFF;display:flex;align-items:center;gap:10px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);}
+.nav-btn{min-width:44px;min-height:44px;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;transition:background .15s;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.75;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+/* Slide-out contents panel */
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:135;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:0;bottom:0;left:0;width:min(330px,88vw);background:#FFFFFF;z-index:140;transform:translateX(-103%);transition:transform .28s ease;display:flex;flex-direction:column;box-shadow:6px 0 28px rgba(0,0,0,.22);}
+.nav-panel.open{transform:translateX(0);}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--concrete);border-bottom:1px solid var(--ash-line);}
+.nav-panel-head .nav-btn{color:var(--slate);font-size:16px;}
+.nav-panel-links{flex:1;overflow-y:auto;padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--slate);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--ash);color:var(--red);}
+/* Branding zone: visually separated from navigation */
+.nav-panel-brand{border-top:2px solid var(--ash-line);background:var(--ash);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--slate);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--concrete);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--red);text-decoration:none;font-weight:600;}
+.nav-panel-brand a:hover{text-decoration:underline;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:11.5px;color:var(--concrete);}
+
+/* Sticky section headers: current section title stays visible */
+.tab-header{position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--ash);padding:10px 0 8px;}
+
+/* Scrollable table wrapper with mobile hint */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;}
+.table-scroll table{max-width:none;}
+.table-scroll.has-overflow{background:linear-gradient(to left,rgba(0,0,0,.12),rgba(0,0,0,0) 26px) right center / 26px 100% no-repeat;}
+.table-scroll.has-overflow::before{content:'scroll \2192';display:block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--concrete);text-align:right;padding:0 6px 4px;}
+
+/* Speaking & Listening sections */
+.tb-speak{background:#188173;color:#FFFFFF;}
+.tb-listen{background:#af5d18;color:#FFFFFF;}
+.section-intro{font-family:'Inter',Arial,sans-serif;font-size:14.5px;color:var(--concrete);margin:0 0 18px;line-height:1.65;}
+.speak-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid #188173;}
+.speak-type{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#188173;margin-bottom:8px;}
+.speak-card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0 0 10px;color:var(--slate);}
+.speak-card p{margin:0 0 10px;}
+.speak-card ul{margin:0 0 10px 20px;padding:0;}
+.speak-card li{margin-bottom:6px;}
+.speak-how{background:var(--ash);border-radius:8px;padding:12px 16px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:12px;}
+.media-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid #af5d18;}
+.media-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px;}
+.media-head h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0;color:var(--slate);}
+.media-platform{font-family:'Inter',Arial,sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#af5d18;}
+.media-card p{margin:0 0 10px;}
+.media-task{border-left:3px solid #af5d18;background:var(--ash);padding:10px 14px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:10px;border-radius:0 8px 8px 0;}
+.tip-box{border:2px dashed #188173;border-radius:10px;padding:18px 22px;background:#FFFFFF;margin-top:6px;}
+.tip-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;margin:0 0 10px;color:#188173;}
+.tip-box ul{margin:0 0 0 20px;padding:0;}
+.tip-box li{margin-bottom:6px;font-size:14.5px;}
+
+/* Footer */
+.site-footer{background:var(--slate);color:#FFFFFF;margin-top:56px;padding:34px 24px 40px;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;opacity:.88;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-links a:hover{border-bottom-color:#FFFFFF;}
+.footer-dot{opacity:.5;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.72;margin:0;}
+
+/* Mobile refinements (375px-safe) */
+@media(max-width:600px){
+  .masthead{padding:34px 20px 28px;}
+  .grammar-box,.card{padding:20px 18px;}
+  .oped-body{padding:20px 18px;}
+  .speak-card,.media-card{padding:18px 16px;}
+  .check-btn,.reveal-btn,.rev-btn,.poll-opt{min-height:44px;}
+  .vs-table{grid-template-columns:1fr;}
+  .vs-divider{display:none;}
+  table.rule-table{font-size:13.5px;}
+  .nav-top{font-size:12px;}
+  .site-footer{padding:28px 18px 34px;}
+}
+
 </style>
 </head>
 <body>
+
+<!-- SECTION: Top Navigation Bar -->
+<header class="nav-bar" id="navBar">
+  <button class="nav-btn nav-hamburger" id="navHamburger" aria-label="Open contents menu" aria-expanded="false">&#9776;</button>
+  <div class="nav-brand">
+    <span class="nav-brand-week">Grade 9 · Week 4</span>
+    <span class="nav-brand-title">Disasters & Safety</span>
+  </div>
+  <button class="nav-btn nav-top" id="navTopBtn" aria-label="Back to top">&#8593; Top</button>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+<aside class="nav-panel" id="navPanel" aria-hidden="true">
+  <div class="nav-panel-head"><span>On this page</span><button class="nav-btn nav-close" id="navClose" aria-label="Close menu">&#10005;</button></div>
+  <nav class="nav-panel-links" id="navPanelLinks"></nav>
+  <!-- Creator & branding section of the menu -->
+  <div class="nav-panel-brand">
+    <div class="brand-name">Bahar Esmaeelzadeh</div>
+    <div class="brand-line">Designed and created for English learners by Bahar Esmaeelzadeh.</div>
+    <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+    <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn &mdash; Bahar Esmaeelzadeh</a>
+    <div class="brand-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</div>
+  </div>
+</aside>
+
 <div class="progress-track"><div class="progress-fill" id="pf"></div></div>
 
+<!-- SECTION: Masthead / Header -->
 <div class="masthead">
   <div class="commission-stamp"><p>UN Disaster<br>Response<br>Review<br>Commission<br>Veldoria 2024</p></div>
   <div class="masthead-inner">
@@ -253,6 +389,7 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
 </div>
 
 <div class="wrap">
+  <!-- SECTION: Table of Contents -->
   <div class="toc">
     <h2>On this page</h2>
     <ol>
@@ -269,14 +406,15 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
       <li><a href="#p3">11. Practice: correlative conjunctions</a></li>
       <li><a href="#vocab">12. Vocabulary: disasters &amp; safety</a></li>
       <li><a href="#vp">13. Practice: vocabulary</a></li>
-      <li><a href="#together">14. Putting it together</a></li>
-      <li><a href="#explore">15. Explore on your own</a></li>
-      <li><a href="#ref">16. Quick reference</a></li>
-      <li><a href="#ak">17. Answer key</a></li>
+      <li><a href="#speaking">14. Speaking practice</a></li>
+      <li><a href="#together">15. Putting it together</a></li>
+      <li><a href="#listening">16. Listening &amp; watching</a></li>
+      <li><a href="#explore">17. Explore on your own</a></li>
+      <li><a href="#ref">18. Quick reference</a></li>
     </ol>
   </div>
 
-  <!-- 1. ENGAGE -->
+  <!-- SECTION: What went wrong? -->
   <div class="tab-section" id="engage">
     <div class="tab-header"><span class="tab-badge tb-engage">ENGAGE</span><h2 class="tab-title">What went wrong?</h2></div>
     <hr class="tab-rule">
@@ -286,7 +424,7 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
       <p>1. What are the first three things a government or emergency service should do in the immediate hours after a disaster?</p>
       <p>2. What kinds of mistakes do disaster responses typically involve — too slow, poor communication, lack of resources, wrong priorities?</p>
       <p>3. When disaster investigators write their reports afterwards, what kind of language do they use to describe what went wrong? Think: are they describing facts, or are they making judgements about what was right or wrong?</p>
-      <p style="margin-top:12px;font-family:Arial,sans-serif;font-size:14px;color:var(--concrete);font-style:italic;">Keep these questions in mind as you read the commission report below.</p>
+      <p style="margin-top:12px;font-family:'Inter',Arial,sans-serif;font-size:14px;color:var(--concrete);font-style:italic;">Keep these questions in mind as you read the commission report below.</p>
     </div>
     <div class="card">
       <h3>Colour code for this week</h3>
@@ -294,7 +432,7 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
     </div>
   </div>
 
-  <!-- 2. CONTEXT -->
+  <!-- SECTION: Read first: the Veldoria Commission Report -->
   <div class="tab-section" id="ctx">
     <div class="tab-header"><span class="tab-badge tb-ctx">CONTEXT</span><h2 class="tab-title">Read first: the Veldoria Commission Report</h2></div>
     <hr class="tab-rule">
@@ -333,7 +471,7 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
     </div>
   </div>
 
-  <!-- 3. NOTICE: PERFECT MODALS -->
+  <!-- SECTION: Look at the red phrases — what are they expressing? -->
   <div class="tab-section" id="nd1">
     <div class="tab-header"><span class="tab-badge tb-notice">NOTICE &amp; DISCOVER</span><h2 class="tab-title">Look at the red phrases — what are they expressing?</h2></div>
     <hr class="tab-rule">
@@ -363,7 +501,7 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
     </div>
   </div>
 
-  <!-- 4. STUDY: PERFECT MODALS -->
+  <!-- SECTION: Perfect Modals — Advice & Regret -->
   <div class="tab-section" id="s1">
     <div class="tab-header"><span class="tab-badge tb-study-red">STUDY</span><h2 class="tab-title">Perfect Modals — Advice &amp; Regret</h2></div>
     <hr class="tab-rule">
@@ -372,18 +510,18 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
       <p class="grammar-sub">Modal + have + past participle. Used to talk about past situations that did not happen — expressing what was possible, advisable, or wrong. A key feature of formal reports, retrospective analysis, and expressing regret.</p>
 
       <p><strong>Form — all three:</strong></p>
-      <table class="rule-table">
+      <div class="table-scroll"><table class="rule-table">
         <tr><th>Form</th><th>Structure</th><th>Example</th></tr>
         <tr><td>Affirmative</td><td>modal + have + past participle</td><td><em>"The government <span class="hl-red">should have issued</span> warnings earlier."</em></td></tr>
         <tr><td>Negative</td><td>modal + not + have + past participle</td><td><em>"Construction <span class="hl-red">should not have been permitted</span> in the flood plain."</em></td></tr>
         <tr><td>Question</td><td>Modal + subject + have + past participle?</td><td><em>"<span class="hl-red">Could the levees have been reinforced</span> in time?"</em></td></tr>
         <tr><td>With passive</td><td>modal + have + been + past participle</td><td><em>"Response times <span class="hl-red">might have been reduced</span> by 50%."</em></td></tr>
         <tr><td>Inverted conditional</td><td>Had + subject + past participle, … modal + have…</td><td><em>"<span class="hl-red">Had the alert been issued</span> earlier, lives <span class="hl-red">could have been saved</span>."</em></td></tr>
-      </table>
+      </table></div>
 
       <p style="margin-top:20px;"><strong>The three modals — meaning and strength:</strong></p>
       <div class="scale-wrap">
-        <p style="font-family:Arial,sans-serif;font-size:13px;color:var(--concrete);margin-bottom:4px;">Strength of certainty / moral force:</p>
+        <p style="font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--concrete);margin-bottom:4px;">Strength of certainty / moral force:</p>
         <div class="scale-bar"></div>
         <div class="scale-markers">
           <span>might have<br><em style="color:var(--teal-deep);">speculative /<br>weakest</em></span>
@@ -392,7 +530,7 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
         </div>
       </div>
 
-      <table class="modal-table" style="margin-top:18px;">
+      <div class="table-scroll"><table class="modal-table" style="margin-top:18px;">
         <tr>
           <th class="slate">Modal</th>
           <th class="red">Should have</th>
@@ -429,7 +567,7 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
           <td>Common in analytical writing — counterfactuals, alternatives</td>
           <td>Less frequent than could have — often in hedged or speculative contexts</td>
         </tr>
-      </table>
+      </table></div>
 
       <p style="margin-top:20px;"><strong>Common C1 errors:</strong></p>
       <div class="example-row"><span class="mark bad">✗</span><span><em>The government should have issue the evacuation order.</em><span class="note">WRONG — needs past participle: "should have issued." Never base form after "have."</span></span></div>
@@ -440,7 +578,7 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
     </div>
   </div>
 
-  <!-- 5. PRACTICE: PERFECT MODALS -->
+  <!-- SECTION: Try it: Perfect Modals -->
   <div class="tab-section" id="p1">
     <div class="tab-header"><span class="tab-badge tb-practice">PRACTICE</span><h2 class="tab-title">Try it: Perfect Modals</h2></div>
     <hr class="tab-rule">
@@ -461,6 +599,18 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
       <input type="text" class="blank-input wide-input" id="e1f" data-answer="might have evacuated" placeholder="result clause…" style="margin-top:6px;">
       <button class="check-btn" onclick="checkEx1()">Check my answers</button>
       <div class="feedback" id="fb-ex1"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">should have been reinforced</span><span class="anote">Passive perfect modal: should + have + been + past participle. The agent is omitted (formal report style).</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">could have saved</span><span class="anote">Active perfect modal: could + have + saved. Unrealised possibility — the systems had the capacity but weren't operational.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">should not have been permitted</span><span class="anote">Negative passive perfect modal: should + not + have + been + past participle. Something happened that was wrong — it was permitted but shouldn't have been.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">might have been avoided</span><span class="anote">Speculative passive perfect modal: might + have + been + avoided. Hedged — the report doesn't claim certainty, only possibility.</span></div>
+      <div class="ak-item"><span class="an">5a.</span><span class="av">Had the plain-language alert been issued (earlier)</span><span class="anote">Inverted third conditional: Had + subject + been + past participle. Replaces "If the alert had been issued." No comma between "had" and "the alert."</span></div>
+      <div class="ak-item"><span class="an">5b.</span><span class="av">might have evacuated</span><span class="anote">Result clause with hedged perfect modal. "Could have evacuated" also acceptable — slightly more confident about the possibility.</span></div>
+    
+        </div>
+      </div>
     </div>
 
     <div class="exercise">
@@ -477,6 +627,16 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
       <input type="text" class="blank-input wide-input" id="e2d" data-answer="could have|should have" placeholder="modal…">
       <button class="check-btn" onclick="checkEx2()">Check my answers</button>
       <div class="feedback" id="fb-ex2"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">should have</span><span class="anote">Strong moral criticism — the government had a duty to issue the alert and failed. "Should have" is the only appropriate modal for strong, clear-cut criticism of a failure of duty.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">might have / could have</span><span class="anote">Both acceptable. "Might have anticipated" = speculative — we're not sure they could have. "Could have anticipated" = it was within their capacity to notice. The report uses "might have" because it's hedging the claim about the engineers' foresight.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">could have</span><span class="anote">Unrealised possibility stated as feasible fact — the report says "as recommended" which confirms the pre-positioning was achievable. "Could have" = it was possible to achieve this. "Should have" would also work if the report is being critical of the decision not to do it.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">could have / should have</span><span class="anote">"Could have planned differently" = I had the capacity/opportunity. "Should have planned differently" = it was the right thing to do and I regret not doing it. Both grammatically correct — the emotional weight differs.</span></div>
+    
+        </div>
+      </div>
     </div>
 
     <div class="exercise">
@@ -492,10 +652,20 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
       <input type="text" class="blank-input wide-input" id="e3d" data-answer="had the levees been maintained properly the flooding would have been far less severe" placeholder="corrected…">
       <button class="check-btn" onclick="checkEx3()">Check my answers</button>
       <div class="feedback" id="fb-ex3"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">should have taken</span><span class="anote">"Take" → "taken" — past participle required after "have." Never base form.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">could have arrived</span><span class="anote">Missing "have" — "could arrived" is wrong. Full structure: modal + HAVE + past participle.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">might not have been approved</span><span class="anote">"Might have not" → "might not have" — the negation "not" comes immediately after the modal, before "have." Never split modal from "not have."</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">would have been</span><span class="anote">Missing "have" — "would been" is wrong. Full structure in conditional result clause: would + HAVE + been + adjective.</span></div>
+    
+        </div>
+      </div>
     </div>
   </div>
 
-  <!-- 6. NOTICE: AS...AS -->
+  <!-- SECTION: Look at the amber phrases — what is being compared? -->
   <div class="tab-section" id="nd2">
     <div class="tab-header"><span class="tab-badge tb-notice">NOTICE &amp; DISCOVER</span><h2 class="tab-title">Look at the amber phrases — what is being compared?</h2></div>
     <hr class="tab-rule">
@@ -515,7 +685,7 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
     </div>
   </div>
 
-  <!-- 7. STUDY: AS...AS -->
+  <!-- SECTION: As…as — Extended Uses at C1 -->
   <div class="tab-section" id="s2">
     <div class="tab-header"><span class="tab-badge tb-study-amber">STUDY</span><h2 class="tab-title">As…as — Extended Uses at C1</h2></div>
     <hr class="tab-rule">
@@ -524,33 +694,33 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
       <p class="grammar-sub">At B1/B2, as…as is taught as a simple equality comparison: "as tall as." At C1, the structure is used in five more sophisticated patterns — all common in formal writing, analysis, and critical commentary.</p>
 
       <p><strong>1. Basic equality comparison</strong> (review)</p>
-      <table class="rule-table">
+      <div class="table-scroll"><table class="rule-table">
         <tr><th>Structure</th><th>Example</th><th>Note</th></tr>
         <tr><td>as + adj/adv + as</td><td><em>"The 2024 floods were <span class="hl-amber">as severe as</span> those of 1998."</em></td><td>Same degree; both sides compared on the same quality.</td></tr>
         <tr><td>as much/many … as</td><td><em>"Twice <span class="hl-amber">as many</span> districts were affected <span class="hl-amber">as</span> in 2018."</em></td><td>Quantity comparison: as many / as much / as few / as little.</td></tr>
-      </table>
+      </table></div>
 
       <p style="margin-top:18px;"><strong>2. Negative comparison — not as…as</strong></p>
-      <table class="rule-table">
+      <div class="table-scroll"><table class="rule-table">
         <tr><th>Structure</th><th>Example</th><th>Meaning</th></tr>
         <tr><td>not as + adj + as</td><td><em>"The human cost was <span class="hl-amber">not as low as</span> it could have been."</em></td><td>Less than expected / below the stated standard. = the cost was higher than it should have been.</td></tr>
         <tr><td>not as + adj + as + expected/required</td><td><em>"Public warnings were <span class="hl-amber">not as clear as</span> international standards require."</em></td><td>Failed to meet a standard or expectation.</td></tr>
-      </table>
+      </table></div>
 
       <p style="margin-top:18px;"><strong>3. Intensifying uses — as…as possible / as…as ever</strong></p>
-      <table class="rule-table">
+      <div class="table-scroll"><table class="rule-table">
         <tr><th>Structure</th><th>Example</th><th>Meaning</th></tr>
         <tr><td>as + adj/adv + as possible</td><td><em>"The alert was issued <span class="hl-amber">as late as possible</span> given the rate of water rise."</em></td><td>At the maximum possible degree — often carries a critical implication.</td></tr>
         <tr><td>as + adj + as any / as ever</td><td><em>"The response was <span class="hl-amber">as chaotic as</span> any this commission has reviewed."</em></td><td>Superlative-style: at least as bad/good as the worst/best known case.</td></tr>
         <tr><td>as…as ever</td><td><em>"The need for preparedness funding is <span class="hl-amber">as urgent as ever</span>."</em></td><td>Continues to be at the same high degree — implies it hasn't improved.</td></tr>
-      </table>
+      </table></div>
 
       <p style="margin-top:18px;"><strong>4. As…as with modal verbs — counterfactual comparisons</strong></p>
-      <table class="rule-table">
+      <div class="table-scroll"><table class="rule-table">
         <tr><th>Structure</th><th>Example</th><th>Use</th></tr>
         <tr><td>not as + adj + as + it could/should have been</td><td><em>"The response was <span class="hl-amber">not as coordinated as</span> it should have been."</em></td><td>Criticism: it fell short of what was possible or required.</td></tr>
         <tr><td>as + adj + as + it would have been (if…)</td><td><em>"The damage would have been <span class="hl-amber">as bad as</span> 1998 had the levees not held."</em></td><td>Counterfactual comparison in hypothetical context.</td></tr>
-      </table>
+      </table></div>
 
       <p style="margin-top:18px;"><strong>5. Fixed expressions with as…as (corpus-frequent)</strong></p>
       <div class="chip-row">
@@ -569,7 +739,7 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
     </div>
   </div>
 
-  <!-- 8. PRACTICE: AS...AS -->
+  <!-- SECTION: Try it: As…as -->
   <div class="tab-section" id="p2">
     <div class="tab-header"><span class="tab-badge tb-practice">PRACTICE</span><h2 class="tab-title">Try it: As…as</h2></div>
     <hr class="tab-rule">
@@ -588,6 +758,17 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
       <input type="text" class="blank-input wide-input" id="e4e" data-answer="as urgent as ever|as important as ever|as pressing as ever" placeholder="as … as ever…">
       <button class="check-btn" onclick="checkEx4()">Check my answers</button>
       <div class="feedback" id="fb-ex4"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">as low as</span><span class="anote">Negative comparison: the death toll was not as low as it should have been = it was higher than it should have been. The adjective "low" (not "high") because the standard being compared to is the ideal (lower deaths).</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">as quickly as possible / as soon as possible</span><span class="anote">Intensifying as…as possible. "Quickly" (adverb) modifies deploy. Also acceptable: "as fast as possible."</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">as accurate as</span><span class="anote">Basic equality comparison. "As accurate as the 2022 model" = same level of accuracy.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">not as clear as / not as effective as</span><span class="anote">Negative comparison against a standard ("required by protocol"). "Not as clear as required" = fell short of the required standard.</span></div>
+      <div class="ak-item"><span class="an">5.</span><span class="av">as urgent as ever / as pressing as ever</span><span class="anote">"As…as ever" = the urgency hasn't diminished; it remains at the same high level. Often carries the implication that insufficient progress has been made.</span></div>
+    
+        </div>
+      </div>
     </div>
 
     <div class="exercise">
@@ -601,10 +782,19 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
       <input type="text" class="blank-input wide-input" id="e5c" data-answer="the commission recommends deploying search teams as quickly as possible|as soon as possible" placeholder="as … as possible…">
       <button class="check-btn" onclick="checkEx5()">Check my answers</button>
       <div class="feedback" id="fb-ex5"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">as destructive as any (flood) in Veldoria's recent history</span><span class="anote">"More destructive than any other" → "as destructive as any" — the superlative-style as…as construction.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">the response was not as effective as required / not as good as the required standard</span><span class="anote">"Fell short of the required standard" → "not as [adjective] as required." Several adjectives possible: effective, adequate, coordinated, professional.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">as quickly / soon as possible</span><span class="anote">"Without any delay" → "as quickly/soon as possible." The phrase "as soon as possible" is so frequent it has become a fixed expression (ASAP).</span></div>
+    
+        </div>
+      </div>
     </div>
   </div>
 
-  <!-- 9. NOTICE: CORRELATIVE CONJUNCTIONS -->
+  <!-- SECTION: Look at the teal phrases — two halves, one idea -->
   <div class="tab-section" id="nd3">
     <div class="tab-header"><span class="tab-badge tb-notice">NOTICE &amp; DISCOVER</span><h2 class="tab-title">Look at the teal phrases — two halves, one idea</h2></div>
     <hr class="tab-rule">
@@ -628,7 +818,7 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
     </div>
   </div>
 
-  <!-- 10. STUDY: CORRELATIVE CONJUNCTIONS -->
+  <!-- SECTION: Correlative Conjunctions -->
   <div class="tab-section" id="s3">
     <div class="tab-header"><span class="tab-badge tb-study-teal">STUDY</span><h2 class="tab-title">Correlative Conjunctions</h2></div>
     <hr class="tab-rule">
@@ -675,21 +865,21 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
       <p style="margin-top:20px;"><strong>Critical grammar: inversion after "not only"</strong></p>
       <div class="card" style="background:var(--red-pale);border-left:4px solid var(--red);margin:0 0 16px;">
         <p>When "not only" appears at the start of a clause, the subject and auxiliary verb invert — like in a question. This is the most common error students make with this structure.</p>
-        <table class="rule-table">
+        <div class="table-scroll"><table class="rule-table">
           <tr><th>Without inversion (mid-sentence)</th><th>With inversion (sentence-initial)</th></tr>
           <tr><td><em>"The response was not only slow <span class="hl-teal">but also</span> poorly coordinated."</em> — no inversion when "not only" is mid-clause</td><td><em>"<span class="hl-teal">Not only was</span> the response slow, but it was also poorly coordinated."</em> — inversion when "not only" opens the clause</td></tr>
           <tr><td><em>"The agency not only failed to communicate but also failed to act."</em></td><td><em>"<span class="hl-teal">Not only did</span> the agency fail to communicate, but it also failed to act."</em></td></tr>
-        </table>
-        <p style="margin-top:10px;font-family:Arial,sans-serif;font-size:13.5px;"><strong>Inversion rule:</strong> auxiliary verb (is/was/did/had/will) + subject. If no auxiliary, use "do/does/did": "Not only did they fail…" (not "Not only they failed…")</p>
+        </table></div>
+        <p style="margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;"><strong>Inversion rule:</strong> auxiliary verb (is/was/did/had/will) + subject. If no auxiliary, use "do/does/did": "Not only did they fail…" (not "Not only they failed…")</p>
       </div>
 
       <p><strong>Agreement rules:</strong></p>
-      <table class="rule-table">
+      <div class="table-scroll"><table class="rule-table">
         <tr><th>Structure</th><th>Agreement</th><th>Example</th></tr>
         <tr><td><strong>Both…and</strong> (two subjects)</td><td>Plural verb</td><td><em>"<span class="hl-teal">Both the levees and the road network</span> <strong>were</strong> compromised."</em></td></tr>
         <tr><td><strong>Neither…nor</strong> (two subjects)</td><td>Verb agrees with nearer subject (proximity)</td><td><em>"<span class="hl-teal">Neither the minister nor the officials</span> <strong>were</strong> available." / "Neither the officials nor the minister <strong>was</strong> available."</em></td></tr>
         <tr><td><strong>Not only…but also</strong></td><td>Verb agrees with its own subject normally</td><td><em>"<span class="hl-teal">Not only were the levees damaged, but the roads were also blocked.</span>"</em></td></tr>
-      </table>
+      </table></div>
 
       <p style="margin-top:18px;"><strong>Parallel structure — the key requirement:</strong></p>
       <p>Both halves of a correlative conjunction must be grammatically parallel — the same part of speech on each side.</p>
@@ -699,7 +889,7 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
     </div>
   </div>
 
-  <!-- 11. PRACTICE: CORRELATIVE CONJUNCTIONS -->
+  <!-- SECTION: Try it: Correlative Conjunctions -->
   <div class="tab-section" id="p3">
     <div class="tab-header"><span class="tab-badge tb-practice">PRACTICE</span><h2 class="tab-title">Try it: Correlative Conjunctions</h2></div>
     <hr class="tab-rule">
@@ -716,6 +906,16 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
       <input type="text" class="blank-input wide-input" id="e6d" data-answer="both…and|both the technical failures and the communication failures could be addressed" placeholder="both … and…">
       <button class="check-btn" onclick="checkEx6()">Check my answers</button>
       <div class="feedback" id="fb-ex6"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">Neither the levees nor the emergency shelters were adequate…</span><span class="anote">Neither…nor for exclusion — both were inadequate. Verb "were" agrees with the nearer subject "the emergency shelters" (plural).</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">Both the government's underfunding… and the failure to update the flood model contributed…</span><span class="anote">Both…and for inclusion. Verb "contributed" is plural (both = two subjects). Note parallel structure: noun phrase + noun phrase.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">Not only did the delay cost lives, but it also caused…</span><span class="anote">Inversion required: "Not only DID the delay cost" — auxiliary "did" inverted before subject. "Also" appears in the second clause after the subject.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">Both the technical failures and the communication failures could be addressed…</span><span class="anote">Both…and — plural subject takes plural verb "could be addressed."</span></div>
+    
+        </div>
+      </div>
     </div>
 
     <div class="exercise">
@@ -729,6 +929,15 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
       <input type="text" class="blank-input wide-input" id="e7c" data-answer="not only did the government fail to prepare but it also failed to respond adequately|not only did it fail to prepare but also to respond adequately" placeholder="Not only did…">
       <button class="check-btn" onclick="checkEx7()">Check my answers</button>
       <div class="feedback" id="fb-ex7"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">Not only was the flood modelling outdated, but the evacuation routes were also blocked.</span><span class="anote">Inversion: "Not only WAS the flood modelling outdated" (was + subject). "Also" in the second clause, after "were."</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">Not only did the warning come too late, but it was also written in language most residents couldn't understand.</span><span class="anote">Inversion with "did": "Not only DID the warning come" — auxiliary "did" before subject "the warning."</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">Not only did the government fail to prepare, but it also failed to respond adequately.</span><span class="anote">"Did" inversion. Both clauses must be grammatically parallel: "fail to prepare" / "fail to respond."</span></div>
+    
+        </div>
+      </div>
     </div>
 
     <div class="exercise">
@@ -742,10 +951,19 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
       <input type="text" class="blank-input wide-input" id="e8c" data-answer="the report criticises both the failure to warn residents early and the overcrowding of shelters|both failing to warn residents early and overcrowding the shelters" placeholder="corrected (parallel structure)…">
       <button class="check-btn" onclick="checkEx8()">Check my answers</button>
       <div class="feedback" id="fb-ex8"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">Not only did the agency fail to respond, but it also didn't communicate…</span><span class="anote">Missing inversion: "Not only DID the agency fail" — not "Not only the agency failed." Inversion is obligatory when "not only" opens the clause.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">Neither the minister nor the officials were available…</span><span class="anote">Proximity agreement: verb agrees with the nearer subject "the officials" (plural) → "were," not "was."</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">…both the failure to warn residents early and the overcrowding of shelters / both failing to warn residents early and overcrowding the shelters</span><span class="anote">Parallel structure: "failing to warn residents" (gerund) ≠ "that the shelters were overcrowded" (that-clause). Both sides must use the same grammatical form: either both gerunds or both noun phrases.</span></div>
+    
+        </div>
+      </div>
     </div>
   </div>
 
-  <!-- 12. VOCABULARY -->
+  <!-- SECTION: Natural Disasters & Safety -->
   <div class="tab-section" id="vocab">
     <div class="tab-header"><span class="tab-badge tb-vocab">VOCABULARY</span><h2 class="tab-title">Natural Disasters &amp; Safety</h2></div>
     <hr class="tab-rule">
@@ -779,14 +997,14 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
 
     <div class="card">
       <h3>Word family — DISASTER</h3>
-      <table class="rule-table">
+      <div class="table-scroll"><table class="rule-table">
         <tr><th>Form</th><th>Word</th><th>Example</th></tr>
         <tr><td>Noun</td><td>disaster · catastrophe · calamity</td><td><em>"The Meridian floods were the worst disaster in Veldoria in a generation."</em></td></tr>
         <tr><td>Adjective</td><td>disastrous · catastrophic · calamitous</td><td><em>"The miscalculation proved catastrophically optimistic."</em></td></tr>
         <tr><td>Adverb</td><td>disastrously · catastrophically</td><td><em>"The response was disastrously slow in the first six hours."</em></td></tr>
         <tr><td>Verb</td><td>devastate · wreak havoc · ravage</td><td><em>"The floods devastated the northern districts of the Meridian Basin."</em></td></tr>
         <tr><td>Related noun</td><td>devastation · havoc · ruin</td><td><em>"The scale of the devastation was not as bad as 1998 — but only barely."</em></td></tr>
-      </table>
+      </table></div>
     </div>
 
     <div class="card">
@@ -807,7 +1025,7 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
     </div>
   </div>
 
-  <!-- 13. VOCAB PRACTICE -->
+  <!-- SECTION: Try it: vocabulary -->
   <div class="tab-section" id="vp">
     <div class="tab-header"><span class="tab-badge tb-vocab">PRACTICE</span><h2 class="tab-title">Try it: vocabulary</h2></div>
     <hr class="tab-rule">
@@ -831,6 +1049,19 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
       <input type="text" class="blank-input wide-input" id="e9g" data-answer="first responders" placeholder="phrase…">
       <button class="check-btn" onclick="checkEx9()">Check my answers</button>
       <div class="feedback" id="fb-ex9"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">levee</span><span class="anote">The levee breach = the moment the embankment fails and water breaks through.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">early warning system</span><span class="anote">The technical infrastructure that should detect hazards and alert populations — central to the Veldoria failures.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">triage</span><span class="anote">Medical/disaster sorting — allocating scarce resources to highest-priority needs first.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">contingency plan</span><span class="anote">A plan prepared for a specific possible future scenario — absent from Veldoria's planning for compound road/flood events.</span></div>
+      <div class="ak-item"><span class="an">5.</span><span class="av">displacement</span><span class="anote">84,000 residents were forced from their homes — an internally displaced persons (IDPs) situation.</span></div>
+      <div class="ak-item"><span class="an">6.</span><span class="av">mitigation</span><span class="anote">Long-term risk reduction — engineering, land-use planning, reforestation — distinct from preparedness (ready for a specific event).</span></div>
+      <div class="ak-item"><span class="an">7.</span><span class="av">first responders</span><span class="anote">Emergency services who arrive first — underfunded, under-equipped, and poorly coordinated in the Veldoria case.</span></div>
+    
+        </div>
+      </div>
     </div>
 
     <div class="exercise">
@@ -849,6 +1080,51 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
   </div>
 
   <!-- 14. PUTTING IT TOGETHER -->
+
+  <!-- SECTION: Speaking Practice -->
+  <div class="tab-section" id="speaking">
+    <div class="tab-header"><span class="tab-badge tb-speak">SPEAKING PRACTICE</span><h2 class="tab-title">Regret, contrast &mdash; spoken</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">Commissions present their findings out loud; survivors retell what happened; officials answer for what should have been done. These tasks put this week's perfect modals, <em>as&hellip;as</em> structures, and disaster vocabulary under mild spoken pressure. Use your phone's voice memo app.</p>
+
+    <div class="speak-card">
+      <span class="speak-type">Retell task</span>
+      <h3>Present the Commission's findings</h3>
+      <p>Re-read the Veldoria Commission report in the Context section. Then close it and, from memory, present its key findings aloud in <strong>90 seconds</strong> &mdash; as if you were the Commission chair at a press conference. Build your presentation around perfect modals: <em>what should have been done, what could have been prevented, what needn't have happened.</em></p>
+      <div class="speak-how"><strong>How:</strong> Record without looking at the text. <strong>When you listen back, count:</strong> your perfect modals &mdash; and check each one has the full form (<em>should have been issued</em>, not <em>should been issued</em>). Weak forms are fine (<em>should've</em>); missing pieces are not.</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Timed monologue</span>
+      <h3>The near miss</h3>
+      <p>Set a timer for <strong>2 minutes</strong>. Speak without stopping about <em>a time when something went wrong &mdash; or nearly went wrong &mdash; for you, your city, or your country, and what should have been done differently.</em> A storm, a missed flight, a public failure &mdash; any scale works.</p>
+      <p>Try to use at least three items from this week's word set: <em>evacuation, early warning system, mitigation, contingency plan, risk assessment, resilience.</em></p>
+      <div class="speak-how"><strong>How:</strong> Record it; don't stop to self-correct. <strong>When you listen back, note:</strong> where you paused or searched for a word, and whether your regret language was varied &mdash; or whether every sentence began with <em>"They should have&hellip;"</em>. Re-record once, deliberately varying the openings.</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Describe &amp; compare</span>
+      <h3>Two responses, one storm</h3>
+      <p>Imagine two neighbouring towns hit by the same flood. Town A had a contingency plan, drills, and a working early warning system; Town B had none of these. Speak for <strong>90 seconds</strong> comparing the two responses using this week's <em>as&hellip;as</em> structures:</p>
+      <ul>
+        <li><em>"Town B's response was nowhere near as fast as&hellip;"</em></li>
+        <li><em>"The damage was twice as severe as&hellip;"</em></li>
+        <li><em>"Not so much a failure of resources as a failure of planning&hellip;"</em></li>
+      </ul>
+      <div class="speak-how"><strong>How:</strong> Record it. <strong>When you listen back, check:</strong> Did each comparison keep both halves of the structure (<em>as + adjective + as</em>)? Did you also manage one correlative pair &mdash; <em>not only&hellip; but also&hellip;</em> or <em>neither&hellip; nor&hellip;</em>?</div>
+    </div>
+
+    <div class="tip-box">
+      <h3>Technique: the pause is not the enemy</h3>
+      <ul>
+        <li>Under time pressure, learners rush and drop modal pieces (<em>"should have been"</em> &rarr; <em>"should be"</em>). A one-second pause before a complex form is invisible to listeners &mdash; and saves the grammar.</li>
+        <li>Perfect modals carry stress on the main verb: <em>should have <strong>WARNED</strong></em>, <em>could have been pre<strong>VEN</strong>ted</em>. Say the recording back with exaggerated stress once.</li>
+        <li>Retelling from memory always loses details &mdash; that's the point. Retell what the report <em>argued</em>, not every number it contained.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- SECTION: Write a commission recommendation paragraph -->
   <div class="tab-section" id="together">
     <div class="tab-header"><span class="tab-badge tb-together">PUTTING IT TOGETHER</span><h2 class="tab-title">Write a commission recommendation paragraph</h2></div>
     <hr class="tab-rule">
@@ -868,6 +1144,33 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
   </div>
 
   <!-- 15. EXPLORE -->
+
+  <!-- SECTION: Listening & Watching -->
+  <div class="tab-section" id="listening">
+    <div class="tab-header"><span class="tab-badge tb-listen">LISTENING &amp; WATCHING</span><h2 class="tab-title">Disasters, hindsight &amp; accountability</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">Real disasters produce exactly this week's language: hindsight, regret, comparison, and accountability. These free, real sources let you hear it at C1 register &mdash; each with a specific task.</p>
+
+    <div class="media-card">
+      <div class="media-head"><h3>TED Talks</h3><span class="media-platform">ted.com &middot; YouTube</span></div>
+      <p><strong>Why this week:</strong> Search TED for a full-length talk on disaster preparedness, pandemic readiness, or building resilient cities. Speakers on these topics constantly reason in hindsight &mdash; <em>what we should have done, what could have been prevented</em> &mdash; the core grammar of this unit.</p>
+      <div class="media-task"><strong>Your task:</strong> Listen once without subtitles, then with the transcript. Write down verbatim every perfect modal you hear (<em>should have, could have, might have + past participle</em>). Then summarise the speaker's main recommendation in 2&ndash;3 sentences using at least three words from this week's set (<em>mitigation, resilience, contingency plan&hellip;</em>).</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>The Guardian Audio Long Reads</h3><span class="media-platform">Podcast &middot; theguardian.com</span></div>
+      <p><strong>Why this week:</strong> The long-read format regularly reconstructs disasters and institutional failures minute by minute &mdash; journalism written in the same register as the Veldoria Commission report. Choose any episode about a disaster, accident, or systemic failure.</p>
+      <div class="media-task"><strong>Your task:</strong> As you listen, note the language of contrast and consequence: <em>whereas, as a result, not only&hellip; but also.</em> Afterwards, record a 60-second spoken answer: <em>What should the institutions in this story have done differently?</em> Note one expression from the episode for your active vocabulary.</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>In Our Time (BBC Radio 4)</h3><span class="media-platform">Podcast &middot; bbc.co.uk</span></div>
+      <p><strong>Why this week:</strong> The archive includes episodes on historical catastrophes &mdash; plagues, fires, eruptions, famines &mdash; discussed by historians at full academic pace. Hindsight analysis of events centuries old uses the same counterfactual reasoning as this week's report.</p>
+      <div class="media-task"><strong>Your task:</strong> Pick an episode on a historical disaster. In the first 15 minutes, note 3 words you didn't know and one sentence where a historian speculates about the past (<em>"they may well have&hellip;", "it must have seemed&hellip;"</em>) &mdash; the exact territory of next week's grammar. Shadow one 30-second stretch for rhythm.</div>
+    </div>
+  </div>
+
+  <!-- SECTION: Go further -->
   <div class="tab-section" id="explore">
     <div class="tab-header"><span class="tab-badge tb-explore">EXPLORE ON YOUR OWN</span><h2 class="tab-title">Go further</h2></div>
     <hr class="tab-rule">
@@ -923,12 +1226,12 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
     </div>
   </div>
 
-  <!-- 16. QUICK REFERENCE -->
+  <!-- SECTION: Everything on one page -->
   <div class="tab-section" id="ref">
     <div class="tab-header"><span class="tab-badge tb-ref">QUICK REFERENCE</span><h2 class="tab-title">Everything on one page</h2></div>
     <hr class="tab-rule">
     <div style="overflow-x:auto;">
-      <table class="ref-table">
+      <div class="table-scroll"><table class="ref-table">
         <tr><th>Form</th><th>Structure</th><th>Key use</th><th>Example</th></tr>
         <tr><td><strong>should have</strong></td><td>should + have + p.p.</td><td>Strong regret / past criticism — the right thing to do, but didn't happen</td><td><em>"The government should have issued warnings 48h earlier."</em></td></tr>
         <tr><td><strong>could have</strong></td><td>could + have + p.p.</td><td>Unrealised possibility — it was possible but didn't happen</td><td><em>"Better data could have prevented the miscalculation."</em></td></tr>
@@ -941,88 +1244,7 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
         <tr><td><strong>not only…but also</strong></td><td>Not only [inversion], but [subject] also…</td><td>Emphatic addition — and what's more. Inversion when sentence-initial.</td><td><em>"Not only did the delay cost lives, but it also eroded trust."</em></td></tr>
         <tr><td><strong>both…and</strong></td><td>Both [NP] and [NP] + plural verb</td><td>Inclusive — both things equally</td><td><em>"Both the levees and the road network were compromised."</em></td></tr>
         <tr><td><strong>neither…nor</strong></td><td>Neither [NP] nor [NP] + verb (proximity agreement)</td><td>Exclusive — neither of them; negative</td><td><em>"Neither the centre nor the authority had a protocol."</em></td></tr>
-      </table>
-    </div>
-  </div>
-
-  <!-- 17. ANSWER KEY -->
-  <div class="answer-key" id="ak">
-    <div class="ak-title">Answer Key</div>
-    <p class="ak-sub">Exercises 10 (integrated sentences) and Putting It Together are open-ended — review in class. Alternatives noted where applicable.</p>
-
-    <div class="ak-section">
-      <h4>Exercise 1 — Perfect Modal gap-fill</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">should have been reinforced</span><span class="anote">Passive perfect modal: should + have + been + past participle. The agent is omitted (formal report style).</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">could have saved</span><span class="anote">Active perfect modal: could + have + saved. Unrealised possibility — the systems had the capacity but weren't operational.</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">should not have been permitted</span><span class="anote">Negative passive perfect modal: should + not + have + been + past participle. Something happened that was wrong — it was permitted but shouldn't have been.</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">might have been avoided</span><span class="anote">Speculative passive perfect modal: might + have + been + avoided. Hedged — the report doesn't claim certainty, only possibility.</span></div>
-      <div class="ak-item"><span class="an">5a.</span><span class="av">Had the plain-language alert been issued (earlier)</span><span class="anote">Inverted third conditional: Had + subject + been + past participle. Replaces "If the alert had been issued." No comma between "had" and "the alert."</span></div>
-      <div class="ak-item"><span class="an">5b.</span><span class="av">might have evacuated</span><span class="anote">Result clause with hedged perfect modal. "Could have evacuated" also acceptable — slightly more confident about the possibility.</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 2 — Choose the right modal</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">should have</span><span class="anote">Strong moral criticism — the government had a duty to issue the alert and failed. "Should have" is the only appropriate modal for strong, clear-cut criticism of a failure of duty.</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">might have / could have</span><span class="anote">Both acceptable. "Might have anticipated" = speculative — we're not sure they could have. "Could have anticipated" = it was within their capacity to notice. The report uses "might have" because it's hedging the claim about the engineers' foresight.</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">could have</span><span class="anote">Unrealised possibility stated as feasible fact — the report says "as recommended" which confirms the pre-positioning was achievable. "Could have" = it was possible to achieve this. "Should have" would also work if the report is being critical of the decision not to do it.</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">could have / should have</span><span class="anote">"Could have planned differently" = I had the capacity/opportunity. "Should have planned differently" = it was the right thing to do and I regret not doing it. Both grammatically correct — the emotional weight differs.</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 3 — Error correction</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">should have taken</span><span class="anote">"Take" → "taken" — past participle required after "have." Never base form.</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">could have arrived</span><span class="anote">Missing "have" — "could arrived" is wrong. Full structure: modal + HAVE + past participle.</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">might not have been approved</span><span class="anote">"Might have not" → "might not have" — the negation "not" comes immediately after the modal, before "have." Never split modal from "not have."</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">would have been</span><span class="anote">Missing "have" — "would been" is wrong. Full structure in conditional result clause: would + HAVE + been + adjective.</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 4 — Complete the as…as</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">as low as</span><span class="anote">Negative comparison: the death toll was not as low as it should have been = it was higher than it should have been. The adjective "low" (not "high") because the standard being compared to is the ideal (lower deaths).</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">as quickly as possible / as soon as possible</span><span class="anote">Intensifying as…as possible. "Quickly" (adverb) modifies deploy. Also acceptable: "as fast as possible."</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">as accurate as</span><span class="anote">Basic equality comparison. "As accurate as the 2022 model" = same level of accuracy.</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">not as clear as / not as effective as</span><span class="anote">Negative comparison against a standard ("required by protocol"). "Not as clear as required" = fell short of the required standard.</span></div>
-      <div class="ak-item"><span class="an">5.</span><span class="av">as urgent as ever / as pressing as ever</span><span class="anote">"As…as ever" = the urgency hasn't diminished; it remains at the same high level. Often carries the implication that insufficient progress has been made.</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 5 — Rewrite with as…as</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">as destructive as any (flood) in Veldoria's recent history</span><span class="anote">"More destructive than any other" → "as destructive as any" — the superlative-style as…as construction.</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">the response was not as effective as required / not as good as the required standard</span><span class="anote">"Fell short of the required standard" → "not as [adjective] as required." Several adjectives possible: effective, adequate, coordinated, professional.</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">as quickly / soon as possible</span><span class="anote">"Without any delay" → "as quickly/soon as possible." The phrase "as soon as possible" is so frequent it has become a fixed expression (ASAP).</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 6 — Correlative conjunctions</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">Neither the levees nor the emergency shelters were adequate…</span><span class="anote">Neither…nor for exclusion — both were inadequate. Verb "were" agrees with the nearer subject "the emergency shelters" (plural).</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">Both the government's underfunding… and the failure to update the flood model contributed…</span><span class="anote">Both…and for inclusion. Verb "contributed" is plural (both = two subjects). Note parallel structure: noun phrase + noun phrase.</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">Not only did the delay cost lives, but it also caused…</span><span class="anote">Inversion required: "Not only DID the delay cost" — auxiliary "did" inverted before subject. "Also" appears in the second clause after the subject.</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">Both the technical failures and the communication failures could be addressed…</span><span class="anote">Both…and — plural subject takes plural verb "could be addressed."</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 7 — Rewrite with inversion</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">Not only was the flood modelling outdated, but the evacuation routes were also blocked.</span><span class="anote">Inversion: "Not only WAS the flood modelling outdated" (was + subject). "Also" in the second clause, after "were."</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">Not only did the warning come too late, but it was also written in language most residents couldn't understand.</span><span class="anote">Inversion with "did": "Not only DID the warning come" — auxiliary "did" before subject "the warning."</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">Not only did the government fail to prepare, but it also failed to respond adequately.</span><span class="anote">"Did" inversion. Both clauses must be grammatically parallel: "fail to prepare" / "fail to respond."</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 8 — Correlative error correction</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">Not only did the agency fail to respond, but it also didn't communicate…</span><span class="anote">Missing inversion: "Not only DID the agency fail" — not "Not only the agency failed." Inversion is obligatory when "not only" opens the clause.</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">Neither the minister nor the officials were available…</span><span class="anote">Proximity agreement: verb agrees with the nearer subject "the officials" (plural) → "were," not "was."</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">…both the failure to warn residents early and the overcrowding of shelters / both failing to warn residents early and overcrowding the shelters</span><span class="anote">Parallel structure: "failing to warn residents" (gerund) ≠ "that the shelters were overcrowded" (that-clause). Both sides must use the same grammatical form: either both gerunds or both noun phrases.</span></div>
-    </div>
-
-    <div class="ak-section">
-      <h4>Exercise 9 — Vocabulary gap-fill</h4>
-      <div class="ak-item"><span class="an">1.</span><span class="av">levee</span><span class="anote">The levee breach = the moment the embankment fails and water breaks through.</span></div>
-      <div class="ak-item"><span class="an">2.</span><span class="av">early warning system</span><span class="anote">The technical infrastructure that should detect hazards and alert populations — central to the Veldoria failures.</span></div>
-      <div class="ak-item"><span class="an">3.</span><span class="av">triage</span><span class="anote">Medical/disaster sorting — allocating scarce resources to highest-priority needs first.</span></div>
-      <div class="ak-item"><span class="an">4.</span><span class="av">contingency plan</span><span class="anote">A plan prepared for a specific possible future scenario — absent from Veldoria's planning for compound road/flood events.</span></div>
-      <div class="ak-item"><span class="an">5.</span><span class="av">displacement</span><span class="anote">84,000 residents were forced from their homes — an internally displaced persons (IDPs) situation.</span></div>
-      <div class="ak-item"><span class="an">6.</span><span class="av">mitigation</span><span class="anote">Long-term risk reduction — engineering, land-use planning, reforestation — distinct from preparedness (ready for a specific event).</span></div>
-      <div class="ak-item"><span class="an">7.</span><span class="av">first responders</span><span class="anote">Emergency services who arrive first — underfunded, under-equipped, and poorly coordinated in the Veldoria case.</span></div>
+      </table></div>
     </div>
   </div>
 
@@ -1040,6 +1262,21 @@ table.ref-table tr:nth-child(even) td{background:var(--ash);}
     </ul>
   </div>
 </div>
+
+
+<!-- SECTION: Footer - Creator & Copyright -->
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p class="footer-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</p>
+    <p class="footer-line">Designed and created for English learners by Bahar Esmaeelzadeh.</p>
+    <p class="footer-links">
+      <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+      <span class="footer-dot">&middot;</span>
+      <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn</a>
+    </p>
+    <p class="footer-note">If you found this helpful, feel free to get in touch.</p>
+  </div>
+</footer>
 
 <script>
 // timeline bar
@@ -1072,7 +1309,7 @@ function checkGroup(ids,answers,fbId){
   });
   const fb=document.getElementById(fbId);fb.classList.add('show');
   if(ok===ids.length){fb.classList.remove('bad');fb.classList.add('good');fb.textContent='All correct!';}
-  else{fb.classList.remove('good');fb.classList.add('bad');fb.textContent=ok+' of '+ids.length+' correct — check amber borders. See answer key below.';}
+  else{fb.classList.remove('good');fb.classList.add('bad');fb.textContent=ok+' of '+ids.length+' correct — check amber borders. Then open “Show answers &amp; explanations” for the full key.';}
 }
 function checkEx1(){checkGroup(['e1a','e1b','e1c','e1d','e1e','e1f'],['should have been reinforced','could have saved','should not have been permitted','might have been avoided','had the plain-language alert been issued|had the alert been issued','might have evacuated|could have evacuated'],'fb-ex1');}
 function checkEx2(){checkGroup(['e2a','e2b','e2c','e2d'],['should have','might have|could have','could have','could have|should have'],'fb-ex2');}
@@ -1086,6 +1323,37 @@ function checkEx9(){checkGroup(['e9a','e9b','e9c','e9d','e9e','e9f','e9g'],['lev
 
 const tb=document.getElementById('togetherBox');const tc=document.getElementById('togetherCount');
 if(tb&&tc) tb.addEventListener('input',()=>{const w=tb.value.trim().split(/\s+/).filter(x=>x.length>0);tc.textContent=(tb.value.trim()===''?0:w.length)+' words';});
+
+/* Site frame (added): contents panel, back-to-top, table scroll hints */
+(function(){
+  var panel=document.getElementById('navPanel'),ov=document.getElementById('navOverlay'),
+      ham=document.getElementById('navHamburger'),closeB=document.getElementById('navClose'),
+      links=document.getElementById('navPanelLinks');
+  document.querySelectorAll('.toc a').forEach(function(a){
+    var n=document.createElement('a');
+    n.href=a.getAttribute('href');
+    n.textContent=a.textContent.replace(/^\s*\d+[a-z]?\.\s*/,'');
+    links.appendChild(n);
+  });
+  function openP(){panel.classList.add('open');ov.classList.add('open');ham.setAttribute('aria-expanded','true');panel.setAttribute('aria-hidden','false');}
+  function closeP(){panel.classList.remove('open');ov.classList.remove('open');ham.setAttribute('aria-expanded','false');panel.setAttribute('aria-hidden','true');}
+  ham.addEventListener('click',function(){panel.classList.contains('open')?closeP():openP();});
+  closeB.addEventListener('click',closeP);
+  ov.addEventListener('click',closeP);
+  links.addEventListener('click',function(e){if(e.target.tagName==='A')closeP();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeP();});
+  document.getElementById('navTopBtn').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  function hints(){document.querySelectorAll('.table-scroll').forEach(function(w){
+    if(w.scrollWidth>w.clientWidth+2){w.classList.add('has-overflow');}else{w.classList.remove('has-overflow');}
+  });}
+  window.addEventListener('resize',hints);window.addEventListener('load',hints);hints();
+  document.querySelectorAll('.table-scroll').forEach(function(w){
+    w.addEventListener('scroll',function(){if(w.scrollLeft>12)w.classList.remove('has-overflow');},{passive:true});
+  });
+})();
+
+
+function toggleAK(btn){var p=btn.nextElementSibling;if(p.hasAttribute('hidden')){p.removeAttribute('hidden');btn.setAttribute('aria-expanded','true');btn.textContent=btn.textContent.replace(/^Show/,'Hide');}else{p.setAttribute('hidden','');btn.setAttribute('aria-expanded','false');btn.textContent=btn.textContent.replace(/^Hide/,'Show');}}
 </script>
 </body>
 </html>
