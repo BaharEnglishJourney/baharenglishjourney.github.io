@@ -1,0 +1,2350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,700&amp;display=swap" rel="stylesheet">
+<title>Grade 4 · Unit 3 — Irregular Past Verbs</title>
+<style>
+  :root {
+    --ink:#28344A; --ink-soft:#4A5775; --paper:#F7F3E8; --paper-line:#E3DCC8;
+    --chalk-green:#1F3A2E; --chalk-green-light:#2E5240;
+    --chalk-yellow:#E8B84B; --chalk-yellow-deep:#C99423;
+    --coral:#D8694F; --coral-deep:#B14B34;
+    --blue:#3D6E8C; --blue-deep:#285067;
+    --purple:#6B4C8A; --purple-light:#F2EBF7;
+    --teal:#1A6B6B; --teal-light:#E4F3F3;
+    --orange:#C0622A; --orange-light:#FCEEE5;
+    --white:#FFFFFF;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--paper);background-image:repeating-linear-gradient(transparent,transparent 35px,var(--paper-line) 35px,var(--paper-line) 36px);color:var(--ink);font-family:'Inter',Calibri,Arial,sans-serif;font-size:17px;line-height:1.65;}
+  .wrap{max-width:920px;margin:0 auto;padding:0 24px 80px;}
+
+  /* PROGRESS */
+  .progress-track{position:sticky;top:0;height:5px;background:var(--paper-line);z-index:50;}
+  .progress-fill{height:100%;width:0%;background:var(--blue);transition:width 0.1s ease;}
+
+  /* MASTHEAD */
+  .masthead{background:var(--sage-dark, #3D6B4F);color:var(--paper);margin:0 -24px 0;padding:38px 24px 30px;position:relative;overflow:hidden;}
+  .masthead::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:var(--chalk-green,#5B8A6B);opacity:0.4;}
+  .masthead::before{content:"Countryside Trip";position:absolute;right:20px;bottom:-10px;font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:72px;font-weight:bold;color:rgba(255,255,255,0.04);white-space:nowrap;pointer-events:none;}
+  .masthead-inner{max-width:872px;margin:0 auto;position:relative;z-index:1;}
+  .eyebrow{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:14px;letter-spacing:0.12em;text-transform:uppercase;color:var(--chalk-yellow);margin:0 0 10px;}
+  h1.title{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:36px;line-height:1.2;margin:0 0 14px;max-width:640px;}
+  .masthead-meta{display:flex;gap:24px;flex-wrap:wrap;font-size:14px;color:#C8D8E8;margin-top:16px;}
+  .masthead-meta span{font-weight:bold;color:var(--paper);}
+
+  /* TOC */
+  .toc{background:var(--white);border-radius:10px;margin-top:-18px;padding:20px 26px;box-shadow:0 4px 16px rgba(40,52,74,0.12);position:relative;z-index:2;}
+  .toc h2{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:16px;margin:0 0 10px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:0.06em;}
+  .toc ol{margin:0;padding-left:20px;columns:2;column-gap:30px;font-size:14px;list-style:none;}
+  .toc li{margin-bottom:6px;}
+  .toc a{color:var(--blue-deep);text-decoration:none;font-weight:bold;}
+  .toc a:hover{text-decoration:underline;}
+
+  /* TAB SECTIONS */
+  .tab-section{margin-top:46px;}
+  .tab-header{display:flex;align-items:center;gap:14px;margin-bottom:4px;flex-wrap:wrap;}
+  .tab-num{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:14px;font-weight:bold;color:var(--white);background:var(--chalk-green);border-radius:6px;padding:6px 14px;white-space:nowrap;}
+  .tab-header.study .tab-num{background:var(--blue-deep);}
+  .tab-header.vocab .tab-num{background:var(--coral-deep);}
+  .tab-header.exercise .tab-num{background:var(--chalk-yellow-deep);color:var(--ink);}
+  .tab-header.autonomy .tab-num{background:var(--purple);}
+  .tab-header.activate .tab-num{background:var(--chalk-green);}
+  .tab-header.summary-hd .tab-num{background:var(--blue);}
+  h2.tab-title{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:24px;margin:0;color:var(--ink);}
+  .tab-rule{border:none;border-top:2px solid var(--paper-line);margin:14px 0 22px;}
+
+  /* CARDS */
+  .card{background:var(--white);border-radius:10px;padding:22px 26px;margin-bottom:20px;box-shadow:0 2px 10px rgba(40,52,74,0.08);}
+  .card h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:19px;margin:0 0 10px;color:var(--blue-deep);}
+  .card p{margin:0 0 10px;}.card p:last-child{margin-bottom:0;}
+
+  /* HOOK BOX */
+  .hook-box{background:var(--blue-deep);color:var(--paper);border-radius:10px;padding:26px 28px;margin-bottom:20px;}
+  .hook-box h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;margin:0 0 12px;color:var(--chalk-yellow);font-size:19px;}
+  .hook-box p{margin:0 0 10px;color:#C8D8E8;font-size:16px;}
+
+  /* T/F */
+  .tf-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px;}
+  .tf-card{background:var(--blue-deep);border-radius:8px;padding:16px 18px;}
+  .tf-statement{margin:0 0 12px;font-size:14.5px;color:var(--paper);}
+  .tf-buttons{display:flex;gap:10px;}
+  .tf-btn{flex:1;border:2px solid var(--chalk-yellow);color:var(--chalk-yellow);background:transparent;border-radius:6px;padding:7px 0;font-size:13px;font-weight:bold;cursor:pointer;transition:all 0.15s ease;font-family:'Inter',Calibri,sans-serif;}
+  .tf-btn:hover{background:var(--chalk-yellow);color:var(--blue-deep);}
+  .tf-btn.correct-guess{background:#2E5240;border-color:#2E5240;color:var(--white);}
+  .tf-btn.wrong-guess{background:var(--coral-deep);border-color:var(--coral-deep);color:var(--white);}
+  .tf-card.answered .tf-btn{cursor:default;pointer-events:none;}
+  .tf-reveal{display:none;margin:10px 0 0;font-size:13px;color:#C8D8E8;font-style:italic;border-left:3px solid var(--chalk-yellow);padding-left:10px;}
+  .tf-card.answered .tf-reveal{display:block;}
+
+  /* REALIA */
+  .realia{background:var(--white);border-radius:10px;padding:0;margin-bottom:20px;box-shadow:0 4px 16px rgba(40,52,74,0.12);overflow:hidden;border:1px solid var(--paper-line);}
+  .realia-header{background:var(--blue-deep);color:var(--white);padding:14px 26px;display:flex;align-items:center;gap:12px;}
+  .realia-header.green-hd{background:var(--chalk-green);}
+  .realia-header.coral-hd{background:var(--coral-deep);}
+  .realia-header.teal-hd{background:var(--teal);}
+  .realia-header.orange-hd{background:var(--orange);}
+  .realia-header .doctype{font-size:11px;font-weight:bold;letter-spacing:0.08em;text-transform:uppercase;background:rgba(255,255,255,0.2);border-radius:4px;padding:3px 9px;}
+  .realia-header .docname{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:17px;}
+  .realia-body{padding:22px 28px;font-size:15.5px;line-height:1.75;}
+  .realia-body p{margin:0 0 12px;}.realia-body p:last-child{margin-bottom:0;}
+
+  /* CHAT */
+  .chat-thread{padding:0;}
+  .chat-msg{padding:12px 24px;display:flex;gap:12px;border-bottom:1px solid var(--paper-line);align-items:flex-start;}
+  .chat-msg:last-child{border-bottom:none;}
+  .chat-avatar{width:36px;height:36px;border-radius:50%;background:var(--chalk-yellow);color:var(--ink);display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:13px;flex-shrink:0;margin-top:2px;}
+  .chat-msg.b .chat-avatar{background:var(--blue-deep);color:var(--white);}
+  .chat-msg.c .chat-avatar{background:var(--coral-deep);color:var(--white);}
+  .chat-msg.d .chat-avatar{background:var(--purple);color:var(--white);}
+  .chat-msg.e .chat-avatar{background:var(--teal);color:var(--white);}
+  .chat-name{font-weight:bold;font-size:13.5px;color:var(--ink);}
+  .chat-time{font-size:11px;color:var(--ink-soft);margin-left:6px;}
+  .chat-text{margin-top:3px;font-size:15.5px;line-height:1.6;}
+  .hl1{background:#DDEEF7;color:var(--blue-deep);padding:1px 5px;border-radius:3px;font-weight:bold;}
+  .hl2{background:#FBEDE9;color:var(--coral-deep);padding:1px 5px;border-radius:3px;font-weight:bold;}
+  .hl3{background:#FDF4E0;color:var(--chalk-yellow-deep);padding:1px 5px;border-radius:3px;font-weight:bold;}
+  .hl4{background:#F2EBF7;color:var(--purple);padding:1px 5px;border-radius:3px;font-weight:bold;}
+
+  /* NOTICE */
+  .notice-box{background:#FFF8E8;border:2px dashed var(--chalk-yellow-deep);border-radius:10px;padding:20px 26px;margin-bottom:20px;}
+  .notice-box h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:18px;margin:0 0 12px;color:var(--chalk-yellow-deep);}
+  .notice-q{margin-bottom:14px;padding-left:30px;position:relative;}
+  .notice-q::before{content:"?";position:absolute;left:0;top:-2px;width:20px;height:20px;border-radius:50%;background:var(--chalk-yellow-deep);color:var(--white);font-size:13px;font-weight:bold;text-align:center;line-height:20px;}
+  .notice-reveal{margin-top:6px;font-size:14px;color:var(--ink-soft);font-style:italic;border-left:3px solid var(--chalk-yellow-deep);padding-left:10px;display:none;}
+  .notice-reveal.show{display:block;}
+  .reveal-btn{background:none;border:1px solid var(--chalk-yellow-deep);color:var(--chalk-yellow-deep);border-radius:5px;padding:3px 10px;font-size:12px;cursor:pointer;margin-top:4px;font-family:'Inter',Calibri,sans-serif;}
+  .reveal-btn:hover{background:var(--chalk-yellow-deep);color:var(--white);}
+
+  /* GRAMMAR BOX */
+  .grammar-box{background:var(--white);border-radius:10px;padding:24px 28px;margin-bottom:22px;box-shadow:0 2px 10px rgba(40,52,74,0.08);}
+  .grammar-box h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:21px;margin:0 0 6px;color:var(--blue-deep);}
+  .grammar-sub{font-size:14px;color:var(--ink-soft);margin:0 0 18px;font-style:italic;}
+
+  /* FORMULA BOX */
+  .formula-box{background:var(--blue-deep);color:var(--paper);border-radius:8px;padding:18px 22px;margin:16px 0;font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:16px;}
+  .formula-box .f-label{font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--chalk-yellow);margin-bottom:8px;font-family:'Inter',Calibri,sans-serif;font-weight:bold;}
+  .formula-box .f-line{margin-bottom:6px;}
+  .formula-box .f-slot{color:var(--chalk-yellow);font-weight:bold;}
+  .formula-box .f-ex{font-size:14px;color:#C8D8E8;font-style:italic;margin-top:10px;font-family:'Inter',Calibri,sans-serif;}
+
+  /* EXAMPLE ROWS */
+  .example-row{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:start;margin-bottom:10px;padding:10px 14px;background:var(--paper);border-radius:8px;}
+  .example-row .mark{font-weight:bold;color:var(--blue-deep);font-size:17px;}
+  .example-row .txt strong{color:var(--chalk-green);}
+  .example-row .gloss{display:block;font-size:13px;color:var(--ink-soft);margin-top:3px;}
+
+  /* RULE PILLS */
+  .rule-pill{display:inline-block;background:var(--chalk-yellow);color:var(--ink);font-weight:bold;font-size:13px;border-radius:6px;padding:4px 10px;margin:3px 5px 3px 0;}
+  .rule-pill.blue{background:var(--blue-deep);color:var(--white);}
+  .rule-pill.coral{background:var(--coral-deep);color:var(--white);}
+  .rule-pill.green{background:var(--chalk-green);color:var(--paper);}
+  .rule-pill.teal{background:var(--teal);color:var(--white);}
+  .rule-pill.purple{background:var(--purple);color:var(--white);}
+  .rule-pill.orange{background:var(--orange);color:var(--white);}
+
+  /* TABLES */
+  table.conj-table{width:100%;border-collapse:collapse;margin:14px 0 6px;font-size:15px;}
+  table.conj-table th{background:var(--blue-deep);color:var(--paper);padding:9px 12px;text-align:left;font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:14px;}
+  table.conj-table td{padding:9px 12px;border-bottom:1px solid var(--paper-line);}
+  table.conj-table tr:nth-child(even) td{background:var(--paper);}
+  .ref-table-wrap{overflow-x:auto;margin:14px 0;}
+  table.ref-table{width:100%;border-collapse:collapse;font-size:14.5px;}
+  table.ref-table th{background:var(--ink);color:var(--paper);padding:10px 14px;text-align:left;font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:13.5px;}
+  table.ref-table td{padding:10px 14px;border-bottom:1px solid var(--paper-line);vertical-align:top;background:var(--white);}
+  table.ref-table tr:nth-child(even) td{background:var(--paper);}
+  table.ref-table .ok{color:var(--chalk-green);font-weight:bold;}
+  table.ref-table .bad{color:var(--coral-deep);font-weight:bold;}
+
+  /* CALLOUT */
+  .callout{border-radius:8px;padding:14px 18px;margin:14px 0;font-size:15px;border-left:4px solid;}
+  .callout.yellow{background:#FDF4E0;border-color:var(--chalk-yellow-deep);}
+  .callout.blue{background:#DDEEF7;border-color:var(--blue-deep);}
+  .callout.coral{background:#FBEDE9;border-color:var(--coral-deep);}
+  .callout.green{background:#E3F0E5;border-color:var(--chalk-green);}
+  .callout.teal{background:var(--teal-light);border-color:var(--teal);}
+  .callout.purple{background:var(--purple-light);border-color:var(--purple);}
+  .callout.orange{background:var(--orange-light);border-color:var(--orange);}
+  .callout strong{display:block;margin-bottom:4px;font-size:14px;}
+
+  /* VOCAB */
+  .vocab-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:14px 0;}
+  .vocab-card{background:var(--paper);border-radius:8px;padding:14px 16px;border:1px solid var(--paper-line);}
+  .vocab-card .word{font-weight:bold;color:var(--blue-deep);font-size:16px;}
+  .vocab-card .pron{font-family:"Courier New",monospace;font-size:12px;background:var(--ink);color:var(--paper);border-radius:3px;padding:1px 7px;margin-left:6px;}
+  .vocab-card .pos{font-size:11px;color:var(--ink-soft);text-transform:uppercase;margin-left:6px;}
+  .vocab-card .def{font-size:14px;margin-top:5px;color:var(--ink);}
+  .vocab-card .ex{font-size:13px;color:var(--ink-soft);margin-top:5px;font-style:italic;border-left:2px solid var(--chalk-yellow-deep);padding-left:8px;}
+  .vocab-card .collocations{font-size:12px;color:var(--blue-deep);margin-top:5px;}
+
+  /* DISCOURSE MARKER CARDS */
+  .dm-card{background:var(--white);border-radius:10px;padding:18px 22px;margin-bottom:16px;border-left:5px solid var(--blue);box-shadow:0 2px 10px rgba(40,52,74,0.08);}
+  .dm-card h4{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:18px;margin:0 0 4px;color:var(--blue-deep);}
+  .dm-card .dm-func{font-size:13px;color:var(--ink-soft);margin-bottom:10px;font-style:italic;}
+  .dm-example{background:var(--paper);border-radius:6px;padding:8px 14px;margin:6px 0;font-size:14px;font-style:italic;color:var(--ink);}
+  .dm-warning{font-size:13px;color:var(--coral-deep);margin-top:8px;padding:8px 12px;background:#FBEDE9;border-radius:5px;}
+
+  /* EXERCISES */
+  .exercise{background:var(--white);border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(40,52,74,0.08);}
+  .exercise-label{display:inline-block;font-size:12px;font-weight:bold;letter-spacing:0.06em;text-transform:uppercase;color:var(--white);background:var(--blue-deep);border-radius:5px;padding:3px 10px;margin-bottom:10px;}
+  .exercise h4{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:17px;margin:0 0 6px;color:var(--ink);}
+  .exercise .instr{font-size:14px;color:var(--ink-soft);margin-bottom:14px;font-style:italic;}
+  .q-row{display:flex;align-items:baseline;gap:10px;margin-bottom:12px;flex-wrap:wrap;}
+  .q-num{font-weight:bold;color:var(--blue-deep);min-width:22px;}
+  .q-text{flex:1;min-width:220px;}
+  .blank-input{border:none;border-bottom:2px solid var(--chalk-yellow-deep);background:var(--paper);font-family:'Inter',Calibri,sans-serif;font-size:15px;padding:4px 8px;width:180px;color:var(--ink);}
+  .blank-input:focus{outline:none;border-color:var(--blue-deep);}
+  .check-btn{background:var(--chalk-yellow);color:var(--ink);border:none;border-radius:6px;padding:9px 20px;font-weight:bold;font-size:14px;cursor:pointer;margin-top:8px;font-family:'Inter',Calibri,sans-serif;}
+  .check-btn:hover{background:var(--chalk-yellow-deep);}
+  .feedback{margin-top:12px;font-size:14px;border-radius:6px;padding:10px 14px;display:none;}
+  .feedback.show{display:block;}
+  .feedback.good{background:#E3F0E5;color:var(--chalk-green);}
+  .feedback.bad{background:#F8E4DE;color:var(--coral-deep);}
+  .mc-opt{display:block;background:var(--paper);border:2px solid var(--paper-line);border-radius:8px;padding:10px 14px;margin-bottom:8px;cursor:pointer;font-size:15px;transition:border-color 0.15s ease;width:100%;text-align:left;font-family:'Inter',Calibri,sans-serif;}
+  .mc-opt:hover{border-color:var(--blue-deep);}
+  .mc-opt.correct-flash{border-color:var(--chalk-green);background:#E3F0E5;}
+  .mc-opt.wrong-flash{border-color:var(--coral-deep);background:#F8E4DE;}
+  .match-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0;}
+  .match-item{background:var(--paper);border-radius:8px;padding:10px 14px;font-size:14.5px;cursor:pointer;border:2px solid transparent;transition:all 0.15s ease;user-select:none;}
+  .match-item:hover{border-color:var(--chalk-yellow-deep);}
+  .match-item.selected{border-color:var(--blue-deep);background:#DDEEF7;}
+  .match-item.matched{border-color:var(--chalk-green);background:#E3F0E5;pointer-events:none;}
+  .match-item.wrong-flash{border-color:var(--coral-deep);background:#F8E4DE;}
+
+  /* ACTIVATE */
+  .activate-box{background:var(--chalk-yellow);border-radius:10px;padding:26px 28px;margin-bottom:20px;}
+  .activate-box h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;margin:0 0 12px;color:var(--ink);font-size:19px;}
+  .activate-box p{color:var(--ink);margin:0 0 10px;}
+  textarea.response-box{width:100%;min-height:110px;border-radius:8px;border:2px solid var(--chalk-yellow-deep);padding:12px 14px;font-family:'Inter',Calibri,sans-serif;font-size:15px;resize:vertical;background:var(--white);color:var(--ink);}
+  textarea.response-box:focus{outline:none;border-color:var(--blue-deep);}
+  .word-count{font-size:12px;color:var(--ink-soft);margin-top:6px;text-align:right;}
+
+  /* RESEARCH */
+  .research-card{background:var(--purple-light);border-radius:10px;padding:22px 26px;margin-bottom:18px;border:1px solid #DCC8EA;}
+  .research-card h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:18px;margin:0 0 10px;color:var(--purple);}
+  .research-card p{margin:0 0 8px;font-size:15px;}
+  .research-card ul{margin:8px 0;padding-left:22px;}
+  .research-card li{margin-bottom:6px;font-size:15px;}
+  .research-tag{display:inline-block;font-size:11px;font-weight:bold;letter-spacing:0.05em;text-transform:uppercase;background:var(--purple);color:var(--white);border-radius:4px;padding:3px 9px;margin-bottom:10px;}
+
+  /* WRAPUP */
+  .wrapup{background:var(--ink);color:var(--paper);border-radius:10px;padding:24px 28px;margin-top:40px;}
+  .wrapup h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;color:var(--chalk-yellow);margin:0 0 10px;font-size:18px;}
+  .wrapup ul{margin:0;padding-left:20px;}
+  .wrapup li{margin-bottom:7px;font-size:15px;}
+
+  /* COMPARE COLS */
+  .compare-cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0;}
+  .compare-col{padding:16px 18px;border-radius:8px;}
+  .compare-col.col-a{background:#DDEEF7;border:1px solid #A8C8E0;}
+  .compare-col.col-b{background:#FBEDE9;border:1px solid #F0CABA;}
+  .compare-col.col-c{background:#FDF4E0;border:1px solid #E8D08A;}
+  .compare-col h4{margin:0 0 10px;font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:15px;}
+  .compare-col.col-a h4{color:var(--blue-deep);}
+  .compare-col.col-b h4{color:var(--coral-deep);}
+  .compare-col.col-c h4{color:var(--chalk-yellow-deep);}
+  .compare-col ul{margin:0;padding-left:18px;font-size:14.5px;}
+  .compare-col li{margin-bottom:7px;line-height:1.5;}
+
+  /* ERROR CLINIC */
+  .error-row{display:grid;grid-template-columns:24px 1fr;gap:10px;padding:10px 14px;margin-bottom:8px;background:var(--paper);border-radius:8px;border-left:3px solid;}
+  .error-row.wrong{border-color:var(--coral-deep);}
+  .error-row.right{border-color:var(--chalk-green);}
+  .error-icon{font-weight:bold;font-size:16px;}
+  .error-row.wrong .error-icon{color:var(--coral-deep);}
+  .error-row.right .error-icon{color:var(--chalk-green);}
+  .error-explain{font-size:13px;color:var(--ink-soft);margin-top:3px;font-style:italic;display:none;}
+  .error-explain.show{display:block;}
+
+  /* SUMMARY */
+  .summary-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:18px 0;}
+  .sum-card{background:var(--white);border-radius:10px;padding:18px 16px;box-shadow:0 2px 10px rgba(40,52,74,0.08);text-align:center;}
+  .sum-card .sum-icon{font-size:32px;margin-bottom:8px;}
+  .sum-card h4{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:15px;margin:0 0 6px;color:var(--blue-deep);}
+  .sum-card p{font-size:13px;color:var(--ink-soft);margin:0;line-height:1.5;}
+
+  /* SELF CHECK */
+  .self-check{background:#DDEEF7;border-radius:10px;padding:20px 24px;margin:20px 0;}
+  .self-check h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;color:var(--blue-deep);margin:0 0 12px;}
+  .check-item{display:flex;align-items:flex-start;gap:10px;margin-bottom:10px;font-size:15px;}
+  .check-item input[type=checkbox]{width:18px;height:18px;margin-top:2px;flex-shrink:0;accent-color:var(--blue-deep);}
+
+  /* SVG WRAP */
+  .svg-wrap{margin:18px 0;text-align:center;}
+  .svg-wrap svg{max-width:100%;border-radius:10px;}
+
+  /* HOTEL DOC */
+  .hotel-doc{background:var(--white);border:2px solid var(--blue);border-radius:10px;padding:0;margin-bottom:20px;overflow:hidden;}
+  .hotel-doc-header{background:var(--blue-deep);color:var(--white);padding:14px 24px;font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:16px;}
+  .hotel-doc-body{padding:20px 24px;font-size:15px;line-height:1.75;}
+  .hotel-row{display:flex;gap:16px;margin-bottom:8px;flex-wrap:wrap;}
+  .hotel-label{font-size:11px;font-weight:bold;text-transform:uppercase;letter-spacing:0.05em;color:var(--ink-soft);margin-bottom:2px;}
+  .hotel-val{font-size:15px;color:var(--ink);font-weight:bold;}
+
+  @media(max-width:600px){
+    h1.title{font-size:26px;}
+    .card,.grammar-box,.exercise,.hook-box,.activate-box,.research-card{padding:16px 18px;}
+    .vocab-grid,.match-grid,.compare-cols,.tf-grid,.summary-grid{grid-template-columns:1fr;}
+    .toc ol{columns:1;}
+  }
+
+/* ============================================================
+   SITE FRAME (added): fixed top nav + progress bar, slide-out
+   contents panel with creator branding, sticky section headers,
+   responsive & overflow fixes, footer, speaking/listening cards
+   ============================================================ */
+:root{--navh:52px;}
+html{scroll-behavior:smooth;}
+body{overflow-x:hidden;padding-top:calc(var(--navh) + 4px);}
+[id]{scroll-margin-top:calc(var(--navh) + 20px);}
+img,svg,table{max-width:100%;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{overflow-wrap:break-word;word-break:break-word;}
+.masthead{margin-left:0;margin-right:0;}
+.debate-band{margin-left:0;margin-right:0;}
+
+/* Progress bar: fixed, always visible below the nav */
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;z-index:120;}
+
+/* Top navigation bar */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--blue-deep);color:#FFFFFF;display:flex;align-items:center;gap:10px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);}
+.nav-btn{min-width:44px;min-height:44px;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;transition:background .15s;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.75;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+/* Slide-out contents panel */
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:135;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:var(--navh);left:0;right:0;bottom:auto;width:auto;background:#FFFFFF;z-index:140;max-height:0;overflow:hidden;transition:max-height .3s ease;display:flex;flex-direction:column;box-shadow:0 10px 28px rgba(0,0,0,.22);}
+.nav-panel.open{max-height:86vh;overflow-y:auto;-webkit-overflow-scrolling:touch;}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--paper-line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{flex:1;overflow-y:auto;padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--paper);color:var(--orange);}
+/* Branding zone: visually separated from navigation */
+.nav-panel-brand{border-top:2px solid var(--paper-line);background:var(--paper);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--orange);text-decoration:none;font-weight:600;}
+.nav-panel-brand a:hover{text-decoration:underline;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--ink-soft);}
+
+/* Sticky section headers: current section title stays visible */
+.tab-header{position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--paper);padding:10px 0 8px;}
+
+/* Scrollable table wrapper with mobile hint */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;}
+.table-scroll table{max-width:none;}
+.table-scroll.has-overflow{background:linear-gradient(to left,rgba(0,0,0,.12),rgba(0,0,0,0) 26px) right center / 26px 100% no-repeat;}
+.table-scroll.has-overflow::before{content:'scroll \2192';display:block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--ink-soft);text-align:right;padding:0 6px 4px;}
+
+/* Speaking & Listening sections */
+.tb-speak{background:var(--blue-deep);color:#FFFFFF;}
+.tb-listen{background:var(--orange);color:#FFFFFF;}
+.section-intro{font-family:'Inter',Arial,sans-serif;font-size:14.5px;color:var(--ink-soft);margin:0 0 18px;line-height:1.65;}
+.speak-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--blue-deep);}
+.speak-type{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-deep);margin-bottom:8px;}
+.speak-card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0 0 10px;color:var(--ink);}
+.speak-card p{margin:0 0 10px;}
+.speak-card ul{margin:0 0 10px 20px;padding:0;}
+.speak-card li{margin-bottom:6px;}
+.speak-how{background:var(--paper);border-radius:8px;padding:12px 16px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:12px;}
+.media-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--orange);}
+.media-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px;}
+.media-head h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0;color:var(--ink);}
+.media-platform{font-family:'Inter',Arial,sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--orange);}
+.media-card p{margin:0 0 10px;}
+.media-task{border-left:3px solid var(--orange);background:var(--paper);padding:10px 14px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:10px;border-radius:0 8px 8px 0;}
+.tip-box{border:2px dashed var(--blue-deep);border-radius:10px;padding:18px 22px;background:#FFFFFF;margin-top:6px;}
+.tip-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;margin:0 0 10px;color:var(--blue-deep);}
+.tip-box ul{margin:0 0 0 20px;padding:0;}
+.tip-box li{margin-bottom:6px;font-size:14.5px;}
+
+/* Footer */
+.site-footer{background:var(--blue-deep);color:#FFFFFF;margin-top:56px;padding:34px 24px 40px;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;opacity:.88;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-links a:hover{border-bottom-color:#FFFFFF;}
+.footer-dot{opacity:.5;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.72;margin:0;}
+
+/* Mobile refinements (375px-safe) */
+@media(max-width:600px){
+  .wrap{padding-left:18px;padding-right:18px;}
+  .masthead{padding:34px 20px 28px;}
+  .grammar-box,.card{padding:20px 18px;}
+  .oped-body{padding:20px 18px;}
+  .speak-card,.media-card{padding:18px 16px;}
+  .check-btn,.reveal-btn,.rev-btn,.poll-opt{min-height:44px;}
+  .vs-table{grid-template-columns:1fr;}
+  .vs-divider{display:none;}
+  table.rule-table{font-size:13.5px;}
+  .nav-top{font-size:12px;}
+  .site-footer{padding:28px 18px 34px;}
+}
+
+.answer-reveal { display: inline-block; margin-left: 8px; font-size: 12.5px; font-style: italic; color: var(--coral-deep, #B14B34); }
+
+
+/* ══════════════════════════════════════════════════════
+   SHARED COMPANION SYSTEM — Mascot, Sound, Pagination, TTS
+   Built once, applied identically across all self-study units.
+   ══════════════════════════════════════════════════════ */
+
+/* ---- Pagination ---- */
+.tab-section { display: none; }
+.tab-section.page-active { display: block; animation: pageIn .45s cubic-bezier(.22,.9,.32,1); }
+@keyframes pageIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+.pager-btn, .step-dot { transition: background .2s ease, transform .15s ease, opacity .2s ease; }
+.pager-btn:active { transform: scale(.96); }
+
+.pager-bar {
+  position: sticky; bottom: 0; left: 0; right: 0; z-index: 400;
+  background: var(--white, #FFFFFF); border-top: 1px solid var(--paper-line, #E2DCCF);
+  box-shadow: 0 -4px 18px rgba(15,28,51,0.10);
+  margin: 40px -24px 0; padding: 12px 24px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.pager-btn {
+  background: var(--navy, #0F1C33); color: var(--paper, #F5F2EC); border: none; border-radius: 8px;
+  padding: 10px 18px; font-weight: bold; font-size: 14px; cursor: pointer;
+  font-family: 'Inter', Calibri, sans-serif; white-space: nowrap;
+}
+.pager-btn.secondary { background: var(--paper, #F5F2EC); color: var(--ink, #1A1F2E); border: 1px solid var(--paper-line, #E2DCCF); }
+.pager-btn:disabled { opacity: 0.35; cursor: default; }
+.pager-btn:not(:disabled):hover { background: var(--gold-deep, #A87A20); }
+.pager-btn.secondary:not(:disabled):hover { background: var(--paper-line, #E2DCCF); color: var(--ink, #1A1F2E); }
+.pager-status { text-align: center; font-size: 13px; color: var(--ink-soft, #4A5268); flex: 1; }
+.pager-status strong { color: var(--ink, #1A1F2E); }
+.pager-status .pager-section-name { display: block; font-size: 15px; font-weight: 600; color: var(--navy-mid, #1E2E4A); font-family: 'Playfair Display', Georgia, serif; margin-top: 2px; }
+
+.step-rail { display: flex; gap: 4px; overflow-x: auto; padding: 10px 24px 0; margin: 0 -24px; scrollbar-width: thin; }
+.step-dot { flex: 1 0 14px; min-width: 14px; height: 6px; border-radius: 3px; background: var(--paper-line, #E2DCCF); cursor: pointer; transition: background .15s; }
+.step-dot.done { background: var(--sage, #2E5230); }
+.step-dot.active { background: var(--gold-deep, #A87A20); }
+
+@media (max-width: 600px) {
+  .pager-bar { margin: 28px -16px 0; padding: 10px 14px; flex-wrap: wrap; }
+  .pager-status { order: 3; flex-basis: 100%; }
+  .pager-btn { flex: 1; padding: 10px 10px; font-size: 13px; }
+  .decision-grid > div { padding: 16px 14px !important; }
+}
+
+/* ---- Mascot widget ---- */
+#mascotWidget { position: fixed; right: 18px; bottom: max(18px, env(safe-area-inset-bottom) + 10px); z-index: 1600; display: flex; align-items: flex-end; gap: 10px; font-family: 'Inter', Calibri, sans-serif; touch-action: manipulation; }
+#mascotWidget.hide-mascot .mascot-avatar-btn { opacity: 0.35; }
+.mascot-bubble {
+  max-width: 260px; background: var(--white, #FFFFFF); border-radius: 14px 14px 4px 14px;
+  box-shadow: 0 8px 28px rgba(15,28,51,0.22); padding: 12px 15px; font-size: 13.5px;
+  color: var(--ink, #1A1F2E); line-height: 1.5; display: none; position: relative; margin-bottom: 4px;
+}
+.mascot-bubble.show { display: block; animation: bubbleIn .3s cubic-bezier(.22,.9,.32,1); }
+@keyframes bubbleIn { from { opacity: 0; transform: translateY(6px) scale(.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
+.mascot-bubble .mb-name { font-weight: 700; color: var(--gold-deep, #A87A20); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; display: block; margin-bottom: 4px; }
+.mascot-bubble .mb-close { position: absolute; top: 6px; right: 8px; border: none; background: none; color: var(--ink-soft, #4A5268); cursor: pointer; font-size: 13px; }
+.mascot-avatar-btn { width: 56px; height: 56px; border-radius: 50%; border: 3px solid var(--gold, #C8993A); overflow: hidden; cursor: pointer; padding: 0; background: var(--white, #FFFFFF); box-shadow: 0 6px 18px rgba(15,28,51,0.25); flex-shrink: 0; touch-action: manipulation; -webkit-tap-highlight-color: transparent; position: relative; z-index: 2; }
+.mascot-avatar-btn img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mascot-mute-btn { position: absolute; top: -8px; right: -8px; width: 26px; height: 26px; border-radius: 50%; background: var(--navy, #0F1C33); color: var(--paper, #F5F2EC); border: 2px solid var(--white, #FFFFFF); font-size: 11px; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0; touch-action: manipulation; -webkit-tap-highlight-color: transparent; z-index: 3; }
+.mascot-avatar-wrap { position: relative; }
+@media (max-width: 600px) {
+  #mascotWidget { right: 10px; bottom: calc(74px + env(safe-area-inset-bottom)); }
+  .mascot-bubble { max-width: 200px; font-size: 13px; }
+  .mascot-avatar-btn { width: 48px; height: 48px; }
+}
+
+/* ---- TTS buttons ---- */
+.tts-btn { display: inline-flex; align-items: center; gap: 5px; background: var(--teal-soft, #E4F3F3); color: var(--teal, #1A5C5C); border: 1px solid rgba(26,92,92,0.3); border-radius: 999px; padding: 4px 12px; font-size: 12.5px; font-weight: 600; cursor: pointer; font-family: 'Inter', Calibri, sans-serif; margin: 8px 0; }
+.tts-btn:hover { background: var(--teal, #1A5C5C); color: var(--white, #FFFFFF); }
+.tts-btn.speaking { background: var(--gold-deep, #A87A20); color: var(--white, #FFFFFF); border-color: var(--gold-deep, #A87A20); }
+
+
+
+/* ---- Enriched vocab card ---- */
+.vocab-card2 { background: var(--white, #FFFFFF); border-radius: 10px; padding: 16px 20px; margin-bottom: 12px; box-shadow: 0 2px 10px rgba(15,28,51,0.07); border-left: 4px solid var(--rose, #7A2A4A); }
+.vocab-card2 .vc-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 4px; }
+.vocab-card2 .vc-word { font-family: 'Playfair Display', Georgia, serif; font-size: 18px; color: var(--navy-mid, #1E2E4A); font-weight: 700; }
+.vocab-card2 .vc-pos { font-size: 11.5px; font-style: italic; color: var(--white, #FFFFFF); background: var(--rose, #7A2A4A); border-radius: 4px; padding: 1px 8px; }
+.vocab-card2 .vc-ipa { font-size: 13.5px; color: var(--ink-soft, #4A5268); font-family: 'Inter', monospace; }
+.vocab-card2 .vc-mean { font-size: 14.5px; margin: 6px 0; }
+.vocab-card2 .vc-fam { font-size: 12.5px; color: var(--teal, #1A5C5C); margin: 4px 0; }
+.vocab-card2 .vc-colloc { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.vocab-card2 .vc-colloc span { background: var(--rose-soft, #F5E8EE); color: var(--rose, #7A2A4A); border-radius: 999px; padding: 3px 10px; font-size: 12px; }
+
+/* ---- Memory match game ---- */
+.memory-wrap { margin: 16px 0; }
+.memory-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.memory-tile { aspect-ratio: 1.1; background: var(--navy, #0F1C33); color: var(--paper, #F5F2EC); border-radius: 10px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12.5px; line-height: 1.25; padding: 8px 6px; cursor: pointer; font-weight: 600; user-select: none; transition: transform .18s ease, background .18s ease; }
+.memory-tile:active { transform: scale(.94); }
+.memory-tile[data-state="hidden"] { font-size: 30px; }
+.memory-tile.flip, .memory-tile.matched { font-size: 12.5px; animation: tileFlip .3s ease; }
+@keyframes tileFlip { from { transform: rotateY(90deg); } to { transform: rotateY(0deg); } }
+.memory-tile.flip { background: var(--gold-light, #F0DCA0); color: var(--ink, #1A1F2E); }
+.memory-tile.matched { background: var(--sage-soft, #E8F0E8); color: var(--sage, #2E5230); cursor: default; }
+.memory-status { font-size: 13px; color: var(--ink-soft, #4A5268); margin-top: 8px; }
+@media (max-width: 600px) { .memory-grid { grid-template-columns: repeat(3, 1fr); } }
+
+/* ---- AVA icons ---- */
+.ava-icon { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 8px; background: var(--gold-light, #F0DCA0); color: var(--amber, #7A4A10); font-size: 15px; margin-right: 8px; vertical-align: middle; flex-shrink: 0; }
+
+/* ---- Mobile touch reliability ---- */
+.tf-btn, .mc-opt, .match-item, .memory-tile, .chip, .tts-btn, .pager-btn, .step-dot,
+.check-btn, .reveal-btn, .vp-toggle, .toc a, .nav-panel-list a {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(201,162,39,0.25);
+}
+.memory-tile { min-height: 44px; }
+
+/* ---- Wrong-answer inline correction tags (gap-fill exercises) ---- */
+.answer-reveal { display: inline-block; font-size: 12.5px; font-weight: 600; color: #9E3A5E; background: #F5E8EE; border-radius: 5px; padding: 2px 7px; margin-left: 5px; }
+
+
+
+/* ---- Branching "choose what happens next" scenario game ---- */
+.branch-game { background: var(--white, #FFFFFF); border-radius: 12px; padding: 20px 22px; box-shadow: 0 2px 12px rgba(15,28,51,0.08); margin: 18px 0; }
+.branch-node { display: none; }
+.branch-node.active { display: block; animation: pageIn .35s ease; }
+.branch-text { font-size: 15px; margin-bottom: 14px; line-height: 1.6; }
+.branch-choices { display: flex; flex-direction: column; gap: 8px; }
+.branch-choice { text-align: left; background: var(--paper, #F5F2EC); border: 2px solid var(--paper-line, #E2DCCF); border-radius: 8px; padding: 11px 14px; font-size: 14.5px; cursor: pointer; font-family: 'Inter', Calibri, sans-serif; touch-action: manipulation; }
+.branch-choice:hover, .branch-choice:active { border-color: var(--gold-deep, #A87A20); background: var(--gold-light, #F0DCA0); }
+.branch-outcome { font-size: 13.5px; color: var(--teal, #1A5C5C); margin-top: 4px; padding: 12px 14px; background: var(--teal-soft, #E4F3F3); border-radius: 8px; line-height: 1.5; }
+.branch-restart { margin-top: 14px; background: none; border: 1px solid var(--gold-deep, #A87A20); color: var(--gold-deep, #A87A20); border-radius: 6px; padding: 6px 14px; font-size: 13px; cursor: pointer; font-family: 'Inter', Calibri, sans-serif; }
+.branch-restart:hover { background: var(--gold-deep, #A87A20); color: var(--white, #FFFFFF); }
+
+/* ---- New in-page listening exercises (TTS + hidden transcript) ---- */
+.listen-ex-card { background: var(--white, #FFFFFF); border-radius: 10px; padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 2px 12px rgba(15,28,51,0.08); border-left: 4px solid var(--teal, #1A5C5C); }
+.listen-ex-meta { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--teal, #1A5C5C); font-weight: 700; margin-bottom: 4px; }
+.listen-ex-card h4 { margin: 0 0 10px; font-family: 'Playfair Display', Georgia, serif; }
+.listen-ex-task { margin: 12px 0; }
+.listen-ex-transcript-btn { background: none; border: 1px solid var(--ink-soft, #4A5268); color: var(--ink-soft, #4A5268); border-radius: 5px; padding: 5px 12px; font-size: 12px; cursor: pointer; margin-top: 10px; font-family: 'Inter', Calibri, sans-serif; touch-action: manipulation; }
+.listen-ex-transcript-btn:hover { background: var(--ink-soft, #4A5268); color: var(--white, #FFFFFF); }
+.listen-ex-transcript { display: none; margin-top: 10px; padding: 12px 16px; background: var(--paper, #F5F2EC); border-left: 3px solid var(--ink-soft, #4A5268); border-radius: 0 8px 8px 0; font-size: 13.5px; color: var(--ink-soft, #4A5268); line-height: 1.6; font-style: italic; }
+.listen-ex-transcript.open { display: block; }
+.listen-ex-card .mc-opt { margin-bottom: 6px; }
+
+/* ---- Reveal buttons (native "Reveal a hint" + listening-exercise model answers) ---- */
+.reveal-btn, .rev-btn { display: inline-block; background: none; border: 1px solid var(--gold-deep, #A87A20); color: var(--gold-deep, #A87A20); border-radius: 5px; padding: 5px 12px; font-size: 13px; cursor: pointer; margin-top: 6px; font-family: 'Inter', Arial, sans-serif; }
+.reveal-btn:hover, .rev-btn:hover { background: var(--gold-deep, #A87A20); color: var(--white, #FFFFFF); }
+
+/* ---- Show answers & explanations toggle panels ---- */
+.ak-item { display: grid; grid-template-columns: 48px 1fr 1fr; gap: 8px; padding: 8px 4px; border-bottom: 1px solid var(--paper-line, #E2DCCF); font-size: 14px; }
+.an { white-space: nowrap; }
+.ak-item:last-child { border-bottom: none; }
+.an { font-family: 'Inter', Arial, sans-serif; font-weight: bold; color: var(--red, #9E3A5E); }
+.av { font-weight: bold; color: var(--sage, #2E5230); }
+.anote { font-family: 'Inter', Arial, sans-serif; font-size: 13px; color: var(--concrete, #7F8C8D); font-style: italic; }
+.ak-inline { margin-top: 12px; }
+.ak-toggle { font-family: 'Inter', Arial, sans-serif; font-size: 13.5px; font-weight: bold; color: #946f10; background: transparent; border: 1.5px solid #946f10; border-radius: 6px; padding: 9px 16px; cursor: pointer; min-height: 40px; }
+.ak-toggle:hover { background: #946f10; color: var(--white, #FFFFFF); }
+.ak-panel { margin-top: 10px; background: var(--white, #FFFFFF); border: 1.5px solid #946f10; border-radius: 8px; padding: 12px 16px; }
+.ak-panel .ak-item { font-size: 14px; }
+@media (max-width: 600px) { .ak-item { grid-template-columns: 48px 1fr; } .ak-item .anote { grid-column: 2; } .ak-item .av { grid-column: 2; } }
+
+/* ---- Vocabulary phonetics ---- */
+.vocab-card .pron { font-family: 'Inter', Arial, sans-serif; font-size: 12.5px; color: var(--concrete, #7F8C8D); margin: 2px 0 6px; }
+.vocab-card > div > .word + .pron { margin-left: 8px; margin-top: 0; margin-bottom: 0; display: inline-block; }
+.connector-card .pron { font-family: 'Inter', Arial, sans-serif; font-size: 12.5px; color: var(--concrete, #7F8C8D); margin: 2px 0 6px; }
+
+
+  /* TIMELINE DIAGRAMS */
+  .tl-diagram{background:var(--white);border:1px solid var(--paper-line);border-radius:10px;padding:16px 18px;margin:16px 0;}
+  .tl-diagram-title{font-family:"Playfair Display",Georgia,serif;font-size:15px;color:var(--ink);margin-bottom:8px;}
+  .tl-diagram svg{width:100%;height:auto;display:block;}
+  .tl-caption{font-size:13.5px;color:var(--ink-soft);margin-top:8px;font-style:italic;}
+
+/* ============================================================
+   SHARED LESSON DESIGN: the same in all 50 lessons.
+   --accent is the colour of this grade, as on the homepage.
+   ============================================================ */
+:root{--accent:#2F7A4F;--accent-soft:#EBF5F0;--navh:52px;--paper:#F7F3E8;--paper-line:#E3DCC8;--ink:#28344A;--ink-soft:#4A5775;--white:#FFFFFF;}
+body{margin:0;padding-top:calc(var(--navh) + 4px);overflow-x:hidden;background-color:var(--paper);background-image:repeating-linear-gradient(transparent,transparent 35px,var(--paper-line) 35px,var(--paper-line) 36px);color:var(--ink);font-family:'Inter',Calibri,Arial,sans-serif;}
+.wrap{max-width:920px;margin:0 auto;padding:0 24px 40px;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{word-break:normal;overflow-wrap:break-word;}
+
+/* Top bar and menu */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--accent);color:#FFFFFF;display:flex;align-items:center;justify-content:flex-start;gap:6px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);border:0;}
+.nav-btn{min-width:44px;min-height:44px;width:auto;height:auto;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;text-decoration:none;padding:0;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top,.nav-home{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;gap:5px;}
+.nav-home > span:first-child{font-size:20px;line-height:1;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;text-align:left;padding:0;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.85;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:125;display:block;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:var(--navh);left:0;right:0;bottom:auto;width:auto;background:#FFFFFF;z-index:140;max-height:0;overflow:hidden;visibility:hidden;transform:none;padding:0;margin:0;transition:max-height .3s ease,visibility .3s;display:flex;flex-direction:column;box-shadow:0 12px 30px rgba(0,0,0,.18);}
+.nav-panel.open{padding:0;max-height:86vh;overflow-y:auto;visibility:visible;-webkit-overflow-scrolling:touch;}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--paper-line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--accent-soft);color:var(--accent);}
+.nav-panel-brand{border-top:2px solid var(--paper-line);background:var(--paper);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--accent);text-decoration:none;font-weight:600;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--ink-soft);}
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;background:var(--paper-line);z-index:120;}
+.progress-fill{height:100%;width:0;background:#E8B84B;transition:width .2s ease;}
+
+/* Lesson header */
+.masthead{background:var(--accent);color:#FFFFFF;margin:0;padding:38px 24px 40px;position:relative;overflow:hidden;border:0;}
+.masthead::before{content:none;}
+.masthead::after{content:"";position:absolute;left:auto;bottom:auto;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:#FFFFFF;opacity:.10;}
+.masthead-inner{max-width:872px;margin:0 auto;padding:0;position:relative;z-index:1;}
+.masthead .eyebrow{font-family:'Playfair Display',Georgia,serif;font-size:14px;font-weight:400;letter-spacing:.12em;text-transform:uppercase;color:#FFE3A3;margin:0 0 10px;}
+.masthead h1.title{font-family:'Playfair Display',Georgia,serif;font-size:36px;font-weight:700;line-height:1.2;margin:0 0 14px;max-width:700px;color:#FFFFFF;}
+.masthead h1.title em{color:inherit;}
+.masthead-desc{font-family:'Inter',Calibri,Arial,sans-serif;font-size:16px;line-height:1.6;color:#FFFFFF;opacity:.94;margin:0 0 8px;max-width:760px;}
+.masthead-meta{display:flex;gap:8px 24px;flex-wrap:wrap;font-family:'Inter',Calibri,Arial,sans-serif;font-size:14px;color:rgba(255,255,255,.88);margin-top:16px;}
+.masthead-meta span{font-weight:700;color:#FFFFFF;}
+
+/* Contents list */
+.toc{background:#FFFFFF;border:0;border-radius:10px;margin:-18px 0 0;padding:20px 26px;box-shadow:0 4px 16px rgba(40,52,74,.12);position:relative;z-index:2;}
+.toc h2{font-family:'Playfair Display',Georgia,serif;font-size:16px;font-weight:700;margin:0 0 10px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.06em;}
+.toc ol{margin:0;padding-left:4px;columns:2;column-gap:30px;font-family:'Inter',Calibri,Arial,sans-serif;font-size:14px;list-style:none;counter-reset:none;}
+.toc li{margin-bottom:6px;break-inside:avoid;}
+.toc li::before{content:none;}
+.toc a{color:var(--accent);text-decoration:none;font-weight:700;border:0;}
+.toc a:hover{text-decoration:underline;}
+
+/* Section headings */
+.tab-section{margin-top:34px;}
+.tab-header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:4px;position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--paper);padding:10px 0 8px;border:0;}
+.wrap .tab-section .tab-header .tab-num,.wrap .tab-section .tab-header .tab-badge{font-family:'Playfair Display',Georgia,serif;font-size:14px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:#FFFFFF;background:var(--accent);border:0;border-radius:6px;padding:6px 14px;white-space:nowrap;}
+h2.tab-title{font-family:'Playfair Display',Georgia,serif;font-size:24px;font-weight:700;line-height:1.3;margin:0;color:var(--ink);}
+.tab-rule{border:none;border-top:2px solid var(--paper-line);margin:14px 0 22px;}
+.exercise .exercise-label,.exercise .ex-label,.exercise .ex-lbl,.exercise .ex-tag{display:inline-block;font-family:'Inter',Calibri,Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#FFFFFF;background:var(--accent);border-radius:5px;padding:3px 10px;margin-bottom:10px;}
+
+/* Buttons */
+.check-btn,.chk-btn{background:#E8B84B;color:#28344A;border:none;border-radius:6px;padding:10px 20px;font-family:'Inter',Calibri,sans-serif;font-weight:700;font-size:14px;cursor:pointer;margin-top:8px;}
+.check-btn:hover,.chk-btn:hover{background:#D9A63A;color:#28344A;}
+.pager-bar{z-index:100;}
+.pager-btn{background:var(--accent);color:#FFFFFF;}
+.pager-btn:not(:disabled):hover{background:var(--accent);opacity:.88;}
+.step-dot.active{background:#C99423;}
+.step-dot.done{background:var(--accent);}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #E8B84B;outline-offset:2px;}
+
+/* Quick explanation box */
+.quick-note{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:0 10px 10px 0;padding:16px 20px;margin:16px 0 18px;font-family:'Inter',Calibri,Arial,sans-serif;}
+.quick-note p{margin:0;font-size:15px;line-height:1.7;color:var(--ink);}
+.quick-note p.quick-note-title{font-weight:700;color:var(--accent);margin-bottom:6px;}
+
+/* Error clinic: no colour clue before the answer is opened */
+.exercise .error-row{border-color:#B9B2A0;}
+.exercise .error-row .error-icon{color:#8A8370;}
+.exercise .error-row.wrong:has(.error-explain.show){border-color:#B14B34;}
+.exercise .error-row.right:has(.error-explain.show){border-color:#1F3A2E;}
+
+/* Guide: stays above the Back and Next buttons */
+#mascotWidget{z-index:115;bottom:calc(92px + env(safe-area-inset-bottom));pointer-events:none;}
+#mascotWidget > *{pointer-events:auto;}
+
+/* Links to the other lessons */
+.lesson-nav{max-width:872px;margin:24px auto 0;padding:0 24px;display:grid;grid-template-columns:1fr auto 1fr;gap:14px;font-family:'Inter',Calibri,Arial,sans-serif;}
+.lesson-link{display:block;background:#FFFFFF;border:1px solid var(--paper-line);border-radius:10px;padding:14px 18px;color:var(--ink);text-decoration:none;font-size:13.5px;line-height:1.5;}
+.lesson-link:hover{border-color:var(--accent);}
+.lesson-link span{display:block;font-weight:700;color:var(--accent);}
+.lesson-link strong{display:block;font-size:14.5px;}
+.lesson-next{text-align:right;}
+.lesson-home{text-align:center;}
+.lesson-link.is-empty{visibility:hidden;}
+
+/* Footer */
+.site-footer{background:var(--accent);color:#FFFFFF;margin-top:40px;padding:34px 24px 40px;text-align:center;border:0;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.site-footer p{color:#FFFFFF;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.9;margin:0;}
+
+@media(max-width:600px){
+  .wrap{padding-left:18px;padding-right:18px;}
+  .masthead{padding:30px 20px 38px;}
+  .masthead h1.title{font-size:26px;}
+  .masthead-meta{flex-direction:column;}
+  .toc{padding:18px 18px;}
+  .toc ol{columns:1;}
+  .nav-home-text{display:none;}
+  .nav-bar{padding:0 6px;gap:2px;}
+  .nav-top{padding:0 6px;}
+  h2.tab-title{font-size:20px;}
+  .tab-header{gap:8px;}
+  .pager-bar{margin-left:-18px;margin-right:-18px;}
+  .step-rail{margin-left:0;margin-right:0;padding-left:0;padding-right:0;}
+  .match-grid{grid-template-columns:1fr 1fr;gap:8px;}
+  .match-item{padding:10px;font-size:13.5px;}
+  #mascotWidget{bottom:calc(124px + env(safe-area-inset-bottom));}
+  .lesson-nav{grid-template-columns:1fr;padding:0 18px;}
+  .lesson-link,.lesson-next{text-align:left;}
+  .lesson-link.is-empty{display:none;}
+}
+</style>
+</head>
+<body>
+<script>
+/* Shared answer checking: accepts curly or straight apostrophes, full or short forms,
+   British or American spelling, and ignores capitals and end punctuation. */
+var LessonCheck = (function () {
+  var needsHelp = false;
+  function norm(s, keepCommas) {
+    s = String(s == null ? '' : s).toLowerCase()
+      .replace(/[\u2018\u2019\u02BC\u00B4`]/g, "'").replace(/[\u201C\u201D"]/g, '')
+      .replace(/\u2026/g, '...').replace(/[\u2010-\u2015-]/g, ' ');
+    s = keepCommas ? s.replace(/[.!?;:]/g, ' ').replace(/\s*,\s*/g, ' , ') : s.replace(/[.,!?;:]/g, ' ');
+    s = s.replace(/\s+/g, ' ').trim();
+    if (!/n't (?:i|you|he|she|it|we|they)$/.test(s)) {
+      s = s.replace(/\bcan't\b/g, 'can not').replace(/\bcannot\b/g, 'can not')
+        .replace(/\bwon't\b/g, 'will not').replace(/n't\b/g, ' not');
+    }
+    s = s.replace(/(^|\w)'ve\b/g, '$1 have').replace(/(^|\w)'re\b/g, '$1 are')
+      .replace(/(^|\w)'ll\b/g, '$1 will').replace(/(^|\bi)'m\b/g, '$1 am')
+      .replace(/(^|\b(?:i|you|he|she|it|we|they))'d (?=like\b|rather\b|love\b)/g, '$1 would ')
+      .replace(/(^|\b(?:he|she|it|that|there|what|who|where|when|how))'s (?=got\b|been\b)/g, '$1 has ')
+      .replace(/\b(he|she|it|that|there|what|who|where|when|how)'s\b/g, '$1 is')
+      .replace(/^'s (?=going\b)/, 'is ');
+    return s.replace(/(\w)is(e|ed|es|ing|ation)\b/g, '$1iz$2').replace(/yse(d|s)?\b/g, 'yze$1').replace(/ysing\b/g, 'yzing')
+      .replace(/colour/g, 'color').replace(/(travel|cancel)l(ed|ing|er|ers)\b/g, '$1$2')
+      .replace(/\s+/g, ' ').trim();
+  }
+  function split(answer) {
+    return answer.indexOf('|') > -1 ? answer.split('|') : answer.split(/,(?=\S)/);
+  }
+  function ok(input, answers) {
+    var strict = input.hasAttribute('data-commas'), v = norm(input.value, strict);
+    return v !== '' && answers.some(function (a) { return norm(a, strict) === v; });
+  }
+  /* Answers with several accepted wordings. A short key phrase may sit inside a longer answer. */
+  function text(value, answers) {
+    var v = norm(value), found, longKey = false;
+    if (v === '') return false;
+    found = answers.split('|').some(function (a) {
+      if (/\u2026|\.\.\./.test(a)) {
+        var at = 0;
+        return a.split(/\u2026|\.\.\./).map(function (p) { return norm(p); }).every(function (p) {
+          var i = (' ' + v + ' ').indexOf(' ' + p + ' ', at); at = i + p.length; return i > -1;
+        });
+      }
+      a = norm(a);
+      if (a.split(' ').length > 5) longKey = true;
+      return a === v || (a.indexOf(' ') > 0 && (' ' + v + ' ').indexOf(' ' + a + ' ') > -1);
+    });
+    if (!found && longKey) needsHelp = true;
+    return found;
+  }
+  function first(answer) {
+    var a = split(answer)[0].trim();
+    if (a.split(' ').length > 4) {
+      a = a.charAt(0).toUpperCase() + a.slice(1);
+      a = a.replace(/\bi\b/g, 'I').replace(/\b(harrowfield festival|friday|december)\b/gi, function (m) {
+        return m.replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+      });
+    }
+    return a;
+  }
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest) return;
+    /* Matching games: ignore clicks while a wrong pair is still showing. */
+    var item = e.target.closest('.match-item');
+    if (item && item.parentElement.querySelector('.wrong-flash, .match-item.wrong')) { e.stopPropagation(); e.preventDefault(); }
+    if (e.target.closest('.check-btn, .chk-btn')) needsHelp = false;
+  }, true);
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('.check-btn, .chk-btn');
+    if (!btn || !needsHelp) return;
+    needsHelp = false;
+    var box = btn.closest('.exercise, .ex-block') || btn.parentElement, fb = box.querySelector('.feedback.bad, .fb.bad');
+    if (fb) fb.textContent += ' Your own wording may also be right, so compare it with the answer key.';
+  });
+  /* Keyboard use for the matching games, memory tiles and step dots. */
+  function keys() {
+    document.querySelectorAll('.match-item, .memory-tile, .step-dot').forEach(function (el) {
+      el.setAttribute('role', 'button'); el.tabIndex = 0;
+    });
+  }
+  window.addEventListener('load', keys);
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('.match-item, .memory-tile, .step-dot')) { e.preventDefault(); e.target.click(); }
+  });
+  return { split: split, ok: ok, text: text, first: first, norm: norm };
+})();
+</script>
+
+<!-- SECTION: Top Navigation Bar -->
+<header class="nav-bar" id="navBar">
+  <button class="nav-btn nav-hamburger" id="navHamburger" aria-label="Open contents menu" aria-expanded="false">&#9776;</button>
+  <div class="nav-brand">
+    <span class="nav-brand-week">Grade 4 · Unit 3</span>
+    <span class="nav-brand-title">The Countryside Trip</span>
+  </div>
+  <a class="nav-btn nav-home" href="../index.html" aria-label="Home: all grades"><span aria-hidden="true">&#8962;</span><span class="nav-home-text">Home</span></a>
+  <button class="nav-btn nav-top" id="navTopBtn" aria-label="Back to top">&#8593; Top</button>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+<aside class="nav-panel" id="navPanel" aria-hidden="true">
+  <div class="nav-panel-head"><span>On this page</span><button class="nav-btn nav-close" id="navClose" aria-label="Close menu">&#10005;</button></div>
+  <nav class="nav-panel-links" id="navPanelLinks"></nav>
+  <!-- Creator & branding section of the menu -->
+  <div class="nav-panel-brand">
+    <div class="brand-name">Bahar Esmaeelzadeh</div>
+    <div class="brand-line">Designed and created for English learners by Bahar Esmaeelzadeh.</div>
+    <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+    <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn &mdash; Bahar Esmaeelzadeh</a>
+    <div class="brand-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</div>
+  </div>
+</aside>
+
+<div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+
+<!-- SECTION: Masthead / Header -->
+<div class="masthead">
+  <div class="masthead-inner">
+    <p class="eyebrow">Grade 4 &middot; Unit 3 &middot; A2–B1</p>
+    <h1 class="title">A countryside trip &mdash; irregular past verbs</h1>
+    <p class="masthead-desc">Sofia, Daniel, Mei, and Julia borrow a friend's car and head to the Wachau Valley for a day of vineyards, villages, and a market-stall picnic. Their story is your classroom this week.</p>
+    <div class="masthead-meta">
+      <div>Level: <span>A2–B1</span></div>
+      <div>Grammar: <span>Irregular Past Verbs &middot; Regular vs. Irregular</span></div>
+      <div>Theme: <span>Shopping &amp; Cars</span></div>
+      <div>Study time: <span>90&ndash;120 min</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+<!-- SECTION: Table of Contents -->
+
+<div class="toc">
+  <h2>&#128218; On this page</h2>
+  <ol>
+    <li><a href="#engage">1. The Countryside Trip &mdash; Documents</a></li>
+    <li><a href="#notice">2. Notice the Pattern</a></li>
+    <li><a href="#study1">3. Simple Past of Irregular Verbs</a></li>
+    <li><a href="#study2">4. Regular vs. Irregular Past</a></li>
+    <li><a href="#vocab1">5. Vocabulary &mdash; Shopping</a></li>
+    <li><a href="#vocab2">6. Vocabulary &mdash; Cars &amp; Borrowing</a></li>
+    <li><a href="#exercises">7. Exercises 1&ndash;6</a></li>
+    <li><a href="#activate">8. Activate &mdash; tell the story of a purchase</a></li>
+    <li><a href="#speaking">9. Speaking practice</a></li>
+    <li><a href="#listening">10. Listening &amp; watching</a></li>
+    <li><a href="#autonomy">11. Explore further &mdash; independent learning</a></li>
+    <li><a href="#summary">12. Unit summary &amp; self-check</a></li>
+  </ol>
+</div>
+
+
+<!-- SECTION: Group chat &mdash; Marco is back -->
+<div class="tab-section" id="engage">
+  <div style="background:var(--white);border-left:4px solid var(--sage-dark, #3D6B4F);padding:14px 20px;margin-top:0;margin-bottom:20px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+    <strong style="color:var(--sage-dark, #3D6B4F);">&#8599; How to use this file.</strong>
+    Read the documents below first. Don't worry about grammar yet — just find out how the group got out of Vienna for the day. Every structure in this week&rsquo;s study section grows directly out of the story you read here.
+  </div>
+  <div class="tab-header">
+    <span class="tab-num">ENGAGE</span>
+    <h2 class="tab-title">The Countryside Trip &mdash; Documents</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <p style="font-size:15.5px;line-height:1.7;margin-bottom:20px;">Julia suggests a day trip to the Wachau Valley, but the group needs a car. Below is the WhatsApp conversation that made the plan happen, the receipt from their picnic shopping, the conversation at the market stall, and Daniel's blog post about how the day went &mdash; read them in order, exactly as the story unfolded.</p>
+
+  <div class="card" style="padding:0;overflow:hidden;">
+    <div class="chat-msg b">
+      <div class="chat-avatar">J</div>
+      <div><div style="font-size:12px;color:var(--ink-soft);margin-bottom:2px;">Julia &middot; Tuesday, 19:05</div>I have an idea — why don't we take a day trip to the countryside this weekend? Maybe the Wachau Valley?</div>
+    </div>
+    <div class="chat-msg c">
+      <div class="chat-avatar">S</div>
+      <div><div style="font-size:12px;color:var(--ink-soft);margin-bottom:2px;">Sofia</div>I love that idea! But how do we get there?</div>
+    </div>
+    <div class="chat-msg d">
+      <div class="chat-avatar">D</div>
+      <div><div style="font-size:12px;color:var(--ink-soft);margin-bottom:2px;">Daniel</div>I don't have a car. Does anyone know someone who does?</div>
+    </div>
+    <div class="chat-msg e">
+      <div class="chat-avatar">M</div>
+      <div><div style="font-size:12px;color:var(--ink-soft);margin-bottom:2px;">Mei</div>My colleague has a car — I can ask her if we can borrow it for the day.</div>
+    </div>
+    <div class="chat-msg b">
+      <div class="chat-avatar">J</div>
+      <div><div style="font-size:12px;color:var(--ink-soft);margin-bottom:2px;">Julia</div>That would be perfect! Let's also go shopping for a picnic before we go.</div>
+    </div>
+  </div>
+
+  <div class="card" style="padding:0;overflow:hidden;margin-top:16px;">
+    <div class="chat-msg e">
+      <div class="chat-avatar">M</div>
+      <div><div style="font-size:12px;color:var(--ink-soft);margin-bottom:2px;">Mei &middot; Thursday, 12:40</div>Good news! I asked my colleague, and she said yes. She told me we could borrow her car for the whole day on Saturday. I already thanked her properly!</div>
+    </div>
+    <div class="chat-msg d">
+      <div class="chat-avatar">D</div>
+      <div><div style="font-size:12px;color:var(--ink-soft);margin-bottom:2px;">Daniel</div>Amazing! I'll bring the picnic blanket.</div>
+    </div>
+  </div>
+
+  <div class="hotel-doc" style="margin-top:20px;">
+    <div class="hotel-doc-header">&#128179; Naschmarkt Receipt &mdash; Saturday, 8:45 am</div>
+    <div class="hotel-doc-body">
+      <table style="width:100%;border-collapse:collapse;font-family:'Courier New',monospace;font-size:14px;">
+        <tr><td style="padding:4px 0;">Fresh bread</td><td style="text-align:right;">&euro;2.50</td></tr>
+        <tr><td style="padding:4px 0;">Local cheese</td><td style="text-align:right;">&euro;6.80</td></tr>
+        <tr><td style="padding:4px 0;">Grapes (1 kg)</td><td style="text-align:right;">&euro;3.20</td></tr>
+        <tr><td style="padding:4px 0;">Bottle of water x4</td><td style="text-align:right;">&euro;3.00</td></tr>
+        <tr><td style="padding:4px 0;">Apple strudel</td><td style="text-align:right;">&euro;4.50</td></tr>
+        <tr style="border-top:2px solid var(--ink);font-weight:bold;"><td style="padding:6px 0;">TOTAL</td><td style="text-align:right;">&euro;20.00</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="realia" style="margin-top:20px;">
+    <div class="realia-header">
+      <span class="doctype">Dialogue</span>
+      <span class="docname">&#127811; At the Market Stall &mdash; Saturday, Naschmarkt, 8:40 am</span>
+    </div>
+    <div class="realia-body">
+      <p><strong>Sofia:</strong> Excuse me, how much is the cheese?</p>
+      <p><strong>Vendor:</strong> That one is six eighty. It's made locally, just outside Vienna.</p>
+      <p><strong>Sofia:</strong> Perfect, we'll take it. Can we also get some grapes?</p>
+      <p><strong>Vendor:</strong> Of course. How much would you like?</p>
+      <p><strong>Sofia:</strong> A kilo should be enough, thank you.</p>
+      <p><strong>Vendor:</strong> Here you go. Anything else?</p>
+      <p><strong>Daniel:</strong> Actually, yes &mdash; do you have any apple strudel?</p>
+      <p><strong>Vendor:</strong> We do, it's fresh this morning. Would you like a slice or the whole one?</p>
+      <p><strong>Daniel:</strong> The whole one, please &mdash; we're sharing it with friends.</p>
+      <p><strong>Vendor:</strong> That comes to twenty euros in total.</p>
+      <p><strong>Sofia:</strong> Here you are. Thank you so much!</p>
+      <p><strong>Vendor:</strong> Thank you, and enjoy your trip!</p>
+    </div>
+  </div>
+
+  <div class="hotel-doc" style="margin-top:20px;">
+    <div class="hotel-doc-header">&#128221; Daniel's Blog &mdash; posted Sunday morning</div>
+    <div class="hotel-doc-body">
+      <p>On Saturday, we finally <span class="hl1">went</span> on our countryside trip. Before we left, we <span class="hl1">got</span> some last-minute snacks from the market near Julia's flat. Mei's colleague <span class="hl1">came</span> by early to drop off the car keys, and we thanked her properly before we left. We <span class="hl1">took</span> the scenic route along the Danube, and Julia <span class="hl1">made</span> sure we didn't get lost. Along the way, we <span class="hl1">saw</span> beautiful vineyards and quiet little villages. I <span class="hl1">thought</span> the drive would take at least two hours, but we made it in ninety minutes. Julia <span class="hl1">told</span> us a funny story about her first year in Vienna, and I <span class="hl1">knew</span> immediately that this was going to be a great day. Somebody <span class="hl1">said</span> it was the best weekend since we arrived &mdash; and I completely agreed.</p>
+    </div>
+  </div>
+
+  <div style="padding:14px 0;">
+    <button class="tts-btn" onclick="Companion.speak(&quot;Sofia. Excuse me, how much is the cheese? Vendor. That one is six eighty. It's made locally, just outside Vienna. Sofia. Perfect, we'll take it. Can we also get some grapes? Vendor. Of course. How much would you like? Sofia. A kilo should be enough, thank you. Vendor. Here you go. Anything else? Daniel. Actually, yes, do you have any apple strudel? Vendor. We do, it's fresh this morning. Would you like a slice or the whole one? Daniel. The whole one, please, we're sharing it with friends.&quot;, this)">&#128266; Listen to the market conversation</button>
+  </div>
+
+</div>
+
+
+<div class="tab-section" id="notice">
+  <div style="background:var(--white);border-left:4px solid var(--chalk-yellow-deep);padding:14px 20px;margin-top:0;margin-bottom:20px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+    <strong style="color:var(--chalk-yellow-deep);">&#8599; Now zoom in.</strong>
+    You have read the documents. Look back at the highlighted words in Daniel's blog. The questions below will help you discover the grammar pattern before we name it.
+  </div>
+  <div class="tab-header">
+    <span class="tab-num">NOTICE</span>
+    <h2 class="tab-title">What did you notice?</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="notice-box">
+    <h3>&#128064; Notice &amp; discover</h3>
+
+    <div class="notice-q">
+      <strong>1.</strong> Look at the highlighted words in Daniel's blog: <em>went, got, came, took, made, saw, thought, told, knew, said.</em> All of these are Simple Past &mdash; but do any of them end in <strong>-ed</strong>? Compare them to last week's words like "walked" and "guided."
+      <br><button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+      <div class="notice-reveal">None of these words end in -ed. Each one changes in its own unique way: go&rarr;went, get&rarr;got, come&rarr;came, take&rarr;took, make&rarr;made, see&rarr;saw, think&rarr;thought, tell&rarr;told, know&rarr;knew, say&rarr;said. These are called irregular verbs, and you simply have to learn each one individually.</div>
+    </div>
+
+    <div class="notice-q">
+      <strong>2.</strong> Now look at the market dialogue: <em>&ldquo;How much would you like?&rdquo;</em> and <em>&ldquo;It's made locally.&rdquo;</em> Is this conversation happening now, or is it describing something in the past?
+      <br><button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+      <div class="notice-reveal">The market dialogue is happening NOW, in the present — that's why it uses present forms. Daniel's blog is written AFTERWARDS, describing what already happened, which is why it uses the past. Recognising this difference matters: not everything you read is automatically in the past.</div>
+    </div>
+
+    <div class="notice-q">
+      <strong>3.</strong> Find: <em>&ldquo;We didn't get lost.&rdquo;</em> Is "get" in its base form here, or its past form ("got")? Why do you think that is, even though the sentence describes the past?
+      <br><button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+      <div class="notice-reveal">"Get" is in the base form, not "got." After "didn't," the verb always goes back to its base form — even for irregular verbs. This is the same rule you learned for regular verbs last week.</div>
+    </div>
+
+    <div class="notice-q">
+      <strong>4.</strong> Compare: <em>&ldquo;We walked along the canal&rdquo;</em> (from last week) and <em>&ldquo;We took the scenic route&rdquo;</em> (from this week). Both describe finished past actions. What's actually different between them, grammatically?
+      <br><button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+      <div class="notice-reveal">Grammatically, nothing is different — both are 100% Simple Past. The only difference is HOW each verb forms its past tense: "walked" follows the regular -ed rule, "took" is irregular. The tense and meaning are identical.</div>
+    </div>
+
+    <div class="notice-q">
+      <strong>5.</strong> Look at: <em>&ldquo;I knew immediately that this was going to be a great day.&rdquo;</em> Both "knew" and "was" are past tense. What do you notice about how these verbs look compared to their base forms (know, be)?
+      <br><button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+      <div class="notice-reveal">Both are irregular and look completely different from their base forms — "know" becomes "knew," and "be" becomes "was." Irregular verbs vary widely in how much they change; there's no single pattern to rely on.</div>
+    </div>
+  </div>
+</div>
+
+
+<!-- SECTION: Simple Past of Irregular Verbs -->
+<div class="tab-section" id="study1">
+    <div style="background:var(--white);border-left:4px solid var(--sage-dark, #3D6B4F);padding:14px 20px;margin-bottom:24px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+  <strong style="color:var(--sage-dark, #3D6B4F);">&#8599; From observation to structure.</strong>
+  You have already noticed that these ten verbs don't follow the -ed rule. Now let's learn them properly, one by one, starting with the most common ones in real English.
+</div>
+  <div class="tab-header study">
+    <span class="tab-num">STUDY 1</span>
+    <h2 class="tab-title">Simple Past of Irregular Verbs</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="grammar-box">
+    <h3>The Top 10 Irregular Verbs</h3>
+    <p class="grammar-sub">Irregular verbs don't add -ed. Instead, each one has its own past form to memorise. The good news: a small number of irregular verbs cover most of what you'll ever need to say.</p>
+    <div class="table-scroll"><table class="conj-table">
+      <tr><th>Base Form</th><th>Simple Past</th><th>Example from the story</th></tr>
+      <tr><td>say</td><td><strong>said</strong></td><td>Somebody said it was the best weekend.</td></tr>
+      <tr><td>go</td><td><strong>went</strong></td><td>We finally went on our countryside trip.</td></tr>
+      <tr><td>get</td><td><strong>got</strong></td><td>We got some last-minute snacks.</td></tr>
+      <tr><td>come</td><td><strong>came</strong></td><td>Mei's colleague came by early.</td></tr>
+      <tr><td>take</td><td><strong>took</strong></td><td>We took the scenic route.</td></tr>
+      <tr><td>know</td><td><strong>knew</strong></td><td>I knew immediately it was a great day.</td></tr>
+      <tr><td>see</td><td><strong>saw</strong></td><td>We saw beautiful vineyards.</td></tr>
+      <tr><td>think</td><td><strong>thought</strong></td><td>I thought the drive would take longer.</td></tr>
+      <tr><td>make</td><td><strong>made</strong></td><td>Julia made sure we didn't get lost.</td></tr>
+      <tr><td>tell</td><td><strong>told</strong></td><td>Julia told us a funny story.</td></tr>
+    </table></div>
+
+    <div class="callout yellow">
+      <strong>&#128202; Corpus note: why this order?</strong>
+      These ten verbs are sequenced by real frequency in spoken and written English (COCA data). Studying irregular verbs in a random order produces far more errors than studying the most useful ones first. Master these ten before moving on to less common irregular verbs.
+    </div>
+
+    <div class="tl-diagram">
+      <div class="tl-diagram-title">&#128337; The Simple Past timeline &mdash; same meaning as regular verbs, just a different form</div>
+      <svg viewBox="0 0 640 150" xmlns="http://www.w3.org/2000/svg">
+        <line x1="30" y1="110" x2="600" y2="110" stroke="#9a9284" stroke-width="2"/>
+        <polygon points="600,110 588,104 588,116" fill="#9a9284"/>
+        <text x="30" y="135" font-size="13" fill="#5c5346" font-family="Calibri" font-style="italic">past</text>
+        <text x="565" y="135" font-size="13" fill="#2b2620" font-family="Calibri" font-weight="bold">NOW</text>
+        <line x1="595" y1="90" x2="595" y2="120" stroke="#2b2620" stroke-width="2"/>
+        <circle cx="220" cy="110" r="8" fill="#c9611c"/>
+        <text x="220" y="75" font-size="14" fill="#c9611c" font-family="Calibri" font-weight="bold" text-anchor="middle">&ldquo;We went on our countryside trip.&rdquo;</text>
+        <text x="220" y="95" font-size="12" fill="#5c5346" font-family="Calibri" font-style="italic" text-anchor="middle">a completed action, finished and disconnected from now</text>
+      </svg>
+      <div class="tl-caption">Whether the verb is regular ("walked") or irregular ("went"), the timeline picture is identical &mdash; one completed action, sitting alone at a fixed point in the past. Only the spelling of the verb changes.</div>
+    </div>
+
+    <div class="quick-note">
+      <p class="quick-note-title">&#128161; Quick explanation: irregular verbs still follow the negative/question rule</p>
+      <p>Here's the good news about irregular verbs: negatives and questions work exactly the same way as regular verbs. 'We didn't go by train' — not 'we didn't went.' 'Did you see the vineyards?' — not 'did you saw.' The irregular past form — went, saw, made — is ONLY used in positive statements. The moment you add 'didn't' or 'did,' the verb goes back to its base form, every single time, no exceptions.</p>
+    </div>
+
+    <h3 style="margin-top:22px;">Form &mdash; irregular verbs still follow the same three patterns</h3>
+    <div class="table-scroll"><table class="conj-table">
+      <tr><th>Form</th><th>Structure</th><th>Example</th></tr>
+      <tr><td><strong>Positive</strong></td><td>subject + irregular past form</td><td>We <strong>went</strong> to the countryside.</td></tr>
+      <tr><td><strong>Negative</strong></td><td>subject + didn't + base form</td><td>We <strong>didn't go</strong> by train.</td></tr>
+      <tr><td><strong>Question</strong></td><td>Did + subject + base form?</td><td><strong>Did</strong> you <strong>go</strong> by car?</td></tr>
+    </table></div>
+
+    <div class="compare-cols">
+      <div class="compare-col col-b">
+        <h4>&#10007; Wrong</h4>
+        <p>We didn't went by train.</p>
+      </div>
+      <div class="compare-col col-a">
+        <h4>&#10003; Right</h4>
+        <p>We didn't <strong>go</strong> by train.</p>
+      </div>
+    </div>
+    <p style="font-size:14px;color:var(--ink-soft);">This is true for every verb in English, regular or irregular: the irregular past form is only used in positive statements. Negatives and questions always go back to the base form.</p>
+
+    <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Try it: complete with the correct form</button>
+    <span class="notice-reveal">1. Mei's colleague <strong>came</strong> by early to drop off the keys.<br>2. We <strong>didn't take</strong> the motorway &mdash; we took the scenic route instead.<br>3. <strong>Did</strong> Julia <strong>tell</strong> you the story about her first year? Yes, she did.<br>4. I <strong>thought</strong> the trip would be shorter, but I was wrong.</span>
+  </div>
+</div>
+
+
+<div class="tab-section" id="study2">
+  <div class="tab-header study">
+    <span class="tab-num">STUDY 2</span>
+    <h2 class="tab-title">Regular vs. Irregular Past</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="grammar-box">
+    <h3>Two types, one tense</h3>
+    <p class="grammar-sub">Last week, you learned that most English verbs are regular: they simply add -ed. This week, you've met ten common irregular verbs. Real English sentences constantly mix both types together &mdash; recognising which is which matters more than any single rule.</p>
+
+    <div class="table-scroll"><table class="conj-table">
+      <tr><th></th><th>Regular</th><th>Irregular</th></tr>
+      <tr><td><strong>Rule</strong></td><td>add -ed (with spelling changes)</td><td>no rule &mdash; each verb is different, must be memorised</td></tr>
+      <tr><td><strong>Example</strong></td><td>walk &rarr; walked, guide &rarr; guided</td><td>go &rarr; went, see &rarr; saw</td></tr>
+      <tr><td><strong>Negative / Question</strong></td><td>didn't/did + base form (walk)</td><td>didn't/did + base form (go) &mdash; exactly the same rule!</td></tr>
+    </table></div>
+
+    <div class="callout yellow">
+      <strong>&#128161; The good news</strong>
+      The negative and question forms work exactly the same way for both regular and irregular verbs: <em>didn't/did + base form</em>, always. The only real difference between them is the positive form.
+    </div>
+
+    <h3 style="margin-top:22px;">A sentence with both types together</h3>
+    <p>From Daniel's blog: <em>&ldquo;We <span class="hl1">took</span> the scenic route, and Julia <span class="hl1">made</span> sure we didn't get lost.&rdquo;</em> Compare with last week's: <em>&ldquo;We <span class="hl2">walked</span> along the canal, and Julia <span class="hl2">guided</span> us confidently.&rdquo;</em> Both sentences are 100% Simple Past &mdash; they just use different verb types.</p>
+
+    <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Try it: regular or irregular?</button>
+    <span class="notice-reveal">1. We <strong>walked</strong> (regular) to the market, then <strong>took</strong> (irregular) the bus home.<br>2. Julia <strong>told</strong> (irregular) us a story, and we all <strong>laughed</strong> (regular).<br>3. Sofia <strong>asked</strong> (regular) the vendor a question, and he <strong>gave</strong> (irregular &mdash; a bonus example) her a good price.<br>4. I <strong>thought</strong> (irregular) about the trip all week, and I <strong>packed</strong> (regular) my bag on Friday night.</span>
+  </div>
+</div>
+
+
+<div class="tab-section" id="vocab1">
+  <div style="background:var(--white);border-left:4px solid var(--sage-dark, #3D6B4F);padding:14px 20px;margin-top:0;margin-bottom:20px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+    <strong style="color:var(--sage-dark, #3D6B4F);">&#8599; Now the vocabulary.</strong>
+    Every word below appeared in Section 1. Read the example from the story before the definition &mdash; figure out the meaning from context first.
+  </div>
+  <div class="tab-header vocab">
+    <span class="tab-num">VOCABULARY 1</span>
+    <h2 class="tab-title">Shopping</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="grammar-box">
+    <h3>The essential set</h3>
+    <div class="vocab-grid">
+      <div class="vocab-card">
+        <div><span class="word">market</span><span class="pron">ˈmɑːkɪt</span><span class="pos">n</span></div>
+        <div class="def">A place, often outdoors, where different sellers offer food or goods, usually cheaper and fresher than shops.</div>
+        <div class="ex">&ldquo;We got some last-minute snacks from the <strong>market</strong> near Julia&rsquo;s flat.&rdquo;</div>
+        <div class="collocations">Collocates: <em>a farmers' market, go to the market, market stall</em></div>
+      </div>
+      <div class="vocab-card">
+        <div><span class="word">receipt</span><span class="pron">rɪˈsiːt</span><span class="pos">n</span></div>
+        <div class="def">A piece of paper that proves you paid for something, showing the items and prices.</div>
+        <div class="ex">The Naschmarkt <strong>receipt</strong> shows exactly what the group bought and how much it cost.</div>
+        <div class="collocations">Collocates: <em>keep the receipt, ask for a receipt, a paper/digital receipt</em></div>
+      </div>
+      <div class="vocab-card">
+        <div><span class="word">vendor</span><span class="pron">ˈvendər</span><span class="pos">n</span></div>
+        <div class="def">A person who sells things, especially at a market or from a stall.</div>
+        <div class="ex">The <strong>vendor</strong> told Sofia the cheese was made locally.</div>
+        <div class="collocations">Collocates: <em>a market vendor, a street vendor</em></div>
+      </div>
+      <div class="vocab-card">
+        <div><span class="word">How much is / are...?</span><span class="pron"></span><span class="pos">phrase</span></div>
+        <div class="def">The standard question for asking the price of something in a shop or market.</div>
+        <div class="ex">&ldquo;Excuse me, <strong>how much is</strong> the cheese?&rdquo;</div>
+        <div class="collocations">Collocates: <em>Pattern: <em>How much is + singular noun? / How much are + plural noun?</em></em></div>
+      </div>
+      <div class="vocab-card">
+        <div><span class="word">We'll take it</span><span class="pron"></span><span class="pos">phrase</span></div>
+        <div class="def">A common way to confirm that you want to buy something.</div>
+        <div class="ex">&ldquo;Perfect, <strong>we&rsquo;ll take it</strong>.&rdquo;</div>
+        <div class="collocations">Collocates: <em>Also: <em>I'll have this one. / I'll get this. / We'll go with this one.</em></em></div>
+      </div>
+      <div class="vocab-card">
+        <div><span class="word">a slice</span><span class="pron">slaɪs</span><span class="pos">n</span></div>
+        <div class="def">A thin, flat piece cut from something larger, like bread, cake, or cheese.</div>
+        <div class="ex">&ldquo;Would you like <strong>a slice</strong> or the whole one?&rdquo;</div>
+        <div class="collocations">Collocates: <em>a slice of cake/bread/cheese, cut into slices</em></div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:26px;">Shopping &mdash; a comprehensive reference</h3>
+    <p style="font-size:14.5px;color:var(--ink-soft);">Don't try to memorise it all today &mdash; use this as a reference to come back to.</p>
+    <div class="table-scroll"><table class="conj-table">
+      <tr><th>Category</th><th>Words &amp; Phrases</th></tr>
+      <tr><td><strong>Types of Shops</strong></td><td>market, supermarket, bakery, butcher's, greengrocer's, department store, shopping centre</td></tr>
+      <tr><td><strong>Payment &amp; Prices</strong></td><td>price, receipt, discount, a bargain, on sale, pay in cash, pay by card, change (money back)</td></tr>
+      <tr><td><strong>People</strong></td><td>vendor, cashier, customer, shop assistant</td></tr>
+      <tr><td><strong>Actions</strong></td><td>buy, sell, pay, try on (clothes), return an item, exchange</td></tr>
+      <tr><td><strong>Common Requests</strong></td><td>Could I have&hellip;? / Do you have&hellip;? / Can I try this on? / Is this on sale?</td></tr>
+    </table></div>
+
+    <div class="vocab-more" style="margin-top:16px;">
+      <h5>More Shopping Words to Know</h5>
+      <p>fresh produce (n phrase) &middot; a good deal (n phrase) &middot; window shopping (n phrase) &middot; a shopping list (n phrase) &middot; run out of something (v phrase) &middot; afford (v)</p>
+    </div>
+
+    <h3 style="margin-top:22px;">Language for shopping &mdash; what to say</h3>
+    <div class="table-scroll"><table class="conj-table">
+      <tr><th>Situation</th><th>Useful phrases</th></tr>
+      <tr><td><strong>Asking the price</strong></td><td><em>How much is this? / How much are these? / What does this cost?</em></td></tr>
+      <tr><td><strong>Confirming a purchase</strong></td><td><em>We'll take it. / I'll have this one. / Just this, thank you.</em></td></tr>
+      <tr><td><strong>Asking for a quantity</strong></td><td><em>Could I have a kilo of&hellip;? / Could I have a slice of&hellip;? / Just a little, please.</em></td></tr>
+      <tr><td><strong>Finishing the transaction</strong></td><td><em>That comes to&hellip; / Here you are. / Thank you, enjoy!</em></td></tr>
+    </table></div>
+  </div>
+</div>
+
+
+<div class="tab-section" id="vocab2">
+  <div class="tab-header vocab">
+    <span class="tab-num">VOCABULARY 2</span>
+    <h2 class="tab-title">Cars &amp; borrowing</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="grammar-box">
+    <h3>These words came from the WhatsApp messages</h3>
+    <div class="vocab-grid">
+      <div class="vocab-card">
+        <div><span class="word">borrow</span><span class="pron">ˈbɒrəʊ</span><span class="pos">v</span></div>
+        <div class="def">To take and use something that belongs to someone else, planning to give it back.</div>
+        <div class="ex">&ldquo;I can ask her if we can <strong>borrow</strong> it for the day.&rdquo;</div>
+        <div class="collocations">Collocates: <em>borrow something from someone, borrow a car/book/money</em></div>
+      </div>
+      <div class="vocab-card">
+        <div><span class="word">lend</span><span class="pron">lend</span><span class="pos">v</span></div>
+        <div class="def">To give something to someone for a period of time, expecting it back — the opposite direction of &ldquo;borrow.&rdquo;</div>
+        <div class="ex">Mei&rsquo;s colleague didn&rsquo;t just allow it &mdash; she effectively <strong>lent</strong> them her car for the day.</div>
+        <div class="collocations">Collocates: <em>lend something to someone, lend a hand (idiom = help)</em></div>
+      </div>
+      <div class="vocab-card">
+        <div><span class="word">colleague</span><span class="pron">ˈkɒliːɡ</span><span class="pos">n</span></div>
+        <div class="def">A person you work with (reviewed from Unit 1 — useful again here).</div>
+        <div class="ex">&ldquo;My <strong>colleague</strong> has a car.&rdquo;</div>
+        <div class="collocations">Collocates: <em>a close colleague, ask a colleague a favour</em></div>
+      </div>
+      <div class="vocab-card">
+        <div><span class="word">drop off</span><span class="pron">drɒp ɒf</span><span class="pos">phrasal verb</span></div>
+        <div class="def">To deliver something (or someone) to a place, briefly, before leaving again.</div>
+        <div class="ex">&ldquo;Mei&rsquo;s colleague came by early to <strong>drop off</strong> the car keys.&rdquo;</div>
+        <div class="collocations">Collocates: <em>drop off the keys, drop someone off (at a place)</em></div>
+      </div>
+      <div class="vocab-card">
+        <div><span class="word">the scenic route</span><span class="pron">ˈsiːnɪk ruːt</span><span class="pos">n phrase</span></div>
+        <div class="def">A longer but more beautiful way of travelling somewhere, chosen for the view rather than speed.</div>
+        <div class="ex">&ldquo;We took <strong>the scenic route</strong> along the Danube.&rdquo;</div>
+        <div class="collocations">Collocates: <em>take the scenic route, a scenic drive/view</em></div>
+      </div>
+      <div class="vocab-card">
+        <div><span class="word">keys</span><span class="pron">kiːz</span><span class="pos">n, plural</span></div>
+        <div class="def">The small metal objects used to start a car, or to lock and unlock something.</div>
+        <div class="ex">Mei&rsquo;s colleague dropped off the car <strong>keys</strong> before the trip.</div>
+        <div class="collocations">Collocates: <em>the car keys, hand over the keys, lose your keys</em></div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:26px;">Cars &amp; transport &mdash; a comprehensive reference</h3>
+    <p style="font-size:14.5px;color:var(--ink-soft);">Another topic worth building up properly from the start &mdash; a reference to return to whenever you need it.</p>
+    <div class="table-scroll"><table class="conj-table">
+      <tr><th>Category</th><th>Words &amp; Phrases</th></tr>
+      <tr><td><strong>Car Parts</strong></td><td>steering wheel, seatbelt, boot / trunk, engine, tyre, windscreen, headlights</td></tr>
+      <tr><td><strong>Getting a Car</strong></td><td>borrow a car, lend a car, rent / hire a car, buy a car, a car rental company</td></tr>
+      <tr><td><strong>Driving Actions</strong></td><td>drive, park, fill up (with petrol), reverse, brake, overtake</td></tr>
+      <tr><td><strong>Other Transport</strong></td><td>public transport, take the bus/train/tram, cycle, walk, carpool</td></tr>
+      <tr><td><strong>Useful Expressions</strong></td><td>give someone a lift, a road trip, a scenic route, get stuck in traffic</td></tr>
+    </table></div>
+
+    <div class="vocab-more" style="margin-top:16px;">
+      <h5>More Car &amp; Transport Words to Know</h5>
+      <p>a passenger (n) &middot; a driver's licence (n phrase) &middot; petrol / gas station (n) &middot; a parking spot (n phrase) &middot; pick someone up (v phrase) &middot; a bumpy road (adj phrase)</p>
+    </div>
+
+    <h3 style="margin-top:22px;">Language for borrowing &mdash; what to say</h3>
+    <div class="table-scroll"><table class="conj-table">
+      <tr><th>Situation</th><th>Useful phrases</th></tr>
+      <tr><td><strong>Asking to borrow something</strong></td><td><em>Could I borrow your&hellip;? / Would you mind if I borrowed&hellip;? / Is there any chance I could use your&hellip;?</em></td></tr>
+      <tr><td><strong>Agreeing to lend something</strong></td><td><em>Of course, go ahead. / Sure, no problem. / I'll drop it off for you.</em></td></tr>
+      <tr><td><strong>Thanking someone</strong></td><td><em>Thank you so much for lending it to me. / I really appreciate it. / I'll return it in good condition.</em></td></tr>
+    </table></div>
+  </div>
+
+  <div class="card">
+    <h3>Quick game &mdash; match the word to its meaning</h3>
+    <p style="font-size:13.5px;color:var(--ink-soft);margin:0 0 10px;">Click two tiles to reveal them. Find all 6 pairs from this week's core vocabulary.</p>
+    <div class="memory-grid" id="memGridG4W3"></div>
+    <div class="memory-status" id="memStatusG4W3">0 of 6 pairs found</div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    const pairs = [
+      ['market', 'a place where sellers offer food or goods, often outdoors'],
+      ['vendor', 'a person who sells things, especially at a market'],
+      ['borrow', 'to take and use something you plan to give back'],
+      ['lend', 'to give something to someone for a period of time'],
+      ['drop off', 'to deliver something briefly before leaving again'],
+      ['the scenic route', 'a longer but more beautiful way of travelling']
+    ];
+    let tiles = [];
+    pairs.forEach((p, i) => { tiles.push({ text: p[0], pair: i }); tiles.push({ text: p[1], pair: i }); });
+    tiles.sort(() => Math.random() - 0.5);
+    const grid = document.getElementById('memGridG4W3');
+    if (grid) {
+    tiles.forEach(t => {
+      const el = document.createElement('div');
+      el.className = 'memory-tile'; el.dataset.pair = t.pair; el.dataset.state = 'hidden'; el.textContent = '?';
+      el.addEventListener('click', () => flip(el, t.text));
+      grid.appendChild(el);
+    });
+    }
+    let open = [], found = 0, lock = false;
+    function flip(el, text) {
+      if (lock || el.dataset.state !== 'hidden') return;
+      el.textContent = text; el.classList.add('flip'); el.dataset.state = 'flip';
+      open.push(el);
+      if (open.length === 2) {
+        lock = true;
+        if (open[0].dataset.pair === open[1].dataset.pair) {
+          open.forEach(o => { o.classList.remove('flip'); o.classList.add('matched'); o.dataset.state = 'matched'; });
+          found++;
+          document.getElementById('memStatusG4W3').textContent = found + ' of 6 pairs found' + (found === 6 ? ' — all matched! Well done.' : '.');
+          if (typeof Companion !== 'undefined') Companion.playCorrect();
+          open = []; lock = false;
+        } else {
+          if (typeof Companion !== 'undefined') Companion.playIncorrect();
+          setTimeout(() => { open.forEach(o => { o.textContent = '?'; o.classList.remove('flip'); o.dataset.state = 'hidden'; }); open = []; lock = false; }, 700);
+        }
+      }
+    }
+  })();
+</script>
+
+
+<div class="tab-section" id="exercises">
+    <div style="background:var(--white);border-left:4px solid var(--chalk-yellow-deep);padding:14px 20px;margin-bottom:24px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+  <strong style="color:var(--chalk-yellow-deep);">&#8599; From input to output.</strong>
+  Six exercises test the grammar and vocabulary from this week. Attempt each one without looking back. Use Section 1 if you need to orientate yourself &mdash; but try to work from memory first.
+</div>
+  <div class="tab-header exercise">
+    <span class="tab-num">EXERCISES</span>
+    <h2 class="tab-title">Practice</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <!-- EX 1: Gap fill -->
+  <div class="exercise" id="ex1block">
+    <span class="exercise-label">Exercise 1</span>
+    <h4>Complete the dialogue</h4>
+    <p class="instr">Go back to Section 1's transcript if you need to check. Fill each gap with the missing word from the real conversation.</p>
+    <div class="q-row"><span class="q-num">1.</span><span class="q-text">"Excuse me, how much <input aria-label="Answer 1" class="blank-input" data-answer="is" style="width:80px;"> the cheese?"</span></div>
+    <div class="q-row"><span class="q-num">2.</span><span class="q-text">"Perfect, we'll <input aria-label="Answer 2" class="blank-input" data-answer="take" style="width:100px;"> it."</span></div>
+    <div class="q-row"><span class="q-num">3.</span><span class="q-text">"A kilo should <input aria-label="Answer 3" class="blank-input" data-answer="be" style="width:80px;"> enough, thank you."</span></div>
+    <div class="q-row"><span class="q-num">4.</span><span class="q-text">"Do you have any apple <input aria-label="Answer 4" class="blank-input" data-answer="strudel" style="width:120px;">?"</span></div>
+    <div class="q-row"><span class="q-num">5.</span><span class="q-text">"Would you like a slice or the <input aria-label="Answer 5" class="blank-input" data-answer="whole" style="width:100px;"> one?"</span></div>
+    <div class="q-row"><span class="q-num">6.</span><span class="q-text">"That comes to twenty euros in <input aria-label="Answer 6" class="blank-input" data-answer="total" style="width:100px;">."</span></div>
+    <div class="q-row"><span class="q-num">7.</span><span class="q-text">"Thank you, and enjoy your <input aria-label="Answer 7" class="blank-input" data-answer="trip" style="width:100px;">!"</span></div>
+    <button class="check-btn" onclick="checkExercise(1)">Check answers</button>
+    <div class="feedback" id="feedback1"></div>
+
+    <div class="ak-inline">
+      <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+      <div class="ak-panel" hidden>
+        <div class="ak-item"><span class="an">1</span><span class="av">is</span><span class="anote">"How much is" + singular noun.</span></div>
+        <div class="ak-item"><span class="an">2</span><span class="av">take</span><span class="anote">Fixed phrase for confirming a purchase.</span></div>
+        <div class="ak-item"><span class="an">3</span><span class="av">be</span><span class="anote">Base form after modal "should."</span></div>
+        <div class="ak-item"><span class="an">4</span><span class="av">strudel</span><span class="anote">Vocabulary from the market dialogue.</span></div>
+        <div class="ak-item"><span class="an">5</span><span class="av">whole</span><span class="anote">"The whole one" = all of it.</span></div>
+        <div class="ak-item"><span class="an">6</span><span class="av">total</span><span class="anote">Fixed phrase for finishing a transaction.</span></div>
+        <div class="ak-item"><span class="an">7</span><span class="av">trip</span><span class="anote">Vocabulary from the dialogue's closing line.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EX 2: T/F -->
+  <div class="exercise" id="ex2block">
+    <span class="exercise-label">Exercise 2</span>
+    <h4>True or false</h4>
+    <p class="instr">Based on the documents in Section 1.</p>
+    <div class="tf-grid">
+      <div class="tf-card">
+        <div class="tf-statement">Daniel offered to lend the group his own car for the trip.</div>
+        <div class="tf-buttons"><button class="tf-btn" onclick="tfCheck(this,'F')">True</button><button class="tf-btn" onclick="tfCheck(this,'F')">False</button></div>
+        <p class="tf-reveal"><strong>False.</strong> Daniel says he doesn't have a car; Mei's colleague lent hers.</p>
+      </div>
+      <div class="tf-card">
+        <div class="tf-statement">Mei's colleague agreed to lend the group her car for the day.</div>
+        <div class="tf-buttons"><button class="tf-btn" onclick="tfCheck(this,'T')">True</button><button class="tf-btn" onclick="tfCheck(this,'T')">False</button></div>
+        <p class="tf-reveal"><strong>True.</strong> Mei says her colleague agreed to lend the car for the whole day.</p>
+      </div>
+      <div class="tf-card">
+        <div class="tf-statement">The total shopping bill at the market was twenty euros.</div>
+        <div class="tf-buttons"><button class="tf-btn" onclick="tfCheck(this,'T')">True</button><button class="tf-btn" onclick="tfCheck(this,'T')">False</button></div>
+        <p class="tf-reveal"><strong>True.</strong> The receipt and the vendor both confirm a total of &euro;20.00.</p>
+      </div>
+      <div class="tf-card">
+        <div class="tf-statement">According to Daniel's blog, the drive took much longer than he expected.</div>
+        <div class="tf-buttons"><button class="tf-btn" onclick="tfCheck(this,'F')">True</button><button class="tf-btn" onclick="tfCheck(this,'F')">False</button></div>
+        <p class="tf-reveal"><strong>False.</strong> He thought it would take longer, but they made it in ninety minutes.</p>
+      </div>
+      <div class="tf-card">
+        <div class="tf-statement">The group took the motorway to get to the Wachau Valley as quickly as possible.</div>
+        <div class="tf-buttons"><button class="tf-btn" onclick="tfCheck(this,'F')">True</button><button class="tf-btn" onclick="tfCheck(this,'F')">False</button></div>
+        <p class="tf-reveal"><strong>False.</strong> They took the scenic route along the Danube, not the motorway.</p>
+      </div>
+      <div class="tf-card">
+        <div class="tf-statement">Sofia bought grapes and cheese from the same vendor.</div>
+        <div class="tf-buttons"><button class="tf-btn" onclick="tfCheck(this,'T')">True</button><button class="tf-btn" onclick="tfCheck(this,'T')">False</button></div>
+        <p class="tf-reveal"><strong>True.</strong> Both items were bought at the same market stall in one conversation.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- EX 3: Match the collocations -->
+  <div class="exercise" id="ex3block">
+    <span class="exercise-label">Exercise 3</span>
+    <h4>Match the collocations</h4>
+    <p class="instr">Click a word on the left, then its partner on the right.</p>
+    <div class="match-grid" id="matchGrid3">
+      <div class="match-item" data-pair="1">borrow a car</div>
+      <div class="match-item" data-pair="4">deal</div>
+      <div class="match-item" data-pair="2">drop off</div>
+      <div class="match-item" data-pair="5">cash</div>
+      <div class="match-item" data-pair="3">fill up</div>
+      <div class="match-item" data-pair="6">route</div>
+      <div class="match-item" data-pair="4">a good</div>
+      <div class="match-item" data-pair="1">from someone</div>
+      <div class="match-item" data-pair="5">pay in</div>
+      <div class="match-item" data-pair="2">the keys</div>
+      <div class="match-item" data-pair="6">the scenic</div>
+      <div class="match-item" data-pair="3">with petrol</div>
+    </div>
+    <div class="feedback" id="feedback3"></div>
+
+    <div class="ak-inline">
+      <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+      <div class="ak-panel" hidden>
+        <div class="ak-item"><span class="an">1</span><span class="av">borrow a car from someone</span><span class="anote">The full pattern for borrowing.</span></div>
+        <div class="ak-item"><span class="an">2</span><span class="av">drop off the keys</span><span class="anote">A brief delivery, then leaving again.</span></div>
+        <div class="ak-item"><span class="an">3</span><span class="av">fill up with petrol</span><span class="anote">A driving action.</span></div>
+        <div class="ak-item"><span class="an">4</span><span class="av">a good deal</span><span class="anote">A favourable price or offer.</span></div>
+        <div class="ak-item"><span class="an">5</span><span class="av">pay in cash</span><span class="anote">A payment method.</span></div>
+        <div class="ak-item"><span class="an">6</span><span class="av">the scenic route</span><span class="anote">A longer, more beautiful way to travel.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EX 4: MC -->
+  <div class="exercise" id="ex4block">
+    <span class="exercise-label">Exercise 4</span>
+    <h4>Multiple choice</h4>
+    <p class="instr">Choose the best option.</p>
+
+    <p><strong>1.</strong> We ___ the scenic route along the Danube.</p>
+    <button class="mc-opt" onclick="mcW3(this,'A','mc4fb1','Correct! &quot;Take&quot; is irregular: take &rarr; took.','Not quite. &quot;Take&quot; is irregular: take &rarr; took, not &quot;taked.&quot;')">A. took</button>
+    <button class="mc-opt" onclick="mcW3(this,'A','mc4fb1','Correct! &quot;Take&quot; is irregular: take &rarr; took.','Not quite. &quot;Take&quot; is irregular: take &rarr; took, not &quot;taked.&quot;')">B. taked</button>
+    <button class="mc-opt" onclick="mcW3(this,'A','mc4fb1','Correct! &quot;Take&quot; is irregular: take &rarr; took.','Not quite. &quot;Take&quot; is irregular: take &rarr; took, not &quot;taked.&quot;')">C. take</button>
+    <div class="feedback" id="mc4fb1"></div>
+
+    <p style="margin-top:16px;"><strong>2.</strong> We ___ go by train &mdash; we borrowed a car instead.</p>
+    <button class="mc-opt" onclick="mcW3(this,'B','mc4fb2','Correct! Base verb after &quot;didn&rsquo;t&quot; — even for irregular verbs.','Not quite. After &quot;didn&rsquo;t,&quot; the verb goes back to base form: go, not went.')">A. didn't went</button>
+    <button class="mc-opt" onclick="mcW3(this,'B','mc4fb2','Correct! Base verb after &quot;didn&rsquo;t&quot; — even for irregular verbs.','Not quite. After &quot;didn&rsquo;t,&quot; the verb goes back to base form: go, not went.')">B. didn't go</button>
+    <button class="mc-opt" onclick="mcW3(this,'B','mc4fb2','Correct! Base verb after &quot;didn&rsquo;t&quot; — even for irregular verbs.','Not quite. After &quot;didn&rsquo;t,&quot; the verb goes back to base form: go, not went.')">C. not went</button>
+    <div class="feedback" id="mc4fb2"></div>
+
+    <p style="margin-top:16px;"><strong>3.</strong> Mei asked her colleague if they could ___ her car.</p>
+    <button class="mc-opt" onclick="mcW3(this,'A','mc4fb3','Correct! Mei is the one taking and using it, so &quot;borrow&quot; is correct.','Not quite. Mei wants to take/use the car — that means &quot;borrow,&quot; not &quot;lend.&quot;')">A. borrow</button>
+    <button class="mc-opt" onclick="mcW3(this,'A','mc4fb3','Correct! Mei is the one taking and using it, so &quot;borrow&quot; is correct.','Not quite. Mei wants to take/use the car — that means &quot;borrow,&quot; not &quot;lend.&quot;')">B. lend</button>
+    <button class="mc-opt" onclick="mcW3(this,'A','mc4fb3','Correct! Mei is the one taking and using it, so &quot;borrow&quot; is correct.','Not quite. Mei wants to take/use the car — that means &quot;borrow,&quot; not &quot;lend.&quot;')">C. rent</button>
+    <div class="feedback" id="mc4fb3"></div>
+
+    <p style="margin-top:16px;"><strong>4.</strong> "___ much is the cheese?" "It's six eighty."</p>
+    <button class="mc-opt" onclick="mcW3(this,'C','mc4fb4','Correct! &quot;How much&quot; is used for prices and uncountable amounts.','Not quite. Price questions use &quot;How much,&quot; not &quot;What&quot; or &quot;How many.&quot;')">A. How many</button>
+    <button class="mc-opt" onclick="mcW3(this,'C','mc4fb4','Correct! &quot;How much&quot; is used for prices and uncountable amounts.','Not quite. Price questions use &quot;How much,&quot; not &quot;What&quot; or &quot;How many.&quot;')">B. What</button>
+    <button class="mc-opt" onclick="mcW3(this,'C','mc4fb4','Correct! &quot;How much&quot; is used for prices and uncountable amounts.','Not quite. Price questions use &quot;How much,&quot; not &quot;What&quot; or &quot;How many.&quot;')">C. How</button>
+    <div class="feedback" id="mc4fb4"></div>
+
+    <p style="margin-top:16px;"><strong>5.</strong> Julia ___ us a funny story about her first year in Vienna.</p>
+    <button class="mc-opt" onclick="mcW3(this,'B','mc4fb5','Correct! &quot;Told&quot; is irregular and needs a personal object — us.','Not quite. This needs &quot;told,&quot; the irregular past of &quot;tell,&quot; with a personal object.')">A. said</button>
+    <button class="mc-opt" onclick="mcW3(this,'B','mc4fb5','Correct! &quot;Told&quot; is irregular and needs a personal object — us.','Not quite. This needs &quot;told,&quot; the irregular past of &quot;tell,&quot; with a personal object.')">B. told</button>
+    <button class="mc-opt" onclick="mcW3(this,'B','mc4fb5','Correct! &quot;Told&quot; is irregular and needs a personal object — us.','Not quite. This needs &quot;told,&quot; the irregular past of &quot;tell,&quot; with a personal object.')">C. tell</button>
+    <div class="feedback" id="mc4fb5"></div>
+  </div>
+
+  <!-- EX 5: Error clinic -->
+  <div class="exercise" id="ex5block">
+    <span class="exercise-label">Exercise 5</span>
+    <h4>Error clinic &mdash; find the mistake (or don&rsquo;t!)</h4>
+    <p class="instr">Each sentence below may contain an error. Find it and write the correction. <strong>One sentence is already correct</strong> &mdash; identify it without over-correcting.</p>
+
+    <div class="error-row wrong">
+      <div class="error-icon">?</div>
+      <div>
+        <strong>1.</strong> &ldquo;We goed to the countryside on Saturday.&rdquo;
+        <button class="reveal-btn" style="margin-left:10px;" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+        <div class="error-explain">&#10007; Error: "goed" doesn't exist — go is irregular. &#10003; Correct: <em>&ldquo;We went to the countryside on Saturday.&rdquo;</em></div>
+      </div>
+    </div>
+    <div class="error-row wrong">
+      <div class="error-icon">?</div>
+      <div>
+        <strong>2.</strong> &ldquo;Did you saw the vineyards?&rdquo;
+        <button class="reveal-btn" style="margin-left:10px;" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+        <div class="error-explain">&#10007; Error: base form needed after "did," not "saw." &#10003; Correct: <em>&ldquo;Did you see the vineyards?&rdquo;</em></div>
+      </div>
+    </div>
+    <div class="error-row right">
+      <div class="error-icon">?</div>
+      <div>
+        <strong>3.</strong> &ldquo;Julia told us a funny story.&rdquo;
+        <button class="reveal-btn" style="margin-left:10px;" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+        <div class="error-explain">&#10003; <strong>Correct as written.</strong> No change needed.</div>
+      </div>
+    </div>
+    <div class="error-row wrong">
+      <div class="error-icon">?</div>
+      <div>
+        <strong>4.</strong> &ldquo;Mei's colleague didn't wanted any money for the car.&rdquo;
+        <button class="reveal-btn" style="margin-left:10px;" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+        <div class="error-explain">&#10007; Error: base form needed after "didn't," not "wanted." &#10003; Correct: <em>&ldquo;Mei's colleague didn't want any money for the car.&rdquo;</em></div>
+      </div>
+    </div>
+    <div class="error-row wrong">
+      <div class="error-icon">?</div>
+      <div>
+        <strong>5.</strong> &ldquo;Could I lend your car this weekend?&rdquo;
+        <button class="reveal-btn" style="margin-left:10px;" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+        <div class="error-explain">&#10007; Error: the speaker wants to take/use it — that's "borrow," not "lend." &#10003; Correct: <em>&ldquo;Could I borrow your car this weekend?&rdquo;</em></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EX 6: Listening -->
+  <div class="exercise" id="ex6block">
+    <span class="exercise-label">Exercise 6</span>
+    <h4>Listening practice</h4>
+    <p class="instr">Warm up with three quick listening checks, then try the complete listening task below. No audio file needed &mdash; press play to hear your browser read the passage aloud.</p>
+
+    <h5 style="margin:6px 0 4px;font-size:14px;color:var(--ink-soft);">Quick checks</h5>
+
+    <div class="listen-ex-card">
+      <div class="listen-ex-meta">Listening &mdash; Grammar</div>
+      <h4>Catch the irregular past</h4>
+      <button class="tts-btn" onclick="Companion.speak(&quot;We went to the countryside, and we saw beautiful vineyards along the way.&quot;, this)">&#128266; Play</button>
+      <div class="listen-ex-task">
+        <div class="q-row"><span>1. &ldquo;We <input aria-label="Answer 8" class="blank-input" data-answer="went" style="width:100px;" placeholder="______________"> to the countryside.&rdquo;</span></div>
+        <div class="q-row"><span>2. &ldquo;We <input aria-label="Answer 9" class="blank-input" data-answer="saw" style="width:100px;" placeholder="______________"> beautiful vineyards along the way.&rdquo;</span></div>
+        <button class="check-btn" onclick="checkListenGap('lw3a')">Check</button>
+        <div class="feedback" id="feedback-lw3a"></div>
+      </div>
+      <button class="listen-ex-transcript-btn" onclick="this.nextElementSibling.classList.toggle('open')">Show transcript</button>
+      <div class="listen-ex-transcript">&ldquo;We went to the countryside, and we saw beautiful vineyards along the way.&rdquo;</div>
+    </div>
+
+    <div class="listen-ex-card">
+      <div class="listen-ex-meta">Listening &mdash; Vocabulary</div>
+      <h4>Which word do you hear?</h4>
+      <button class="tts-btn" onclick="Companion.speak(&quot;My colleague agreed to lend us her car for the whole weekend.&quot;, this)">&#128266; Play</button>
+      <div class="listen-ex-task">
+        <p style="margin-bottom:8px;">Which word means &ldquo;to give something to someone for a period of time&rdquo;, as used in the recording?</p>
+        <label class="mc-opt"><input type="radio" name="lw3b" value="correct" onclick="checkListenMC(this,'correct','lw3b')"> lend</label>
+        <label class="mc-opt"><input type="radio" name="lw3b" value="wrong1" onclick="checkListenMC(this,'correct','lw3b')"> borrow</label>
+        <label class="mc-opt"><input type="radio" name="lw3b" value="wrong2" onclick="checkListenMC(this,'correct','lw3b')"> drop off</label>
+        <div class="feedback"></div>
+      </div>
+      <button class="listen-ex-transcript-btn" onclick="this.nextElementSibling.classList.toggle('open')">Show transcript</button>
+      <div class="listen-ex-transcript">&ldquo;My colleague agreed to lend us her car for the whole weekend.&rdquo;</div>
+    </div>
+
+    <div class="listen-ex-card">
+      <div class="listen-ex-meta">Listening &mdash; Comprehension</div>
+      <h4>At the bakery stall</h4>
+      <button class="tts-btn" onclick="Companion.speak(&quot;Excuse me, how much is the bread? It's two fifty. We'll take two loaves, please. That comes to five euros in total. Here you are, thank you!&quot;, this)">&#128266; Play</button>
+      <div class="listen-ex-task">
+        <p style="margin-bottom:8px;">1. How much is one loaf of bread?</p>
+        <label class="mc-opt"><input type="radio" name="lw3c1" value="correct" onclick="checkListenMC(this,'correct','lw3c1')"> &euro;2.50</label>
+        <label class="mc-opt"><input type="radio" name="lw3c1" value="wrong1" onclick="checkListenMC(this,'correct','lw3c1')"> &euro;5.00</label>
+        <label class="mc-opt"><input type="radio" name="lw3c1" value="wrong2" onclick="checkListenMC(this,'correct','lw3c1')"> &euro;2.00</label>
+        <div class="feedback"></div>
+        <p style="margin:14px 0 8px;">2. How many loaves does the customer buy?</p>
+        <label class="mc-opt"><input type="radio" name="lw3c2" value="correct" onclick="checkListenMC(this,'correct','lw3c2')"> Two</label>
+        <label class="mc-opt"><input type="radio" name="lw3c2" value="wrong1" onclick="checkListenMC(this,'correct','lw3c2')"> One</label>
+        <label class="mc-opt"><input type="radio" name="lw3c2" value="wrong2" onclick="checkListenMC(this,'correct','lw3c2')"> Three</label>
+        <div class="feedback"></div>
+      </div>
+      <button class="listen-ex-transcript-btn" onclick="this.nextElementSibling.classList.toggle('open')">Show transcript</button>
+      <div class="listen-ex-transcript">&ldquo;Excuse me, how much is the bread? It's two fifty. We'll take two loaves, please. That comes to five euros in total. Here you are, thank you!&rdquo;</div>
+    </div>
+
+    <h5 style="margin:22px 0 4px;font-size:14px;color:var(--ink-soft);">Complete listening task</h5>
+    <h4 style="margin-bottom:6px;">Julia's voice message</h4>
+    <p style="font-size:14px;color:var(--ink-soft);margin-bottom:14px;">Press play and listen once, without reading anything below. Answer all four questions using only what you hear, then reveal the transcript to check yourself.</p>
+    <button class="tts-btn" onclick="Companion.speak(&quot;Hey everyone, I just wanted to say thank you for such a lovely Saturday. I told my sister about our trip today, and she said we should go again in autumn, when the leaves change colour. I also spoke to my colleague, and she said we can borrow the car again whenever we like, as long as we fill it up with petrol before we bring it back. Anyway, I already can't wait for the next trip. Let me know your thoughts!&quot;, this)">&#128266; Play the passage</button>
+
+    <div class="listen-ex-task" style="margin-top:14px;">
+      <p><strong>1. Gist</strong> &mdash; What is this passage mainly about?</p>
+      <label class="mc-opt"><input type="radio" name="lw3g" value="wrong1" onclick="checkListenMC(this,'correct','lw3g')"> Julia cancelling future trips</label>
+      <label class="mc-opt"><input type="radio" name="lw3g" value="correct" onclick="checkListenMC(this,'correct','lw3g')"> Julia thanking the group and sharing plans for another trip</label>
+      <label class="mc-opt"><input type="radio" name="lw3g" value="wrong2" onclick="checkListenMC(this,'correct','lw3g')"> Julia asking for money for petrol</label>
+      <div class="feedback"></div>
+
+      <p style="margin-top:18px;"><strong>2. Detail</strong> &mdash; fill in the exact words you hear.</p>
+      <div class="q-row"><span>&ldquo;I <input aria-label="Answer 10" class="blank-input" data-answer="told my sister" style="width:170px;" placeholder="______________"> about our trip today.&rdquo;</span></div>
+      <button class="check-btn" onclick="checkListenGap('lw3detail')">Check</button>
+      <div class="feedback" id="feedback-lw3detail"></div>
+
+      <p style="margin-top:18px;"><strong>3. Comprehension</strong> &mdash; What condition does the colleague give for lending the car again?</p>
+      <label class="mc-opt"><input type="radio" name="lw3c" value="correct" onclick="checkListenMC(this,'correct','lw3c')"> Fill it up with petrol before bringing it back</label>
+      <label class="mc-opt"><input type="radio" name="lw3c" value="wrong1" onclick="checkListenMC(this,'correct','lw3c')"> Pay her fifty euros</label>
+      <label class="mc-opt"><input type="radio" name="lw3c" value="wrong2" onclick="checkListenMC(this,'correct','lw3c')"> Only borrow it once a month</label>
+      <div class="feedback"></div>
+
+      <p style="margin-top:18px;"><strong>4. Critical thinking</strong> &mdash; Julia's colleague set one simple condition for lending the car again. Why might this small request matter for keeping a good relationship? Write 2&ndash;3 sentences.</p>
+      <textarea aria-label="Your answer" style="width:100%;min-height:80px;padding:10px 12px;border-radius:8px;border:1px solid var(--paper-line, #E2DCCF);font-family:'Inter',Arial,sans-serif;font-size:14.5px;" placeholder="Type your answer here..."></textarea>
+      <button class="reveal-btn" style="margin-top:8px;" onclick="this.nextElementSibling.classList.toggle('show')">Show a model answer</button>
+      <span class="notice-reveal">A small, clear condition like filling up the petrol shows respect for the lender's generosity, and it makes it easy for both sides to agree to borrow the car again in future. Simple, fair conditions like this often keep favours between friends and colleagues running smoothly.</span>
+    </div>
+
+    <button class="listen-ex-transcript-btn" style="margin-top:16px;" onclick="this.nextElementSibling.classList.toggle('open')">Show full transcript</button>
+    <div class="listen-ex-transcript">&ldquo;Hey everyone, I just wanted to say thank you for such a lovely Saturday. I told my sister about our trip today, and she said we should go again in autumn, when the leaves change colour. I also spoke to my colleague, and she said we can borrow the car again whenever we like, as long as we fill it up with petrol before we bring it back. Anyway, I already can't wait for the next trip. Let me know your thoughts!&rdquo;</div>
+  </div>
+</div>
+
+<script>
+  function checkListenGap(id) {
+    const fb = document.getElementById('feedback-' + id);
+    const container = fb.closest('.listen-ex-task');
+    const inputs = container.querySelectorAll('.blank-input');
+    let correct = 0;
+    inputs.forEach(input => {
+      const prevTag = input.nextElementSibling;
+      if (prevTag && prevTag.classList && prevTag.classList.contains('answer-reveal')) prevTag.remove();
+      const answers = LessonCheck.split(input.dataset.answer);
+      const val = input.value.trim().toLowerCase();
+      if (LessonCheck.ok(input, answers)) {
+        correct++;
+        input.style.borderColor = '#1F3A2E';
+      } else {
+        input.style.borderColor = '#B14B34';
+        const tag = document.createElement('span');
+        tag.className = 'answer-reveal';
+        tag.textContent = 'correct: ' + LessonCheck.first(input.dataset.answer);
+        input.insertAdjacentElement('afterend', tag);
+      }
+    });
+    fb.classList.add('show');
+    if (correct === inputs.length) {
+      fb.classList.add('good'); fb.classList.remove('bad');
+      fb.textContent = 'All correct! Well done.';
+    } else {
+      fb.classList.add('bad'); fb.classList.remove('good');
+      fb.textContent = correct + ' of ' + inputs.length + ' correct. The correct answer is shown next to each one you missed.';
+    }
+  }
+
+  function checkListenMC(radio, correctValue, groupName) {
+    const allRadios = document.querySelectorAll('input[name="' + groupName + '"]');
+    allRadios.forEach(r => r.closest('.mc-opt').classList.remove('correct-flash', 'wrong-flash'));
+    const lastLabel = allRadios[allRadios.length - 1].closest('.mc-opt');
+    const feedback = lastLabel.nextElementSibling;
+    feedback.classList.add('show');
+    if (radio.value === correctValue) {
+      radio.closest('.mc-opt').classList.add('correct-flash');
+      feedback.classList.add('good'); feedback.classList.remove('bad');
+      feedback.textContent = 'Correct!';
+    } else {
+      radio.closest('.mc-opt').classList.add('wrong-flash');
+      feedback.classList.add('bad'); feedback.classList.remove('good');
+      feedback.textContent = 'Not quite — play it again and check the transcript below if needed.';
+    }
+  }
+</script>
+
+
+<div class="tab-section" id="activate">
+    <div style="background:var(--white);border-left:4px solid var(--chalk-green);padding:14px 20px;margin-bottom:24px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+  <strong style="color:var(--chalk-green);">&#8599; From practice to production.</strong>
+  The exercises test accuracy in controlled contexts. The Activate task below is open &mdash; you choose the details. This is where the language becomes truly yours.
+</div>
+  <div class="tab-header activate">
+    <span class="tab-num">ACTIVATE</span>
+    <h2 class="tab-title">Tell the story of a purchase</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="activate-box">
+    <h3>&#128221; You are posting on the "New in Vienna" group blog.</h3>
+    <p>Write a short story (80&ndash;120 words) about something you bought or borrowed recently &mdash; real or imaginary. Use at least:</p>
+    <ul style="color:var(--ink);">
+      <li>Four irregular Simple Past verbs from Section 3 (e.g., went, got, saw, said)</li>
+      <li>Two shopping or borrowing words from Sections 5&ndash;6</li>
+      <li>One Simple Past regular verb, to show you can mix both types correctly</li>
+    </ul>
+    <textarea aria-label="Your answer" class="response-box" id="activateBox" oninput="updateWC('activateBox','wc_act')" placeholder="Last week, I..."></textarea>
+    <div class="word-count" id="wc_act">0 words</div>
+  </div>
+
+  <div class="card">
+    <h3>Then: ask to borrow something</h3>
+    <p>Imagine you need to borrow something from a friend or colleague. Write 3&ndash;4 sentences asking politely, using at least one phrase from Section 6.</p>
+    <textarea aria-label="Your answer" class="response-box" id="activateBox2" oninput="updateWC('activateBox2','wc_act2')" placeholder="Hi, I was wondering if..."></textarea>
+    <div class="word-count" id="wc_act2">0 words</div>
+  </div>
+</div>
+
+
+<!-- SECTION: Speaking Practice --><!-- SECTION: Speaking Practice -->
+  <div class="tab-section" id="speaking">
+    <div class="tab-header"><span class="tab-badge tb-speak">SPEAKING PRACTICE</span><h2 class="tab-title">A countryside trip &mdash; out loud</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">A borrowed car, a village market, one very good Saturday &mdash; and a story full of irregular verbs: <em>went, bought, took, saw, drove.</em> This week you tell past stories of your own. Voice memo app ready!</p>
+
+    <div class="speak-card">
+      <span class="speak-type">Timed monologue</span>
+      <h3>Ninety seconds: a day trip</h3>
+      <p>Set a timer for <strong>90 seconds</strong>. Tell the story of a real day trip you took &mdash; or invent one. Where did you go? How did you get there? What did you see, eat, and buy? Try to use at least six irregular past verbs: <em>went, took, saw, ate, bought, drove, had, got&hellip;</em></p>
+      <div class="speak-how"><strong>How:</strong> Record without stopping. <strong>When you listen back, hunt for the classic mistake:</strong> <em>"I goed / I buyed."</em> Find any, say the correct verb five times, and record the story once more.</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Sentence challenge</span>
+      <h3>Six words, one sentence each</h3>
+      <p>Say one sentence with each item &mdash; about the story or about your own life. Up to <strong>60 seconds per item</strong>:</p>
+      <ul>
+        <li><em>to borrow</em></li>
+        <li><em>to lend</em></li>
+        <li><em>a receipt</em></li>
+        <li><em>a market</em></li>
+        <li><em>"How much is it?"</em></li>
+        <li><em>to drop off</em></li>
+      </ul>
+      <div class="speak-how"><strong>How:</strong> One recording, timer on. <strong>When you listen back, check the pair:</strong> you <em>borrow</em> something FROM a person; a person <em>lends</em> something TO you. Which direction did you use?</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Discussion questions</span>
+      <h3>For a partner &mdash; or the microphone</h3>
+      <p>Talk with a partner, or record answers (about 60 seconds each). Choose two:</p>
+      <ul>
+        <li>Would you lend your car (or your phone) to a friend? To a colleague? Where is your line?</li>
+        <li>What did you buy at a market once that you still remember? Tell the little story.</li>
+        <li>City day or countryside day &mdash; which do you prefer for a free Saturday, and why?</li>
+        <li>Have you ever borrowed something and had a problem giving it back? What happened?</li>
+      </ul>
+      <div class="speak-how"><strong>How:</strong> One question per recording. <strong>When you listen back, check:</strong> stories about one finished day stay in the Simple Past &mdash; <em>went, was, bought</em> &mdash; from start to finish.</div>
+    </div>
+
+    <div class="tip-box">
+      <h3>Tips: irregular verbs without pain</h3>
+      <ul>
+        <li>Don't learn the list &mdash; learn your story. The ten irregular verbs in YOUR day-trip story are the ten you'll actually use.</li>
+        <li>Say pairs out loud in rhythm: <em>go-went, buy-bought, take-took.</em> Your mouth remembers better than your eyes.</li>
+        <li>At any market, three phrases do all the work: <em>"How much is it?" &mdash; "Can I try it?" &mdash; "We'll take it."</em> Learn them as music.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Interactive scenario &mdash; choose what happens next</h3>
+      <p style="font-size:13.5px;color:var(--ink-soft);margin-bottom:10px;">No recording needed for this one &mdash; just read, choose, and see where each response leads.</p>
+      <div class="branch-game" id="branchG4W3">
+        <div class="branch-node active" data-node="start">
+          <p class="branch-text">A colleague offers to lend you their car for the weekend. You want to make sure everyone's clear on the details. What do you say?</p>
+          <div class="branch-choices">
+            <button class="branch-choice" data-next="strong">&ldquo;That would be amazing, thank you so much — I'll fill it up with petrol before I bring it back.&rdquo;</button>
+            <button class="branch-choice" data-next="weak">&ldquo;Sure, thanks.&rdquo;</button>
+          </div>
+        </div>
+        <div class="branch-node" data-node="strong">
+          <p class="branch-text">Your colleague smiles. &ldquo;Perfect, that sounds great. Just let me know when you're ready to pick up the keys.&rdquo;</p>
+          <div class="branch-outcome"><strong>Well answered.</strong> A clear thank-you plus a small, considerate condition (filling the petrol) shows real appreciation — exactly the pattern Julia's colleague values in this week's story.</div>
+          <button class="branch-restart" onclick="document.querySelectorAll('#branchG4W3 .branch-node').forEach(n=>n.classList.toggle('active', n.dataset.node==='start'))">Try the other choice</button>
+        </div>
+        <div class="branch-node" data-node="weak">
+          <p class="branch-text">Your colleague nods, but the conversation feels a little unclear about what happens next.</p>
+          <div class="branch-outcome"><strong>Missed opportunity.</strong> A minimal answer doesn't show appreciation or confirm any details. A fuller response builds trust and makes future favours more likely.</div>
+          <button class="branch-restart" onclick="document.querySelectorAll('#branchG4W3 .branch-node').forEach(n=>n.classList.toggle('active', n.dataset.node==='start'))">Try the other choice</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- SECTION: Listening & Watching --><!-- SECTION: Listening & Watching -->
+  <div class="tab-section" id="listening">
+    <div class="tab-header"><span class="tab-badge tb-listen">LISTENING &amp; WATCHING</span><h2 class="tab-title">Markets, day trips &amp; borrowing favours</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">Real sources with clear, slow speech &mdash; and one small task for each, so you always listen <em>for</em> something.</p>
+
+    <div class="media-card">
+      <div class="media-head"><h3>English with Lucy</h3><span class="media-platform">YouTube</span></div>
+      <p><strong>Why this week:</strong> Clear, slow lessons with words on screen &mdash; including a full lesson on irregular verbs, this week's main grammar.</p>
+      <div class="media-task"><strong>Your task:</strong> Find her lesson on irregular verbs. Watch once without subtitles, once with. Stop at five example verbs and say each pair (base + past) aloud after her. Then tell one true sentence using each.</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>BBC Learning English &mdash; The English We Speak</h3><span class="media-platform">Podcast &middot; YouTube</span></div>
+      <p><strong>Why this week:</strong> Only three minutes per episode, slow and clear, one useful phrase each time &mdash; many about shopping and everyday favours.</p>
+      <div class="media-task"><strong>Your task:</strong> Listen to one episode twice (second time with the transcript). Write the phrase and 2 new words. Then use the phrase in one sentence about the group's trip &mdash; say it aloud and record it.</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>Culips ESL Podcast</h3><span class="media-platform">Podcast &middot; culips.com</span></div>
+      <p><strong>Why this week:</strong> Two friendly hosts speak slowly and naturally about everyday topics, including shopping, markets, and helping each other out.</p>
+      <div class="media-task"><strong>Your task:</strong> Pick an episode about shopping or everyday favours. Note 3 new words and every irregular past verb you catch in ten minutes. Then shadow the hosts for 30 seconds.</div>
+    </div>
+  </div>
+
+<div class="tab-section" id="autonomy">
+    <div style="background:var(--white);border-left:4px solid var(--purple);padding:14px 20px;margin-bottom:24px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+  <strong style="color:var(--purple);">&#8599; Go further on your own.</strong>
+  The research cards below are optional but highly recommended. Learners who engage with English outside formal study sessions progress significantly faster. Choose at least two.
+</div>
+  <div class="tab-header autonomy">
+    <span class="tab-num">EXPLORE ON YOUR OWN</span>
+    <h2 class="tab-title">Independent learning &mdash; go further</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="research-card">
+    <span class="research-tag">&#127916; Watch</span>
+    <h3>A market or car rental video</h3>
+    <p>Search YouTube for a short video of someone shopping at a market or renting a car, in English. Note every irregular past verb you hear.</p>
+    <ul>
+      <li>Which of this week's ten irregular verbs appear?</li>
+      <li>Does the speaker use any shopping phrases from Section 5?</li>
+    </ul>
+  </div>
+
+  <div class="research-card">
+    <span class="research-tag">&#128214; Read</span>
+    <h3>A car rental website</h3>
+    <p>Find a real car rental company's website in English. Highlight every piece of car vocabulary you recognise from Section 6.</p>
+    <p>Which words were new to you? Add them to your own vocabulary list.</p>
+  </div>
+
+  <div class="research-card">
+    <span class="research-tag">&#128269; Investigate</span>
+    <h3>The 20 most common irregular verbs</h3>
+    <p>Look up a list of the 20 most common irregular verbs in English (search "top irregular verbs English"). How many do you already know from today?</p>
+  </div>
+
+  <div class="research-card">
+    <span class="research-tag">&#128483; Talk</span>
+    <h3>Ask someone about borrowing</h3>
+    <p>Ask a friend or colleague: "What's the last thing you borrowed from someone?" Report their answer using irregular past verbs.</p>
+  </div>
+
+  <div class="research-card">
+    <span class="research-tag">&#9997; Reflect</span>
+    <h3>A real shopping trip</h3>
+    <p>Think of a real shopping trip you took recently. Write five true sentences about it, mixing at least two irregular and two regular past verbs.</p>
+  </div>
+
+  <div class="research-card">
+    <span class="research-tag">&#127758; Corpus</span>
+    <h3>Explore real usage patterns</h3>
+    <p>Try the free <strong>English-Corpora.org</strong> (COCA) search: type "went" and see which prepositions (to, on, for) appear most often right after it.</p>
+    <ul>
+      <li>Which preposition comes up again and again?</li>
+      <li>Does anything surprise you compared to what you expected?</li>
+    </ul>
+  </div>
+</div>
+
+<div class="tab-section" id="summary">
+    <div style="background:var(--white);border-left:4px solid var(--sage-dark, #3D6B4F);padding:14px 20px;margin-bottom:24px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+  <strong style="color:var(--sage-dark, #3D6B4F);">&#8599; Bring it all together.</strong>
+  Everything covered this week in one reference page. Use the self-check honestly. If you cannot tick something, go back and re-read that study section.
+</div>
+  <div class="tab-header summary-hd">
+    <span class="tab-num">QUICK REFERENCE</span>
+    <h2 class="tab-title">Unit 3 at a glance</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="summary-grid">
+    <div class="sum-card">
+      <div class="sum-icon">&#128218;</div>
+      <h4>Top 10 irregular verbs</h4>
+      <p>say/said, go/went, get/got, come/came, take/took, know/knew, see/saw, think/thought, make/made, tell/told.</p>
+    </div>
+    <div class="sum-card">
+      <div class="sum-icon">&#10004;&#65039;</div>
+      <h4>Negatives &amp; questions</h4>
+      <p>Same rule for regular and irregular: didn't/did + base form, always.</p>
+    </div>
+    <div class="sum-card">
+      <div class="sum-icon">&#9878;&#65039;</div>
+      <h4>Regular vs. irregular</h4>
+      <p>Regular: add -ed. Irregular: no rule, memorise each one — but same negative/question form.</p>
+    </div>
+    <div class="sum-card">
+      <div class="sum-icon">&#128722;</div>
+      <h4>Shopping vocabulary</h4>
+      <p>market, receipt, vendor, "How much is/are...?", "We'll take it," a slice.</p>
+    </div>
+    <div class="sum-card">
+      <div class="sum-icon">&#128663;</div>
+      <h4>Cars &amp; borrowing</h4>
+      <p>borrow (take from), lend (give to), drop off, the scenic route, keys.</p>
+    </div>
+    <div class="sum-card">
+      <div class="sum-icon">&#128172;</div>
+      <h4>Borrow vs. lend</h4>
+      <p>You borrow something FROM someone; someone lends something TO you.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Vocabulary you should now recognise</h3>
+    <div class="chip-row">
+      <span class="chip">market</span><span class="chip">receipt</span><span class="chip">vendor</span>
+      <span class="chip">a slice</span><span class="chip">borrow</span><span class="chip">lend</span>
+      <span class="chip">drop off</span><span class="chip">the scenic route</span><span class="chip">keys</span>
+      <span class="chip">colleague</span>
+    </div>
+  </div>
+
+  <div class="self-check">
+    <h3>&#9989; Self-check</h3>
+    <p style="font-size:14px;color:var(--ink-soft);margin-bottom:14px;">Tick each item only when you feel genuinely confident. If you hesitate, go back and re-read.</p>
+    <div class="check-item"><input type="checkbox"> <span>I can recognise and use the ten most common irregular past verbs.</span></div>
+    <div class="check-item"><input type="checkbox"> <span>I know that negatives and questions use the base form, even for irregular verbs.</span></div>
+    <div class="check-item"><input type="checkbox"> <span>I can tell regular and irregular verbs apart, and use both correctly in the same sentence.</span></div>
+    <div class="check-item"><input type="checkbox"> <span>I know the difference between "borrow" and "lend," and which direction each one goes.</span></div>
+    <div class="check-item"><input type="checkbox"> <span>I can use at least eight shopping or car/borrowing words in a sentence of my own.</span></div>
+    <div class="check-item"><input type="checkbox"> <span>I can ask for a price and confirm a purchase using this week's phrases.</span></div>
+    <div class="check-item"><input type="checkbox"> <span>I have completed all six exercises and the Activate writing task.</span></div>
+  </div>
+
+  <div class="wrapup">
+    <h3>&#128197; Before you finish this unit</h3>
+    <ul>
+      <li>Complete all six exercises (especially the listening task in Exercise 6)</li>
+      <li>Write your purchase story AND ask to borrow something (Activate)</li>
+      <li>Choose at least two Explore More tasks and do them genuinely</li>
+      <li>Review the ten irregular verbs by noticing them in any English you hear this week</li>
+      <li><strong>Looking ahead:</strong> next week continues with comparisons, sport, and fitness, building on everything you've learned so far</li>
+    </ul>
+  </div>
+</div>
+</div><!-- /wrap -->
+
+
+<!-- SECTION: Footer - Creator & Copyright -->
+<nav class="lesson-nav" aria-label="Lessons">
+  <a class="lesson-link" rel="prev" href="G4_W2_PreClass.html"><span>&larr; Previous unit</span><strong>Grade 4 · Unit 2</strong>Simple Past &amp; Adverbs of Manner</a>
+  <a class="lesson-link lesson-home" href="../index.html"><span>&#8962; Home</span><strong>All grades</strong></a>
+  <a class="lesson-link lesson-next" rel="next" href="G4_W4_PreClass.html"><span>Next unit &rarr;</span><strong>Grade 4 · Unit 4</strong>Comparatives &amp; Superlatives</a>
+</nav>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p class="footer-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</p>
+    <p class="footer-line">Designed and created for English learners by Bahar Esmaeelzadeh.</p>
+    <p class="footer-links">
+      <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+      <span class="footer-dot">&middot;</span>
+      <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn</a>
+    </p>
+    <p class="footer-note">If you found this helpful, feel free to get in touch.</p>
+  </div>
+</footer>
+
+<script>
+  // Progress bar is now driven by Companion pagination (see shared script block below)
+
+function tfCheck(btn,correct){
+  const card=btn.closest(".tf-card");
+  if(card.classList.contains("answered"))return;
+  card.classList.add("answered");
+  const chosen=btn.textContent.trim().charAt(0);
+  if(chosen===correct){btn.classList.add("correct-guess");}
+  else{btn.classList.add("wrong-guess");card.querySelectorAll(".tf-btn").forEach(s=>{if(s.textContent.trim().charAt(0)===correct)s.classList.add("correct-guess");});}
+}
+
+function checkExercise(num){
+  const block=document.getElementById("ex"+num+"block");
+  const inputs=block.querySelectorAll(".blank-input");
+  let correct=0;
+  inputs.forEach(input=>{
+    const prevTag=input.nextElementSibling;
+    if(prevTag&&prevTag.classList&&prevTag.classList.contains('answer-reveal'))prevTag.remove();
+    const answers=LessonCheck.split(input.dataset.answer);
+    const val=input.value.trim().toLowerCase();
+    const ok=LessonCheck.ok(input, answers);
+    input.style.borderColor=ok?"#1F3A2E":"#B14B34";
+    if(ok){correct++;}else{
+      const tag=document.createElement('span');
+      tag.className='answer-reveal';
+      tag.textContent='correct: '+LessonCheck.first(input.dataset.answer);
+      input.insertAdjacentElement('afterend',tag);
+    }
+  });
+  const fb=document.getElementById("feedback"+num);
+  fb.classList.add("show");
+  if(correct===inputs.length){fb.classList.add("good");fb.classList.remove("bad");fb.textContent="All "+inputs.length+" correct! Well done.";}
+  else{fb.classList.add("bad");fb.classList.remove("good");fb.textContent=correct+" of "+inputs.length+" correct. Check the red items.";}
+}
+
+function mcW3(btn,correct,fbId,rightMsg,wrongMsg){
+  const fb=document.getElementById(fbId);
+  let sib=fb.previousElementSibling;
+  const groupButtons=[];
+  while(sib&&sib.classList&&sib.classList.contains('mc-opt')){groupButtons.unshift(sib);sib=sib.previousElementSibling;}
+  groupButtons.forEach(o=>o.style.pointerEvents="none");
+  const chosen=btn.textContent.trim().charAt(0);
+  fb.classList.add("show");
+  if(chosen===correct){btn.classList.add("correct-flash");fb.classList.add("good");fb.classList.remove("bad");fb.textContent=rightMsg;}
+  else{btn.classList.add("wrong-flash");fb.classList.add("bad");fb.classList.remove("good");groupButtons.forEach(o=>{if(o.textContent.trim().charAt(0)===correct)o.classList.add("correct-flash");});fb.textContent=wrongMsg;}
+}
+
+let firstMatch=null,matchCount3=0;
+document.querySelectorAll("#matchGrid3 .match-item").forEach(item=>{
+  item.addEventListener("click",()=>{
+    if(item.classList.contains("matched"))return;
+    if(!firstMatch){firstMatch=item;item.classList.add("selected");return;}
+    if(firstMatch===item){firstMatch.classList.remove("selected");firstMatch=null;return;}
+    if(firstMatch.dataset.pair===item.dataset.pair){
+      firstMatch.classList.remove("selected");firstMatch.classList.add("matched");item.classList.add("matched");
+      matchCount3++;firstMatch=null;
+      if(matchCount3===6){const fb=document.getElementById("feedback3");fb.classList.add("show","good");fb.textContent="All 6 matched! Well done.";}
+    }else{
+      firstMatch.classList.add("wrong-flash");item.classList.add("wrong-flash");
+      setTimeout(()=>{firstMatch.classList.remove("selected","wrong-flash");item.classList.remove("wrong-flash");firstMatch=null;},700);
+    }
+  });
+});
+
+function updateWC(id,wcId){
+  const t=document.getElementById(id).value.trim();
+  const wc=t?t.split(/\s+/).length:0;
+  document.getElementById(wcId).textContent=wc+" word"+(wc!==1?"s":"");
+}
+
+/* Site frame (added): contents panel, back-to-top, table scroll hints */
+(function(){
+  var panel=document.getElementById('navPanel'),ov=document.getElementById('navOverlay'),
+      ham=document.getElementById('navHamburger'),closeB=document.getElementById('navClose'),
+      links=document.getElementById('navPanelLinks');
+  document.querySelectorAll('.toc a').forEach(function(a){
+    var n=document.createElement('a');
+    n.href=a.getAttribute('href');
+    n.textContent=a.textContent.replace(/^\s*\d+[a-z]?\.\s*/,'');
+    links.appendChild(n);
+  });
+  function openP(){panel.classList.add('open');ov.classList.add('open');ham.setAttribute('aria-expanded','true');panel.setAttribute('aria-hidden','false');}
+  function closeP(){panel.classList.remove('open');ov.classList.remove('open');ham.setAttribute('aria-expanded','false');panel.setAttribute('aria-hidden','true');}
+  ham.addEventListener('click',function(){panel.classList.contains('open')?closeP():openP();});
+  closeB.addEventListener('click',closeP);
+  ov.addEventListener('click',closeP);
+  links.addEventListener('click',function(e){if(e.target.tagName==='A')closeP();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeP();});
+  document.getElementById('navTopBtn').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  function hints(){document.querySelectorAll('.table-scroll').forEach(function(w){
+    if(w.scrollWidth>w.clientWidth+2){w.classList.add('has-overflow');}else{w.classList.remove('has-overflow');}
+  });}
+  window.addEventListener('resize',hints);window.addEventListener('load',hints);hints();
+  document.querySelectorAll('.table-scroll').forEach(function(w){
+    w.addEventListener('scroll',function(){if(w.scrollLeft>12)w.classList.remove('has-overflow');},{passive:true});
+  });
+})();
+
+</script>
+<!-- ══════════════════════════════════════════════════════
+     SHARED COMPANION SYSTEM — Mascot · Sound · Pagination · TTS
+     ══════════════════════════════════════════════════════ -->
+<div id="mascotWidget">
+  <div class="mascot-bubble" id="mascotBubble">
+    <button class="mb-close" onclick="Companion.hideBubble()" aria-label="Close">&times;</button>
+    <span class="mb-name">Bahar</span>
+    <span id="mascotText"></span>
+  </div>
+  <div class="mascot-avatar-wrap">
+    <button class="mascot-mute-btn" id="mascotMuteBtn" onclick="Companion.toggleMute()" aria-label="Mute sound effects" title="Mute sound effects">&#128266;</button>
+    <button class="mascot-avatar-btn" onclick="Companion.toggleBubble()" aria-label="Open guide, Bahar">
+      <img src="data:image/jpeg;base64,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" alt="Bahar, your self-study guide">
+    </button>
+  </div>
+</div>
+
+<script>
+const Companion = (function () {
+  const STORE_KEY = 'selfstudy_grade4_unit3';
+
+  // Some viewers (chat-app in-app previews, sandboxed iframes, private-browsing
+  // modes) block localStorage entirely — accessing it can throw synchronously.
+  // Everything below must survive that: fall back to an in-memory store so the
+  // page still works fully within a single viewing session, just without
+  // remembering progress across visits.
+  const memoryStore = {};
+  const safeStorage = {
+    get(key) {
+      try { return localStorage.getItem(key); }
+      catch (e) { return Object.prototype.hasOwnProperty.call(memoryStore, key) ? memoryStore[key] : null; }
+    },
+    set(key, value) {
+      try { localStorage.setItem(key, value); }
+      catch (e) { memoryStore[key] = value; }
+    }
+  };
+
+  let muted = safeStorage.get(STORE_KEY + '_muted') === '1';
+  let audioCtx = null;
+
+  function ctx() {
+    if (!audioCtx) {
+      try { audioCtx = new (window.AudioContext || window.webkitAudioContext)(); }
+      catch (e) { return null; }
+    }
+    return audioCtx;
+  }
+  // Mobile browsers (iOS Safari, Chrome Android) require the AudioContext to be
+  // created AND resumed inside a direct user-gesture handler, or it stays 'suspended'
+  // and no sound will ever play. Unlock it on the very first tap/click anywhere.
+  function unlockAudio() {
+    const ac = ctx();
+    if (ac && ac.state === 'suspended') { ac.resume().catch(() => {}); }
+  }
+  ['touchend', 'click'].forEach(evt => {
+    document.addEventListener(evt, unlockAudio, { once: true, passive: true });
+  });
+
+  function tone(freq, start, dur, type, gainVal) {
+    if (muted) return;
+    try {
+      const ac = ctx();
+      if (!ac) return;
+      if (ac.state === 'suspended') { ac.resume().catch(() => {}); }
+      const osc = ac.createOscillator();
+      const gain = ac.createGain();
+      osc.type = type || 'sine';
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0, ac.currentTime + start);
+      gain.gain.linearRampToValueAtTime(gainVal || 0.08, ac.currentTime + start + 0.01);
+      gain.gain.exponentialRampToValueAtTime(0.0001, ac.currentTime + start + dur);
+      osc.connect(gain); gain.connect(ac.destination);
+      osc.start(ac.currentTime + start);
+      osc.stop(ac.currentTime + start + dur + 0.02);
+    } catch (e) { /* audio unavailable, fail silently */ }
+  }
+  function playCorrect() { tone(523.25, 0, 0.12, 'sine', 0.09); tone(783.99, 0.1, 0.18, 'sine', 0.09); }
+  function playIncorrect() { tone(220, 0, 0.18, 'triangle', 0.07); }
+  function playSectionComplete() { tone(392, 0, 0.1, 'sine', 0.07); tone(523.25, 0.09, 0.1, 'sine', 0.07); tone(659.25, 0.18, 0.22, 'sine', 0.08); }
+  function playUnitComplete() {
+    [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => tone(f, i * 0.13, 0.28, 'sine', 0.09));
+  }
+
+  function toggleMute() {
+    muted = !muted;
+    safeStorage.set(STORE_KEY + '_muted', muted ? '1' : '0');
+    document.getElementById('mascotMuteBtn').textContent = muted ? '\u{1F507}' : '\u{1F50A}';
+    document.getElementById('mascotMuteBtn').title = muted ? 'Unmute sound effects' : 'Mute sound effects';
+  }
+
+  function say(text) {
+    const bubble = document.getElementById('mascotBubble');
+    document.getElementById('mascotText').textContent = text;
+    bubble.classList.add('show');
+    clearTimeout(say._t);
+    say._t = setTimeout(() => bubble.classList.remove('show'), 7000);
+  }
+  function hideBubble() { document.getElementById('mascotBubble').classList.remove('show'); }
+  function toggleBubble() {
+    const bubble = document.getElementById('mascotBubble');
+    bubble.classList.contains('show') ? hideBubble() : bubble.classList.add('show');
+  }
+
+  const TIPS = {
+    engage: "Read the documents once for the gist, then again to notice the language. No need to understand every word yet.",
+    notice: "Before you check the answers below — take your best guess first. Noticing patterns yourself makes them stick.",
+    study1: "Tip: say each verb pair out loud — go/went, see/saw, take/took. Your mouth remembers rhythm better than your eyes remember spelling.",
+    study2: "Common mistake: doubling the change in negatives/questions (didn't went). Remember — only one part of the sentence ever changes.",
+    vocab1: "New words stick best in pairs. As you read, try pairing each word with a moment from the market conversation.",
+    vocab2: "Notice the direction of borrow vs. lend — it's one of the easiest mix-ups to fix once you see the pattern clearly.",
+    exercises: "Take your time on these. Getting one wrong first and then fixing it teaches you more than getting it right by luck.",
+    activate: "Take your time writing this — it's meant to pull together everything from this week, not rush through it.",
+    speaking: "Recording yourself feels awkward at first — everyone thinks that. It's still the fastest way to hear your own patterns.",
+    listening: "Put one of these on in the background today, even for five minutes. Repeated exposure matters more than perfect focus.",
+    autonomy: "These tasks are yours to shape — pick the one that interests you most rather than working through them in order.",
+    summary: "You made it through the whole unit. Take thirty seconds to skim this summary before you close the page."
+  };
+  const CELEBRATE = [
+    "Nicely done — that section's complete.",
+    "Good work. On to the next part.",
+    "That's another one finished — keep the momentum going.",
+    "Solid progress. You're moving through this steadily."
+  ];
+
+  // ---------------- Pagination ----------------
+  let pages = [], current = 0;
+  function initPagination() {
+    pages = Array.from(document.querySelectorAll('.wrap > .tab-section'));
+    if (!pages.length) return;
+    const saved = parseInt(safeStorage.get(STORE_KEY + '_page') || '0', 10);
+    current = (saved >= 0 && saved < pages.length) ? saved : 0;
+
+    const bar = document.createElement('div');
+    bar.className = 'pager-bar';
+    bar.innerHTML = '<button class="pager-btn secondary" id="pagerBack">&larr; Back</button>' +
+      '<div class="pager-status"><strong id="pagerCount"></strong><span class="pager-section-name" id="pagerName"></span></div>' +
+      '<button class="pager-btn" id="pagerNext">Next &rarr;</button>';
+    const wrap = document.querySelector('.wrap');
+    wrap.appendChild(bar);
+
+    const rail = document.createElement('div');
+    rail.className = 'step-rail';
+    rail.id = 'stepRail';
+    const tocEl = wrap.querySelector('.toc');
+    if (tocEl && tocEl.nextSibling) wrap.insertBefore(rail, tocEl.nextSibling);
+    else wrap.insertBefore(rail, pages[0]);
+    pages.forEach((p, i) => {
+      const dot = document.createElement('div');
+      dot.className = 'step-dot';
+      dot.title = sectionLabel(p);
+      dot.addEventListener('click', () => goTo(i));
+      rail.appendChild(dot);
+    });
+
+    document.getElementById('pagerBack').addEventListener('click', () => goTo(current - 1));
+    document.getElementById('pagerNext').addEventListener('click', () => goTo(current + 1));
+
+    // Intercept internal TOC / nav-panel links so they page instead of scroll-jump
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const id = a.getAttribute('href').slice(1);
+        const idx = pages.findIndex(p => p.id === id);
+        if (idx >= 0) { e.preventDefault(); goTo(idx); }
+      });
+    });
+
+    render(true);
+  }
+  function sectionLabel(section) {
+    const h = section.querySelector('.tab-title');
+    return h ? h.textContent : section.id;
+  }
+  function goTo(idx) {
+    if (idx < 0 || idx >= pages.length || idx === current && document.querySelector('.page-active')) return;
+    const advancing = idx > current;
+    stopSpeak();
+    if (advancing && idx <= pages.length - 1 && idx > 0) playSectionComplete();
+    current = idx;
+    safeStorage.set(STORE_KEY + '_page', String(current));
+    render();
+    if (current === pages.length - 1) { setTimeout(() => { playUnitComplete(); say("You've reached the end of this unit. Well done — that's the whole thing covered."); }, 250); }
+  }
+  function render(initial) {
+    pages.forEach((p, i) => p.classList.toggle('page-active', i === current));
+    const fill = document.getElementById('progressFill');
+    if (fill) fill.style.width = (((current + 1) / pages.length) * 100) + '%';
+    document.getElementById('pagerCount').textContent = 'Step ' + (current + 1) + ' of ' + pages.length;
+    document.getElementById('pagerName').textContent = sectionLabel(pages[current]);
+    document.getElementById('pagerBack').disabled = current === 0;
+    document.getElementById('pagerNext').textContent = current === pages.length - 1 ? 'Finish \u2713' : 'Next \u2192';
+    document.getElementById('pagerNext').disabled = current === pages.length - 1;
+    document.querySelectorAll('.step-dot').forEach((d, i) => {
+      d.classList.toggle('active', i === current);
+      d.classList.toggle('done', i < current);
+    });
+    if (!initial) {
+      const railEl = document.getElementById('stepRail');
+      if (railEl) window.scrollTo({ top: Math.max(0, railEl.getBoundingClientRect().top + window.scrollY - 70), behavior: 'smooth' });
+    }
+    const tip = TIPS[pages[current].id];
+    if (tip) setTimeout(() => say(tip), initial ? 600 : 300);
+    else hideBubble();
+    if (typeof markScrollableTables === 'function') setTimeout(markScrollableTables, 50);
+  }
+
+  // ---------------- Text-to-speech ----------------
+  let speakRun = 0, speakQueue = [];
+  function stopSpeak() {
+    speakRun++;
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    document.querySelectorAll('.tts-btn.speaking').forEach(b => b.classList.remove('speaking'));
+  }
+  // Reads the text in short parts, because some browsers stop a long reading after about 15 seconds.
+  function speak(text, btn) {
+    if (!('speechSynthesis' in window)) { say("Your browser doesn't support read-aloud — try Chrome or Edge."); return; }
+    const synth = window.speechSynthesis;
+    const wasSpeaking = synth.speaking || synth.pending;
+    const sameButton = btn && btn.classList.contains('speaking');
+    stopSpeak();
+    if (sameButton) return;
+    const run = speakRun, parts = [];
+    (text.match(/(?:\b(?:Dr|Mr|Mrs|Ms|St)\.|[^.!?…])+[.!?…]*["'”’)]*\s*|[.!?…]+\s*/g) || [text]).map(s => s.trim()).filter(Boolean).forEach(s => {
+      const last = parts.length - 1;
+      if (last >= 0 && (parts[last] + ' ' + s).length < 160) parts[last] += ' ' + s; else parts.push(s);
+    });
+    const voices = synth.getVoices();
+    const voice = voices.find(v => /^en[-_]GB/i.test(v.lang)) || voices.find(v => /^en/i.test(v.lang));
+    speakQueue = parts.map((part, i) => {
+      const u = new SpeechSynthesisUtterance(part);
+      u.lang = voice ? voice.lang : 'en-GB'; if (voice) u.voice = voice; u.rate = 0.95;
+      u.onend = u.onerror = () => {
+        if (run !== speakRun) return;
+        if (i + 1 < speakQueue.length) synth.speak(speakQueue[i + 1]);
+        else if (btn) btn.classList.remove('speaking');
+      };
+      return u;
+    });
+    if (btn) btn.classList.add('speaking');
+    if (wasSpeaking) setTimeout(() => { if (run === speakRun) synth.speak(speakQueue[0]); }, 80);
+    else synth.speak(speakQueue[0]);
+  }
+
+
+  function boot() {
+    try {
+      const muteBtn = document.getElementById('mascotMuteBtn');
+      if (muteBtn) muteBtn.textContent = muted ? '\u{1F507}' : '\u{1F50A}';
+    } catch (e) { console.error('Companion mute-btn init failed:', e); }
+    try {
+      initPagination();
+    } catch (e) {
+      console.error('Companion pagination init failed:', e);
+      document.querySelectorAll('.wrap > .tab-section').forEach(s => s.classList.add('page-active'));
+    }
+    try {
+      // Wire up any "choose what happens next" branching scenario games.
+      // (Buttons only carry data-next attributes in the HTML; this is what
+      // actually makes them switch nodes when clicked/tapped.)
+      document.querySelectorAll('.branch-game').forEach(game => {
+        game.querySelectorAll('.branch-choice').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const next = btn.dataset.next;
+            if (!next) return;
+            game.querySelectorAll('.branch-node').forEach(n => n.classList.toggle('active', n.dataset.node === next));
+            playCorrect();
+          });
+        });
+      });
+    } catch (e) { console.error('Companion branch-game init failed:', e); }
+    try {
+      // Universal sound feedback: watches for any exercise-checker adding a
+      // "correct" or "incorrect" style class (feedback boxes, MC options, T/F
+      // buttons) and plays the matching sound automatically. This means sound
+      // works on every exercise, including ones with their own pre-existing
+      // check functions, without needing to edit each one individually.
+      const soundClasses = {
+        good: playCorrect, 'correct-flash': playCorrect, 'correct-guess': playCorrect,
+        bad: playIncorrect, 'wrong-flash': playIncorrect, 'wrong-guess': playIncorrect
+      };
+      const observer = new MutationObserver(mutations => {
+        for (const m of mutations) {
+          if (m.type !== 'attributes' || m.attributeName !== 'class') continue;
+          const el = m.target;
+          const oldClass = m.oldValue || '';
+          for (const cls of Object.keys(soundClasses)) {
+            const hasNow = el.classList.contains(cls);
+            const hadBefore = oldClass.split(/\s+/).includes(cls);
+            if (hasNow && !hadBefore) { soundClasses[cls](); break; }
+          }
+        }
+      });
+      observer.observe(document.body, { attributes: true, attributeFilter: ['class'], attributeOldValue: true, subtree: true });
+    } catch (e) { console.error('Companion sound observer init failed:', e); }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', boot);
+  } else {
+    boot();
+  }
+
+  return { toggleMute, say, hideBubble, toggleBubble, speak, playCorrect, playIncorrect, playSectionComplete, playUnitComplete, goTo: () => goTo, celebrate: () => CELEBRATE[Math.floor(Math.random() * CELEBRATE.length)] };
+})();
+</script>
+<script>
+function toggleAK(btn){var p=btn.nextElementSibling;if(p.hasAttribute('hidden')){p.removeAttribute('hidden');btn.setAttribute('aria-expanded','true');btn.textContent=btn.textContent.replace(/^Show/,'Hide');}else{p.setAttribute('hidden','');btn.setAttribute('aria-expanded','false');btn.textContent=btn.textContent.replace(/^Hide/,'Show');}}
+</script>
+</body>
+</html>
