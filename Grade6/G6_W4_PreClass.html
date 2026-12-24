@@ -1,0 +1,2509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,700&amp;display=swap" rel="stylesheet">
+<title>Grade 6 · Unit 4 — Possessives, Compounds &amp; Collocations</title>
+<style>
+  :root {
+    --ink: #28344A;
+    --ink-soft: #4A5775;
+    --paper: #F7F3E8;
+    --paper-line: #E3DCC8;
+    --chalk-green: #1F3A2E;
+    --chalk-green-light: #2E5240;
+    --chalk-yellow: #E8B84B;
+    --chalk-yellow-deep: #C99423;
+    --coral: #D8694F;
+    --coral-deep: #B14B34;
+    --blue: #3D6E8C;
+    --blue-deep: #285067;
+    --white: #FFFFFF;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--paper);
+    background-image: repeating-linear-gradient(transparent, transparent 35px, var(--paper-line) 35px, var(--paper-line) 36px);
+    color: var(--ink); font-family:'Inter',Calibri,Arial,sans-serif; font-size: 17px; line-height: 1.65;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px 80px; }
+
+  .masthead { background: var(--chalk-green); color: var(--paper); margin: 0 -24px 0; padding: 38px 24px 30px; position: relative; overflow: hidden; }
+  .masthead::after { content: ""; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%; background: var(--chalk-green-light); opacity: 0.5; }
+  .masthead-inner { max-width: 872px; margin: 0 auto; position: relative; z-index: 1; }
+  .eyebrow { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--chalk-yellow); margin: 0 0 10px; }
+  h1.title { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 36px; line-height: 1.2; margin: 0 0 14px; max-width: 640px; }
+  .masthead-meta { display: flex; gap: 24px; flex-wrap: wrap; font-size: 14px; color: #D9E5DC; margin-top: 16px; }
+  .masthead-meta span { font-weight: bold; color: var(--paper); }
+
+  .toc { background: var(--white); border-radius: 10px; margin-top: -18px; padding: 20px 26px; box-shadow: 0 4px 16px rgba(40,52,74,0.12); position: relative; z-index: 2; }
+  .toc h2 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 16px; margin: 0 0 10px; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.06em; }
+  .toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 30px; font-size: 14px; list-style: none; }
+  .toc li { margin-bottom: 6px; }
+  .toc a { color: var(--coral-deep); text-decoration: none; font-weight: bold; }
+  .toc a:hover { text-decoration: underline; }
+
+  .tab-section { margin-top: 46px; }
+  .tab-header { display: flex; align-items: center; gap: 14px; margin-bottom: 4px; flex-wrap: wrap; }
+  .tab-num { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 14px; font-weight: bold; color: var(--white); background: var(--chalk-green); border-radius: 6px; padding: 6px 14px; white-space: nowrap; }
+  .tab-header.study .tab-num { background: var(--coral-deep); }
+  .tab-header.activate .tab-num { background: var(--chalk-yellow-deep); color: var(--ink); }
+  .tab-header.vocab .tab-num { background: var(--blue-deep); }
+  .tab-header.autonomy .tab-num { background: #6B4C8A; }
+  h2.tab-title { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 24px; margin: 0; color: var(--ink); }
+  .tab-rule { border: none; border-top: 2px solid var(--paper-line); margin: 14px 0 22px; }
+
+  .card { background: var(--white); border-radius: 10px; padding: 22px 26px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(40,52,74,0.08); }
+  .card h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 19px; margin: 0 0 10px; color: var(--chalk-green); }
+  .card p { margin: 0 0 10px; }
+  .card p:last-child { margin-bottom: 0; }
+
+  .hook-box { background: var(--chalk-green); color: var(--paper); border-radius: 10px; padding: 26px 28px; margin-bottom: 20px; }
+  .hook-box h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; margin: 0 0 12px; color: var(--chalk-yellow); font-size: 19px; }
+  .hook-box p { margin: 0 0 10px; color: #E7EFE9; }
+
+  .trait-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 16px; }
+  .trait-card { background: var(--chalk-green-light); border: 2px solid transparent; border-radius: 8px; padding: 12px 10px; text-align: center; cursor: pointer; transition: all 0.15s ease; }
+  .trait-card:hover { border-color: var(--chalk-yellow); }
+  .trait-card.picked { border-color: var(--chalk-yellow); background: #3A5C46; }
+  .trait-card .trait-word { font-weight: bold; font-size: 14.5px; color: var(--paper); }
+  .trait-pick-note { margin-top: 14px; font-size: 14px; color: #C7D6CB; display: none; }
+  .trait-pick-note.show { display: block; }
+
+  .realia { background: var(--white); border-radius: 10px; padding: 0; margin-bottom: 20px; box-shadow: 0 4px 16px rgba(40,52,74,0.12); overflow: hidden; border: 1px solid var(--paper-line); }
+  .realia-header { background: var(--blue-deep); color: var(--white); padding: 16px 26px; display: flex; align-items: center; gap: 12px; }
+  .realia-header .doctype { font-size: 11px; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase; background: var(--white); color: var(--blue-deep); border-radius: 4px; padding: 3px 9px; }
+  .realia-header .docname { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 18px; }
+  .realia-body { padding: 24px 28px; }
+  .realia-body p { margin: 0 0 14px; }
+  .realia-body .signoff { font-style: italic; color: var(--ink-soft); margin-top: 18px; }
+
+  .target-1 { background: #FBEDE9; color: var(--coral-deep); padding: 1px 4px; border-radius: 3px; font-weight: bold; }
+  .target-2 { background: #E9F0F5; color: var(--blue-deep); padding: 1px 4px; border-radius: 3px; font-weight: bold; }
+  .target-3 { background: #F2EBF7; color: #6B4C8A; padding: 1px 4px; border-radius: 3px; font-weight: bold; }
+
+  .chat-thread { padding: 0; }
+  .chat-msg { padding: 14px 28px; display: flex; gap: 14px; border-bottom: 1px solid var(--paper-line); }
+  .chat-msg:last-child { border-bottom: none; }
+  .chat-avatar { width: 38px; height: 38px; border-radius: 50%; background: var(--chalk-yellow); color: var(--ink); display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 13px; flex-shrink: 0; }
+  .chat-msg.agent .chat-avatar { background: var(--blue-deep); color: var(--white); }
+  .chat-name { font-weight: bold; font-size: 14px; color: var(--ink); }
+  .chat-time { font-size: 12px; color: var(--ink-soft); margin-left: 8px; font-weight: normal; }
+  .chat-text { margin-top: 4px; font-size: 15.5px; }
+
+  .notice-box { background: #FFF8E8; border: 2px dashed var(--chalk-yellow-deep); border-radius: 10px; padding: 20px 26px; margin-bottom: 20px; }
+  .notice-box h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 18px; margin: 0 0 12px; color: var(--chalk-yellow-deep); }
+  .notice-q { margin-bottom: 12px; padding-left: 28px; position: relative; }
+  .notice-q::before { content: "?"; position: absolute; left: 0; top: -2px; width: 20px; height: 20px; border-radius: 50%; background: var(--chalk-yellow-deep); color: var(--white); font-size: 13px; font-weight: bold; text-align: center; line-height: 20px; }
+  .notice-reveal { margin-top: 6px; font-size: 14px; color: var(--ink-soft); font-style: italic; border-left: 3px solid var(--chalk-yellow-deep); padding-left: 10px; display: none; }
+  .notice-reveal.show { display: block; }
+  .reveal-btn { background: none; border: 1px solid var(--chalk-yellow-deep); color: var(--chalk-yellow-deep); border-radius: 5px; padding: 3px 10px; font-size: 12px; cursor: pointer; margin-top: 4px; }
+  .reveal-btn:hover { background: var(--chalk-yellow-deep); color: var(--white); }
+
+  .grammar-box { background: var(--white); border-radius: 10px; padding: 24px 28px; margin-bottom: 22px; box-shadow: 0 2px 10px rgba(40,52,74,0.08); }
+  .grammar-box h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 21px; margin: 0 0 6px; color: var(--coral-deep); }
+  .grammar-sub { font-size: 14px; color: var(--ink-soft); margin: 0 0 18px; font-style: italic; }
+
+  .example-row { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start; margin-bottom: 10px; padding: 10px 14px; background: var(--paper); border-radius: 8px; }
+  .example-row .mark { font-weight: bold; color: var(--coral-deep); font-size: 18px; }
+  .example-row .txt strong { color: var(--chalk-green); }
+  .example-row .gloss { display: block; font-size: 13px; color: var(--ink-soft); margin-top: 2px; }
+  .example-row .src { display: block; font-size: 12px; color: var(--blue-deep); margin-top: 4px; }
+
+  .rule-pill { display: inline-block; background: var(--chalk-yellow); color: var(--ink); font-weight: bold; font-size: 13px; border-radius: 6px; padding: 4px 10px; margin: 4px 6px 4px 0; }
+
+  table.conj-table { width: 100%; border-collapse: collapse; margin: 14px 0 6px; font-size: 15px; }
+  table.conj-table th { background: var(--chalk-green); color: var(--paper); padding: 8px 12px; text-align: left; font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 14px; }
+  table.conj-table td { padding: 8px 12px; border-bottom: 1px solid var(--paper-line); }
+  table.conj-table tr:nth-child(even) td { background: var(--paper); }
+
+  .pronunciation-tag { display: inline-block; font-family: "Courier New", monospace; font-size: 13px; background: var(--ink); color: var(--paper); border-radius: 4px; padding: 2px 8px; margin-left: 6px; }
+
+  .compound-visual { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 18px 0; padding: 20px; background: var(--paper); border-radius: 8px; flex-wrap: wrap; }
+  .compound-part { background: var(--white); border: 2px solid var(--blue-deep); border-radius: 8px; padding: 12px 18px; font-weight: bold; color: var(--blue-deep); font-size: 16px; }
+  .compound-plus { font-size: 20px; color: var(--ink-soft); font-weight: bold; }
+  .compound-equals { font-size: 20px; color: var(--ink-soft); font-weight: bold; }
+  .compound-result { background: var(--chalk-green); color: var(--paper); border-radius: 8px; padding: 12px 18px; font-weight: bold; font-size: 16px; }
+
+  .vocab-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 14px 0; }
+  .vocab-card { background: var(--paper); border-radius: 8px; padding: 14px 16px; }
+  .vocab-card .word { font-weight: bold; color: var(--blue-deep); font-size: 16px; }
+  .vocab-card .pos { font-size: 11px; color: var(--ink-soft); text-transform: uppercase; margin-left: 6px; }
+  .vocab-card .def { font-size: 14px; margin-top: 4px; }
+  .vocab-card .ex { font-size: 13px; color: var(--ink-soft); margin-top: 4px; font-style: italic; }
+
+  .word-family-table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+  .word-family-table th { background: var(--blue-deep); color: var(--white); padding: 8px 12px; text-align: left; font-size: 13px; }
+  .word-family-table td { padding: 8px 12px; border-bottom: 1px solid var(--paper-line); }
+  .word-family-table tr:nth-child(even) td { background: var(--paper); }
+
+  .chip-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+  .chip { background: var(--paper); border: 1px solid var(--paper-line); border-radius: 999px; padding: 6px 14px; font-size: 14px; color: var(--ink); }
+  .chip strong { color: var(--coral-deep); }
+  .chip.no { text-decoration: line-through; opacity: 0.55; }
+
+  .collocation-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 14px 0; }
+
+  .compare-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 14px 0; }
+  .compare-col { padding: 16px 18px; border-radius: 8px; }
+  .compare-col.direct { background: #FBEDE9; }
+  .compare-col.indirect { background: #E3F0E5; }
+  .compare-col h4 { margin: 0 0 8px; font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 15px; }
+  .compare-col.direct h4 { color: var(--coral-deep); }
+  .compare-col.indirect h4 { color: var(--chalk-green); }
+  .collocation-col { padding: 16px 18px; border-radius: 8px; }
+  .collocation-col.make { background: #FBEDE9; }
+  .collocation-col.do { background: #E3F0E5; }
+  .collocation-col h4 { margin: 0 0 10px; font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 17px; }
+  .collocation-col.make h4 { color: var(--coral-deep); }
+  .collocation-col.do h4 { color: var(--chalk-green); }
+  .collocation-col ul { margin: 0; padding-left: 20px; font-size: 14.5px; }
+  .collocation-col li { margin-bottom: 6px; }
+
+  .idiom-showcase { display: flex; flex-direction: column; gap: 14px; margin-top: 16px; }
+  .idiom-pair { display: grid; grid-template-columns: 1fr auto 1fr; gap: 14px; align-items: center; background: var(--paper); border-radius: 8px; padding: 14px 16px; }
+  .idiom-literal, .idiom-figurative { padding: 4px 0; }
+  .idiom-literal p, .idiom-figurative p { margin: 4px 0 0; font-size: 14px; color: var(--ink); }
+  .idiom-tag { display: inline-block; font-size: 11px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.04em; padding: 2px 8px; border-radius: 4px; }
+  .idiom-literal .idiom-tag { background: #E9F0F5; color: var(--blue-deep); }
+  .idiom-figurative .idiom-tag { background: #F2EBF7; color: #6B4C8A; }
+  .idiom-arrow { font-weight: bold; color: var(--coral-deep); font-size: 14px; text-align: center; white-space: nowrap; }
+
+  .romance-timeline { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 16px; }
+  .romance-step { background: var(--paper); border-radius: 8px; padding: 16px 14px; position: relative; border-top: 3px solid var(--coral); }
+  .romance-num { position: absolute; top: -14px; left: 14px; width: 28px; height: 28px; border-radius: 50%; background: var(--coral); color: var(--white); font-weight: bold; font-size: 14px; display: flex; align-items: center; justify-content: center; }
+  .romance-word { font-weight: bold; color: var(--blue-deep); font-size: 15px; margin-top: 10px; }
+  .romance-def { font-size: 13px; color: var(--ink-soft); margin-top: 6px; }
+
+  .exercise { background: var(--white); border-radius: 10px; padding: 22px 26px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(40,52,74,0.08); }
+  .exercise-label { display: inline-block; font-size: 12px; font-weight: bold; letter-spacing: 0.06em; text-transform: uppercase; color: var(--white); background: var(--chalk-green); border-radius: 5px; padding: 3px 10px; margin-bottom: 10px; }
+  .exercise h4 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 17px; margin: 0 0 12px; color: var(--ink); }
+  .q-row { display: flex; align-items: baseline; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+  .q-num { font-weight: bold; color: var(--coral-deep); min-width: 22px; }
+  .q-text { flex: 1; min-width: 220px; }
+  .blank-input { border: none; border-bottom: 2px solid var(--chalk-yellow-deep); background: var(--paper); font-family:'Inter',Calibri,sans-serif; font-size: 15px; padding: 4px 8px; width: 170px; color: var(--ink); }
+  .blank-input:focus { outline: none; border-color: var(--coral-deep); }
+
+  .check-btn { background: var(--chalk-yellow); color: var(--ink); border: none; border-radius: 6px; padding: 9px 20px; font-weight: bold; font-size: 14px; cursor: pointer; margin-top: 8px; }
+  .check-btn:hover { background: var(--chalk-yellow-deep); }
+
+  .feedback { margin-top: 12px; font-size: 14px; border-radius: 6px; padding: 10px 14px; display: none; }
+  .feedback.show { display: block; }
+  .feedback.good { background: #E3F0E5; color: var(--chalk-green); }
+  .feedback.bad { background: #F8E4DE; color: var(--coral-deep); }
+
+  .mc-opt { display: block; background: var(--paper); border: 2px solid var(--paper-line); border-radius: 8px; padding: 10px 14px; margin-bottom: 8px; cursor: pointer; font-size: 15px; transition: border-color 0.15s ease; }
+  .mc-opt:hover { border-color: var(--chalk-yellow-deep); }
+  .mc-opt.correct-flash { border-color: var(--chalk-green); background: #E3F0E5; }
+  .mc-opt.wrong-flash { border-color: var(--coral-deep); background: #F8E4DE; }
+  .mc-opt input { margin-right: 10px; }
+
+  .match-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }
+  .match-item { background: var(--paper); border-radius: 8px; padding: 10px 14px; font-size: 14.5px; cursor: pointer; border: 2px solid transparent; transition: all 0.15s ease; }
+  .match-item.selected { border-color: var(--chalk-yellow-deep); }
+  .match-item.matched { border-color: var(--chalk-green); background: #E3F0E5; }
+
+  .order-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 14px 0; }
+  .order-item { background: var(--paper); border-radius: 8px; padding: 12px 14px; font-size: 14.5px; cursor: pointer; border: 2px solid transparent; transition: all 0.15s ease; text-align: center; position: relative; }
+  .order-item:hover { border-color: var(--chalk-yellow-deep); }
+  .order-item.chosen { background: var(--coral); color: var(--white); border-color: var(--coral-deep); }
+  .order-item.chosen::before { content: attr(data-order-label); position: absolute; top: -10px; left: -10px; width: 24px; height: 24px; border-radius: 50%; background: var(--chalk-green); color: var(--white); font-size: 12px; font-weight: bold; display: flex; align-items: center; justify-content: center; }
+
+  .activate-box { background: var(--chalk-yellow); border-radius: 10px; padding: 26px 28px; margin-bottom: 20px; }
+  .activate-box h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; margin: 0 0 12px; color: var(--ink); font-size: 19px; }
+  .activate-box p { color: var(--ink); margin: 0 0 10px; }
+  textarea.response-box { width: 100%; min-height: 110px; border-radius: 8px; border: 2px solid var(--chalk-yellow-deep); padding: 12px 14px; font-family:'Inter',Calibri,sans-serif; font-size: 15px; resize: vertical; background: var(--white); color: var(--ink); }
+  textarea.response-box:focus { outline: none; border-color: var(--coral-deep); }
+  .word-count { font-size: 12px; color: var(--ink-soft); margin-top: 6px; text-align: right; }
+
+  .research-card { background: #F2EBF7; border-radius: 10px; padding: 22px 26px; margin-bottom: 18px; border: 1px solid #DCC8EA; }
+  .research-card h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 18px; margin: 0 0 10px; color: #6B4C8A; }
+  .research-card ul { margin: 10px 0; padding-left: 22px; }
+  .research-card li { margin-bottom: 6px; }
+  .research-tag { display: inline-block; font-size: 11px; font-weight: bold; letter-spacing: 0.05em; text-transform: uppercase; background: #6B4C8A; color: var(--white); border-radius: 4px; padding: 3px 9px; margin-bottom: 10px; }
+  .link-suggestion { display: inline-block; background: var(--white); border: 1px solid #DCC8EA; border-radius: 6px; padding: 6px 12px; font-size: 13px; margin: 4px 6px 4px 0; color: #6B4C8A; }
+
+  .ref-table-wrap { overflow-x: auto; }
+  table.ref-table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 14px 0; }
+  table.ref-table th { background: var(--ink); color: var(--paper); padding: 10px 14px; text-align: left; font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; font-size: 13.5px; }
+  table.ref-table td { padding: 10px 14px; border-bottom: 1px solid var(--paper-line); vertical-align: top; }
+  table.ref-table tr:nth-child(odd) td { background: var(--white, #FFFFFF); }
+  table.ref-table tr:nth-child(even) td { background: var(--paper); }
+
+  .wrapup { background: var(--ink); color: var(--paper); border-radius: 10px; padding: 24px 28px; margin-top: 40px; }
+  .wrapup h3 { font-family:'Playfair Display',"Bookman Old Style",Georgia,serif; color: var(--chalk-yellow); margin: 0 0 10px; font-size: 18px; }
+  .wrapup ul { margin: 0; padding-left: 20px; }
+  .wrapup li { margin-bottom: 6px; }
+
+  .progress-track { position: sticky; top: 0; height: 5px; background: var(--paper-line); z-index: 50; }
+  .progress-fill { height: 100%; width: 0%; background: var(--coral); transition: width 0.1s ease; }
+
+  @media (max-width: 600px) {
+    h1.title { font-size: 26px; }
+    .card, .grammar-box, .exercise, .hook-box, .activate-box, .research-card { padding: 18px 18px; }
+    .vocab-grid, .match-grid, .collocation-cols, .compare-cols, .romance-timeline, .order-grid { grid-template-columns: 1fr; }
+    .idiom-pair { grid-template-columns: 1fr; }
+    .idiom-arrow { text-align: left; }
+    .trait-grid { grid-template-columns: repeat(2, 1fr); }
+    .toc ol { columns: 1; }
+  }
+
+/* ============================================================
+   SITE FRAME (added): fixed top nav + progress bar, slide-out
+   contents panel with creator branding, sticky section headers,
+   responsive & overflow fixes, footer, speaking/listening cards
+   ============================================================ */
+:root{--navh:52px;}
+html{scroll-behavior:smooth;}
+body{overflow-x:hidden;padding-top:calc(var(--navh) + 4px);}
+[id]{scroll-margin-top:calc(var(--navh) + 20px);}
+img,svg,table{max-width:100%;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{overflow-wrap:break-word;word-break:break-word;}
+.masthead{margin-left:0;margin-right:0;}
+.debate-band{margin-left:0;margin-right:0;}
+
+/* Progress bar: fixed, always visible below the nav */
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;z-index:120;}
+
+/* Top navigation bar */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--chalk-green);color:#FFFFFF;display:flex;align-items:center;gap:10px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);}
+.nav-btn{min-width:44px;min-height:44px;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;transition:background .15s;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.75;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+/* Slide-out contents panel */
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:135;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:var(--navh);left:0;right:0;bottom:auto;width:auto;background:#FFFFFF;z-index:140;max-height:0;overflow:hidden;transition:max-height .3s ease;display:flex;flex-direction:column;box-shadow:0 10px 28px rgba(0,0,0,.22);}
+.nav-panel.open{max-height:86vh;overflow-y:auto;-webkit-overflow-scrolling:touch;}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--paper-line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{flex:1;overflow-y:auto;padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--paper);color:var(--coral-deep);}
+/* Branding zone: visually separated from navigation */
+.nav-panel-brand{border-top:2px solid var(--paper-line);background:var(--paper);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--coral-deep);text-decoration:none;font-weight:600;}
+.nav-panel-brand a:hover{text-decoration:underline;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:11.5px;color:var(--ink-soft);}
+
+/* Sticky section headers: current section title stays visible */
+.tab-header{position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--paper);padding:10px 0 8px;}
+
+/* Scrollable table wrapper with mobile hint */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;}
+.table-scroll table{max-width:none;}
+.table-scroll.has-overflow{background:linear-gradient(to left,rgba(0,0,0,.12),rgba(0,0,0,0) 26px) right center / 26px 100% no-repeat;}
+.table-scroll.has-overflow::before{content:'scroll \2192';display:block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--ink-soft);text-align:right;padding:0 6px 4px;}
+
+/* Speaking & Listening sections */
+.tb-speak{background:var(--coral-deep);color:#FFFFFF;}
+.tb-listen{background:var(--blue-deep);color:#FFFFFF;}
+.section-intro{font-family:'Inter',Arial,sans-serif;font-size:14.5px;color:var(--ink-soft);margin:0 0 18px;line-height:1.65;}
+.speak-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--coral-deep);}
+.speak-type{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--coral-deep);margin-bottom:8px;}
+.speak-card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0 0 10px;color:var(--ink);}
+.speak-card p{margin:0 0 10px;}
+.speak-card ul{margin:0 0 10px 20px;padding:0;}
+.speak-card li{margin-bottom:6px;}
+.speak-how{background:var(--paper);border-radius:8px;padding:12px 16px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:12px;}
+.media-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--blue-deep);}
+.media-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px;}
+.media-head h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0;color:var(--ink);}
+.media-platform{font-family:'Inter',Arial,sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--blue-deep);}
+.media-card p{margin:0 0 10px;}
+.media-task{border-left:3px solid var(--blue-deep);background:var(--paper);padding:10px 14px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:10px;border-radius:0 8px 8px 0;}
+.tip-box{border:2px dashed var(--coral-deep);border-radius:10px;padding:18px 22px;background:#FFFFFF;margin-top:6px;}
+.tip-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;margin:0 0 10px;color:var(--coral-deep);}
+.tip-box ul{margin:0 0 0 20px;padding:0;}
+.tip-box li{margin-bottom:6px;font-size:14.5px;}
+
+/* Footer */
+.site-footer{background:var(--chalk-green);color:#FFFFFF;margin-top:56px;padding:34px 24px 40px;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;opacity:.88;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-links a:hover{border-bottom-color:#FFFFFF;}
+.footer-dot{opacity:.5;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.72;margin:0;}
+
+/* Mobile refinements (375px-safe) */
+@media(max-width:600px){
+  .wrap{padding-left:18px;padding-right:18px;}
+  .masthead{padding:34px 20px 28px;}
+  .grammar-box,.card{padding:20px 18px;}
+  .oped-body{padding:20px 18px;}
+  .speak-card,.media-card{padding:18px 16px;}
+  .check-btn,.reveal-btn,.rev-btn,.poll-opt{min-height:44px;}
+  .vs-table{grid-template-columns:1fr;}
+  .vs-divider{display:none;}
+  table.rule-table{font-size:13.5px;}
+  .nav-top{font-size:12px;}
+  .site-footer{padding:28px 18px 34px;}
+}
+
+@media(max-width:600px){.check-slider-btn,.toc a{min-height:44px;}}
+
+
+
+/* ══════════════════════════════════════════════════════
+   SHARED COMPANION SYSTEM — Mascot, Sound, Pagination, TTS
+   Built once, applied identically across all self-study units.
+   ══════════════════════════════════════════════════════ */
+
+/* ---- Pagination ---- */
+.tab-section { display: none; }
+.tab-section.page-active { display: block; animation: pageIn .45s cubic-bezier(.22,.9,.32,1); }
+@keyframes pageIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+.pager-btn, .step-dot { transition: background .2s ease, transform .15s ease, opacity .2s ease; }
+.pager-btn:active { transform: scale(.96); }
+
+.pager-bar {
+  position: sticky; bottom: 0; left: 0; right: 0; z-index: 400;
+  background: var(--white, #FFFFFF); border-top: 1px solid var(--paper-line, #E2DCCF);
+  box-shadow: 0 -4px 18px rgba(15,28,51,0.10);
+  margin: 40px -24px 0; padding: 12px 24px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.pager-btn {
+  background: var(--navy, #0F1C33); color: var(--paper, #F5F2EC); border: none; border-radius: 8px;
+  padding: 10px 18px; font-weight: bold; font-size: 14px; cursor: pointer;
+  font-family: 'Inter', Calibri, sans-serif; white-space: nowrap;
+}
+.pager-btn.secondary { background: var(--paper, #F5F2EC); color: var(--ink, #1A1F2E); border: 1px solid var(--paper-line, #E2DCCF); }
+.pager-btn:disabled { opacity: 0.35; cursor: default; }
+.pager-btn:not(:disabled):hover { background: var(--gold-deep, #A87A20); }
+.pager-btn.secondary:not(:disabled):hover { background: var(--paper-line, #E2DCCF); color: var(--ink, #1A1F2E); }
+.pager-status { text-align: center; font-size: 13px; color: var(--ink-soft, #4A5268); flex: 1; }
+.pager-status strong { color: var(--ink, #1A1F2E); }
+.pager-status .pager-section-name { display: block; font-size: 15px; font-weight: 600; color: var(--navy-mid, #1E2E4A); font-family: 'Playfair Display', Georgia, serif; margin-top: 2px; }
+
+.step-rail { display: flex; gap: 4px; overflow-x: auto; padding: 10px 24px 0; margin: 0 -24px; scrollbar-width: thin; }
+.step-dot { flex: 1 0 14px; min-width: 14px; height: 6px; border-radius: 3px; background: var(--paper-line, #E2DCCF); cursor: pointer; transition: background .15s; }
+.step-dot.done { background: var(--sage, #2E5230); }
+.step-dot.active { background: var(--gold-deep, #A87A20); }
+
+@media (max-width: 600px) {
+  .pager-bar { margin: 28px -16px 0; padding: 10px 14px; flex-wrap: wrap; }
+  .pager-status { order: 3; flex-basis: 100%; }
+  .pager-btn { flex: 1; padding: 10px 10px; font-size: 13px; }
+}
+
+/* ---- Mascot widget ---- */
+#mascotWidget { position: fixed; right: 18px; bottom: max(18px, env(safe-area-inset-bottom) + 10px); z-index: 1600; display: flex; align-items: flex-end; gap: 10px; font-family: 'Inter', Calibri, sans-serif; touch-action: manipulation; }
+#mascotWidget.hide-mascot .mascot-avatar-btn { opacity: 0.35; }
+.mascot-bubble {
+  max-width: 260px; background: var(--white, #FFFFFF); border-radius: 14px 14px 4px 14px;
+  box-shadow: 0 8px 28px rgba(15,28,51,0.22); padding: 12px 15px; font-size: 13.5px;
+  color: var(--ink, #1A1F2E); line-height: 1.5; display: none; position: relative; margin-bottom: 4px;
+}
+.mascot-bubble.show { display: block; animation: bubbleIn .3s cubic-bezier(.22,.9,.32,1); }
+@keyframes bubbleIn { from { opacity: 0; transform: translateY(6px) scale(.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
+.mascot-bubble .mb-name { font-weight: 700; color: var(--gold-deep, #A87A20); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; display: block; margin-bottom: 4px; }
+.mascot-bubble .mb-close { position: absolute; top: 6px; right: 8px; border: none; background: none; color: var(--ink-soft, #4A5268); cursor: pointer; font-size: 13px; }
+.mascot-avatar-btn { width: 56px; height: 56px; border-radius: 50%; border: 3px solid var(--gold, #C8993A); overflow: hidden; cursor: pointer; padding: 0; background: var(--white, #FFFFFF); box-shadow: 0 6px 18px rgba(15,28,51,0.25); flex-shrink: 0; touch-action: manipulation; -webkit-tap-highlight-color: transparent; position: relative; z-index: 2; }
+.mascot-avatar-btn img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mascot-mute-btn { position: absolute; top: -8px; right: -8px; width: 26px; height: 26px; border-radius: 50%; background: var(--navy, #0F1C33); color: var(--paper, #F5F2EC); border: 2px solid var(--white, #FFFFFF); font-size: 11px; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0; touch-action: manipulation; -webkit-tap-highlight-color: transparent; z-index: 3; }
+.mascot-avatar-wrap { position: relative; }
+@media (max-width: 600px) {
+  #mascotWidget { right: 10px; bottom: calc(74px + env(safe-area-inset-bottom)); }
+  .mascot-bubble { max-width: 200px; font-size: 13px; }
+  .mascot-avatar-btn { width: 48px; height: 48px; }
+}
+
+/* ---- TTS buttons ---- */
+.tts-btn { display: inline-flex; align-items: center; gap: 5px; background: var(--teal-soft, #E4F3F3); color: var(--teal, #1A5C5C); border: 1px solid rgba(26,92,92,0.3); border-radius: 999px; padding: 4px 12px; font-size: 12.5px; font-weight: 600; cursor: pointer; font-family: 'Inter', Calibri, sans-serif; margin: 8px 0; }
+.tts-btn:hover { background: var(--teal, #1A5C5C); color: var(--white, #FFFFFF); }
+.tts-btn.speaking { background: var(--gold-deep, #A87A20); color: var(--white, #FFFFFF); border-color: var(--gold-deep, #A87A20); }
+
+
+
+/* ---- Enriched vocab card ---- */
+.vocab-card2 { background: var(--white, #FFFFFF); border-radius: 10px; padding: 16px 20px; margin-bottom: 12px; box-shadow: 0 2px 10px rgba(15,28,51,0.07); border-left: 4px solid var(--rose, #7A2A4A); }
+.vocab-card2 .vc-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 4px; }
+.vocab-card2 .vc-word { font-family: 'Playfair Display', Georgia, serif; font-size: 18px; color: var(--navy-mid, #1E2E4A); font-weight: 700; }
+.vocab-card2 .vc-pos { font-size: 11.5px; font-style: italic; color: var(--white, #FFFFFF); background: var(--rose, #7A2A4A); border-radius: 4px; padding: 1px 8px; }
+.vocab-card2 .vc-ipa { font-size: 13.5px; color: var(--ink-soft, #4A5268); font-family: 'Inter', monospace; }
+.vocab-card2 .vc-mean { font-size: 14.5px; margin: 6px 0; }
+.vocab-card2 .vc-fam { font-size: 12.5px; color: var(--teal, #1A5C5C); margin: 4px 0; }
+.vocab-card2 .vc-colloc { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.vocab-card2 .vc-colloc span { background: var(--rose-soft, #F5E8EE); color: var(--rose, #7A2A4A); border-radius: 999px; padding: 3px 10px; font-size: 12px; }
+
+/* ---- Memory match game ---- */
+.memory-wrap { margin: 16px 0; }
+.memory-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.memory-tile { aspect-ratio: 1.1; background: var(--navy, #0F1C33); color: var(--paper, #F5F2EC); border-radius: 10px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12.5px; line-height: 1.25; padding: 8px 6px; cursor: pointer; font-weight: 600; user-select: none; transition: transform .18s ease, background .18s ease; }
+.memory-tile:active { transform: scale(.94); }
+.memory-tile[data-state="hidden"] { font-size: 30px; }
+.memory-tile.flip, .memory-tile.matched { font-size: 12.5px; animation: tileFlip .3s ease; }
+@keyframes tileFlip { from { transform: rotateY(90deg); } to { transform: rotateY(0deg); } }
+.memory-tile.flip { background: var(--gold-light, #F0DCA0); color: var(--ink, #1A1F2E); }
+.memory-tile.matched { background: var(--sage-soft, #E8F0E8); color: var(--sage, #2E5230); cursor: default; }
+.memory-status { font-size: 13px; color: var(--ink-soft, #4A5268); margin-top: 8px; }
+@media (max-width: 600px) { .memory-grid { grid-template-columns: repeat(3, 1fr); } }
+
+/* ---- AVA icons ---- */
+.ava-icon { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 8px; background: var(--gold-light, #F0DCA0); color: var(--amber, #7A4A10); font-size: 15px; margin-right: 8px; vertical-align: middle; flex-shrink: 0; }
+
+/* ---- Mobile touch reliability ---- */
+.tf-btn, .mc-opt, .match-item, .memory-tile, .chip, .tts-btn, .pager-btn, .step-dot,
+.check-btn, .reveal-btn, .vp-toggle, .toc a, .nav-panel-list a {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(201,162,39,0.25);
+}
+.memory-tile { min-height: 44px; }
+
+/* ---- Wrong-answer inline correction tags (gap-fill exercises) ---- */
+.answer-reveal { display: inline-block; font-size: 12.5px; font-weight: 600; color: #9E3A5E; background: #F5E8EE; border-radius: 5px; padding: 2px 7px; margin-left: 5px; }
+
+
+
+/* ---- Branching "choose what happens next" scenario game ---- */
+.branch-game { background: var(--white, #FFFFFF); border-radius: 12px; padding: 20px 22px; box-shadow: 0 2px 12px rgba(15,28,51,0.08); margin: 18px 0; }
+.branch-node { display: none; }
+.branch-node.active { display: block; animation: pageIn .35s ease; }
+.branch-text { font-size: 15px; margin-bottom: 14px; line-height: 1.6; }
+.branch-choices { display: flex; flex-direction: column; gap: 8px; }
+.branch-choice { text-align: left; background: var(--paper, #F5F2EC); border: 2px solid var(--paper-line, #E2DCCF); border-radius: 8px; padding: 11px 14px; font-size: 14.5px; cursor: pointer; font-family: 'Inter', Calibri, sans-serif; touch-action: manipulation; }
+.branch-choice:hover, .branch-choice:active { border-color: var(--gold-deep, #A87A20); background: var(--gold-light, #F0DCA0); }
+.branch-outcome { font-size: 13.5px; color: var(--teal, #1A5C5C); margin-top: 4px; padding: 12px 14px; background: var(--teal-soft, #E4F3F3); border-radius: 8px; line-height: 1.5; }
+.branch-restart { margin-top: 14px; background: none; border: 1px solid var(--gold-deep, #A87A20); color: var(--gold-deep, #A87A20); border-radius: 6px; padding: 6px 14px; font-size: 13px; cursor: pointer; font-family: 'Inter', Calibri, sans-serif; }
+.branch-restart:hover { background: var(--gold-deep, #A87A20); color: var(--white, #FFFFFF); }
+
+/* ---- New in-page listening exercises (TTS + hidden transcript) ---- */
+.listen-ex-card { background: var(--white, #FFFFFF); border-radius: 10px; padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 2px 12px rgba(15,28,51,0.08); border-left: 4px solid var(--teal, #1A5C5C); }
+.listen-ex-meta { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--teal, #1A5C5C); font-weight: 700; margin-bottom: 4px; }
+.listen-ex-card h4 { margin: 0 0 10px; font-family: 'Playfair Display', Georgia, serif; }
+.listen-ex-task { margin: 12px 0; }
+.listen-ex-transcript-btn { background: none; border: 1px solid var(--ink-soft, #4A5268); color: var(--ink-soft, #4A5268); border-radius: 5px; padding: 5px 12px; font-size: 12px; cursor: pointer; margin-top: 10px; font-family: 'Inter', Calibri, sans-serif; touch-action: manipulation; }
+.listen-ex-transcript-btn:hover { background: var(--ink-soft, #4A5268); color: var(--white, #FFFFFF); }
+.listen-ex-transcript { display: none; margin-top: 10px; padding: 12px 16px; background: var(--paper, #F5F2EC); border-left: 3px solid var(--ink-soft, #4A5268); border-radius: 0 8px 8px 0; font-size: 13.5px; color: var(--ink-soft, #4A5268); line-height: 1.6; font-style: italic; }
+.listen-ex-transcript.open { display: block; }
+.listen-ex-card .mc-opt { margin-bottom: 6px; }
+
+/* ---- Reveal buttons (native "Reveal a hint" + listening-exercise model answers) ---- */
+.reveal-btn, .rev-btn { display: inline-block; background: none; border: 1px solid var(--gold-deep, #A87A20); color: var(--gold-deep, #A87A20); border-radius: 5px; padding: 5px 12px; font-size: 13px; cursor: pointer; margin-top: 6px; font-family: 'Inter', Arial, sans-serif; }
+.reveal-btn:hover, .rev-btn:hover { background: var(--gold-deep, #A87A20); color: var(--white, #FFFFFF); }
+
+/* ---- Show answers & explanations toggle panels ---- */
+.ak-item { display: grid; grid-template-columns: 48px 1fr 1fr; gap: 8px; padding: 8px 4px; border-bottom: 1px solid var(--paper-line, #E2DCCF); font-size: 14px; }
+.an { white-space: nowrap; }
+.ak-item:last-child { border-bottom: none; }
+.an { font-family: 'Inter', Arial, sans-serif; font-weight: bold; color: var(--red, #9E3A5E); }
+.av { font-weight: bold; color: var(--sage, #2E5230); }
+.anote { font-family: 'Inter', Arial, sans-serif; font-size: 13px; color: var(--concrete, #7F8C8D); font-style: italic; }
+.ak-inline { margin-top: 12px; }
+.ak-toggle { font-family: 'Inter', Arial, sans-serif; font-size: 13.5px; font-weight: bold; color: #946f10; background: transparent; border: 1.5px solid #946f10; border-radius: 6px; padding: 9px 16px; cursor: pointer; min-height: 40px; }
+.ak-toggle:hover { background: #946f10; color: var(--white, #FFFFFF); }
+.ak-panel { margin-top: 10px; background: var(--white, #FFFFFF); border: 1.5px solid #946f10; border-radius: 8px; padding: 12px 16px; }
+.ak-panel .ak-item { font-size: 14px; }
+@media (max-width: 600px) { .ak-item { grid-template-columns: 48px 1fr; } .ak-item .anote { grid-column: 2; } .ak-item .av { grid-column: 2; } }
+
+/* ---- Vocabulary phonetics ---- */
+.vocab-card .pron { font-family: 'Inter', Arial, sans-serif; font-size: 12.5px; color: var(--concrete, #7F8C8D); margin: 2px 0 6px; }
+.connector-card .pron { font-family: 'Inter', Arial, sans-serif; font-size: 12.5px; color: var(--concrete, #7F8C8D); margin: 2px 0 6px; }
+
+
+/* ============================================================
+   SHARED LESSON DESIGN: the same in all 50 lessons.
+   --accent is the colour of this grade, as on the homepage.
+   ============================================================ */
+:root{--accent:#2A5DB0;--accent-soft:#EEF3FB;--navh:52px;--paper:#F7F3E8;--paper-line:#E3DCC8;--ink:#28344A;--ink-soft:#4A5775;--white:#FFFFFF;}
+body{margin:0;padding-top:calc(var(--navh) + 4px);overflow-x:hidden;background-color:var(--paper);background-image:repeating-linear-gradient(transparent,transparent 35px,var(--paper-line) 35px,var(--paper-line) 36px);color:var(--ink);font-family:'Inter',Calibri,Arial,sans-serif;}
+.wrap{max-width:920px;margin:0 auto;padding:0 24px 40px;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{word-break:normal;overflow-wrap:break-word;}
+
+/* Top bar and menu */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--accent);color:#FFFFFF;display:flex;align-items:center;justify-content:flex-start;gap:6px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);border:0;}
+.nav-btn{min-width:44px;min-height:44px;width:auto;height:auto;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;text-decoration:none;padding:0;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top,.nav-home{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;gap:5px;}
+.nav-home > span:first-child{font-size:20px;line-height:1;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;text-align:left;padding:0;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.85;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:125;display:block;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:var(--navh);left:0;right:0;bottom:auto;width:auto;background:#FFFFFF;z-index:140;max-height:0;overflow:hidden;visibility:hidden;transform:none;padding:0;margin:0;transition:max-height .3s ease,visibility .3s;display:flex;flex-direction:column;box-shadow:0 12px 30px rgba(0,0,0,.18);}
+.nav-panel.open{padding:0;max-height:86vh;overflow-y:auto;visibility:visible;-webkit-overflow-scrolling:touch;}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--paper-line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--accent-soft);color:var(--accent);}
+.nav-panel-brand{border-top:2px solid var(--paper-line);background:var(--paper);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--accent);text-decoration:none;font-weight:600;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--ink-soft);}
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;background:var(--paper-line);z-index:120;}
+.progress-fill{height:100%;width:0;background:#E8B84B;transition:width .2s ease;}
+
+/* Lesson header */
+.masthead{background:var(--accent);color:#FFFFFF;margin:0;padding:38px 24px 40px;position:relative;overflow:hidden;border:0;}
+.masthead::before{content:none;}
+.masthead::after{content:"";position:absolute;left:auto;bottom:auto;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:#FFFFFF;opacity:.10;}
+.masthead-inner{max-width:872px;margin:0 auto;padding:0;position:relative;z-index:1;}
+.masthead .eyebrow{font-family:'Playfair Display',Georgia,serif;font-size:14px;font-weight:400;letter-spacing:.12em;text-transform:uppercase;color:#FFE3A3;margin:0 0 10px;}
+.masthead h1.title{font-family:'Playfair Display',Georgia,serif;font-size:36px;font-weight:700;line-height:1.2;margin:0 0 14px;max-width:700px;color:#FFFFFF;}
+.masthead h1.title em{color:inherit;}
+.masthead-desc{font-family:'Inter',Calibri,Arial,sans-serif;font-size:16px;line-height:1.6;color:#FFFFFF;opacity:.94;margin:0 0 8px;max-width:760px;}
+.masthead-meta{display:flex;gap:8px 24px;flex-wrap:wrap;font-family:'Inter',Calibri,Arial,sans-serif;font-size:14px;color:rgba(255,255,255,.88);margin-top:16px;}
+.masthead-meta span{font-weight:700;color:#FFFFFF;}
+
+/* Contents list */
+.toc{background:#FFFFFF;border:0;border-radius:10px;margin:-18px 0 0;padding:20px 26px;box-shadow:0 4px 16px rgba(40,52,74,.12);position:relative;z-index:2;}
+.toc h2{font-family:'Playfair Display',Georgia,serif;font-size:16px;font-weight:700;margin:0 0 10px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.06em;}
+.toc ol{margin:0;padding-left:4px;columns:2;column-gap:30px;font-family:'Inter',Calibri,Arial,sans-serif;font-size:14px;list-style:none;counter-reset:none;}
+.toc li{margin-bottom:6px;break-inside:avoid;}
+.toc li::before{content:none;}
+.toc a{color:var(--accent);text-decoration:none;font-weight:700;border:0;}
+.toc a:hover{text-decoration:underline;}
+
+/* Section headings */
+.tab-section{margin-top:34px;}
+.tab-header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:4px;position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--paper);padding:10px 0 8px;border:0;}
+.wrap .tab-section .tab-header .tab-num,.wrap .tab-section .tab-header .tab-badge{font-family:'Playfair Display',Georgia,serif;font-size:14px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:#FFFFFF;background:var(--accent);border:0;border-radius:6px;padding:6px 14px;white-space:nowrap;}
+h2.tab-title{font-family:'Playfair Display',Georgia,serif;font-size:24px;font-weight:700;line-height:1.3;margin:0;color:var(--ink);}
+.tab-rule{border:none;border-top:2px solid var(--paper-line);margin:14px 0 22px;}
+.exercise .exercise-label,.exercise .ex-label,.exercise .ex-lbl,.exercise .ex-tag{display:inline-block;font-family:'Inter',Calibri,Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#FFFFFF;background:var(--accent);border-radius:5px;padding:3px 10px;margin-bottom:10px;}
+
+/* Buttons */
+.check-btn,.chk-btn{background:#E8B84B;color:#28344A;border:none;border-radius:6px;padding:10px 20px;font-family:'Inter',Calibri,sans-serif;font-weight:700;font-size:14px;cursor:pointer;margin-top:8px;}
+.check-btn:hover,.chk-btn:hover{background:#D9A63A;color:#28344A;}
+.pager-bar{z-index:100;}
+.pager-btn{background:var(--accent);color:#FFFFFF;}
+.pager-btn:not(:disabled):hover{background:var(--accent);opacity:.88;}
+.step-dot.active{background:#C99423;}
+.step-dot.done{background:var(--accent);}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #E8B84B;outline-offset:2px;}
+
+/* Quick explanation box */
+.quick-note{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:0 10px 10px 0;padding:16px 20px;margin:16px 0 18px;font-family:'Inter',Calibri,Arial,sans-serif;}
+.quick-note p{margin:0;font-size:15px;line-height:1.7;color:var(--ink);}
+.quick-note p.quick-note-title{font-weight:700;color:var(--accent);margin-bottom:6px;}
+
+/* Error clinic: no colour clue before the answer is opened */
+.exercise .error-row{border-color:#B9B2A0;}
+.exercise .error-row .error-icon{color:#8A8370;}
+.exercise .error-row.wrong:has(.error-explain.show){border-color:#B14B34;}
+.exercise .error-row.right:has(.error-explain.show){border-color:#1F3A2E;}
+
+/* Guide: stays above the Back and Next buttons */
+#mascotWidget{z-index:115;bottom:calc(92px + env(safe-area-inset-bottom));pointer-events:none;}
+#mascotWidget > *{pointer-events:auto;}
+
+/* Links to the other lessons */
+.lesson-nav{max-width:872px;margin:24px auto 0;padding:0 24px;display:grid;grid-template-columns:1fr auto 1fr;gap:14px;font-family:'Inter',Calibri,Arial,sans-serif;}
+.lesson-link{display:block;background:#FFFFFF;border:1px solid var(--paper-line);border-radius:10px;padding:14px 18px;color:var(--ink);text-decoration:none;font-size:13.5px;line-height:1.5;}
+.lesson-link:hover{border-color:var(--accent);}
+.lesson-link span{display:block;font-weight:700;color:var(--accent);}
+.lesson-link strong{display:block;font-size:14.5px;}
+.lesson-next{text-align:right;}
+.lesson-home{text-align:center;}
+.lesson-link.is-empty{visibility:hidden;}
+
+/* Footer */
+.site-footer{background:var(--accent);color:#FFFFFF;margin-top:40px;padding:34px 24px 40px;text-align:center;border:0;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.site-footer p{color:#FFFFFF;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.9;margin:0;}
+
+@media(max-width:600px){
+  .wrap{padding-left:18px;padding-right:18px;}
+  .masthead{padding:30px 20px 38px;}
+  .masthead h1.title{font-size:26px;}
+  .masthead-meta{flex-direction:column;}
+  .toc{padding:18px 18px;}
+  .toc ol{columns:1;}
+  .nav-home-text{display:none;}
+  .nav-bar{padding:0 6px;gap:2px;}
+  .nav-top{padding:0 6px;}
+  h2.tab-title{font-size:20px;}
+  .tab-header{gap:8px;}
+  .pager-bar{margin-left:-18px;margin-right:-18px;}
+  .step-rail{margin-left:0;margin-right:0;padding-left:0;padding-right:0;}
+  .match-grid{grid-template-columns:1fr 1fr;gap:8px;}
+  .match-item{padding:10px;font-size:13.5px;}
+  #mascotWidget{bottom:calc(124px + env(safe-area-inset-bottom));}
+  .lesson-nav{grid-template-columns:1fr;padding:0 18px;}
+  .lesson-link,.lesson-next{text-align:left;}
+  .lesson-link.is-empty{display:none;}
+}
+</style>
+</head>
+<body>
+<script>
+/* Shared answer checking: accepts curly or straight apostrophes, full or short forms,
+   British or American spelling, and ignores capitals and end punctuation. */
+var LessonCheck = (function () {
+  var needsHelp = false;
+  function norm(s, keepCommas) {
+    s = String(s == null ? '' : s).toLowerCase()
+      .replace(/[\u2018\u2019\u02BC\u00B4`]/g, "'").replace(/[\u201C\u201D"]/g, '')
+      .replace(/\u2026/g, '...').replace(/[\u2010-\u2015-]/g, ' ');
+    s = keepCommas ? s.replace(/[.!?;:]/g, ' ').replace(/\s*,\s*/g, ' , ') : s.replace(/[.,!?;:]/g, ' ');
+    s = s.replace(/\s+/g, ' ').trim();
+    if (!/n't (?:i|you|he|she|it|we|they)$/.test(s)) {
+      s = s.replace(/\bcan't\b/g, 'can not').replace(/\bcannot\b/g, 'can not')
+        .replace(/\bwon't\b/g, 'will not').replace(/n't\b/g, ' not');
+    }
+    s = s.replace(/(^|\w)'ve\b/g, '$1 have').replace(/(^|\w)'re\b/g, '$1 are')
+      .replace(/(^|\w)'ll\b/g, '$1 will').replace(/(^|\bi)'m\b/g, '$1 am')
+      .replace(/(^|\b(?:i|you|he|she|it|we|they))'d (?=like\b|rather\b|love\b)/g, '$1 would ')
+      .replace(/(^|\b(?:he|she|it|that|there|what|who|where|when|how))'s (?=got\b|been\b)/g, '$1 has ')
+      .replace(/\b(he|she|it|that|there|what|who|where|when|how)'s\b/g, '$1 is')
+      .replace(/^'s (?=going\b)/, 'is ');
+    return s.replace(/(\w)is(e|ed|es|ing|ation)\b/g, '$1iz$2').replace(/yse(d|s)?\b/g, 'yze$1').replace(/ysing\b/g, 'yzing')
+      .replace(/colour/g, 'color').replace(/(travel|cancel)l(ed|ing|er|ers)\b/g, '$1$2')
+      .replace(/\s+/g, ' ').trim();
+  }
+  function split(answer) {
+    return answer.indexOf('|') > -1 ? answer.split('|') : answer.split(/,(?=\S)/);
+  }
+  function ok(input, answers) {
+    var strict = input.hasAttribute('data-commas'), v = norm(input.value, strict);
+    return v !== '' && answers.some(function (a) { return norm(a, strict) === v; });
+  }
+  /* Answers with several accepted wordings. A short key phrase may sit inside a longer answer. */
+  function text(value, answers) {
+    var v = norm(value), found, longKey = false;
+    if (v === '') return false;
+    found = answers.split('|').some(function (a) {
+      if (/\u2026|\.\.\./.test(a)) {
+        var at = 0;
+        return a.split(/\u2026|\.\.\./).map(function (p) { return norm(p); }).every(function (p) {
+          var i = (' ' + v + ' ').indexOf(' ' + p + ' ', at); at = i + p.length; return i > -1;
+        });
+      }
+      a = norm(a);
+      if (a.split(' ').length > 5) longKey = true;
+      return a === v || (a.indexOf(' ') > 0 && (' ' + v + ' ').indexOf(' ' + a + ' ') > -1);
+    });
+    if (!found && longKey) needsHelp = true;
+    return found;
+  }
+  function first(answer) {
+    var a = split(answer)[0].trim();
+    if (a.split(' ').length > 4) {
+      a = a.charAt(0).toUpperCase() + a.slice(1);
+      a = a.replace(/\bi\b/g, 'I').replace(/\b(harrowfield festival|friday|december)\b/gi, function (m) {
+        return m.replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+      });
+    }
+    return a;
+  }
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest) return;
+    /* Matching games: ignore clicks while a wrong pair is still showing. */
+    var item = e.target.closest('.match-item');
+    if (item && item.parentElement.querySelector('.wrong-flash, .match-item.wrong')) { e.stopPropagation(); e.preventDefault(); }
+    if (e.target.closest('.check-btn, .chk-btn')) needsHelp = false;
+  }, true);
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('.check-btn, .chk-btn');
+    if (!btn || !needsHelp) return;
+    needsHelp = false;
+    var box = btn.closest('.exercise, .ex-block') || btn.parentElement, fb = box.querySelector('.feedback.bad, .fb.bad');
+    if (fb) fb.textContent += ' Your own wording may also be right, so compare it with the answer key.';
+  });
+  /* Keyboard use for the matching games, memory tiles and step dots. */
+  function keys() {
+    document.querySelectorAll('.match-item, .memory-tile, .step-dot').forEach(function (el) {
+      el.setAttribute('role', 'button'); el.tabIndex = 0;
+    });
+  }
+  window.addEventListener('load', keys);
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('.match-item, .memory-tile, .step-dot')) { e.preventDefault(); e.target.click(); }
+  });
+  return { split: split, ok: ok, text: text, first: first, norm: norm };
+})();
+</script>
+
+<!-- SECTION: Top Navigation Bar -->
+<header class="nav-bar" id="navBar">
+  <button class="nav-btn nav-hamburger" id="navHamburger" aria-label="Open contents menu" aria-expanded="false">&#9776;</button>
+  <div class="nav-brand">
+    <span class="nav-brand-week">Grade 6 · Unit 4</span>
+    <span class="nav-brand-title">Possessives, Compounds &amp; Collocations</span>
+  </div>
+  <a class="nav-btn nav-home" href="../index.html" aria-label="Home: all grades"><span aria-hidden="true">&#8962;</span><span class="nav-home-text">Home</span></a>
+  <button class="nav-btn nav-top" id="navTopBtn" aria-label="Back to top">&#8593; Top</button>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+<aside class="nav-panel" id="navPanel" aria-hidden="true">
+  <div class="nav-panel-head"><span>On this page</span><button class="nav-btn nav-close" id="navClose" aria-label="Close menu">&#10005;</button></div>
+  <nav class="nav-panel-links" id="navPanelLinks"></nav>
+  <!-- Creator & branding section of the menu -->
+  <div class="nav-panel-brand">
+    <div class="brand-name">Bahar Esmaeelzadeh</div>
+    <div class="brand-line">Designed and created for English learners by Bahar Esmaeelzadeh.</div>
+    <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+    <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn &mdash; Bahar Esmaeelzadeh</a>
+    <div class="brand-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</div>
+  </div>
+</aside>
+
+<div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+
+<!-- SECTION: Masthead / Header -->
+<div class="masthead">
+  <div class="masthead-inner">
+    <p class="eyebrow">Grade 6 &middot; Unit 4 &middot; B1–B2</p>
+    <h1 class="title">Possessives, Compounds &amp; Collocations</h1>
+    <div class="masthead-meta">
+      <div>Level: <span>B1–B2</span></div>
+      <div>Theme: <span>Personality &amp; Relationships</span></div>
+      <div>Study time: <span>55&ndash;65 min</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <!-- SECTION: Table of Contents -->
+  <div class="toc">
+  <h2>&#128218; On this page</h2>
+  <ol>
+    <li><a href="#engage">1. Engage &mdash; the hook</a></li>
+    <li><a href="#context1">2. Context: the advice column</a></li>
+    <li><a href="#notice1">3. Notice &amp; discover (possessives)</a></li>
+    <li><a href="#study1">4. Study: possessive forms</a></li>
+    <li><a href="#context2">5. Context: the catch-up messages</a></li>
+    <li><a href="#notice2">6. Notice &amp; discover (compound words)</a></li>
+    <li><a href="#study2">7. Study: compound words</a></li>
+    <li><a href="#pronunciation">8. Pronunciation focus</a></li>
+    <li><a href="#vocab">9. Vocabulary &amp; collocations</a></li>
+    <li><a href="#exercises">10. Practice exercises</a></li>
+    <li><a href="#activate">11. A taste of Activate</a></li>
+    <li><a href="#speaking">12. Speaking practice</a></li>
+    <li><a href="#listening">13. Listening &amp; watching</a></li>
+    <li><a href="#autonomy">14. Explore on your own</a></li>
+    <li><a href="#reference">15. Quick-reference summary</a></li>
+  </ol>
+</div>
+
+  <!-- SECTION: Which trait describes you best? -->
+  <div class="tab-section" id="engage">
+    <div class="tab-header">
+      <span class="tab-num">ENGAGE</span>
+      <h2 class="tab-title">Which trait describes you best?</h2>
+    </div>
+    <hr class="tab-rule">
+
+    <div class="hook-box">
+      <h3>Before we start &mdash; pick yourself</h3>
+      <p>We're spending this week describing personalities and relationships. Before any grammar at all, click the one word below that you think describes you best in close relationships &mdash; just for yourself, no one else will see your choice.</p>
+      <div class="trait-grid" id="traitGrid">
+        <div class="trait-card" data-trait="loyal"><span class="trait-word">Loyal</span></div>
+        <div class="trait-card" data-trait="easygoing"><span class="trait-word">Easygoing</span></div>
+        <div class="trait-card" data-trait="stubborn"><span class="trait-word">Stubborn</span></div>
+        <div class="trait-card" data-trait="generous"><span class="trait-word">Generous</span></div>
+        <div class="trait-card" data-trait="reserved"><span class="trait-word">Reserved</span></div>
+        <div class="trait-card" data-trait="outgoing"><span class="trait-word">Outgoing</span></div>
+      </div>
+      <p class="trait-pick-note" id="traitNote"></p>
+    </div>
+
+    <div class="card">
+      <h3>Where we're going this week</h3>
+      <p>You're going to read two real-feeling texts about relationships: an advice column about friendship compatibility, and a casual message thread between two old friends catching up. Read for meaning first &mdash; the grammar explanations come after, and they'll point straight back at sentences you've already read.</p>
+    </div>
+
+  </div>
+
+  <!-- SECTION: Read first: the advice column -->
+  <div class="tab-section" id="context1">
+    <div class="tab-header study">
+      <span class="tab-num">CONTEXT</span>
+      <h2 class="tab-title">Read first: the advice column</h2>
+    </div>
+    <hr class="tab-rule">
+
+    <div class="card">
+      <p>Read this short advice column about friendship. Don't worry about the underlined words yet &mdash; just answer this first: <strong>what's the columnist's main piece of advice?</strong></p>
+    </div>
+
+    <div class="realia">
+      <div class="realia-header">
+        <span class="doctype">Advice column</span>
+        <span class="docname">"Ask Maya" &mdash; Friendship Compatibility</span>
+      </div>
+      <div class="realia-body">
+        <p><strong>Dear Maya,</strong> my closest friend and I are total opposites &mdash; she's outgoing, I'm reserved &mdash; and lately I've been wondering if <span class="target-1">our</span> friendship can really last. Is compatibility about being similar, or something else?</p>
+        <p><strong>Maya's answer:</strong> Opposite personalities can absolutely work. Think about <span class="target-1">your friend's</span> strengths and <span class="target-1">your own</span> &mdash; an outgoing person often brings out a quieter friend's confidence, while a reserved person gives an outgoing friend space to slow down. That balance is often <span class="target-2">a relationship's</span> greatest strength, not a weakness.</p>
+        <p>What actually predicts whether <span class="target-1">a friendship's</span> foundation is solid isn't shared personality traits at all &mdash; it's shared values. Ask yourself: do you trust <span class="target-1">her</span> judgment? Does she respect <span class="target-1">yours</span>? <span class="target-3">My sister's husband</span> and I are nothing alike, yet he's become one of my closest confidants, because we both value honesty above comfort.</p>
+        <p>One last thought: don't confuse a quiet friend's silence for disinterest. <span class="target-1">My best friend's</span> way of showing she cares looks completely different from mine, and learning to read that difference, rather than judging it, transformed our entire friendship.</p>
+        <p class="signoff">&mdash; Maya</p>
+      </div>
+      <div style="padding:0 20px 16px;">
+        <button class="tts-btn" onclick="Companion.speak(&quot;Dear Maya, my closest friend and I are total opposites, she's outgoing, I'm reserved, and lately I've been wondering if our friendship can really last. Maya's answer: Opposite personalities can absolutely work. An outgoing person often brings out a quieter friend's confidence, while a reserved person gives an outgoing friend space to slow down. What actually predicts whether a friendship's foundation is solid isn't shared personality traits at all, it's shared values. My sister's husband and I are nothing alike, yet he's become one of my closest confidants, because we both value honesty above comfort.&quot;, this)">&#128266; Listen to the advice column</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Quick meaning check (no grammar terms yet!)</h3>
+      <p>1. According to Maya, what actually predicts whether a friendship lasts?</p>
+      <p>2. What does Maya say a quiet friend's silence might mean, and what shouldn't you assume it means?</p>
+      <p>3. Find the phrase "my sister's husband." Whose husband is being described?</p>
+    </div>
+  </div>
+
+  <!-- SECTION: Look back at the highlighted phrases -->
+  <div class="tab-section" id="notice1">
+    <div class="tab-header study">
+      <span class="tab-num">NOTICE &amp; DISCOVER</span>
+      <h2 class="tab-title">Look back at the highlighted phrases</h2>
+    </div>
+    <hr class="tab-rule">
+
+    <div class="notice-box">
+      <h3>Detective work: who owns what?</h3>
+
+      <div class="notice-q">
+        Look at the coral words: <em>"our," "your friend's," "your own," "her," "yours," "my best friend's."</em> Some of these have an apostrophe and "s" attached to a noun, others are standalone words with no noun attached at all. Sort them into those two groups.
+        <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal a hint</button>
+        <p class="notice-reveal">Apostrophe + noun: "your friend's," "my best friend's." Standalone words: "our," "your own," "her," "yours." The second group are possessive pronouns/determiners; they never take an apostrophe.</p>
+      </div>
+
+      <div class="notice-q">
+        Compare "your friend's strengths" with "yours" in "does she respect yours?" Both show possession, but one is followed directly by a noun and one stands completely alone. What do you think "yours" actually means here, in full?
+        <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal a hint</button>
+        <p class="notice-reveal">"Yours" = "your judgment" &mdash; it replaces the noun entirely so it isn't repeated. This is exactly like "mine," "his," "hers," "ours," "theirs."</p>
+      </div>
+
+      <div class="notice-q">
+        Look at the blue phrase "a relationship's greatest strength" and the purple phrase "my sister's husband." Both use apostrophe-s on a singular noun. Now imagine the noun were plural instead &mdash; "my two sisters" &mdash; where do you think the apostrophe would move?
+        <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal a hint</button>
+        <p class="notice-reveal">After the "s": "my two sisters' husbands" &mdash; the apostrophe moves to the end of the existing plural "-s," rather than adding a new one.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION: Now let's name it: possessive forms -->
+  <div class="tab-section" id="study1">
+    <div class="tab-header study">
+      <span class="tab-num">STUDY</span>
+      <h2 class="tab-title">Now let's name it: possessive forms</h2>
+    </div>
+    <hr class="tab-rule">
+
+    <div class="grammar-box">
+      <h3>1. Apostrophe-S vs. Possessive Pronouns</h3>
+      <p class="grammar-sub">Two different ways to show ownership &mdash; you already sorted them yourself above.</p>
+
+      <div class="example-row">
+        <span class="mark">✓</span>
+        <span class="txt"><strong>Singular noun + 's:</strong> my best friend's way of showing she cares
+          <span class="gloss">One friend, so apostrophe before the "s."</span>
+          <span class="src">Found in: advice column, paragraph 4</span>
+        </span>
+      </div>
+      <div class="example-row">
+        <span class="mark">✓</span>
+        <span class="txt"><strong>Plural noun ending in -s + ':</strong> my two sisters' husbands
+          <span class="gloss">More than one sister, so the apostrophe goes after the existing "s," with no extra "s" added.</span>
+        </span>
+      </div>
+      <div class="example-row">
+        <span class="mark">✓</span>
+        <span class="txt"><strong>Possessive pronoun (stands alone):</strong> Does she respect yours?
+          <span class="gloss">Replaces "your judgment" entirely &mdash; never takes an apostrophe.</span>
+          <span class="src">Found in: advice column, paragraph 3</span>
+        </span>
+      </div>
+
+      <div class="table-scroll"><table class="conj-table">
+        <tr><th>Possessive determiner (+ noun)</th><th>Possessive pronoun (stands alone)</th></tr>
+        <tr><td>my friend</td><td>mine</td></tr>
+        <tr><td>your judgment</td><td>yours</td></tr>
+        <tr><td>her silence</td><td>hers</td></tr>
+        <tr><td>our friendship</td><td>ours</td></tr>
+        <tr><td>their values</td><td>theirs</td></tr>
+      </table></div>
+
+      <div class="quick-note">
+      <p class="quick-note-title">&#128161; Quick explanation: where does the apostrophe go?</p>
+      <p>Here's the rule in one sentence: find the noun first, decide if it's singular or plural, then place the apostrophe. 'My best friend's way' &mdash; one friend, so apostrophe-s. 'My two sisters' husbands' &mdash; already plural, ending in s, so the apostrophe goes AFTER the s, with nothing added. And possessive pronouns like 'mine,' 'yours,' 'hers' never take an apostrophe at all &mdash; that's the single most common mistake at this level.</p>
+    </div>
+
+      <p style="margin-top:16px;"><span class="rule-pill">singular noun</span> add 's (the dog's owner)</p>
+      <p><span class="rule-pill">plural noun ending in -s</span> add only ' (the dogs' owner)</p>
+      <p><span class="rule-pill">irregular plural (no -s)</span> add 's as normal (the children's toys)</p>
+      <p><span class="rule-pill">possessive pronoun</span> never an apostrophe (it's hers, not her's)</p>
+
+      <div class="example-row">
+        <span class="mark">✗</span>
+        <span class="txt"><em>This book is her's.</em>
+          <span class="gloss">Wrong &mdash; possessive pronouns never take an apostrophe: <strong>This book is hers.</strong></span>
+        </span>
+      </div>
+      <div class="example-row">
+        <span class="mark">✗</span>
+        <span class="txt"><em>Its a great friendship.</em>
+          <span class="gloss">Classic confusion &mdash; "it's" (with apostrophe) means "it is." The possessive form has no apostrophe: <strong>Its foundation is solid.</strong></span>
+        </span>
+      </div>
+
+      <h3 style="margin-top:28px;">1b. The "double possessive": a friend of mine</h3>
+      <p class="grammar-sub">A third pattern, used specifically to introduce one of several &mdash; very common in spoken English about relationships.</p>
+
+      <div class="compare-cols">
+        <div class="compare-col direct">
+          <h4>Plain possessive</h4>
+          <p style="margin:0; font-size:15px;">My friend called me yesterday.</p>
+          <p style="margin:8px 0 0; font-size:13px; color:var(--ink-soft);">Sounds like your only friend, or at least a specific one the listener should already know.</p>
+        </div>
+        <div class="compare-col indirect">
+          <h4>Double possessive</h4>
+          <p style="margin:0; font-size:15px;">A friend of mine called me yesterday.</p>
+          <p style="margin:8px 0 0; font-size:13px; color:var(--ink-soft);">Clearly just one of several friends &mdash; new information, not someone already known to the listener.</p>
+        </div>
+      </div>
+
+      <div class="table-scroll"><table class="conj-table">
+        <tr><th>Pattern</th><th>Example</th><th>Use it when...</th></tr>
+        <tr><td>a/an + noun + of + possessive pronoun</td><td>a colleague of hers, a cousin of ours</td><td>Introducing one member of a group, for the first time</td></tr>
+        <tr><td>this/that + noun + of + possessive pronoun</td><td>that habit of his, this idea of yours</td><td>Often adds emotional colour (affection, irritation, admiration)</td></tr>
+      </table></div>
+
+      <div class="example-row">
+        <span class="mark">✓</span>
+        <span class="txt"><strong>a friend of mine</strong> is getting married next month.
+          <span class="gloss">Equivalent in meaning to "one of my friends," but more natural in spoken introductions.</span>
+        </span>
+      </div>
+      <div class="example-row">
+        <span class="mark">✓</span>
+        <span class="txt">That stubbornness <strong>of his</strong> drives me crazy, but I love him for it.
+          <span class="gloss">The double possessive here adds a warm, slightly exasperated tone &mdash; common when describing a familiar trait.</span>
+        </span>
+      </div>
+      <div class="example-row">
+        <span class="mark">✗</span>
+        <span class="txt"><em>A friend of me is getting married.</em>
+          <span class="gloss">Wrong &mdash; the second half must be a possessive pronoun (mine/yours/his/hers/ours/theirs), never an object pronoun: <strong>a friend of mine</strong>.</span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION: Read next: catching up with an old friend -->
+  <div class="tab-section" id="context2">
+    <div class="tab-header study">
+      <span class="tab-num">CONTEXT</span>
+      <h2 class="tab-title">Read next: catching up with an old friend</h2>
+    </div>
+    <hr class="tab-rule">
+
+    <div class="card">
+      <p>This is a (fictional) message thread between two old friends catching up after a while apart. Read for meaning first: <strong>what's the main news each person shares?</strong></p>
+    </div>
+
+    <div class="realia">
+      <div class="realia-header">
+        <span class="doctype">Messages</span>
+        <span class="docname">Priya &amp; Tom &mdash; "It's been ages!"</span>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-msg">
+          <div class="chat-avatar">PR</div>
+          <div>
+            <span class="chat-name">Priya</span><span class="chat-time">Tuesday, 18:42</span>
+            <p class="chat-text">It's been ages! How's everyone? Last I heard your <span class="target-2">brother-in-law</span> was starting a new job?</p>
+          </div>
+        </div>
+        <div class="chat-msg agent">
+          <div class="chat-avatar">TM</div>
+          <div>
+            <span class="chat-name">Tom</span><span class="chat-time">Tuesday, 19:05</span>
+            <p class="chat-text">Ha, good memory! Yes, he's settled in well. Honestly things have been hectic &mdash; we just became <span class="target-2">grandparents</span>, if you can believe it.</p>
+          </div>
+        </div>
+        <div class="chat-msg">
+          <div class="chat-avatar">PR</div>
+          <div>
+            <span class="chat-name">Priya</span><span class="chat-time">Tuesday, 19:07</span>
+            <p class="chat-text">No way, congratulations! That's huge. You'll have to <span class="target-1">make time</span> to send photos. How's your <span class="target-2">best friend</span> Dani doing, is she still your <span class="target-2">go-to</span> person for advice?</p>
+          </div>
+        </div>
+        <div class="chat-msg agent">
+          <div class="chat-avatar">TM</div>
+          <div>
+            <span class="chat-name">Tom</span><span class="chat-time">Tuesday, 19:10</span>
+            <p class="chat-text">Always! She's still my <span class="target-2">soulmate</span> in the friendship sense &mdash; we don't talk every week, but when we do, it's like no time passed. She really helped me <span class="target-1">do</span> some serious thinking last year.</p>
+          </div>
+        </div>
+        <div class="chat-msg">
+          <div class="chat-avatar">PR</div>
+          <div>
+            <span class="chat-name">Priya</span><span class="chat-time">Tuesday, 19:13</span>
+            <p class="chat-text">That's what real friendship looks like. I should <span class="target-1">make an effort</span> to visit before the year ends &mdash; we always say we will and never <span class="target-1">do it</span>!</p>
+          </div>
+        </div>
+        <div class="chat-msg agent">
+          <div class="chat-avatar">TM</div>
+          <div>
+            <span class="chat-name">Tom</span><span class="chat-time">Tuesday, 19:15</span>
+            <p class="chat-text">Please do! It would mean a lot. Let's not <span class="target-1">make</span> empty promises this time &mdash; I'll check flights this weekend.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Quick meaning check</h3>
+      <p>1. What two pieces of big news does Tom share?</p>
+      <p>2. Who is Dani, and what role does she play in Tom's life?</p>
+      <p>3. Find every word that's made of two smaller words joined together (like "brother-in-law"). How many can you spot?</p>
+    </div>
+  </div>
+
+  <!-- SECTION: Two words, one idea -->
+  <div class="tab-section" id="notice2">
+    <div class="tab-header study">
+      <span class="tab-num">NOTICE &amp; DISCOVER</span>
+      <h2 class="tab-title">Two words, one idea</h2>
+    </div>
+    <hr class="tab-rule">
+
+    <div class="notice-box">
+      <h3>Detective work: building a compound word</h3>
+
+      <div class="notice-q">
+        Look at: <em>brother-in-law, best friend, go-to, soulmate, grandparents.</em> Some have a hyphen, some are written as two separate words, and one is written as a single fused word. Without checking a dictionary, can you guess which spelling rule is most reliable for a new word you're unsure about?
+        <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal a hint</button>
+        <p class="notice-reveal">There isn't a fully reliable rule &mdash; compound spelling is genuinely inconsistent in English and changes over time (many fused words like "soulmate" started as two words). When unsure, a dictionary check is the only sure way.</p>
+      </div>
+
+      <div class="notice-q">
+        Look at "best friend" (two separate words) and "soulmate" (one fused word). Both describe a similarly close relationship. Does the spelling style change the meaning at all, or just the convention?
+        <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal a hint</button>
+        <p class="notice-reveal">Just the convention &mdash; meaning isn't affected by spacing or hyphenation. This is exactly why compounds are a vocabulary-memorization challenge rather than a grammar rule to apply.</p>
+      </div>
+
+      <div class="notice-q">
+        "Brother-in-law" and "go-to" both use hyphens. What part of speech is "go-to" functioning as in "is she still your go-to person"?
+        <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal a hint</button>
+        <p class="notice-reveal">An adjective, describing "person" &mdash; even though "go" and "to" are normally a verb and preposition. Compounding can shift a phrase into an entirely different word class.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION: Now let's name it: compound words -->
+  <div class="tab-section" id="study2">
+    <div class="tab-header study">
+      <span class="tab-num">STUDY</span>
+      <h2 class="tab-title">Now let's name it: compound words</h2>
+    </div>
+    <hr class="tab-rule">
+
+    <div class="grammar-box">
+      <h3>2. Compound Words</h3>
+      <p class="grammar-sub">Two (or more) words combined to express a single idea &mdash; with three possible spelling styles.</p>
+
+      <div class="compound-visual">
+        <span class="compound-part">brother</span>
+        <span class="compound-plus">+</span>
+        <span class="compound-part">in</span>
+        <span class="compound-plus">+</span>
+        <span class="compound-part">law</span>
+        <span class="compound-equals">=</span>
+        <span class="compound-result">brother-in-law</span>
+      </div>
+      <div class="compound-visual">
+        <span class="compound-part">soul</span>
+        <span class="compound-plus">+</span>
+        <span class="compound-part">mate</span>
+        <span class="compound-equals">=</span>
+        <span class="compound-result">soulmate</span>
+      </div>
+      <div class="compound-visual">
+        <span class="compound-part">best</span>
+        <span class="compound-plus">+</span>
+        <span class="compound-part">friend</span>
+        <span class="compound-equals">=</span>
+        <span class="compound-result">best friend</span>
+      </div>
+
+      <div class="table-scroll"><table class="conj-table">
+        <tr><th>Style</th><th>Example</th><th>Notes</th></tr>
+        <tr><td>Open (two words)</td><td>best friend, close friend</td><td>Most common for newer or descriptive compounds</td></tr>
+        <tr><td>Hyphenated</td><td>brother-in-law, go-to</td><td>Common for family terms and compound adjectives</td></tr>
+        <tr><td>Closed (one word)</td><td>soulmate, grandparent</td><td>Often older, well-established compounds</td></tr>
+      </table></div>
+
+      <p style="margin-top:16px;"><span class="rule-pill">noun + noun</span> best friend, soulmate, grandparent</p>
+      <p><span class="rule-pill">adjective + noun</span> close-knit (family), best man</p>
+      <p><span class="rule-pill">verb/preposition combos</span> go-to, get-together</p>
+
+      <div class="example-row">
+        <span class="mark">✗</span>
+        <span class="txt"><em>He is my brotherinlaw.</em>
+          <span class="gloss">Wrong &mdash; "brother-in-law" always keeps its hyphens; it never fuses into one word. When in doubt about a specific compound's spelling, check a dictionary rather than guessing.</span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION: Stress tells you it's one idea, not two -->
+  <div class="tab-section" id="pronunciation">
+    <div class="tab-header study">
+      <span class="tab-num">PRONUNCIATION</span>
+      <h2 class="tab-title">Stress tells you it's one idea, not two</h2>
+    </div>
+    <hr class="tab-rule">
+
+    <div class="grammar-box">
+      <h3>Compound nouns usually stress the FIRST word</h3>
+      <p class="grammar-sub">This is one of the most useful, underused pronunciation patterns in English.</p>
+      <p>Compare these two phrases, which are spelled almost the same but mean something completely different:</p>
+      <p style="font-size:18px; text-align:center; margin:18px 0;">
+        <strong style="color:var(--chalk-green);">GREEN</strong>house <span class="pronunciation-tag">/ˈɡriːn.haʊs/ &mdash; a glass building for plants</span>
+      </p>
+      <p style="font-size:18px; text-align:center; margin:18px 0;">
+        green <strong style="color:var(--coral-deep);">HOUSE</strong> <span class="pronunciation-tag">/ɡriːn ˈhaʊs/ &mdash; a house that is painted green</span>
+      </p>
+      <p>The compound noun ("greenhouse," one idea, a specific type of structure) stresses the first part. The adjective + noun phrase ("green house," just a house that happens to be green) stresses the noun instead, as usual. Try saying "BEST friend" out loud &mdash; the stress on "best" signals it's a fixed relationship term, not just any friend who happens to be good.</p>
+    </div>
+
+    <div class="grammar-box">
+      <h3>Compound adjectives usually stress the SECOND word</h3>
+      <p class="grammar-sub">This is the opposite pattern from compound nouns &mdash; worth contrasting directly.</p>
+      <p>Many personality adjectives in English are themselves compounds &mdash; and they typically stress the second part, not the first:</p>
+      <p style="font-size:18px; text-align:center; margin:18px 0;">
+        close-<strong style="color:var(--chalk-green);">KNIT</strong> <span class="pronunciation-tag">/ˌkloʊs ˈnɪt/ &mdash; tightly bonded (family, group)</span>
+      </p>
+      <p style="font-size:18px; text-align:center; margin:18px 0;">
+        easy<strong style="color:var(--chalk-green);">GOING</strong> <span class="pronunciation-tag">/ˌiːzi ˈɡoʊɪŋ/ &mdash; relaxed, hard to upset</span>
+      </p>
+      <p style="font-size:18px; text-align:center; margin:18px 0;">
+        good-<strong style="color:var(--chalk-green);">LOOKING</strong> <span class="pronunciation-tag">/ˌɡʊd ˈlʊkɪŋ/ &mdash; physically attractive</span>
+      </p>
+      <p>Compare that to compound nouns like <strong>BEST</strong>friend or <strong>GREEN</strong>house, which stress the first part instead. A rough rule of thumb: compound <em>nouns</em> &rarr; stress first; compound <em>adjectives</em> &rarr; stress second. It's not airtight, but it will get you the right rhythm most of the time, and a wrong stress pattern here is one of the most common ways learners sound less fluent than they actually are.</p>
+    </div>
+  </div>
+
+  <!-- SECTION: Personality, relationships & your first collocations -->
+  <div class="tab-section" id="vocab">
+    <div class="tab-header vocab">
+      <span class="tab-num">VOCABULARY &amp; COLLOCATIONS</span>
+      <h2 class="tab-title">Personality, relationships &amp; your first collocations</h2>
+    </div>
+    <hr class="tab-rule">
+
+    <div class="card">
+      <h3>3. Make or Do? Your first collocation pair</h3>
+      <p>This is the beginning of a new strand you'll build on for the rest of the course: certain verbs simply "go with" certain nouns, with no logical reason &mdash; you just have to learn the pair. <strong>Make</strong> and <strong>do</strong> are the most common confusion at this level.</p>
+      <div class="collocation-cols">
+        <div class="collocation-col make">
+          <h4>MAKE</h4>
+          <ul>
+            <li>make an effort</li>
+            <li>make a promise</li>
+            <li>make friends</li>
+            <li>make time (for someone)</li>
+            <li>make a decision</li>
+          </ul>
+        </div>
+        <div class="collocation-col do">
+          <h4>DO</h4>
+          <ul>
+            <li>do a favour</li>
+            <li>do your best</li>
+            <li>do some thinking</li>
+            <li>do the dishes</li>
+            <li>do well (in a relationship)</li>
+          </ul>
+        </div>
+      </div>
+      <p style="font-size:14px; color:var(--ink-soft);">Rough pattern (not a strict rule): "make" often relates to creating or producing something new; "do" often relates to performing an activity or task. The pattern breaks down often enough that memorizing common pairs is more reliable than applying logic.</p>
+    </div>
+
+    <div class="card">
+      <h3>Word family: TRUST</h3>
+      <div class="table-scroll"><table class="word-family-table">
+        <tr><th>Noun</th><th>Verb</th><th>Adjective</th><th>Example</th></tr>
+        <tr><td>trust</td><td>trust</td><td>trustworthy / trusting</td><td>Do you trust her judgment completely?</td></tr>
+        <tr><td>loyalty</td><td>&mdash;</td><td>loyal / disloyal</td><td>Loyalty matters more than similarity.</td></tr>
+        <tr><td>confidence</td><td>confide</td><td>confident</td><td>He's become one of my closest confidants.</td></tr>
+        <tr><td>compatibility</td><td>&mdash;</td><td>compatible / incompatible</td><td>Compatibility isn't about being identical.</td></tr>
+        <tr><td>support</td><td>support</td><td>supportive</td><td>A supportive friend gives you space to grow.</td></tr>
+      </table></div>
+    </div>
+
+    <div class="card">
+      <h3>More vocabulary from this week's topic</h3>
+      <div class="vocab-grid">
+        <div class="vocab-card">
+          <span class="word">easygoing</span><span class="pos">adjective</span><div class="pron">/ˌiːziˈɡəʊɪŋ/</div>
+          <div class="def">relaxed, not easily worried or annoyed</div>
+          <div class="ex">"She's easygoing about most things except punctuality."</div>
+        </div>
+        <div class="vocab-card">
+          <span class="word">stubborn</span><span class="pos">adjective</span><div class="pron">/ˈstʌbən/</div>
+          <div class="def">unwilling to change your mind or position</div>
+          <div class="ex">"He's stubborn, but it makes him reliable too."</div>
+        </div>
+        <div class="vocab-card">
+          <span class="word">close-knit</span><span class="pos">adjective</span><div class="pron">/kləʊs ˈnɪt/</div>
+          <div class="def">very united, with strong relationships between members</div>
+          <div class="ex">"They come from a close-knit family."</div>
+        </div>
+        <div class="vocab-card">
+          <span class="word">to grow apart</span><span class="pos">phrasal verb</span><div class="pron">/ɡrəʊ əˈpɑːt/</div>
+          <div class="def">to gradually become less close over time</div>
+          <div class="ex">"Old friends sometimes grow apart, and that's normal."</div>
+        </div>
+        <div class="vocab-card">
+          <span class="word">a confidant(e)</span><span class="pos">noun</span><div class="pron">/ˈkɒnfɪdænt/</div>
+          <div class="def">someone you trust with private thoughts or secrets</div>
+          <div class="ex">"My sister's husband became a real confidant."</div>
+        </div>
+        <div class="vocab-card">
+          <span class="word">reserved</span><span class="pos">adjective</span><div class="pron">/rɪˈzɜːvd/</div>
+          <div class="def">quiet, slow to share feelings or opinions openly</div>
+          <div class="ex">"He seems reserved at first, but he warms up."</div>
+        </div>
+        <div class="vocab-card">
+          <span class="word">to bring out (a quality)</span><span class="pos">phrasal verb</span><div class="pron">/brɪŋ aʊt/</div>
+          <div class="def">to cause a particular trait in someone to become visible</div>
+          <div class="ex">"She brings out the best in her friends."</div>
+        </div>
+        <div class="vocab-card">
+          <span class="word">a get-together</span><span class="pos">noun (compound)</span><div class="pron">/ˈɡet təˌɡeðər/</div>
+          <div class="def">an informal social gathering</div>
+          <div class="ex">"We're planning a small get-together this weekend."</div>
+        </div>
+        <div class="vocab-card">
+          <span class="word">to hit it off</span><span class="pos">phrasal verb</span><div class="pron">/hɪt ɪt ɒf/</div>
+          <div class="def">to immediately like someone and get along well</div>
+          <div class="ex">"We hit it off the moment we met at the conference."</div>
+        </div>
+        <div class="vocab-card">
+          <span class="word">to see eye to eye</span><span class="pos">idiom</span><div class="pron">/siː aɪ tuː aɪ/</div>
+          <div class="def">to agree completely, share the same view</div>
+          <div class="ex">"We don't always see eye to eye, but we respect each other."</div>
+        </div>
+        <div class="vocab-card">
+          <span class="word">a soft spot (for someone)</span><span class="pos">idiom</span><div class="pron">/sɒft spɒt/</div>
+          <div class="def">a feeling of particular fondness or affection</div>
+          <div class="ex">"She's always had a soft spot for her younger brother."</div>
+        </div>
+        <div class="vocab-card">
+          <span class="word">to go way back</span><span class="pos">idiom</span><div class="pron">/ɡəʊ weɪ bæk/</div>
+          <div class="def">to have known each other for a very long time</div>
+          <div class="ex">"Tom and I go way back &mdash; we met in primary school."</div>
+        </div>
+        <div class="vocab-card">
+          <span class="word">to patch things up</span><span class="pos">phrasal verb</span><div class="pron">/pætʃ θɪŋz ʌp/</div>
+          <div class="def">to repair a relationship after a disagreement</div>
+          <div class="ex">"They argued for weeks but finally patched things up."</div>
+        </div>
+        <div class="vocab-card">
+          <span class="word">to drift apart</span><span class="pos">phrasal verb</span><div class="pron">/drɪft əˈpɑːt/</div>
+          <div class="def">to slowly become less close, often without conflict</div>
+          <div class="ex">"After university, a lot of friends drift apart."</div>
+        </div>
+        <div class="vocab-card">
+          <span class="word">a kindred spirit</span><span class="pos">idiom</span><div class="pron">/ˈkɪndrɪd ˈspɪrɪt/</div>
+          <div class="def">someone whose attitudes and interests closely match yours</div>
+          <div class="ex">"I found a kindred spirit in my new colleague."</div>
+        </div>
+        <div class="vocab-card">
+          <span class="word">to read someone like a book</span><span class="pos">idiom</span><div class="pron">/riːd ˈsʌmwʌn laɪk ə bʊk/</div>
+          <div class="def">to understand someone's feelings or intentions easily</div>
+          <div class="ex">"After 20 years of marriage, she reads him like a book."</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Idiom showcase: literal vs. figurative</h3>
+      <p>English relationship idioms often started as literal physical actions before becoming figurative. Seeing both meanings side by side makes them far easier to remember.</p>
+      <div class="idiom-showcase">
+        <div class="idiom-pair">
+          <div class="idiom-literal">
+            <span class="idiom-tag">literally</span>
+            <p>To physically strike something with force.</p>
+          </div>
+          <div class="idiom-arrow">"to hit it off" &rarr;</div>
+          <div class="idiom-figurative">
+            <span class="idiom-tag">figuratively</span>
+            <p>To instantly click with someone you've just met.</p>
+          </div>
+        </div>
+        <div class="idiom-pair">
+          <div class="idiom-literal">
+            <span class="idiom-tag">literally</span>
+            <p>Two people's eyes meeting at exactly the same height.</p>
+          </div>
+          <div class="idiom-arrow">"to see eye to eye" &rarr;</div>
+          <div class="idiom-figurative">
+            <span class="idiom-tag">figuratively</span>
+            <p>To fully agree with someone's opinion or outlook.</p>
+          </div>
+        </div>
+        <div class="idiom-pair">
+          <div class="idiom-literal">
+            <span class="idiom-tag">literally</span>
+            <p>A spot on fruit or fabric that's softer than the rest.</p>
+          </div>
+          <div class="idiom-arrow">"a soft spot for" &rarr;</div>
+          <div class="idiom-figurative">
+            <span class="idiom-tag">figuratively</span>
+            <p>A particular, hard-to-resist fondness for someone.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>4. Informal phrases for romantic relationships</h3>
+      <p>These phrasal verbs and idioms are everyday, informal English &mdash; the kind you'd hear in conversation or in a TV show, not in a formal letter. They tend to follow a rough real-life order, from first noticing someone to a long-term commitment.</p>
+      <div class="romance-timeline">
+        <div class="romance-step">
+          <div class="romance-num">1</div>
+          <div class="romance-word">to flirt (with someone) <span style="font-size:11px;font-weight:normal;color:var(--ink-soft, #4A5268);">/flɜːt/</span></div>
+          <div class="romance-def">to behave playfully in a way that signals romantic interest</div>
+        </div>
+        <div class="romance-step">
+          <div class="romance-num">2</div>
+          <div class="romance-word">to hit on someone <span style="font-size:11px;font-weight:normal;color:var(--ink-soft, #4A5268);">/hɪt ɒn/</span></div>
+          <div class="romance-def">to approach someone directly with romantic/sexual interest</div>
+        </div>
+        <div class="romance-step">
+          <div class="romance-num">3</div>
+          <div class="romance-word">to ask someone out <span style="font-size:11px;font-weight:normal;color:var(--ink-soft, #4A5268);">/ɑːsk aʊt/</span></div>
+          <div class="romance-def">to invite someone on a date</div>
+        </div>
+        <div class="romance-step">
+          <div class="romance-num">4</div>
+          <div class="romance-word">to fall for someone <span style="font-size:11px;font-weight:normal;color:var(--ink-soft, #4A5268);">/fɔːl fɔːr/</span></div>
+          <div class="romance-def">to start developing strong romantic feelings</div>
+        </div>
+        <div class="romance-step">
+          <div class="romance-num">5</div>
+          <div class="romance-word">to fall in love <span style="font-size:11px;font-weight:normal;color:var(--ink-soft, #4A5268);">/fɔːl ɪn lʌv/</span></div>
+          <div class="romance-def">to reach a deep, established state of love</div>
+        </div>
+        <div class="romance-step">
+          <div class="romance-num">6</div>
+          <div class="romance-word">to settle down <span style="font-size:11px;font-weight:normal;color:var(--ink-soft, #4A5268);">/ˈsetəl daʊn/</span></div>
+          <div class="romance-def">to commit to a stable, long-term relationship</div>
+        </div>
+      </div>
+      <p style="font-size:14px; color:var(--ink-soft); margin-top:14px;">Two more worth knowing: <strong>to have a crush on someone</strong> (a strong but often short-lived infatuation, common among teenagers but used at any age) and <strong>to break up</strong> (to end a romantic relationship) &mdash; the realistic opposite ending to this timeline.</p>
+    </div>
+
+    <div class="card">
+      <h3>Key collocations</h3>
+      <div class="chip-row">
+        <span class="chip">a close-knit family / community</span>
+        <span class="chip">grow apart from someone</span>
+        <span class="chip">a trusted confidant</span>
+        <span class="chip">bring out the best in someone</span>
+        <span class="chip">host a get-together</span>
+        <span class="chip">hit it off immediately</span>
+        <span class="chip">fail to see eye to eye</span>
+        <span class="chip">have a soft spot for someone</span>
+        <span class="chip">patch things up after an argument</span>
+        <span class="chip">a kindred spirit</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Quick game &mdash; match the word to its meaning</h3>
+      <p style="font-size:13.5px;color:var(--ink-soft, #4A5268);margin:0 0 10px;">Click two tiles to reveal them. Find all 6 pairs from this week's core vocabulary.</p>
+      <div class="memory-grid" id="memGridG6W4"></div>
+      <div class="memory-status" id="memStatusG6W4">0 of 6 pairs found</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const pairs = [
+        ['close-knit', 'tightly connected, very close (of a group)'],
+        ['a confidant(e)', 'someone you trust with private information'],
+        ['to hit it off', 'to like someone immediately when you first meet'],
+        ['to drift apart', 'to gradually become less close over time'],
+        ['a kindred spirit', 'someone who shares your outlook on life'],
+        ['to patch things up', 'to resolve a disagreement and be friends again']
+      ];
+      let tiles = [];
+      pairs.forEach((p, i) => { tiles.push({ text: p[0], pair: i }); tiles.push({ text: p[1], pair: i }); });
+      tiles.sort(() => Math.random() - 0.5);
+      const grid = document.getElementById('memGridG6W4');
+      if (!grid) return;
+      tiles.forEach(t => {
+        const el = document.createElement('div');
+        el.className = 'memory-tile'; el.dataset.pair = t.pair; el.dataset.state = 'hidden'; el.textContent = '?';
+        el.addEventListener('click', () => flip(el, t.text));
+        grid.appendChild(el);
+      });
+      let open = [], found = 0, lock = false;
+      function flip(el, text) {
+        if (lock || el.dataset.state !== 'hidden') return;
+        el.textContent = text; el.classList.add('flip'); el.dataset.state = 'flip';
+        open.push(el);
+        if (open.length === 2) {
+          lock = true;
+          if (open[0].dataset.pair === open[1].dataset.pair) {
+            open.forEach(o => { o.classList.remove('flip'); o.classList.add('matched'); o.dataset.state = 'matched'; });
+            found++;
+            document.getElementById('memStatusG6W4').textContent = found + ' of 6 pairs found' + (found === 6 ? ' — all matched! Well done.' : '.');
+            if (typeof Companion !== 'undefined') Companion.playCorrect();
+            open = []; lock = false;
+          } else {
+            if (typeof Companion !== 'undefined') Companion.playIncorrect();
+            setTimeout(() => { open.forEach(o => { o.textContent = '?'; o.classList.remove('flip'); o.dataset.state = 'hidden'; }); open = []; lock = false; }, 700);
+          }
+        }
+      }
+    })();
+  </script>
+
+  <!-- SECTION: Now practise what you've discovered -->
+  <div class="tab-section" id="exercises">
+    <div class="tab-header study">
+      <span class="tab-num">PRACTICE</span>
+      <h2 class="tab-title">Now practise what you've discovered</h2>
+    </div>
+    <hr class="tab-rule">
+
+    <div class="exercise">
+      <span class="exercise-label">Exercise 1 &middot; Controlled Practice</span>
+      <h4>Apostrophe-s or possessive pronoun? Type the correct possessive form.</h4>
+
+      <div class="q-row">
+        <span class="q-num">1.</span>
+        <span class="q-text">That's not my coat &mdash; I think it's ______. <em>(belongs to her)</em></span>
+        <input aria-label="Answer 1" type="text" class="blank-input" data-answer="hers" placeholder="your answer">
+      </div>
+      <div class="q-row">
+        <span class="q-num">2.</span>
+        <span class="q-text">______ honesty is what I admire most about him. <em>(belonging to my friend, singular)</em></span>
+        <input aria-label="Answer 2" type="text" class="blank-input" data-answer="my friend's" placeholder="your answer">
+      </div>
+      <div class="q-row">
+        <span class="q-num">3.</span>
+        <span class="q-text">Both of ______ parents came to the wedding. <em>(belonging to my two sisters)</em></span>
+        <input aria-label="Answer 3" type="text" class="blank-input" data-answer="my sisters'" placeholder="your answer">
+      </div>
+      <button class="check-btn" onclick="checkExercise(1)">Check my answers</button>
+      <div class="feedback" id="feedback1"></div>
+    </div>
+
+    <div class="exercise">
+      <span class="exercise-label">Exercise 1b &middot; Controlled Practice</span>
+      <h4>Double possessive: rewrite each sentence using "a/that ___ of ___."</h4>
+
+      <div class="q-row">
+        <span class="q-num">1.</span>
+        <span class="q-text">One of my colleagues called to congratulate me. &rarr; ______ called to congratulate me.</span>
+        <input aria-label="Answer 4" type="text" class="blank-input" data-answer="a colleague of mine" placeholder="your answer">
+      </div>
+      <div class="q-row">
+        <span class="q-num">2.</span>
+        <span class="q-text">I really admire that patience that belongs to her. &rarr; I really admire ______.</span>
+        <input aria-label="Answer 5" type="text" class="blank-input" data-answer="that patience of hers" placeholder="your answer">
+      </div>
+      <div class="q-row">
+        <span class="q-num">3.</span>
+        <span class="q-text">One of our cousins is getting married in June. &rarr; ______ is getting married in June.</span>
+        <input aria-label="Answer 6" type="text" class="blank-input" data-answer="a cousin of ours" placeholder="your answer">
+      </div>
+      <button class="check-btn" onclick="checkExercise('1b')">Check my answers</button>
+      <div class="feedback" id="feedback1b"></div>
+    </div>
+
+    <div class="exercise">
+      <span class="exercise-label">Exercise 2 &middot; Controlled Practice</span>
+      <h4>Make or do? Type the correct verb.</h4>
+
+      <div class="q-row">
+        <span class="q-num">1.</span>
+        <span class="q-text">Could you ______ me a favour and pick up the tickets?</span>
+        <input aria-label="Answer 7" type="text" class="blank-input" data-answer="do" placeholder="your answer">
+      </div>
+      <div class="q-row">
+        <span class="q-num">2.</span>
+        <span class="q-text">I really need to ______ time to call my grandparents this week.</span>
+        <input aria-label="Answer 8" type="text" class="blank-input" data-answer="make" placeholder="your answer">
+      </div>
+      <div class="q-row">
+        <span class="q-num">3.</span>
+        <span class="q-text">She always ______ her best, even when things are difficult.</span>
+        <input aria-label="Answer 9" type="text" class="blank-input" data-answer="does" placeholder="your answer">
+      </div>
+      <button class="check-btn" onclick="checkExercise(2)">Check my answers</button>
+      <div class="feedback" id="feedback2"></div>
+    </div>
+
+    <div class="exercise">
+      <span class="exercise-label">Exercise 3 &middot; Multiple Choice</span>
+      <h4>Which sentence uses the compound noun correctly?</h4>
+      <label class="mc-opt"><input type="radio" name="mc3" value="wrong"> She has been my best-friend since childhood.</label>
+      <label class="mc-opt"><input type="radio" name="mc3" value="right"> She has been my best friend since childhood.</label>
+      <label class="mc-opt"><input type="radio" name="mc3" value="wrong2"> She has been my bestfriend since childhood.</label>
+      <div class="feedback" id="feedback3"></div>
+    </div>
+
+    <div class="exercise">
+      <span class="exercise-label">Exercise 4 &middot; Vocabulary Matching</span>
+      <h4>Click a word on the left, then its matching definition on the right.</h4>
+      <div class="match-grid" id="matchGrid">
+        <div class="match-item" data-pair="1">close-knit</div>
+        <div class="match-item" data-pair="3">someone you trust with secrets</div>
+        <div class="match-item" data-pair="2">to grow apart</div>
+        <div class="match-item" data-pair="4">unwilling to change your mind</div>
+        <div class="match-item" data-pair="3">confidant</div>
+        <div class="match-item" data-pair="1">very united, with strong bonds</div>
+        <div class="match-item" data-pair="4">stubborn</div>
+        <div class="match-item" data-pair="2">to gradually become less close</div>
+      </div>
+      <div class="feedback" id="feedback4"></div>
+    </div>
+
+    <div class="exercise">
+      <span class="exercise-label">Exercise 5 &middot; Idiom Matching</span>
+      <h4>Click an idiom on the left, then its matching meaning on the right.</h4>
+      <div class="match-grid" id="matchGrid2">
+        <div class="match-item" data-pair2="1">to hit it off</div>
+        <div class="match-item" data-pair2="3">a feeling of fondness for someone</div>
+        <div class="match-item" data-pair2="2">to see eye to eye</div>
+        <div class="match-item" data-pair2="4">to have known someone a long time</div>
+        <div class="match-item" data-pair2="3">a soft spot for</div>
+        <div class="match-item" data-pair2="1">to instantly like someone you've met</div>
+        <div class="match-item" data-pair2="4">to go way back</div>
+        <div class="match-item" data-pair2="2">to fully agree with someone</div>
+      </div>
+      <div class="feedback" id="feedback5"></div>
+    </div>
+
+    <div class="exercise">
+      <span class="exercise-label">Exercise 6 &middot; Put in Order</span>
+      <h4>Click the romantic-relationship phrases in the order they usually happen, from first to last.</h4>
+      <div class="order-grid" id="orderGrid">
+        <div class="order-item" data-correct-pos="4">to fall for someone</div>
+        <div class="order-item" data-correct-pos="1">to flirt</div>
+        <div class="order-item" data-correct-pos="6">to settle down</div>
+        <div class="order-item" data-correct-pos="2">to hit on someone</div>
+        <div class="order-item" data-correct-pos="5">to fall in love</div>
+        <div class="order-item" data-correct-pos="3">to ask someone out</div>
+      </div>
+      <p style="font-size:13px; color:var(--ink-soft); margin-top:10px;">Your order so far: <span id="orderSequence">(click to begin)</span></p>
+      <button class="check-btn" onclick="checkOrder()">Check my order</button>
+      <div class="feedback" id="feedback6"></div>
+
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+          <div class="ak-item"><span class="an">Ex1.1</span><span class="av">hers</span><span class="anote">Possessive pronoun, stands alone, no apostrophe.</span></div>
+          <div class="ak-item"><span class="an">Ex1.2</span><span class="av">My friend's</span><span class="anote">Singular noun — apostrophe before the s.</span></div>
+          <div class="ak-item"><span class="an">Ex1.3</span><span class="av">my sisters'</span><span class="anote">Plural noun already ending in s — apostrophe goes after, nothing added.</span></div>
+          <div class="ak-item"><span class="an">Ex1b.1</span><span class="av">A colleague of mine</span><span class="anote">Double possessive: a/that + noun + of + possessive pronoun.</span></div>
+          <div class="ak-item"><span class="an">Ex1b.2</span><span class="av">that patience of hers</span><span class="anote">Double possessive with "hers," not "her."</span></div>
+          <div class="ak-item"><span class="an">Ex1b.3</span><span class="av">A cousin of ours</span><span class="anote">Double possessive with "ours," not "our."</span></div>
+          <div class="ak-item"><span class="an">Ex2.1</span><span class="av">do</span><span class="anote">"Do a favour" — fixed collocation.</span></div>
+          <div class="ak-item"><span class="an">Ex2.2</span><span class="av">make</span><span class="anote">"Make time" — fixed collocation.</span></div>
+          <div class="ak-item"><span class="an">Ex2.3</span><span class="av">does</span><span class="anote">"Do your best" — fixed collocation, third person -s.</span></div>
+          <div class="ak-item"><span class="an">Ex3</span><span class="av">"She has been my best friend since childhood."</span><span class="anote">"Best friend" is written as two separate words, no hyphen.</span></div>
+          <div class="ak-item"><span class="an">Ex4</span><span class="av">stubborn&harr;unwilling to change your mind; close-knit&harr;very united; confidant&harr;trusted person; drift apart&harr;gradually become less close</span><span class="anote">Match each word to its core meaning.</span></div>
+          <div class="ak-item"><span class="an">Ex5</span><span class="av">hit it off&harr;instantly like someone; see eye to eye&harr;fully agree; soft spot for&harr;feeling of fondness; go way back&harr;known someone a long time</span><span class="anote">Match each idiom to its meaning.</span></div>
+          <div class="ak-item"><span class="an">Ex6</span><span class="av">1. to flirt · 2. to hit on someone · 3. to ask someone out · 4. to fall for someone · 5. to fall in love · 6. to settle down</span><span class="anote">The natural progression of a romantic relationship, from first signal of interest to long-term commitment.</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="exercise">
+      <span class="exercise-label">Exercise 7 &middot; Listening practice</span>
+      <p style="font-size:14px;color:var(--ink-soft, #4A5268);margin-bottom:14px;">Warm up with three quick listening checks, then try the complete listening task below. No audio file needed &mdash; press play to hear your browser read the passage aloud.</p>
+
+      <h5 style="margin:6px 0 4px;font-size:14px;color:var(--ink-soft, #4A5268);">Quick checks</h5>
+
+      <div class="listen-ex-card">
+        <div class="listen-ex-meta">Listening &mdash; Grammar</div>
+        <h4>Catch the possessive forms</h4>
+        <button class="tts-btn" onclick="Companion.speak(&quot;My best friend's way of showing she cares looks completely different from mine. Does she respect yours?&quot;, this)">&#128266; Play</button>
+        <div class="listen-ex-task">
+          <div class="q-row"><span>1. &ldquo;My <input aria-label="Answer 10" class="blank-input" data-answer="best friend's" style="width:150px;" placeholder="______________"> way of showing she cares looks completely different from mine.&rdquo;</span></div>
+          <div class="q-row"><span>2. &ldquo;Does she respect <input aria-label="Answer 11" class="blank-input" data-answer="yours" style="width:110px;" placeholder="__________"> ?&rdquo;</span></div>
+          <button class="check-btn" onclick="checkListenGap('lw4a')">Check</button>
+          <div class="feedback" id="feedback-lw4a"></div>
+        </div>
+        <button class="listen-ex-transcript-btn" onclick="this.nextElementSibling.classList.toggle('open')">Show transcript</button>
+        <div class="listen-ex-transcript">&ldquo;My best friend's way of showing she cares looks completely different from mine. Does she respect yours?&rdquo;</div>
+      </div>
+
+      <div class="listen-ex-card">
+        <div class="listen-ex-meta">Listening &mdash; Vocabulary</div>
+        <h4>Which word do you hear?</h4>
+        <button class="tts-btn" onclick="Companion.speak(&quot;We hit it off immediately when we first met, and we've been close-knit friends ever since.&quot;, this)">&#128266; Play</button>
+        <div class="listen-ex-task">
+          <p style="margin-bottom:8px;">Which phrase means &ldquo;to instantly like someone you've met&rdquo;, as used in the recording?</p>
+          <label class="mc-opt"><input type="radio" name="lw4b" value="correct" onclick="checkListenMC(this,'correct','lw4b')"> hit it off</label>
+          <label class="mc-opt"><input type="radio" name="lw4b" value="wrong1" onclick="checkListenMC(this,'correct','lw4b')"> close-knit</label>
+          <label class="mc-opt"><input type="radio" name="lw4b" value="wrong2" onclick="checkListenMC(this,'correct','lw4b')"> immediately</label>
+          <div class="feedback"></div>
+        </div>
+        <button class="listen-ex-transcript-btn" onclick="this.nextElementSibling.classList.toggle('open')">Show transcript</button>
+        <div class="listen-ex-transcript">&ldquo;We hit it off immediately when we first met, and we've been close-knit friends ever since.&rdquo;</div>
+      </div>
+
+      <div class="listen-ex-card">
+        <div class="listen-ex-meta">Listening &mdash; Comprehension</div>
+        <h4>A follow-up letter to Maya</h4>
+        <button class="tts-btn" onclick="Companion.speak(&quot;A reader wrote back to Maya a month later. She said her friendship had actually improved since reading the column. She had stopped assuming her reserved friend's silence meant disinterest, and instead started asking direct questions about how her friend was feeling. She admitted this had felt awkward at first, but her friend's honest answers had brought them closer than ever. She thanked Maya for helping her see the difference between compatibility and shared values.&quot;, this)">&#128266; Play</button>
+        <div class="listen-ex-task">
+          <p style="margin-bottom:8px;">1. What did the reader stop assuming?</p>
+          <label class="mc-opt"><input type="radio" name="lw4c1" value="correct" onclick="checkListenMC(this,'correct','lw4c1')"> That her friend's silence meant disinterest</label>
+          <label class="mc-opt"><input type="radio" name="lw4c1" value="wrong1" onclick="checkListenMC(this,'correct','lw4c1')"> That her friend didn't like her anymore</label>
+          <label class="mc-opt"><input type="radio" name="lw4c1" value="wrong2" onclick="checkListenMC(this,'correct','lw4c1')"> That the friendship was over</label>
+          <div class="feedback"></div>
+          <p style="margin:14px 0 8px;">2. What did the reader start doing instead?</p>
+          <label class="mc-opt"><input type="radio" name="lw4c2" value="wrong1" onclick="checkListenMC(this,'correct','lw4c2')"> Ignoring her friend completely</label>
+          <label class="mc-opt"><input type="radio" name="lw4c2" value="correct" onclick="checkListenMC(this,'correct','lw4c2')"> Asking direct questions about how her friend was feeling</label>
+          <label class="mc-opt"><input type="radio" name="lw4c2" value="wrong2" onclick="checkListenMC(this,'correct','lw4c2')"> Writing letters instead of talking</label>
+          <div class="feedback"></div>
+        </div>
+        <button class="listen-ex-transcript-btn" onclick="this.nextElementSibling.classList.toggle('open')">Show transcript</button>
+        <div class="listen-ex-transcript">&ldquo;A reader wrote back to Maya a month later. She said her friendship had actually improved since reading the column. She had stopped assuming her reserved friend's silence meant disinterest, and instead started asking direct questions about how her friend was feeling. She admitted this had felt awkward at first, but her friend's honest answers had brought them closer than ever. She thanked Maya for helping her see the difference between compatibility and shared values.&rdquo;</div>
+      </div>
+
+      <h5 style="margin:22px 0 4px;font-size:14px;color:var(--ink-soft, #4A5268);">Complete listening task</h5>
+      <h4>A voice message between two old friends</h4>
+      <p style="font-size:14px;color:var(--ink-soft, #4A5268);margin-bottom:14px;">Press play and listen once, without reading anything below. Answer all four questions using only what you hear, then reveal the transcript to check yourself.</p>
+      <button class="tts-btn" onclick="Companion.speak(&quot;Hey, it's me. I know we've drifted apart a bit this year, and that's on both of us, not just you. I found an old photo of ours from university and it made me realise how much I miss just talking to you. My sister's wedding is next month, and I'd really love it if you could come. It wouldn't be the same without one of my oldest friends there. Anyway, no pressure, just let me know. I hope we can patch things up properly soon.&quot;, this)">&#128266; Play the passage</button>
+
+      <div class="listen-ex-task" style="margin-top:14px;">
+        <p><strong>1. Gist</strong> &mdash; What is this passage mainly about?</p>
+        <label class="mc-opt"><input type="radio" name="lw4g" value="wrong1" onclick="checkListenMC(this,'correct','lw4g')"> Ending a friendship for good</label>
+        <label class="mc-opt"><input type="radio" name="lw4g" value="correct" onclick="checkListenMC(this,'correct','lw4g')"> Reconnecting with an old friend and inviting them to a wedding</label>
+        <label class="mc-opt"><input type="radio" name="lw4g" value="wrong2" onclick="checkListenMC(this,'correct','lw4g')"> Complaining about a sister's wedding plans</label>
+        <div class="feedback"></div>
+
+        <p style="margin-top:18px;"><strong>2. Detail</strong> &mdash; fill in the exact words you hear.</p>
+        <div class="q-row"><span>&ldquo;I found an old photo <input aria-label="Answer 12" class="blank-input" data-answer="of ours" style="width:110px;" placeholder="__________"> from university.&rdquo;</span></div>
+        <button class="check-btn" onclick="checkListenGap('lw4detail')">Check</button>
+        <div class="feedback" id="feedback-lw4detail"></div>
+
+        <p style="margin-top:18px;"><strong>3. Comprehension</strong> &mdash; Who does the speaker say the wedding is for?</p>
+        <label class="mc-opt"><input type="radio" name="lw4c" value="wrong1" onclick="checkListenMC(this,'correct','lw4c')"> The speaker's own wedding</label>
+        <label class="mc-opt"><input type="radio" name="lw4c" value="correct" onclick="checkListenMC(this,'correct','lw4c')"> The speaker's sister's wedding</label>
+        <label class="mc-opt"><input type="radio" name="lw4c" value="wrong2" onclick="checkListenMC(this,'correct','lw4c')"> A mutual friend's wedding</label>
+        <div class="feedback"></div>
+
+        <p style="margin-top:18px;"><strong>4. Critical thinking</strong> &mdash; The speaker says "that's on both of us, not just you." Why might starting the message this way help repair the friendship? Write 2&ndash;3 sentences.</p>
+        <textarea aria-label="Your answer" style="width:100%;min-height:80px;padding:10px 12px;border-radius:8px;border:1px solid var(--paper-line, #E2DCCF);font-family:'Inter',Arial,sans-serif;font-size:14.5px;" placeholder="Type your answer here..."></textarea>
+        <button class="reveal-btn" style="margin-top:8px;" onclick="this.nextElementSibling.classList.toggle('open')">Show a model answer</button>
+        <div class="listen-ex-transcript">Sharing the responsibility for drifting apart, rather than blaming the other person, removes defensiveness right from the start. It signals that the speaker isn't trying to assign fault, which makes the friend far more likely to respond openly rather than feeling attacked.</div>
+      </div>
+
+      <button class="listen-ex-transcript-btn" style="margin-top:16px;" onclick="this.nextElementSibling.classList.toggle('open')">Show full transcript</button>
+      <div class="listen-ex-transcript">&ldquo;Hey, it's me. I know we've drifted apart a bit this year, and that's on both of us, not just you. I found an old photo of ours from university and it made me realise how much I miss just talking to you. My sister's wedding is next month, and I'd really love it if you could come. It wouldn't be the same without one of my oldest friends there. Anyway, no pressure, just let me know. I hope we can patch things up properly soon.&rdquo;</div>
+    </div>
+  </div>
+
+<div class="tab-section" id="activate">
+    <div class="tab-header activate">
+      <span class="tab-num">A TASTE OF ACTIVATE</span>
+      <h2 class="tab-title">Try it yourself</h2>
+    </div>
+    <hr class="tab-rule">
+
+    <div class="activate-box">
+      <h3>Mini-task: Describe a relationship in your life</h3>
+      <p>Write 3&ndash;4 sentences describing a real (or invented) friendship or family relationship. Use at least <strong>one possessive form</strong> (apostrophe-s or a possessive pronoun) and <strong>one make/do collocation</strong> somewhere in your writing.</p>
+      <p style="font-size:14px;"><em>Example starter: "My brother's sense of humor always... We make time every week to..."</em></p>
+      <textarea aria-label="Your answer" class="response-box" id="freeWriting" placeholder="Type your 3-4 sentences here..."></textarea>
+      <div class="word-count" id="wordCount">0 words</div>
+    </div>
+
+    <div class="card">
+      <h3>Say it out loud too</h3>
+      <p>Save what you wrote, then record yourself saying it aloud as if describing this relationship to a friend. Notice whether the possessive forms and collocations still come out naturally when spoken.</p>
+    </div>
+  </div>
+
+  <script>
+    function checkListenGap(id) {
+      const fb = document.getElementById('feedback-' + id);
+      const container = fb.closest('.listen-ex-task');
+      const inputs = container.querySelectorAll('.blank-input');
+      let correct = 0;
+      inputs.forEach(input => {
+        const prevTag = input.nextElementSibling;
+        if (prevTag && prevTag.classList && prevTag.classList.contains('answer-reveal')) prevTag.remove();
+        const answers = LessonCheck.split(input.dataset.answer);
+        const val = input.value.trim().toLowerCase();
+        if (LessonCheck.ok(input, answers)) {
+          correct++;
+          input.style.borderColor = '#1F3A2E';
+        } else {
+          input.style.borderColor = '#B14B34';
+          const tag = document.createElement('span');
+          tag.className = 'answer-reveal';
+          tag.textContent = 'correct: ' + LessonCheck.first(input.dataset.answer);
+          input.insertAdjacentElement('afterend', tag);
+        }
+      });
+      fb.classList.add('show');
+      if (correct === inputs.length) {
+        fb.classList.add('good'); fb.classList.remove('bad');
+        fb.textContent = 'All correct! Well done.';
+      } else {
+        fb.classList.add('bad'); fb.classList.remove('good');
+        fb.textContent = correct + ' of ' + inputs.length + ' correct. The correct answer is shown next to each one you missed.';
+      }
+    }
+
+    function checkListenMC(radio, correctValue, groupName) {
+      const allRadios = document.querySelectorAll('input[name="' + groupName + '"]');
+      allRadios.forEach(r => r.closest('.mc-opt').classList.remove('correct-flash', 'wrong-flash'));
+      const lastLabel = allRadios[allRadios.length - 1].closest('.mc-opt');
+      const feedback = lastLabel.nextElementSibling;
+      feedback.classList.add('show');
+      if (radio.value === correctValue) {
+        radio.closest('.mc-opt').classList.add('correct-flash');
+        feedback.classList.add('good'); feedback.classList.remove('bad');
+        feedback.textContent = 'Correct!';
+      } else {
+        radio.closest('.mc-opt').classList.add('wrong-flash');
+        feedback.classList.add('bad'); feedback.classList.remove('good');
+        feedback.textContent = 'Not quite — play it again and check the transcript below if needed.';
+      }
+    }
+  </script>
+
+  <!-- ============ AUTONOMY / RESEARCH ============ -->
+
+  <!-- SECTION: Speaking Practice -->
+  <div class="tab-section" id="speaking">
+    <div class="tab-header"><span class="tab-badge tb-speak">SPEAKING PRACTICE</span><h2 class="tab-title">Talking about friends &mdash; out loud</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">Friendship English is idiom country: people <em>hit it off</em>, <em>see eye to eye</em>, <em>drift apart</em>, and sometimes <em>patch things up</em>. This week you tell friendship stories with those exact tools. Voice memo app ready.</p>
+
+    <div class="speak-card">
+      <span class="speak-type">Timed monologue</span>
+      <h3>The story of a friendship</h3>
+      <p>Set a timer for <strong>90 seconds</strong>. Tell the story of one real friendship: how you met, whether you hit it off straight away, what kind of person your friend is (<em>easygoing? reserved? stubborn?</em>), and how the friendship has changed. Use at least four items from this week's vocabulary.</p>
+      <div class="speak-how"><strong>How:</strong> Record without stopping. <strong>When you listen back, check the possessives:</strong> <em>my friend's brother</em>, <em>a friend of mine</em>, <em>their place</em> &mdash; the little words this week's grammar section trains.</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Sentence challenge</span>
+      <h3>Six idioms, sixty seconds each</h3>
+      <p>Use each of these expressions in a spoken sentence about real people you know (no names needed). <strong>60 seconds per expression</strong>:</p>
+      <ul>
+        <li><em>to hit it off</em></li>
+        <li><em>to see eye to eye</em></li>
+        <li><em>to go way back</em></li>
+        <li><em>to drift apart</em></li>
+        <li><em>to patch things up</em></li>
+        <li><em>a soft spot (for someone)</em></li>
+      </ul>
+      <div class="speak-how"><strong>How:</strong> One continuous recording, timer running. <strong>When you listen back, check:</strong> idioms are fixed &mdash; <em>see eye to eye</em>, never <em>see eyes to eyes</em>. Any changed idiom: say the correct version aloud five times.</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Opinion card</span>
+      <h3>Agree or disagree?</h3>
+      <p><em>"Old friends are always better than new friends &mdash; you can't build that kind of trust twice."</em></p>
+      <p>Speak for <strong>60&ndash;90 seconds</strong>. Take a side and support it with one real example. Try to use one compound noun from this week (<em>a get-together, a close-knit group</em>) and one possessive structure (<em>a friend of mine&hellip;</em>).</p>
+      <div class="speak-how"><strong>How:</strong> One take, recorded. <strong>When you listen back, check:</strong> did you actually answer the statement, or just tell a story? Give your verdict in the first sentence, then prove it.</div>
+    </div>
+
+    <div class="tip-box">
+      <h3>Technique: idioms are single words with spaces</h3>
+      <ul>
+        <li>Say each idiom as one rhythm unit &mdash; <em>hit-it-OFF, see-eye-to-EYE</em> &mdash; not as separate words. The rhythm is what makes it sound natural.</li>
+        <li>One idiom per sentence is plenty. Two sounds like a textbook exploded.</li>
+        <li>When describing character, pair the adjective with proof: <em>"She's quite reserved &mdash; at the get-together she mostly listened."</em> Adjective + example is the B1 move that sounds like B2.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Interactive scenario &mdash; choose what happens next</h3>
+      <p style="font-size:13.5px;color:var(--ink-soft, #4A5268);margin-bottom:10px;">No recording needed for this one &mdash; just read, choose, and see where each response leads.</p>
+      <div class="branch-game" id="branchG6W4">
+        <div class="branch-node active" data-node="start">
+          <p class="branch-text">Your friend says: &ldquo;I feel like we've been drifting apart lately.&rdquo; How do you respond?</p>
+          <div class="branch-choices">
+            <button class="branch-choice" data-next="strong">&ldquo;I've noticed that too, and I've missed it. Can we make time to properly catch up soon? I really value our friendship.&rdquo;</button>
+            <button class="branch-choice" data-next="weak">&ldquo;I don't know, I've just been busy.&rdquo;</button>
+          </div>
+        </div>
+        <div class="branch-node" data-node="strong">
+          <p class="branch-text">Your friend looks relieved. &ldquo;I was worried you didn't feel the same way. Let's set something up for next week.&rdquo;</p>
+          <div class="branch-outcome"><strong>Well handled.</strong> Acknowledging the feeling honestly, expressing that you've missed them, and proposing a concrete next step ("make time") is exactly the kind of direct, caring response that patches things up &mdash; the pattern the reader learns to use in Maya's advice column.</div>
+          <button class="branch-restart" onclick="document.querySelectorAll('#branchG6W4 .branch-node').forEach(n=>n.classList.toggle('active', n.dataset.node==='start'))">Try the other choice</button>
+        </div>
+        <div class="branch-node" data-node="weak">
+          <p class="branch-text">Your friend goes quiet. &ldquo;Right, okay,&rdquo; they say, and the conversation doesn't really go anywhere from there.</p>
+          <div class="branch-outcome"><strong>Missed opportunity.</strong> A vague, deflecting answer doesn't address the feeling your friend just shared, and can come across as confirming their worry rather than reassuring them. Naming your own feelings honestly usually opens the conversation instead of closing it.</div>
+          <button class="branch-restart" onclick="document.querySelectorAll('#branchG6W4 .branch-node').forEach(n=>n.classList.toggle('active', n.dataset.node==='start'))">Try the other choice</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- SECTION: Listening & Watching -->
+  <div class="tab-section" id="listening">
+    <div class="tab-header"><span class="tab-badge tb-listen">LISTENING &amp; WATCHING</span><h2 class="tab-title">Friendship, character &amp; everyday idioms</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">Friendship idioms are everywhere in real spoken English &mdash; these sources let you hear this week's exact expressions in the wild, at a friendly pace, each with a small task.</p>
+
+    <div class="media-card">
+      <div class="media-head"><h3>BBC Learning English &mdash; The English We Speak</h3><span class="media-platform">Podcast &middot; YouTube</span></div>
+      <p><strong>Why this week:</strong> Three-minute episodes, each on one everyday expression &mdash; and the archive is full of friendship and relationship idioms exactly like this week's list. Short enough to listen to twice without effort.</p>
+      <div class="media-task"><strong>Your task:</strong> Find an episode about a friendship or relationship expression. Listen twice (second time with the transcript). Then add the phrase to this week's list and use it in one spoken sentence about someone you know &mdash; record it.</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>Culips ESL Podcast</h3><span class="media-platform">Podcast &middot; culips.com</span></div>
+      <p><strong>Why this week:</strong> Slow, natural conversations between hosts who clearly like each other &mdash; friendship English happening live. They chat about friends, family, and everyday life, explaining useful expressions as they go.</p>
+      <div class="media-task"><strong>Your task:</strong> Pick an episode about friends, family, or personality. Note 3 new words and one expression for describing people. Shadow the friendliest 30 seconds &mdash; the warmth is part of the language.</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>English with Lucy</h3><span class="media-platform">YouTube</span></div>
+      <p><strong>Why this week:</strong> Clear lessons on personality adjectives and friendship vocabulary with on-screen examples &mdash; a tidy second pass over this week's word list, in a different voice, with pronunciation modelled slowly.</p>
+      <div class="media-task"><strong>Your task:</strong> Find a lesson on personality adjectives or friendship phrases. Watch once without subtitles, once with. Choose five adjectives and say one true sentence with each about people in your life &mdash; record the five sentences as one voice memo.</div>
+    </div>
+  </div>
+
+  <!-- SECTION: Go further: research tasks -->
+  <div class="tab-section" id="autonomy">
+    <div class="tab-header autonomy">
+      <span class="tab-num">EXPLORE ON YOUR OWN</span>
+      <h2 class="tab-title">Go further: research tasks</h2>
+    </div>
+    <hr class="tab-rule">
+
+    <div class="research-card">
+      <span class="research-tag">Vocabulary extension</span>
+      <h3>Find 5 more make/do collocations</h3>
+      <p>You've learned make an effort/a promise/friends/time/a decision and do a favour/your best/some thinking/the dishes/well. Search online and find five more common collocations with "make" or "do."</p>
+      <ul>
+        <li>Write each one in a full sentence about a relationship or personality trait.</li>
+        <li>Add your five to your notes as the start of your own collocation wall.</li>
+      </ul>
+      <span class="link-suggestion">Try: Ozdic.com (free collocation dictionary)</span>
+      <span class="link-suggestion">Try: Cambridge Dictionary + "make vs do"</span>
+    </div>
+
+    <div class="research-card">
+      <span class="research-tag">Compound word hunt</span>
+      <h3>Find 3 more relationship compound words</h3>
+      <p>Search online for family or relationship vocabulary in English (try "family relationship vocabulary English") and find three compound words you haven't seen before &mdash; they can be open, hyphenated, or closed.</p>
+      <ul>
+        <li>Check a dictionary to confirm the correct spelling style for each.</li>
+        <li>Save your three in your notes, each with an example sentence.</li>
+      </ul>
+      <span class="link-suggestion">Try searching: "family relationship vocabulary English"</span>
+      <span class="link-suggestion">Try: Merriam-Webster or Cambridge Dictionary to verify spelling</span>
+    </div>
+
+    <div class="card">
+      <h3>Why this matters</h3>
+      <p>Collocations and compound spelling are exactly the kind of thing no grammar rule can fully predict &mdash; native speakers learn them through repeated exposure, not logic. Building the habit of checking a dictionary or collocation tool now, rather than guessing, is what will keep your vocabulary accurate as it grows.</p>
+    </div>
+  </div>
+
+  <!-- SECTION: Try it yourself -->
+  
+
+  <!-- SECTION: Everything from this week, on one page -->
+  <div class="tab-section" id="reference">
+    <div class="tab-header vocab">
+      <span class="tab-num">QUICK REFERENCE</span>
+      <h2 class="tab-title">Everything from this week, on one page</h2>
+    </div>
+    <hr class="tab-rule">
+
+    <div class="ref-table-wrap">
+      <div class="table-scroll"><table class="ref-table">
+        <tr><th>Item</th><th>Form</th><th>Use it when...</th><th>Example</th></tr>
+        <tr><td>Apostrophe-s</td><td>singular noun + 's / plural noun + '</td><td>Showing ownership with a noun present</td><td>my best friend's honesty / my sisters' husbands</td></tr>
+        <tr><td>Possessive pronoun</td><td>mine/yours/hers/his/ours/theirs</td><td>Replacing the noun entirely, standing alone</td><td>Does she respect yours?</td></tr>
+        <tr><td>Double possessive</td><td>a/that + noun + of + possessive pronoun</td><td>Introducing one of several, for the first time</td><td>a friend of mine / that stubbornness of his</td></tr>
+        <tr><td>Compound word</td><td>open / hyphenated / closed</td><td>Two words expressing one fixed idea</td><td>best friend / brother-in-law / soulmate</td></tr>
+        <tr><td>Make / Do</td><td>fixed collocation, memorize the pair</td><td>Talking about effort, promises, favours, tasks</td><td>make an effort / do a favour</td></tr>
+        <tr><td>Romantic phrasal verbs</td><td>fixed informal expressions</td><td>Talking casually about romantic relationships</td><td>hit on, fall for, settle down</td></tr>
+      </table></div>
+    </div>
+
+    <div class="card">
+      <h3>Vocabulary you should now recognise</h3>
+      <div class="chip-row">
+        <span class="chip">easygoing</span><span class="chip">stubborn</span><span class="chip">close-knit</span>
+        <span class="chip">grow apart</span><span class="chip">confidant</span><span class="chip">reserved</span>
+        <span class="chip">bring out (a quality)</span><span class="chip">get-together</span><span class="chip">make an effort</span>
+        <span class="chip">make time</span><span class="chip">do a favour</span><span class="chip">do your best</span>
+        <span class="chip">trustworthy</span><span class="chip">compatibility</span><span class="chip">supportive</span>
+        <span class="chip">hit it off</span><span class="chip">see eye to eye</span><span class="chip">a soft spot for</span>
+        <span class="chip">go way back</span><span class="chip">patch things up</span><span class="chip">drift apart</span>
+        <span class="chip">a kindred spirit</span><span class="chip">read someone like a book</span><span class="chip">a friend of mine</span>
+        <span class="chip">flirt</span><span class="chip">hit on someone</span><span class="chip">ask someone out</span>
+        <span class="chip">fall for someone</span><span class="chip">fall in love</span><span class="chip">settle down</span>
+      </div>
+    </div>
+  
+    <div class="wrapup">
+    <h3>Before moving on, make sure you can&hellip;</h3>
+    <ul>
+      <li>Explain the difference between apostrophe-s and a possessive pronoun, using an example from the advice column</li>
+      <li>Form the possessive correctly for both singular and plural nouns</li>
+      <li>Use the double possessive ("a friend of mine") correctly in a sentence</li>
+      <li>Identify at least 3 compound words from the message thread, in any spelling style</li>
+      <li>Choose correctly between "make" and "do" for at least 4 common collocations</li>
+      <li>Say "BEST friend" (compound noun) and "close-KNIT" (compound adjective) out loud and explain the stress difference</li>
+      <li>Recognise at least 4 of this week's relationship idioms, and 3 of the romantic phrasal verbs</li>
+      <li>Have your 3&ndash;4 sentence mini-task finished and saved</li>
+      <li>Bring one research finding (collocations or compound words) to share with a partner</li>
+    </ul>
+  </div>
+  </div>
+
+  
+
+</div>
+
+
+<!-- SECTION: Footer - Creator & Copyright -->
+<nav class="lesson-nav" aria-label="Lessons">
+  <a class="lesson-link" rel="prev" href="G6_W3_PreClass.html"><span>&larr; Previous unit</span><strong>Grade 6 · Unit 3</strong>Determiners, Modals &amp; Indirect Questions</a>
+  <a class="lesson-link lesson-home" href="../index.html"><span>&#8962; Home</span><strong>All grades</strong></a>
+  <a class="lesson-link lesson-next" rel="next" href="G6_W5_PreClass.html"><span>Next unit &rarr;</span><strong>Grade 6 · Unit 5</strong>Phrasal Verbs &amp; Gerunds vs. Infinitives</a>
+</nav>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p class="footer-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</p>
+    <p class="footer-line">Designed and created for English learners by Bahar Esmaeelzadeh.</p>
+    <p class="footer-links">
+      <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+      <span class="footer-dot">&middot;</span>
+      <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn</a>
+    </p>
+    <p class="footer-note">If you found this helpful, feel free to get in touch.</p>
+  </div>
+</footer>
+
+<script>
+  // Progress bar is now driven by Companion pagination (see shared script block below)
+
+  let traitPicked = false;
+  document.querySelectorAll('.trait-card').forEach(card => {
+    card.addEventListener('click', () => {
+      if (traitPicked) return;
+      traitPicked = true;
+      document.querySelectorAll('.trait-card').forEach(c => c.classList.remove('picked'));
+      card.classList.add('picked');
+      const note = document.getElementById('traitNote');
+      note.classList.add('show');
+      note.textContent = "Good — keep that word in mind. You'll describe it to a partner later this week, using this week's grammar.";
+    });
+  });
+
+  function checkExercise(num) {
+    const exerciseEl = [...document.querySelectorAll('.exercise')].find(ex => {
+      const btn = ex.querySelector('.check-btn');
+      if (!btn) return false;
+      const onclickAttr = btn.getAttribute('onclick') || '';
+      return onclickAttr === `checkExercise(${num})` || onclickAttr === `checkExercise('${num}')`;
+    });
+    const inputs = exerciseEl.querySelectorAll('.blank-input');
+    let correct = 0;
+    inputs.forEach(input => {
+      const prevTag = input.nextElementSibling;
+      if (prevTag && prevTag.classList && prevTag.classList.contains('answer-reveal')) prevTag.remove();
+      const answers = LessonCheck.split(input.dataset.answer);
+      const userVal = input.value.trim().toLowerCase();
+      if (LessonCheck.ok(input, answers)) {
+        correct++;
+        input.style.borderColor = '#1F3A2E';
+      } else {
+        input.style.borderColor = '#B14B34';
+        const tag = document.createElement('span');
+        tag.className = 'answer-reveal';
+        tag.textContent = 'correct: ' + LessonCheck.first(input.dataset.answer);
+        input.insertAdjacentElement('afterend', tag);
+      }
+    });
+    const fb = document.getElementById('feedback' + num);
+    fb.classList.add('show');
+    if (correct === inputs.length) {
+      fb.classList.remove('bad'); fb.classList.add('good');
+      fb.textContent = `All ${inputs.length} correct! Great work.`;
+    } else {
+      fb.classList.remove('good'); fb.classList.add('bad');
+      fb.textContent = `${correct} of ${inputs.length} correct. Check the red-bordered answers and try again.`;
+    }
+  }
+
+  document.querySelectorAll('input[name="mc3"]').forEach(radio => {
+    radio.addEventListener('change', () => {
+      document.querySelectorAll('input[name="mc3"]').forEach(r => {
+        r.closest('.mc-opt').classList.remove('correct-flash', 'wrong-flash');
+      });
+      const fb = document.getElementById('feedback3');
+      fb.classList.add('show');
+      if (radio.value === 'right') {
+        radio.closest('.mc-opt').classList.add('correct-flash');
+        fb.classList.remove('bad'); fb.classList.add('good');
+        fb.textContent = 'Correct! "Best friend" stays as two open words — no hyphen, no fusing.';
+      } else {
+        radio.closest('.mc-opt').classList.add('wrong-flash');
+        fb.classList.remove('good'); fb.classList.add('bad');
+        fb.textContent = 'Not quite. "Best friend" is an open compound — written as two separate words with no hyphen.';
+      }
+    });
+  });
+
+  function setupMatching(gridId, pairAttr, feedbackId, totalPairs) {
+    let firstSelection = null;
+    let matchedCount = 0;
+    const grid = document.getElementById(gridId);
+    if (!grid) return;
+    grid.querySelectorAll('.match-item').forEach(item => {
+      item.addEventListener('click', () => {
+        if (item.classList.contains('matched')) return;
+        if (!firstSelection) {
+          firstSelection = item;
+          item.classList.add('selected');
+        } else if (firstSelection === item) {
+          firstSelection.classList.remove('selected');
+          firstSelection = null;
+        } else {
+          if (firstSelection.dataset[pairAttr] === item.dataset[pairAttr]) {
+            firstSelection.classList.remove('selected');
+            firstSelection.classList.add('matched');
+            item.classList.add('matched');
+            matchedCount++;
+            firstSelection = null;
+            const fb = document.getElementById(feedbackId);
+            fb.classList.add('show'); fb.classList.remove('bad'); fb.classList.add('good');
+            if (matchedCount === totalPairs) {
+              fb.textContent = 'All matched! Great vocabulary work.';
+            } else {
+              fb.textContent = `${matchedCount} of ${totalPairs} pairs matched. Keep going!`;
+            }
+          } else {
+            item.classList.add('wrong-flash');
+            setTimeout(() => {
+              firstSelection.classList.remove('selected');
+              item.classList.remove('wrong-flash');
+              firstSelection = null;
+            }, 500);
+          }
+        }
+      });
+    });
+  }
+  setupMatching('matchGrid', 'pair', 'feedback4', 4);
+  setupMatching('matchGrid2', 'pair2', 'feedback5', 4);
+
+  let orderSequence = [];
+  document.querySelectorAll('.order-item').forEach(item => {
+    item.addEventListener('click', () => {
+      if (item.classList.contains('chosen')) {
+        const removedLabel = parseInt(item.getAttribute('data-order-label'));
+        orderSequence = orderSequence.filter(el => el !== item);
+        item.classList.remove('chosen');
+        item.removeAttribute('data-order-label');
+        document.querySelectorAll('.order-item.chosen').forEach(el => {
+          const lbl = parseInt(el.getAttribute('data-order-label'));
+          if (lbl > removedLabel) el.setAttribute('data-order-label', lbl - 1);
+        });
+      } else {
+        orderSequence.push(item);
+        item.classList.add('chosen');
+        item.setAttribute('data-order-label', orderSequence.length);
+      }
+      const seqText = orderSequence.length === 0 ? '(click to begin)' : orderSequence.map(el => el.textContent).join(' \u2192 ');
+      document.getElementById('orderSequence').textContent = seqText;
+    });
+  });
+
+  function checkOrder() {
+    const fb = document.getElementById('feedback6');
+    fb.classList.add('show');
+    if (orderSequence.length < 6) {
+      fb.classList.remove('good'); fb.classList.add('bad');
+      fb.textContent = `Select all 6 phrases first (you've chosen ${orderSequence.length} so far).`;
+      return;
+    }
+    const isCorrect = orderSequence.every((el, idx) => parseInt(el.dataset.correctPos) === idx + 1);
+    if (isCorrect) {
+      fb.classList.remove('bad'); fb.classList.add('good');
+      fb.textContent = 'Correct order! That\'s the typical progression from first noticing someone to settling down.';
+    } else {
+      fb.classList.remove('good'); fb.classList.add('bad');
+      fb.textContent = 'Not quite the usual order yet. Click items to remove them and try again.';
+    }
+  }
+
+  document.getElementById('freeWriting').addEventListener('input', (e) => {
+    const words = e.target.value.trim().split(/\s+/).filter(w => w.length > 0);
+    document.getElementById('wordCount').textContent = (e.target.value.trim() === '' ? 0 : words.length) + ' words';
+  });
+
+/* Site frame (added): contents panel, back-to-top, table scroll hints */
+(function(){
+  var panel=document.getElementById('navPanel'),ov=document.getElementById('navOverlay'),
+      ham=document.getElementById('navHamburger'),closeB=document.getElementById('navClose'),
+      links=document.getElementById('navPanelLinks');
+  document.querySelectorAll('.toc a').forEach(function(a){
+    var n=document.createElement('a');
+    n.href=a.getAttribute('href');
+    n.textContent=a.textContent.replace(/^\s*\d+[a-z]?\.\s*/,'');
+    links.appendChild(n);
+  });
+  function openP(){panel.classList.add('open');ov.classList.add('open');ham.setAttribute('aria-expanded','true');panel.setAttribute('aria-hidden','false');}
+  function closeP(){panel.classList.remove('open');ov.classList.remove('open');ham.setAttribute('aria-expanded','false');panel.setAttribute('aria-hidden','true');}
+  ham.addEventListener('click',function(){panel.classList.contains('open')?closeP():openP();});
+  closeB.addEventListener('click',closeP);
+  ov.addEventListener('click',closeP);
+  links.addEventListener('click',function(e){if(e.target.tagName==='A')closeP();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeP();});
+  document.getElementById('navTopBtn').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  function hints(){document.querySelectorAll('.table-scroll').forEach(function(w){
+    if(w.scrollWidth>w.clientWidth+2){w.classList.add('has-overflow');}else{w.classList.remove('has-overflow');}
+  });}
+  window.addEventListener('resize',hints);window.addEventListener('load',hints);hints();
+  document.querySelectorAll('.table-scroll').forEach(function(w){
+    w.addEventListener('scroll',function(){if(w.scrollLeft>12)w.classList.remove('has-overflow');},{passive:true});
+  });
+})();
+
+</script>
+
+<!-- ══════════════════════════════════════════════════════
+     SHARED COMPANION SYSTEM — Mascot · Sound · Pagination · TTS
+     ══════════════════════════════════════════════════════ -->
+<div id="mascotWidget">
+  <div class="mascot-bubble" id="mascotBubble">
+    <button class="mb-close" onclick="Companion.hideBubble()" aria-label="Close">&times;</button>
+    <span class="mb-name">Bahar</span>
+    <span id="mascotText"></span>
+  </div>
+  <div class="mascot-avatar-wrap">
+    <button class="mascot-mute-btn" id="mascotMuteBtn" onclick="Companion.toggleMute()" aria-label="Mute sound effects" title="Mute sound effects">&#128266;</button>
+    <button class="mascot-avatar-btn" onclick="Companion.toggleBubble()" aria-label="Open guide, Bahar">
+      <img src="data:image/jpeg;base64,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" alt="Bahar, your self-study guide">
+    </button>
+  </div>
+</div>
+
+<script>
+const Companion = (function () {
+  const STORE_KEY = 'selfstudy_grade6_unit4';
+
+  // Some viewers (chat-app in-app previews, sandboxed iframes, private-browsing
+  // modes) block localStorage entirely — accessing it can throw synchronously.
+  // Everything below must survive that: fall back to an in-memory store so the
+  // page still works fully within a single viewing session, just without
+  // remembering progress across visits.
+  const memoryStore = {};
+  const safeStorage = {
+    get(key) {
+      try { return localStorage.getItem(key); }
+      catch (e) { return Object.prototype.hasOwnProperty.call(memoryStore, key) ? memoryStore[key] : null; }
+    },
+    set(key, value) {
+      try { localStorage.setItem(key, value); }
+      catch (e) { memoryStore[key] = value; }
+    }
+  };
+
+  let muted = safeStorage.get(STORE_KEY + '_muted') === '1';
+  let audioCtx = null;
+
+  function ctx() {
+    if (!audioCtx) {
+      try { audioCtx = new (window.AudioContext || window.webkitAudioContext)(); }
+      catch (e) { return null; }
+    }
+    return audioCtx;
+  }
+  // Mobile browsers (iOS Safari, Chrome Android) require the AudioContext to be
+  // created AND resumed inside a direct user-gesture handler, or it stays 'suspended'
+  // and no sound will ever play. Unlock it on the very first tap/click anywhere.
+  function unlockAudio() {
+    const ac = ctx();
+    if (ac && ac.state === 'suspended') { ac.resume().catch(() => {}); }
+  }
+  ['touchend', 'click'].forEach(evt => {
+    document.addEventListener(evt, unlockAudio, { once: true, passive: true });
+  });
+
+  function tone(freq, start, dur, type, gainVal) {
+    if (muted) return;
+    try {
+      const ac = ctx();
+      if (!ac) return;
+      if (ac.state === 'suspended') { ac.resume().catch(() => {}); }
+      const osc = ac.createOscillator();
+      const gain = ac.createGain();
+      osc.type = type || 'sine';
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0, ac.currentTime + start);
+      gain.gain.linearRampToValueAtTime(gainVal || 0.08, ac.currentTime + start + 0.01);
+      gain.gain.exponentialRampToValueAtTime(0.0001, ac.currentTime + start + dur);
+      osc.connect(gain); gain.connect(ac.destination);
+      osc.start(ac.currentTime + start);
+      osc.stop(ac.currentTime + start + dur + 0.02);
+    } catch (e) { /* audio unavailable, fail silently */ }
+  }
+  function playCorrect() { tone(523.25, 0, 0.12, 'sine', 0.09); tone(783.99, 0.1, 0.18, 'sine', 0.09); }
+  function playIncorrect() { tone(220, 0, 0.18, 'triangle', 0.07); }
+  function playSectionComplete() { tone(392, 0, 0.1, 'sine', 0.07); tone(523.25, 0.09, 0.1, 'sine', 0.07); tone(659.25, 0.18, 0.22, 'sine', 0.08); }
+  function playUnitComplete() {
+    [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => tone(f, i * 0.13, 0.28, 'sine', 0.09));
+  }
+
+  function toggleMute() {
+    muted = !muted;
+    safeStorage.set(STORE_KEY + '_muted', muted ? '1' : '0');
+    document.getElementById('mascotMuteBtn').textContent = muted ? '\u{1F507}' : '\u{1F50A}';
+    document.getElementById('mascotMuteBtn').title = muted ? 'Unmute sound effects' : 'Mute sound effects';
+  }
+
+  function say(text) {
+    const bubble = document.getElementById('mascotBubble');
+    document.getElementById('mascotText').textContent = text;
+    bubble.classList.add('show');
+    clearTimeout(say._t);
+    say._t = setTimeout(() => bubble.classList.remove('show'), 7000);
+  }
+  function hideBubble() { document.getElementById('mascotBubble').classList.remove('show'); }
+  function toggleBubble() {
+    const bubble = document.getElementById('mascotBubble');
+    bubble.classList.contains('show') ? hideBubble() : bubble.classList.add('show');
+  }
+
+  const TIPS = {
+    engage: "Read the opening scene once for the gist, then again to notice the language. No need to understand every word yet.",
+    context1: "Read this once for meaning first — the highlighted phrases will make more sense once you know the story.",
+    notice1: "Before you check the answers below — take your best guess first. Noticing patterns yourself makes them stick.",
+    study1: "Tip: read the example sentences out loud once. Grammar often *sounds* different before you can explain why.",
+    context2: "Look back at this text and notice how the highlighted language is used differently here.",
+    notice2: "See if you can spot the pattern yourself first, before reading the explanation below.",
+    study2: "Common mistake: mixing up two similar structures. Slow down and check which one actually fits the meaning you want.",
+    pronunciation: "Say each example out loud, even quietly — hearing your own voice shape the sound is what makes it stick.",
+    vocab: "New words stick best in pairs. As you read, try pairing each word with a moment from this week's story.",
+    exercises: "Take your time on these. Getting one wrong first and then fixing it teaches you more than getting it right by luck.",
+    speaking: "Recording yourself feels awkward at first — everyone thinks that. It's still the fastest way to hear your own patterns.",
+    listening: "Put one of these on in the background today, even for five minutes. Repeated exposure matters more than perfect focus.",
+    autonomy: "These tasks are yours to shape — pick the one that interests you most rather than working through them in order.",
+    activate: "Take your time writing this — it's meant to pull together everything from this week, not rush through it.",
+    reference: "You made it through the whole unit. Take thirty seconds to skim this summary before you close the page."
+  };
+  const CELEBRATE = [
+    "Nicely done — that section's complete.",
+    "Good work. On to the next part.",
+    "That's another one finished — keep the momentum going.",
+    "Solid progress. You're moving through this steadily."
+  ];
+
+  // ---------------- Pagination ----------------
+  let pages = [], current = 0;
+  function initPagination() {
+    pages = Array.from(document.querySelectorAll('.wrap > .tab-section'));
+    if (!pages.length) return;
+    const saved = parseInt(safeStorage.get(STORE_KEY + '_page') || '0', 10);
+    current = (saved >= 0 && saved < pages.length) ? saved : 0;
+
+    const bar = document.createElement('div');
+    bar.className = 'pager-bar';
+    bar.innerHTML = '<button class="pager-btn secondary" id="pagerBack">&larr; Back</button>' +
+      '<div class="pager-status"><strong id="pagerCount"></strong><span class="pager-section-name" id="pagerName"></span></div>' +
+      '<button class="pager-btn" id="pagerNext">Next &rarr;</button>';
+    const wrap = document.querySelector('.wrap');
+    wrap.appendChild(bar);
+
+    const rail = document.createElement('div');
+    rail.className = 'step-rail';
+    rail.id = 'stepRail';
+    const tocEl = wrap.querySelector('.toc');
+    if (tocEl && tocEl.nextSibling) wrap.insertBefore(rail, tocEl.nextSibling);
+    else wrap.insertBefore(rail, pages[0]);
+    pages.forEach((p, i) => {
+      const dot = document.createElement('div');
+      dot.className = 'step-dot';
+      dot.title = sectionLabel(p);
+      dot.addEventListener('click', () => goTo(i));
+      rail.appendChild(dot);
+    });
+
+    document.getElementById('pagerBack').addEventListener('click', () => goTo(current - 1));
+    document.getElementById('pagerNext').addEventListener('click', () => goTo(current + 1));
+
+    // Intercept internal TOC / nav-panel links so they page instead of scroll-jump
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const id = a.getAttribute('href').slice(1);
+        const idx = pages.findIndex(p => p.id === id);
+        if (idx >= 0) { e.preventDefault(); goTo(idx); }
+      });
+    });
+
+    render(true);
+  }
+  function sectionLabel(section) {
+    const h = section.querySelector('.tab-title');
+    return h ? h.textContent : section.id;
+  }
+  function goTo(idx) {
+    if (idx < 0 || idx >= pages.length || idx === current && document.querySelector('.page-active')) return;
+    const advancing = idx > current;
+    stopSpeak();
+    if (advancing && idx <= pages.length - 1 && idx > 0) playSectionComplete();
+    current = idx;
+    safeStorage.set(STORE_KEY + '_page', String(current));
+    render();
+    if (current === pages.length - 1) { setTimeout(() => { playUnitComplete(); say("You've reached the end of this unit. Well done — that's the whole thing covered."); }, 250); }
+  }
+  function render(initial) {
+    pages.forEach((p, i) => p.classList.toggle('page-active', i === current));
+    const fill = document.getElementById('progressFill');
+    if (fill) fill.style.width = (((current + 1) / pages.length) * 100) + '%';
+    document.getElementById('pagerCount').textContent = 'Step ' + (current + 1) + ' of ' + pages.length;
+    document.getElementById('pagerName').textContent = sectionLabel(pages[current]);
+    document.getElementById('pagerBack').disabled = current === 0;
+    document.getElementById('pagerNext').textContent = current === pages.length - 1 ? 'Finish \u2713' : 'Next \u2192';
+    document.getElementById('pagerNext').disabled = current === pages.length - 1;
+    document.querySelectorAll('.step-dot').forEach((d, i) => {
+      d.classList.toggle('active', i === current);
+      d.classList.toggle('done', i < current);
+    });
+    if (!initial) {
+      const railEl = document.getElementById('stepRail');
+      if (railEl) window.scrollTo({ top: Math.max(0, railEl.getBoundingClientRect().top + window.scrollY - 70), behavior: 'smooth' });
+    }
+    const tip = TIPS[pages[current].id];
+    if (tip) setTimeout(() => say(tip), initial ? 600 : 300);
+    else hideBubble();
+    if (typeof markScrollableTables === 'function') setTimeout(markScrollableTables, 50);
+  }
+
+  // ---------------- Text-to-speech ----------------
+  let speakRun = 0, speakQueue = [];
+  function stopSpeak() {
+    speakRun++;
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    document.querySelectorAll('.tts-btn.speaking').forEach(b => b.classList.remove('speaking'));
+  }
+  // Reads the text in short parts, because some browsers stop a long reading after about 15 seconds.
+  function speak(text, btn) {
+    if (!('speechSynthesis' in window)) { say("Your browser doesn't support read-aloud — try Chrome or Edge."); return; }
+    const synth = window.speechSynthesis;
+    const wasSpeaking = synth.speaking || synth.pending;
+    const sameButton = btn && btn.classList.contains('speaking');
+    stopSpeak();
+    if (sameButton) return;
+    const run = speakRun, parts = [];
+    (text.match(/(?:\b(?:Dr|Mr|Mrs|Ms|St)\.|[^.!?…])+[.!?…]*["'”’)]*\s*|[.!?…]+\s*/g) || [text]).map(s => s.trim()).filter(Boolean).forEach(s => {
+      const last = parts.length - 1;
+      if (last >= 0 && (parts[last] + ' ' + s).length < 160) parts[last] += ' ' + s; else parts.push(s);
+    });
+    const voices = synth.getVoices();
+    const voice = voices.find(v => /^en[-_]GB/i.test(v.lang)) || voices.find(v => /^en/i.test(v.lang));
+    speakQueue = parts.map((part, i) => {
+      const u = new SpeechSynthesisUtterance(part);
+      u.lang = voice ? voice.lang : 'en-GB'; if (voice) u.voice = voice; u.rate = 0.95;
+      u.onend = u.onerror = () => {
+        if (run !== speakRun) return;
+        if (i + 1 < speakQueue.length) synth.speak(speakQueue[i + 1]);
+        else if (btn) btn.classList.remove('speaking');
+      };
+      return u;
+    });
+    if (btn) btn.classList.add('speaking');
+    if (wasSpeaking) setTimeout(() => { if (run === speakRun) synth.speak(speakQueue[0]); }, 80);
+    else synth.speak(speakQueue[0]);
+  }
+
+
+  function boot() {
+    try {
+      const muteBtn = document.getElementById('mascotMuteBtn');
+      if (muteBtn) muteBtn.textContent = muted ? '\u{1F507}' : '\u{1F50A}';
+    } catch (e) { console.error('Companion mute-btn init failed:', e); }
+    try {
+      initPagination();
+    } catch (e) {
+      console.error('Companion pagination init failed:', e);
+      document.querySelectorAll('.wrap > .tab-section').forEach(s => s.classList.add('page-active'));
+    }
+    try {
+      // Wire up any "choose what happens next" branching scenario games.
+      // (Buttons only carry data-next attributes in the HTML; this is what
+      // actually makes them switch nodes when clicked/tapped.)
+      document.querySelectorAll('.branch-game').forEach(game => {
+        game.querySelectorAll('.branch-choice').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const next = btn.dataset.next;
+            if (!next) return;
+            game.querySelectorAll('.branch-node').forEach(n => n.classList.toggle('active', n.dataset.node === next));
+            playCorrect();
+          });
+        });
+      });
+    } catch (e) { console.error('Companion branch-game init failed:', e); }
+    try {
+      // Universal sound feedback: watches for any exercise-checker adding a
+      // "correct" or "incorrect" style class (feedback boxes, MC options, T/F
+      // buttons) and plays the matching sound automatically. This means sound
+      // works on every exercise, including ones with their own pre-existing
+      // check functions, without needing to edit each one individually.
+      const soundClasses = {
+        good: playCorrect, 'correct-flash': playCorrect, 'correct-guess': playCorrect,
+        bad: playIncorrect, 'wrong-flash': playIncorrect, 'wrong-guess': playIncorrect
+      };
+      const observer = new MutationObserver(mutations => {
+        for (const m of mutations) {
+          if (m.type !== 'attributes' || m.attributeName !== 'class') continue;
+          const el = m.target;
+          const oldClass = m.oldValue || '';
+          for (const cls of Object.keys(soundClasses)) {
+            const hasNow = el.classList.contains(cls);
+            const hadBefore = oldClass.split(/\s+/).includes(cls);
+            if (hasNow && !hadBefore) { soundClasses[cls](); break; }
+          }
+        }
+      });
+      observer.observe(document.body, { attributes: true, attributeFilter: ['class'], attributeOldValue: true, subtree: true });
+    } catch (e) { console.error('Companion sound observer init failed:', e); }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', boot);
+  } else {
+    boot();
+  }
+
+  return { toggleMute, say, hideBubble, toggleBubble, speak, playCorrect, playIncorrect, playSectionComplete, playUnitComplete, goTo: () => goTo, celebrate: () => CELEBRATE[Math.floor(Math.random() * CELEBRATE.length)] };
+})();
+</script>
+<script>
+function toggleAK(btn){var p=btn.nextElementSibling;if(p.hasAttribute('hidden')){p.removeAttribute('hidden');btn.setAttribute('aria-expanded','true');btn.textContent=btn.textContent.replace(/^Show/,'Hide');}else{p.setAttribute('hidden','');btn.setAttribute('aria-expanded','false');btn.textContent=btn.textContent.replace(/^Hide/,'Show');}}
+</script>
+</body>
+</html>
