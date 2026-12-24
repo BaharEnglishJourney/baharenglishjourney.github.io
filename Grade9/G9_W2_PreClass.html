@@ -1,0 +1,3907 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,700&amp;display=swap" rel="stylesheet">
+<title>Grade 9 · Unit 2 — Unemployment &amp; Formal Writing</title>
+<style>
+:root {
+  --ink: #1A2332;
+  --slate: #2D4A6B;
+  --slate-mid: #3D5F80;
+  --slate-soft: #5C7A94;
+  --amber: #E8960A;
+  --amber-pale: #FDF3DC;
+  --amber-deep: #B37208;
+  --teal: #1A7066;
+  --teal-pale: #E0F2EF;
+  --paper: #F6F4F0;
+  --paper-line: #E2DED8;
+  --white: #FFFFFF;
+  --concrete: #7A8594;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--paper, #F5F2EC);
+  color: var(--ink, #1A1F2E);
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 16.5px;
+  line-height: 1.78;
+}
+
+.wrap {
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+}
+
+.progress-track {
+  position: sticky;
+  top: 0;
+  height: 4px;
+  background: var(--paper-line, #E2DCCF);
+  z-index: 100;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0;
+  background: var(--amber, #7A4A10);
+  transition: width .1s;
+}
+
+/* MASTHEAD */
+.masthead {
+  background: var(--ink, #1A1F2E);
+  margin: 0 -24px;
+  padding: 44px 24px 36px;
+  position: relative;
+  overflow: hidden;
+}
+
+.data-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  display: flex;
+}
+
+.data-bar span {
+  height: 100%;
+  flex: 1;
+  background: var(--slate);
+}
+
+.data-bar span:nth-child(3n) {
+  background: var(--amber, #7A4A10);
+}
+
+.data-bar span:nth-child(5n) {
+  background: var(--slate-soft);
+}
+
+.masthead-inner {
+  max-width: 892px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--amber, #7A4A10);
+  margin: 0 0 12px;
+  font-weight: bold;
+}
+
+h1.title {
+  font-family: 'Playfair Display', Cambria, Georgia, serif;
+  font-size: 34px;
+  line-height: 1.12;
+  color: var(--white, #FFFFFF);
+  margin: 0 0 16px;
+  max-width: 680px;
+}
+
+.masthead-meta {
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 13px;
+  color: #6B7E94;
+  margin-top: 14px;
+}
+
+.masthead-meta span {
+  color: var(--white, #FFFFFF);
+  font-weight: bold;
+}
+
+.gepc-stamp {
+  position: absolute;
+  right: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: center;
+  opacity: .12;
+}
+
+.gepc-stamp p {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 10px;
+  color: var(--white, #FFFFFF);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+
+/* TOC */
+.toc {
+  background: var(--white, #FFFFFF);
+  border-radius: 10px;
+  margin-top: -6px;
+  padding: 22px 28px;
+  box-shadow: 0 4px 20px rgba(26, 35, 50, .13);
+  position: relative;
+  z-index: 2;
+}
+
+.toc h2 {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--concrete);
+  margin: 0 0 12px;
+}
+
+.toc ol {
+  margin: 0;
+  padding-left: 18px;
+  columns: 2;
+  column-gap: 32px;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.toc li {
+  margin-bottom: 5px;
+}
+
+.toc a {
+  color: var(--slate);
+  text-decoration: none;
+  font-weight: bold;
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+.toc a:hover {
+  color: var(--amber-deep);
+  text-decoration: underline;
+}
+
+/* SECTION HEADERS */
+.tab-section {
+  margin-top: 50px;
+}
+
+.tab-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+
+.tab-badge {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  border-radius: 5px;
+  padding: 5px 12px;
+  white-space: nowrap;
+}
+
+.tb-engage {
+  background: var(--ink, #1A1F2E);
+  color: var(--white, #FFFFFF);
+}
+
+.tb-context {
+  background: var(--slate-mid);
+  color: var(--white, #FFFFFF);
+}
+
+.tb-notice {
+  background: var(--slate);
+  color: var(--white, #FFFFFF);
+}
+
+.tb-study {
+  background: var(--slate);
+  color: var(--white, #FFFFFF);
+}
+
+.tb-study2 {
+  background: var(--teal, #1A5C5C);
+  color: var(--white, #FFFFFF);
+}
+
+.tb-study3 {
+  background: var(--amber-deep);
+  color: var(--white, #FFFFFF);
+}
+
+.tb-vocab {
+  background: var(--ink, #1A1F2E);
+  color: var(--white, #FFFFFF);
+}
+
+.tb-practice {
+  background: var(--slate-soft);
+  color: var(--white, #FFFFFF);
+}
+
+.tb-together {
+  background: var(--amber-deep);
+  color: var(--white, #FFFFFF);
+}
+
+.tb-explore {
+  background: #5C3070;
+  color: var(--white, #FFFFFF);
+}
+
+.tb-ref {
+  background: var(--ink, #1A1F2E);
+  color: var(--white, #FFFFFF);
+}
+
+h2.tab-title {
+  font-family: 'Playfair Display', Cambria, Georgia, serif;
+  font-size: 22px;
+  color: var(--ink, #1A1F2E);
+}
+
+.tab-rule {
+  border: none;
+  border-top: 1.5px solid var(--paper-line, #E2DCCF);
+  margin: 12px 0 22px;
+}
+
+/* CARDS */
+.card {
+  background: var(--white, #FFFFFF);
+  border-radius: 10px;
+  padding: 22px 26px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(26, 35, 50, .07);
+}
+
+.card h3 {
+  font-family: 'Playfair Display', Cambria, Georgia, serif;
+  font-size: 17px;
+  margin: 0 0 10px;
+  color: var(--ink, #1A1F2E);
+}
+
+/* BRIEF */
+.brief {
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 22px;
+  box-shadow: 0 4px 16px rgba(26, 35, 50, .10);
+}
+
+.brief-header {
+  background: var(--ink, #1A1F2E);
+  padding: 14px 24px;
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+.brief-header .institute {
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--amber, #7A4A10);
+  margin-bottom: 4px;
+}
+
+.brief-header .doc-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--white, #FFFFFF);
+  font-family: 'Playfair Display', Cambria, Georgia, serif;
+}
+
+.brief-header .doc-meta {
+  font-size: 12px;
+  color: #6B7E94;
+  margin-top: 4px;
+}
+
+.brief-body {
+  background: var(--white, #FFFFFF);
+  padding: 26px 30px;
+}
+
+.brief-body p {
+  margin: 0 0 14px;
+  font-size: 15.5px;
+  line-height: 1.78;
+}
+
+.brief-body p:last-child {
+  margin: 0;
+}
+
+.brief-section {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--amber-deep);
+  margin: 18px 0 8px;
+  border-bottom: 1px solid var(--paper-line, #E2DCCF);
+  padding-bottom: 4px;
+}
+
+/* HIGHLIGHTS */
+.hl-blue {
+  background: #EEF4FB;
+  color: var(--slate);
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-weight: bold;
+}
+
+.hl-amber {
+  background: var(--amber-pale);
+  color: var(--amber-deep);
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-weight: bold;
+}
+
+.hl-teal {
+  background: var(--teal-pale);
+  color: var(--teal, #1A5C5C);
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-weight: bold;
+}
+
+/* NOTICE */
+.notice-box {
+  background: #FFFBF0;
+  border: 2px dashed var(--amber, #7A4A10);
+  border-radius: 10px;
+  padding: 22px 26px;
+  margin-bottom: 20px;
+}
+
+.notice-box h3 {
+  font-family: 'Playfair Display', Cambria, Georgia, serif;
+  font-size: 18px;
+  color: var(--amber-deep);
+  margin: 0 0 14px;
+}
+
+.notice-q {
+  margin-bottom: 14px;
+  padding-left: 30px;
+  position: relative;
+  font-size: 15.5px;
+}
+
+.notice-q::before {
+  content: '?';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--amber-deep);
+  color: var(--white, #FFFFFF);
+  font-size: 13px;
+  font-weight: bold;
+  text-align: center;
+  line-height: 20px;
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+.reveal-btn {
+  display: inline-block;
+  margin-top: 6px;
+  background: none;
+  border: 1px solid var(--amber-deep);
+  color: var(--amber-deep);
+  border-radius: 5px;
+  padding: 3px 10px;
+  font-size: 12px;
+  cursor: pointer;
+  font-family: 'Inter', Arial, sans-serif;
+  transition: all .15s;
+}
+
+.reveal-btn:hover {
+  background: var(--amber-deep);
+  color: var(--white, #FFFFFF);
+}
+
+.notice-reveal {
+  margin-top: 8px;
+  font-size: 14px;
+  color: var(--slate);
+  font-style: italic;
+  border-left: 3px solid var(--amber-deep);
+  padding-left: 10px;
+  display: none;
+}
+
+/* GRAMMAR BOXES */
+.grammar-box {
+  background: var(--white, #FFFFFF);
+  border-radius: 10px;
+  padding: 26px 30px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 10px rgba(26, 35, 50, .07);
+}
+
+.grammar-box h3 {
+  font-family: 'Playfair Display', Cambria, Georgia, serif;
+  font-size: 21px;
+  margin: 0 0 6px;
+}
+
+.grammar-box h3.blue {
+  color: var(--slate);
+}
+
+.grammar-box h3.amber {
+  color: var(--amber-deep);
+}
+
+.grammar-box h3.teal {
+  color: var(--teal, #1A5C5C);
+}
+
+.grammar-sub {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 14px;
+  color: var(--concrete);
+  margin: 0 0 18px;
+  font-style: italic;
+}
+
+/* TABLES */
+table.rule-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0 8px;
+  font-size: 14.5px;
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+table.rule-table th {
+  background: var(--ink, #1A1F2E);
+  color: var(--white, #FFFFFF);
+  padding: 9px 13px;
+  text-align: left;
+  font-size: 13px;
+}
+
+table.rule-table td {
+  padding: 9px 13px;
+  border-bottom: 1px solid var(--paper-line, #E2DCCF);
+  vertical-align: top;
+}
+
+table.rule-table tr:nth-child(even) td {
+  background: var(--amber-pale);
+}
+
+table.rule-table td code {
+  background: var(--paper, #F5F2EC);
+  border-radius: 3px;
+  padding: 1px 5px;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+}
+
+/* EXAMPLE ROWS */
+.example-row {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 10px;
+  align-items: start;
+  margin-bottom: 10px;
+  padding: 10px 14px;
+  background: var(--paper, #F5F2EC);
+  border-radius: 8px;
+}
+
+.mark.ok {
+  color: var(--teal, #1A5C5C);
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.mark.bad {
+  color: var(--amber-deep);
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.gloss {
+  display: block;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 13px;
+  color: var(--concrete);
+  margin-top: 3px;
+}
+
+.note {
+  display: block;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 12.5px;
+  color: var(--amber-deep);
+  margin-top: 3px;
+  font-weight: bold;
+}
+
+/* NOMINALISATION TABLE */
+.nom-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 14px;
+  margin: 16px 0;
+}
+
+.nom-table th {
+  padding: 9px 13px;
+  text-align: left;
+  font-size: 12px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  background: var(--amber-deep);
+  color: var(--white, #FFFFFF);
+}
+
+.nom-table td {
+  padding: 9px 13px;
+  border-bottom: 1px solid var(--paper-line, #E2DCCF);
+  vertical-align: top;
+}
+
+.nom-table tr:nth-child(even) td {
+  background: var(--amber-pale);
+}
+
+.nom-table .verbal {
+  color: var(--concrete);
+  font-style: italic;
+}
+
+.nom-table .nominal {
+  color: var(--teal, #1A5C5C);
+  font-weight: bold;
+}
+
+.nom-table .suffix {
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  color: var(--amber-deep);
+  background: var(--amber-pale);
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+/* CHIP ROWS */
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.chip {
+  background: var(--paper, #F5F2EC);
+  border: 1px solid var(--paper-line, #E2DCCF);
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 13.5px;
+  color: var(--ink, #1A1F2E);
+}
+
+.chip.blue {
+  background: #EEF4FB;
+  border-color: var(--slate);
+  color: var(--slate);
+}
+
+.chip.amber {
+  background: var(--amber-pale);
+  border-color: var(--amber-deep);
+  color: var(--amber-deep);
+}
+
+.chip.teal {
+  background: var(--teal-pale);
+  border-color: var(--teal, #1A5C5C);
+  color: var(--teal, #1A5C5C);
+}
+
+/* VOCAB */
+.vocab-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin: 14px 0;
+}
+
+.vocab-card {
+  background: var(--white, #FFFFFF);
+  border-radius: 8px;
+  padding: 14px 16px;
+  border-left: 4px solid var(--slate-mid);
+  box-shadow: 0 2px 8px rgba(26, 35, 50, .06);
+}
+
+.vocab-card.amber {
+  border-left-color: var(--amber-deep);
+}
+
+.vocab-card.teal {
+  border-left-color: var(--teal, #1A5C5C);
+}
+
+.vocab-card .word {
+  font-family: 'Playfair Display', Cambria, Georgia, serif;
+  font-weight: bold;
+  color: var(--ink, #1A1F2E);
+  font-size: 16px;
+}
+
+.vocab-card .pos {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 11px;
+  color: var(--concrete);
+  text-transform: uppercase;
+  margin-left: 6px;
+}
+
+.vocab-card .pron {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 13px;
+  color: var(--concrete);
+  margin-top: 3px;
+}
+
+.vocab-card .def {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.vocab-card .ex {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 13px;
+  color: var(--concrete);
+  margin-top: 5px;
+  font-style: italic;
+}
+
+/* EXERCISES */
+.exercise {
+  background: var(--white, #FFFFFF);
+  border-radius: 10px;
+  padding: 22px 26px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 10px rgba(26, 35, 50, .07);
+}
+
+.ex-label {
+  display: inline-block;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  border-radius: 4px;
+  padding: 3px 10px;
+  margin-bottom: 10px;
+}
+
+.ex-label.blue {
+  background: var(--slate);
+  color: var(--white, #FFFFFF);
+}
+
+.ex-label.amber {
+  background: var(--amber-deep);
+  color: var(--white, #FFFFFF);
+}
+
+.ex-label.teal {
+  background: var(--teal, #1A5C5C);
+  color: var(--white, #FFFFFF);
+}
+
+.ex-label.ink {
+  background: var(--ink, #1A1F2E);
+  color: var(--white, #FFFFFF);
+}
+
+.exercise h4 {
+  font-family: 'Playfair Display', Cambria, Georgia, serif;
+  font-size: 18px;
+  margin: 0 0 12px;
+  color: var(--ink, #1A1F2E);
+}
+
+.exercise .instr {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 13.5px;
+  color: var(--concrete);
+  margin-bottom: 14px;
+  font-style: italic;
+}
+
+.q-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 11px;
+  flex-wrap: wrap;
+}
+
+.q-num {
+  font-family: 'Inter', Arial, sans-serif;
+  font-weight: bold;
+  color: var(--amber-deep);
+  min-width: 22px;
+}
+
+.blank-input {
+  border: none;
+  border-bottom: 2px solid var(--amber-deep);
+  background: var(--paper, #F5F2EC);
+  font-family: 'Playfair Display', Cambria, Georgia, serif;
+  font-size: 15px;
+  padding: 3px 8px;
+  width: 260px;
+  color: var(--ink, #1A1F2E);
+}
+
+.blank-input:focus {
+  outline: none;
+  border-color: var(--teal, #1A5C5C);
+}
+
+.wide-input {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.check-btn {
+  background: var(--slate);
+  color: var(--white, #FFFFFF);
+  border: none;
+  border-radius: 6px;
+  padding: 9px 22px;
+  font-family: 'Inter', Arial, sans-serif;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background .15s;
+}
+
+.check-btn:hover {
+  background: var(--ink, #1A1F2E);
+}
+
+.feedback {
+  margin-top: 12px;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 14px;
+  border-radius: 6px;
+  padding: 10px 14px;
+  display: none;
+}
+
+.feedback.show {
+  display: block;
+}
+
+.feedback.good {
+  background: var(--teal-pale);
+  color: var(--teal, #1A5C5C);
+}
+
+.feedback.bad {
+  background: var(--amber-pale);
+  color: var(--amber-deep);
+}
+
+textarea.response-box {
+  width: 100%;
+  min-height: 110px;
+  border-radius: 8px;
+  border: 2px solid var(--paper-line, #E2DCCF);
+  padding: 12px 14px;
+  font-family: 'Playfair Display', Cambria, Georgia, serif;
+  font-size: 15px;
+  resize: vertical;
+  background: var(--white, #FFFFFF);
+  color: var(--ink, #1A1F2E);
+  line-height: 1.65;
+}
+
+textarea.response-box:focus {
+  outline: none;
+  border-color: var(--teal, #1A5C5C);
+}
+
+.word-count {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 12px;
+  color: var(--concrete);
+  margin-top: 5px;
+  text-align: right;
+}
+
+/* ACTIVATE BOX */
+.activate-box {
+  background: var(--ink, #1A1F2E);
+  border-radius: 10px;
+  padding: 26px 30px;
+  margin-bottom: 20px;
+  border-bottom: 4px solid var(--amber, #7A4A10);
+}
+
+.activate-box h3 {
+  font-family: 'Playfair Display', Cambria, Georgia, serif;
+  font-size: 20px;
+  color: var(--amber, #7A4A10);
+  margin: 0 0 12px;
+}
+
+.activate-box p {
+  color: #A8B8C8;
+  margin: 0 0 10px;
+  font-size: 15.5px;
+}
+
+/* EXPLORE */
+.explore-card {
+  background: #F2EBF8;
+  border: 1px solid #D0B0E8;
+  border-radius: 10px;
+  padding: 22px 26px;
+  margin-bottom: 18px;
+}
+
+.explore-card h3 {
+  font-family: 'Playfair Display', Cambria, Georgia, serif;
+  font-size: 17px;
+  color: #5C3070;
+  margin: 0 0 10px;
+}
+
+.explore-tag {
+  display: inline-block;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  background: #5C3070;
+  color: var(--white, #FFFFFF);
+  border-radius: 4px;
+  padding: 3px 9px;
+  margin-bottom: 10px;
+}
+
+.explore-card ul {
+  padding-left: 20px;
+  margin: 10px 0 0;
+  font-size: 15px;
+}
+
+.explore-card li {
+  margin-bottom: 7px;
+}
+
+/* ANSWER KEY */
+.answer-key {
+  background: var(--white, #FFFFFF);
+  border-radius: 10px;
+  padding: 26px 30px;
+  margin-top: 48px;
+  border: 2px solid var(--amber-deep);
+  box-shadow: 0 4px 16px rgba(26, 35, 50, .10);
+}
+
+.ak-title {
+  font-family: 'Playfair Display', Cambria, Georgia, serif;
+  font-size: 22px;
+  color: var(--ink, #1A1F2E);
+  margin: 0 0 6px;
+}
+
+.ak-sub {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 13.5px;
+  color: var(--concrete);
+  margin: 0 0 20px;
+  font-style: italic;
+}
+
+.ak-section {
+  margin-bottom: 20px;
+}
+
+.ak-section h4 {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--amber-deep);
+  margin: 0 0 10px;
+  border-bottom: 1px solid var(--paper-line, #E2DCCF);
+  padding-bottom: 6px;
+}
+
+.ak-item {
+  display: grid;
+  grid-template-columns: 28px 1fr 1fr;
+  gap: 8px;
+  padding: 8px 4px;
+  border-bottom: 1px solid var(--paper-line, #E2DCCF);
+  font-size: 14px;
+}
+
+.ak-item:last-child {
+  border-bottom: none;
+}
+
+.an {
+  font-family: 'Inter', Arial, sans-serif;
+  font-weight: bold;
+  color: var(--amber-deep);
+}
+
+.av {
+  font-weight: bold;
+  color: var(--teal, #1A5C5C);
+}
+
+.anote {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 13px;
+  color: var(--concrete);
+  font-style: italic;
+}
+
+/* INLINE ANSWER PANELS */
+.ak-inline {
+  margin-top: 12px;
+}
+
+.ak-toggle {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 13.5px;
+  font-weight: bold;
+  color: #a46807;
+  background: transparent;
+  border: 1.5px solid #a46807;
+  border-radius: 6px;
+  padding: 9px 16px;
+  cursor: pointer;
+  min-height: 40px;
+}
+
+.ak-toggle:hover {
+  background: #a46807;
+  color: var(--white, #FFFFFF);
+}
+
+.ak-panel {
+  margin-top: 10px;
+  background: var(--white, #FFFFFF);
+  border: 1.5px solid #a46807;
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+
+.ak-panel .ak-item {
+  font-size: 14px;
+}
+
+table.ref-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 14px;
+}
+
+table.ref-table th {
+  background: var(--ink, #1A1F2E);
+  color: var(--white, #FFFFFF);
+  padding: 10px 14px;
+  text-align: left;
+  font-size: 13px;
+}
+
+table.ref-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--paper-line, #E2DCCF);
+  vertical-align: top;
+}
+
+table.ref-table tr:nth-child(even) td {
+  background: var(--paper, #F5F2EC);
+}
+
+.wrapup {
+  background: var(--ink, #1A1F2E);
+  color: var(--white, #FFFFFF);
+  border-radius: 10px;
+  padding: 26px 30px;
+  margin-top: 40px;
+  border-bottom: 4px solid var(--amber, #7A4A10);
+}
+
+.wrapup h3 {
+  font-family: 'Playfair Display', Cambria, Georgia, serif;
+  color: var(--amber, #7A4A10);
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+
+.wrapup ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.wrapup li {
+  margin-bottom: 7px;
+  font-size: 15px;
+  color: #A8B8C8;
+}
+
+@media(max-width:600px) {
+  h1.title {
+    font-size: 24px;
+  }
+
+  .vocab-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .toc ol {
+    columns: 1;
+  }
+
+  .ak-item {
+    grid-template-columns: 28px 1fr;
+  }
+
+  .ak-item .anote {
+    grid-column: 2;
+  }
+}
+
+/* ============================================================
+   SITE FRAME (added): fixed top nav + progress bar, slide-out
+   contents panel with creator branding, sticky section headers,
+   responsive & overflow fixes, footer, speaking/listening cards
+   ============================================================ */
+:root {
+  --navh: 52px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
+  padding-top: calc(var(--navh) + 4px);
+}
+
+[id] {
+  scroll-margin-top: calc(var(--navh) + 20px);
+}
+
+img,
+svg,
+table {
+  max-width: 100%;
+}
+
+.wrap p,
+.wrap li,
+.wrap td,
+.wrap th,
+.wrap h1,
+.wrap h2,
+.wrap h3 {
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.debate-band {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* Progress bar: fixed, always visible below the nav */
+.progress-track {
+  position: fixed;
+  top: var(--navh);
+  left: 0;
+  right: 0;
+  height: 4px;
+  z-index: 120;
+}
+
+/* Top navigation bar */
+.nav-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--navh);
+  background: var(--slate);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+  z-index: 130;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, .20);
+}
+
+.nav-btn {
+  min-width: 44px;
+  min-height: 44px;
+  background: transparent;
+  border: none;
+  color: #FFFFFF;
+  font-size: 20px;
+  cursor: pointer;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', Arial, sans-serif;
+  transition: background .15s;
+}
+
+.nav-btn:hover {
+  background: rgba(255, 255, 255, .14);
+}
+
+.nav-top {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .03em;
+  white-space: nowrap;
+  padding: 0 10px;
+}
+
+.nav-brand {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.nav-brand-week {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 10.5px;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  opacity: .75;
+}
+
+.nav-brand-title {
+  font-family: 'Playfair Display', Cambria, Georgia, serif;
+  font-size: 15px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Slide-out contents panel */
+.nav-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, .45);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .25s;
+  z-index: 135;
+}
+
+.nav-overlay.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.nav-panel {
+  position: fixed;
+  top: var(--navh);
+  left: 0;
+  right: 0;
+  bottom: auto;
+  width: auto;
+  background: #FFFFFF;
+  z-index: 140;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height .3s ease;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, .22);
+}
+
+.nav-panel.open {
+  max-height: 86vh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.nav-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px 8px 20px;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--concrete);
+  border-bottom: 1px solid var(--paper-line, #E2DCCF);
+}
+
+.nav-panel-head .nav-btn {
+  color: var(--ink, #1A1F2E);
+  font-size: 16px;
+}
+
+.nav-panel-links {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px 8px;
+}
+
+.nav-panel-links a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--ink, #1A1F2E);
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.nav-panel-links a:hover {
+  background: var(--paper, #F5F2EC);
+  color: #a46807;
+}
+
+/* Branding zone: visually separated from navigation */
+.nav-panel-brand {
+  border-top: 2px solid var(--paper-line, #E2DCCF);
+  background: var(--paper, #F5F2EC);
+  padding: 16px 20px 18px;
+}
+
+.nav-panel-brand .brand-name {
+  font-family: 'Playfair Display', Cambria, Georgia, serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink, #1A1F2E);
+  margin-bottom: 4px;
+}
+
+.nav-panel-brand .brand-line {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 12.5px;
+  color: var(--concrete);
+  margin-bottom: 10px;
+  line-height: 1.55;
+}
+
+.nav-panel-brand a {
+  display: flex;
+  align-items: center;
+  min-height: 40px;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 13px;
+  color: #a46807;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav-panel-brand a:hover {
+  text-decoration: underline;
+}
+
+.nav-panel-brand .brand-copy {
+  margin-top: 10px;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 11.5px;
+  color: var(--concrete);
+}
+
+/* Sticky section headers: current section title stays visible */
+.tab-header {
+  position: sticky;
+  top: calc(var(--navh) + 4px);
+  z-index: 60;
+  background: var(--paper, #F5F2EC);
+  padding: 10px 0 8px;
+}
+
+/* Scrollable table wrapper with mobile hint */
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  max-width: 100%;
+}
+
+.table-scroll table {
+  max-width: none;
+}
+
+.table-scroll.has-overflow {
+  background: linear-gradient(to left, rgba(0, 0, 0, .12), rgba(0, 0, 0, 0) 26px) right center / 26px 100% no-repeat;
+}
+
+.table-scroll.has-overflow::before {
+  content: 'scroll \2192';
+  display: block;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  color: var(--concrete);
+  text-align: right;
+  padding: 0 6px 4px;
+}
+
+/* Speaking & Listening sections */
+.tb-speak {
+  background: var(--teal, #1A5C5C);
+  color: #FFFFFF;
+}
+
+.tb-listen {
+  background: #a46807;
+  color: #FFFFFF;
+}
+
+.section-intro {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 14.5px;
+  color: var(--concrete);
+  margin: 0 0 18px;
+  line-height: 1.65;
+}
+
+.speak-card {
+  background: #FFFFFF;
+  border-radius: 10px;
+  padding: 22px 26px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, .07);
+  border-left: 4px solid var(--teal, #1A5C5C);
+}
+
+.speak-type {
+  display: inline-block;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--teal, #1A5C5C);
+  margin-bottom: 8px;
+}
+
+.speak-card h3 {
+  font-family: 'Playfair Display', Cambria, Georgia, serif;
+  font-size: 18px;
+  margin: 0 0 10px;
+  color: var(--ink, #1A1F2E);
+}
+
+.speak-card p {
+  margin: 0 0 10px;
+}
+
+.speak-card ul {
+  margin: 0 0 10px 20px;
+  padding: 0;
+}
+
+.speak-card li {
+  margin-bottom: 6px;
+}
+
+.speak-how {
+  background: var(--paper, #F5F2EC);
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 13.5px;
+  line-height: 1.65;
+  margin-top: 12px;
+}
+
+.media-card {
+  background: #FFFFFF;
+  border-radius: 10px;
+  padding: 22px 26px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, .07);
+  border-left: 4px solid #a46807;
+}
+
+.media-head {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.media-head h3 {
+  font-family: 'Playfair Display', Cambria, Georgia, serif;
+  font-size: 18px;
+  margin: 0;
+  color: var(--ink, #1A1F2E);
+}
+
+.media-platform {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: #a46807;
+}
+
+.media-card p {
+  margin: 0 0 10px;
+}
+
+.media-task {
+  border-left: 3px solid #a46807;
+  background: var(--paper, #F5F2EC);
+  padding: 10px 14px;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 13.5px;
+  line-height: 1.65;
+  margin-top: 10px;
+  border-radius: 0 8px 8px 0;
+}
+
+.tip-box {
+  border: 2px dashed var(--teal, #1A5C5C);
+  border-radius: 10px;
+  padding: 18px 22px;
+  background: #FFFFFF;
+  margin-top: 6px;
+}
+
+.tip-box h3 {
+  font-family: 'Playfair Display', Cambria, Georgia, serif;
+  font-size: 16px;
+  margin: 0 0 10px;
+  color: var(--teal, #1A5C5C);
+}
+
+.tip-box ul {
+  margin: 0 0 0 20px;
+  padding: 0;
+}
+
+.tip-box li {
+  margin-bottom: 6px;
+  font-size: 14.5px;
+}
+
+/* Footer */
+.site-footer {
+  background: var(--slate);
+  color: #FFFFFF;
+  margin-top: 56px;
+  padding: 34px 24px 40px;
+}
+
+.site-footer-inner {
+  max-width: 920px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.footer-copy {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.footer-line {
+  font-family: 'Playfair Display', Cambria, Georgia, serif;
+  font-style: italic;
+  font-size: 14.5px;
+  opacity: .88;
+  margin: 0 0 12px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0 0 10px;
+}
+
+.footer-links a {
+  color: #FFFFFF;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, .4);
+  padding: 8px 2px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.footer-links a:hover {
+  border-bottom-color: #FFFFFF;
+}
+
+.footer-dot {
+  opacity: .5;
+}
+
+.footer-note {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 12.5px;
+  opacity: .72;
+  margin: 0;
+}
+
+/* Mobile refinements (375px-safe) */
+@media(max-width:600px) {
+  .masthead {
+    padding: 34px 20px 28px;
+  }
+
+  .grammar-box,
+  .card {
+    padding: 20px 18px;
+  }
+
+  .oped-body {
+    padding: 20px 18px;
+  }
+
+  .speak-card,
+  .media-card {
+    padding: 18px 16px;
+  }
+
+  .check-btn,
+  .reveal-btn,
+  .rev-btn,
+  .poll-opt {
+    min-height: 44px;
+  }
+
+  .vs-table {
+    grid-template-columns: 1fr;
+  }
+
+  .vs-divider {
+    display: none;
+  }
+
+  table.rule-table {
+    font-size: 13.5px;
+  }
+
+  .nav-top {
+    font-size: 12px;
+  }
+
+  .site-footer {
+    padding: 28px 18px 34px;
+  }
+}
+
+
+
+/* ══════════════════════════════════════════════════════
+   SHARED COMPANION SYSTEM — Mascot, Sound, Pagination, TTS
+   Built once, applied identically across all self-study units.
+   ══════════════════════════════════════════════════════ */
+
+/* ---- Pagination ---- */
+.tab-section {
+  display: none;
+}
+
+.tab-section.page-active {
+  display: block;
+  animation: pageIn .45s cubic-bezier(.22, .9, .32, 1);
+}
+
+@keyframes pageIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.pager-btn,
+.step-dot {
+  transition: background .2s ease, transform .15s ease, opacity .2s ease;
+}
+
+.pager-btn:active {
+  transform: scale(.96);
+}
+
+.pager-bar {
+  position: sticky;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 400;
+  background: var(--white, #FFFFFF);
+  border-top: 1px solid var(--paper-line, #E2DCCF);
+  box-shadow: 0 -4px 18px rgba(15, 28, 51, 0.10);
+  margin: 40px -24px 0;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pager-btn {
+  background: var(--navy, #0F1C33);
+  color: var(--paper, #F5F2EC);
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  font-family: 'Inter', Calibri, sans-serif;
+  white-space: nowrap;
+}
+
+.pager-btn.secondary {
+  background: var(--paper, #F5F2EC);
+  color: var(--ink, #1A1F2E);
+  border: 1px solid var(--paper-line, #E2DCCF);
+}
+
+.pager-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.pager-btn:not(:disabled):hover {
+  background: var(--gold-deep, #A87A20);
+}
+
+.pager-btn.secondary:not(:disabled):hover {
+  background: var(--paper-line, #E2DCCF);
+  color: var(--ink, #1A1F2E);
+}
+
+.pager-status {
+  text-align: center;
+  font-size: 13px;
+  color: var(--ink-soft, #4A5268);
+  flex: 1;
+}
+
+.pager-status strong {
+  color: var(--ink, #1A1F2E);
+}
+
+.pager-status .pager-section-name {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--navy-mid, #1E2E4A);
+  font-family: 'Playfair Display', Georgia, serif;
+  margin-top: 2px;
+}
+
+.step-rail {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  padding: 10px 24px 0;
+  margin: 0 -24px;
+  scrollbar-width: thin;
+}
+
+.step-dot {
+  flex: 1 0 14px;
+  min-width: 14px;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--paper-line, #E2DCCF);
+  cursor: pointer;
+  transition: background .15s;
+}
+
+.step-dot.done {
+  background: var(--sage, #2E5230);
+}
+
+.step-dot.active {
+  background: var(--gold-deep, #A87A20);
+}
+
+@media (max-width: 600px) {
+  .pager-bar {
+    margin: 28px -16px 0;
+    padding: 10px 14px;
+    flex-wrap: wrap;
+  }
+
+  .pager-status {
+    order: 3;
+    flex-basis: 100%;
+  }
+
+  .pager-btn {
+    flex: 1;
+    padding: 10px 10px;
+    font-size: 13px;
+  }
+}
+
+/* ---- Mascot widget ---- */
+#mascotWidget {
+  position: fixed;
+  right: 18px;
+  bottom: max(18px, env(safe-area-inset-bottom) + 10px);
+  z-index: 1600;
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  font-family: 'Inter', Calibri, sans-serif;
+  touch-action: manipulation;
+}
+
+#mascotWidget.hide-mascot .mascot-avatar-btn {
+  opacity: 0.35;
+}
+
+.mascot-bubble {
+  max-width: 260px;
+  background: var(--white, #FFFFFF);
+  border-radius: 14px 14px 4px 14px;
+  box-shadow: 0 8px 28px rgba(15, 28, 51, 0.22);
+  padding: 12px 15px;
+  font-size: 13.5px;
+  color: var(--ink, #1A1F2E);
+  line-height: 1.5;
+  display: none;
+  position: relative;
+  margin-bottom: 4px;
+}
+
+.mascot-bubble.show {
+  display: block;
+  animation: bubbleIn .3s cubic-bezier(.22, .9, .32, 1);
+}
+
+@keyframes bubbleIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.mascot-bubble .mb-name {
+  font-weight: 700;
+  color: var(--gold-deep, #A87A20);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.mascot-bubble .mb-close {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  border: none;
+  background: none;
+  color: var(--ink-soft, #4A5268);
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.mascot-avatar-btn {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 3px solid var(--gold, #C8993A);
+  overflow: hidden;
+  cursor: pointer;
+  padding: 0;
+  background: var(--white, #FFFFFF);
+  box-shadow: 0 6px 18px rgba(15, 28, 51, 0.25);
+  flex-shrink: 0;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  position: relative;
+  z-index: 2;
+}
+
+.mascot-avatar-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.mascot-mute-btn {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--navy, #0F1C33);
+  color: var(--paper, #F5F2EC);
+  border: 2px solid var(--white, #FFFFFF);
+  font-size: 11px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  z-index: 3;
+}
+
+.mascot-avatar-wrap {
+  position: relative;
+}
+
+@media (max-width: 600px) {
+  #mascotWidget {
+    right: 10px;
+    bottom: calc(74px + env(safe-area-inset-bottom));
+  }
+
+  .mascot-bubble {
+    max-width: 200px;
+    font-size: 13px;
+  }
+
+  .mascot-avatar-btn {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+/* ---- TTS buttons ---- */
+.tts-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--teal-soft, #E4F3F3);
+  color: var(--teal, #1A5C5C);
+  border: 1px solid rgba(26, 92, 92, 0.3);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'Inter', Calibri, sans-serif;
+  margin: 8px 0;
+}
+
+.tts-btn:hover {
+  background: var(--teal, #1A5C5C);
+  color: var(--white, #FFFFFF);
+}
+
+.tts-btn.speaking {
+  background: var(--gold-deep, #A87A20);
+  color: var(--white, #FFFFFF);
+  border-color: var(--gold-deep, #A87A20);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* ---- Enriched vocab card ---- */
+.vocab-card2 {
+  background: var(--white, #FFFFFF);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 10px rgba(15, 28, 51, 0.07);
+  border-left: 4px solid var(--rose, #7A2A4A);
+}
+
+.vocab-card2 .vc-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.vocab-card2 .vc-word {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 18px;
+  color: var(--navy-mid, #1E2E4A);
+  font-weight: 700;
+}
+
+.vocab-card2 .vc-pos {
+  font-size: 11.5px;
+  font-style: italic;
+  color: var(--white, #FFFFFF);
+  background: var(--rose, #7A2A4A);
+  border-radius: 4px;
+  padding: 1px 8px;
+}
+
+.vocab-card2 .vc-ipa {
+  font-size: 13.5px;
+  color: var(--ink-soft, #4A5268);
+  font-family: 'Inter', monospace;
+}
+
+.vocab-card2 .vc-mean {
+  font-size: 14.5px;
+  margin: 6px 0;
+}
+
+.vocab-card2 .vc-fam {
+  font-size: 12.5px;
+  color: var(--teal, #1A5C5C);
+  margin: 4px 0;
+}
+
+.vocab-card2 .vc-colloc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.vocab-card2 .vc-colloc span {
+  background: var(--rose-soft, #F5E8EE);
+  color: var(--rose, #7A2A4A);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 12px;
+}
+
+/* ---- Memory match game ---- */
+.memory-wrap {
+  margin: 16px 0;
+}
+
+.memory-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.memory-tile {
+  aspect-ratio: 1.1;
+  background: var(--navy, #0F1C33);
+  color: var(--paper, #F5F2EC);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 12.5px;
+  line-height: 1.25;
+  padding: 8px 6px;
+  cursor: pointer;
+  font-weight: 600;
+  user-select: none;
+  transition: transform .18s ease, background .18s ease;
+}
+
+.memory-tile:active {
+  transform: scale(.94);
+}
+
+.memory-tile[data-state="hidden"] {
+  font-size: 30px;
+}
+
+.memory-tile.flip,
+.memory-tile.matched {
+  font-size: 12.5px;
+  animation: tileFlip .3s ease;
+}
+
+@keyframes tileFlip {
+  from {
+    transform: rotateY(90deg);
+  }
+
+  to {
+    transform: rotateY(0deg);
+  }
+}
+
+.memory-tile.flip {
+  background: var(--gold-light, #F0DCA0);
+  color: var(--ink, #1A1F2E);
+}
+
+.memory-tile.matched {
+  background: var(--sage-soft, #E8F0E8);
+  color: var(--sage, #2E5230);
+  cursor: default;
+}
+
+.memory-status {
+  font-size: 13px;
+  color: var(--ink-soft, #4A5268);
+  margin-top: 8px;
+}
+
+@media (max-width: 600px) {
+  .memory-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ---- AVA icons ---- */
+.ava-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: var(--gold-light, #F0DCA0);
+  color: var(--amber, #7A4A10);
+  font-size: 15px;
+  margin-right: 8px;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+/* ---- Mobile touch reliability ---- */
+.tf-btn,
+.mc-opt,
+.match-item,
+.memory-tile,
+.chip,
+.tts-btn,
+.pager-btn,
+.step-dot,
+.check-btn,
+.reveal-btn,
+.vp-toggle,
+.toc a,
+.nav-panel-list a {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(201, 162, 39, 0.25);
+}
+
+.memory-tile {
+  min-height: 44px;
+}
+
+/* ---- Reveal buttons (native "Reveal a hint" + listening-exercise model answers) ---- */
+.reveal-btn { display: inline-block; background: none; border: 1px solid var(--gold-deep, #A87A20); color: var(--gold-deep, #A87A20); border-radius: 5px; padding: 5px 12px; font-size: 13px; cursor: pointer; margin-top: 6px; font-family: 'Inter', Arial, sans-serif; }
+.reveal-btn:hover { background: var(--gold-deep, #A87A20); color: var(--white, #FFFFFF); }
+
+/* ---- Wrong-answer inline correction tags (gap-fill exercises) ---- */
+.answer-reveal {
+  display: inline-block;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #9E3A5E;
+  background: #F5E8EE;
+  border-radius: 5px;
+  padding: 2px 7px;
+  margin-left: 5px;
+}
+
+
+
+
+
+
+
+
+
+/* ---- Branching "choose what happens next" scenario game ---- */
+.branch-game {
+  background: var(--white, #FFFFFF);
+  border-radius: 12px;
+  padding: 20px 22px;
+  box-shadow: 0 2px 12px rgba(15, 28, 51, 0.08);
+  margin: 18px 0;
+}
+
+.branch-node {
+  display: none;
+}
+
+.branch-node.active {
+  display: block;
+  animation: pageIn .35s ease;
+}
+
+.branch-text {
+  font-size: 15px;
+  margin-bottom: 14px;
+  line-height: 1.6;
+}
+
+.branch-choices {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.branch-choice {
+  text-align: left;
+  background: var(--paper, #F5F2EC);
+  border: 2px solid var(--paper-line, #E2DCCF);
+  border-radius: 8px;
+  padding: 11px 14px;
+  font-size: 14.5px;
+  cursor: pointer;
+  font-family: 'Inter', Calibri, sans-serif;
+  touch-action: manipulation;
+}
+
+.branch-choice:hover,
+.branch-choice:active {
+  border-color: var(--gold-deep, #A87A20);
+  background: var(--gold-light, #F0DCA0);
+}
+
+.branch-outcome {
+  font-size: 13.5px;
+  color: var(--teal, #1A5C5C);
+  margin-top: 4px;
+  padding: 12px 14px;
+  background: var(--teal-soft, #E4F3F3);
+  border-radius: 8px;
+  line-height: 1.5;
+}
+
+.branch-restart {
+  margin-top: 14px;
+  background: none;
+  border: 1px solid var(--gold-deep, #A87A20);
+  color: var(--gold-deep, #A87A20);
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 13px;
+  cursor: pointer;
+  font-family: 'Inter', Calibri, sans-serif;
+}
+
+.branch-restart:hover {
+  background: var(--gold-deep, #A87A20);
+  color: var(--white, #FFFFFF);
+}
+
+/* ---- New in-page listening exercises (TTS + hidden transcript) ---- */
+.listen-ex-card {
+  background: var(--white, #FFFFFF);
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 12px rgba(15, 28, 51, 0.08);
+  border-left: 4px solid var(--teal, #1A5C5C);
+}
+
+.listen-ex-meta {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--teal, #1A5C5C);
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.listen-ex-card h4 {
+  margin: 0 0 10px;
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.listen-ex-task {
+  margin: 12px 0;
+}
+
+.listen-ex-transcript-btn {
+  background: none;
+  border: 1px solid var(--ink-soft, #4A5268);
+  color: var(--ink-soft, #4A5268);
+  border-radius: 5px;
+  padding: 5px 12px;
+  font-size: 12px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-family: 'Inter', Calibri, sans-serif;
+  touch-action: manipulation;
+}
+
+.listen-ex-transcript-btn:hover {
+  background: var(--ink-soft, #4A5268);
+  color: var(--white, #FFFFFF);
+}
+
+.listen-ex-transcript {
+  display: none;
+  margin-top: 10px;
+  padding: 12px 16px;
+  background: var(--paper, #F5F2EC);
+  border-left: 3px solid var(--ink-soft, #4A5268);
+  border-radius: 0 8px 8px 0;
+  font-size: 13.5px;
+  color: var(--ink-soft, #4A5268);
+  line-height: 1.6;
+  font-style: italic;
+}
+
+.listen-ex-transcript.open {
+  display: block;
+}
+
+.listen-ex-card .mc-opt {
+  margin-bottom: 6px;
+}
+
+/* ============================================================
+   SHARED LESSON DESIGN: the same in all 50 lessons.
+   --accent is the colour of this grade, as on the homepage.
+   ============================================================ */
+:root{--accent:#A83060;--accent-soft:#F9EEF3;--navh:52px;--paper:#F7F3E8;--paper-line:#E3DCC8;--ink:#28344A;--ink-soft:#4A5775;--white:#FFFFFF;}
+body{margin:0;padding-top:calc(var(--navh) + 4px);overflow-x:hidden;background-color:var(--paper);background-image:repeating-linear-gradient(transparent,transparent 35px,var(--paper-line) 35px,var(--paper-line) 36px);color:var(--ink);font-family:'Inter',Calibri,Arial,sans-serif;}
+.wrap{max-width:920px;margin:0 auto;padding:0 24px 40px;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{word-break:normal;overflow-wrap:break-word;}
+
+/* Top bar and menu */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--accent);color:#FFFFFF;display:flex;align-items:center;justify-content:flex-start;gap:6px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);border:0;}
+.nav-btn{min-width:44px;min-height:44px;width:auto;height:auto;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;text-decoration:none;padding:0;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top,.nav-home{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;gap:5px;}
+.nav-home > span:first-child{font-size:20px;line-height:1;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;text-align:left;padding:0;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.85;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:125;display:block;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:var(--navh);left:0;right:0;bottom:auto;width:auto;background:#FFFFFF;z-index:140;max-height:0;overflow:hidden;visibility:hidden;transform:none;padding:0;margin:0;transition:max-height .3s ease,visibility .3s;display:flex;flex-direction:column;box-shadow:0 12px 30px rgba(0,0,0,.18);}
+.nav-panel.open{padding:0;max-height:86vh;overflow-y:auto;visibility:visible;-webkit-overflow-scrolling:touch;}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--paper-line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--accent-soft);color:var(--accent);}
+.nav-panel-brand{border-top:2px solid var(--paper-line);background:var(--paper);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--accent);text-decoration:none;font-weight:600;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--ink-soft);}
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;background:var(--paper-line);z-index:120;}
+.progress-fill{height:100%;width:0;background:#E8B84B;transition:width .2s ease;}
+
+/* Lesson header */
+.masthead{background:var(--accent);color:#FFFFFF;margin:0;padding:38px 24px 40px;position:relative;overflow:hidden;border:0;}
+.masthead::before{content:none;}
+.masthead::after{content:"";position:absolute;left:auto;bottom:auto;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:#FFFFFF;opacity:.10;}
+.masthead-inner{max-width:872px;margin:0 auto;padding:0;position:relative;z-index:1;}
+.masthead .eyebrow{font-family:'Playfair Display',Georgia,serif;font-size:14px;font-weight:400;letter-spacing:.12em;text-transform:uppercase;color:#FFE3A3;margin:0 0 10px;}
+.masthead h1.title{font-family:'Playfair Display',Georgia,serif;font-size:36px;font-weight:700;line-height:1.2;margin:0 0 14px;max-width:700px;color:#FFFFFF;}
+.masthead h1.title em{color:inherit;}
+.masthead-desc{font-family:'Inter',Calibri,Arial,sans-serif;font-size:16px;line-height:1.6;color:#FFFFFF;opacity:.94;margin:0 0 8px;max-width:760px;}
+.masthead-meta{display:flex;gap:8px 24px;flex-wrap:wrap;font-family:'Inter',Calibri,Arial,sans-serif;font-size:14px;color:rgba(255,255,255,.88);margin-top:16px;}
+.masthead-meta span{font-weight:700;color:#FFFFFF;}
+
+/* Contents list */
+.toc{background:#FFFFFF;border:0;border-radius:10px;margin:-18px 0 0;padding:20px 26px;box-shadow:0 4px 16px rgba(40,52,74,.12);position:relative;z-index:2;}
+.toc h2{font-family:'Playfair Display',Georgia,serif;font-size:16px;font-weight:700;margin:0 0 10px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.06em;}
+.toc ol{margin:0;padding-left:4px;columns:2;column-gap:30px;font-family:'Inter',Calibri,Arial,sans-serif;font-size:14px;list-style:none;counter-reset:none;}
+.toc li{margin-bottom:6px;break-inside:avoid;}
+.toc li::before{content:none;}
+.toc a{color:var(--accent);text-decoration:none;font-weight:700;border:0;}
+.toc a:hover{text-decoration:underline;}
+
+/* Section headings */
+.tab-section{margin-top:34px;}
+.tab-header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:4px;position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--paper);padding:10px 0 8px;border:0;}
+.wrap .tab-section .tab-header .tab-num,.wrap .tab-section .tab-header .tab-badge{font-family:'Playfair Display',Georgia,serif;font-size:14px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:#FFFFFF;background:var(--accent);border:0;border-radius:6px;padding:6px 14px;white-space:nowrap;}
+h2.tab-title{font-family:'Playfair Display',Georgia,serif;font-size:24px;font-weight:700;line-height:1.3;margin:0;color:var(--ink);}
+.tab-rule{border:none;border-top:2px solid var(--paper-line);margin:14px 0 22px;}
+.exercise .exercise-label,.exercise .ex-label,.exercise .ex-lbl,.exercise .ex-tag{display:inline-block;font-family:'Inter',Calibri,Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#FFFFFF;background:var(--accent);border-radius:5px;padding:3px 10px;margin-bottom:10px;}
+
+/* Buttons */
+.check-btn,.chk-btn{background:#E8B84B;color:#28344A;border:none;border-radius:6px;padding:10px 20px;font-family:'Inter',Calibri,sans-serif;font-weight:700;font-size:14px;cursor:pointer;margin-top:8px;}
+.check-btn:hover,.chk-btn:hover{background:#D9A63A;color:#28344A;}
+.pager-bar{z-index:100;}
+.pager-btn{background:var(--accent);color:#FFFFFF;}
+.pager-btn:not(:disabled):hover{background:var(--accent);opacity:.88;}
+.step-dot.active{background:#C99423;}
+.step-dot.done{background:var(--accent);}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #E8B84B;outline-offset:2px;}
+
+/* Quick explanation box */
+.quick-note{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:0 10px 10px 0;padding:16px 20px;margin:16px 0 18px;font-family:'Inter',Calibri,Arial,sans-serif;}
+.quick-note p{margin:0;font-size:15px;line-height:1.7;color:var(--ink);}
+.quick-note p.quick-note-title{font-weight:700;color:var(--accent);margin-bottom:6px;}
+
+/* Error clinic: no colour clue before the answer is opened */
+.exercise .error-row{border-color:#B9B2A0;}
+.exercise .error-row .error-icon{color:#8A8370;}
+.exercise .error-row.wrong:has(.error-explain.show){border-color:#B14B34;}
+.exercise .error-row.right:has(.error-explain.show){border-color:#1F3A2E;}
+
+/* Guide: stays above the Back and Next buttons */
+#mascotWidget{z-index:115;bottom:calc(92px + env(safe-area-inset-bottom));pointer-events:none;}
+#mascotWidget > *{pointer-events:auto;}
+
+/* Links to the other lessons */
+.lesson-nav{max-width:872px;margin:24px auto 0;padding:0 24px;display:grid;grid-template-columns:1fr auto 1fr;gap:14px;font-family:'Inter',Calibri,Arial,sans-serif;}
+.lesson-link{display:block;background:#FFFFFF;border:1px solid var(--paper-line);border-radius:10px;padding:14px 18px;color:var(--ink);text-decoration:none;font-size:13.5px;line-height:1.5;}
+.lesson-link:hover{border-color:var(--accent);}
+.lesson-link span{display:block;font-weight:700;color:var(--accent);}
+.lesson-link strong{display:block;font-size:14.5px;}
+.lesson-next{text-align:right;}
+.lesson-home{text-align:center;}
+.lesson-link.is-empty{visibility:hidden;}
+
+/* Footer */
+.site-footer{background:var(--accent);color:#FFFFFF;margin-top:40px;padding:34px 24px 40px;text-align:center;border:0;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.site-footer p{color:#FFFFFF;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.9;margin:0;}
+
+@media(max-width:600px){
+  .wrap{padding-left:18px;padding-right:18px;}
+  .masthead{padding:30px 20px 38px;}
+  .masthead h1.title{font-size:26px;}
+  .masthead-meta{flex-direction:column;}
+  .toc{padding:18px 18px;}
+  .toc ol{columns:1;}
+  .nav-home-text{display:none;}
+  .nav-bar{padding:0 6px;gap:2px;}
+  .nav-top{padding:0 6px;}
+  h2.tab-title{font-size:20px;}
+  .tab-header{gap:8px;}
+  .pager-bar{margin-left:-18px;margin-right:-18px;}
+  .step-rail{margin-left:0;margin-right:0;padding-left:0;padding-right:0;}
+  .match-grid{grid-template-columns:1fr 1fr;gap:8px;}
+  .match-item{padding:10px;font-size:13.5px;}
+  #mascotWidget{bottom:calc(124px + env(safe-area-inset-bottom));}
+  .lesson-nav{grid-template-columns:1fr;padding:0 18px;}
+  .lesson-link,.lesson-next{text-align:left;}
+  .lesson-link.is-empty{display:none;}
+}
+</style>
+</head>
+<body>
+<script>
+/* Shared answer checking: accepts curly or straight apostrophes, full or short forms,
+   British or American spelling, and ignores capitals and end punctuation. */
+var LessonCheck = (function () {
+  var needsHelp = false;
+  function norm(s, keepCommas) {
+    s = String(s == null ? '' : s).toLowerCase()
+      .replace(/[\u2018\u2019\u02BC\u00B4`]/g, "'").replace(/[\u201C\u201D"]/g, '')
+      .replace(/\u2026/g, '...').replace(/[\u2010-\u2015-]/g, ' ');
+    s = keepCommas ? s.replace(/[.!?;:]/g, ' ').replace(/\s*,\s*/g, ' , ') : s.replace(/[.,!?;:]/g, ' ');
+    s = s.replace(/\s+/g, ' ').trim();
+    if (!/n't (?:i|you|he|she|it|we|they)$/.test(s)) {
+      s = s.replace(/\bcan't\b/g, 'can not').replace(/\bcannot\b/g, 'can not')
+        .replace(/\bwon't\b/g, 'will not').replace(/n't\b/g, ' not');
+    }
+    s = s.replace(/(^|\w)'ve\b/g, '$1 have').replace(/(^|\w)'re\b/g, '$1 are')
+      .replace(/(^|\w)'ll\b/g, '$1 will').replace(/(^|\bi)'m\b/g, '$1 am')
+      .replace(/(^|\b(?:i|you|he|she|it|we|they))'d (?=like\b|rather\b|love\b)/g, '$1 would ')
+      .replace(/(^|\b(?:he|she|it|that|there|what|who|where|when|how))'s (?=got\b|been\b)/g, '$1 has ')
+      .replace(/\b(he|she|it|that|there|what|who|where|when|how)'s\b/g, '$1 is')
+      .replace(/^'s (?=going\b)/, 'is ');
+    return s.replace(/(\w)is(e|ed|es|ing|ation)\b/g, '$1iz$2').replace(/yse(d|s)?\b/g, 'yze$1').replace(/ysing\b/g, 'yzing')
+      .replace(/colour/g, 'color').replace(/(travel|cancel)l(ed|ing|er|ers)\b/g, '$1$2')
+      .replace(/\s+/g, ' ').trim();
+  }
+  function split(answer) {
+    return answer.indexOf('|') > -1 ? answer.split('|') : answer.split(/,(?=\S)/);
+  }
+  function ok(input, answers) {
+    var strict = input.hasAttribute('data-commas'), v = norm(input.value, strict);
+    return v !== '' && answers.some(function (a) { return norm(a, strict) === v; });
+  }
+  /* Answers with several accepted wordings. A short key phrase may sit inside a longer answer. */
+  function text(value, answers) {
+    var v = norm(value), found, longKey = false;
+    if (v === '') return false;
+    found = answers.split('|').some(function (a) {
+      if (/\u2026|\.\.\./.test(a)) {
+        var at = 0;
+        return a.split(/\u2026|\.\.\./).map(function (p) { return norm(p); }).every(function (p) {
+          var i = (' ' + v + ' ').indexOf(' ' + p + ' ', at); at = i + p.length; return i > -1;
+        });
+      }
+      a = norm(a);
+      if (a.split(' ').length > 5) longKey = true;
+      return a === v || (a.indexOf(' ') > 0 && (' ' + v + ' ').indexOf(' ' + a + ' ') > -1);
+    });
+    if (!found && longKey) needsHelp = true;
+    return found;
+  }
+  function first(answer) {
+    var a = split(answer)[0].trim();
+    if (a.split(' ').length > 4) {
+      a = a.charAt(0).toUpperCase() + a.slice(1);
+      a = a.replace(/\bi\b/g, 'I').replace(/\b(harrowfield festival|friday|december)\b/gi, function (m) {
+        return m.replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+      });
+    }
+    return a;
+  }
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest) return;
+    /* Matching games: ignore clicks while a wrong pair is still showing. */
+    var item = e.target.closest('.match-item');
+    if (item && item.parentElement.querySelector('.wrong-flash, .match-item.wrong')) { e.stopPropagation(); e.preventDefault(); }
+    if (e.target.closest('.check-btn, .chk-btn')) needsHelp = false;
+  }, true);
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('.check-btn, .chk-btn');
+    if (!btn || !needsHelp) return;
+    needsHelp = false;
+    var box = btn.closest('.exercise, .ex-block') || btn.parentElement, fb = box.querySelector('.feedback.bad, .fb.bad');
+    if (fb) fb.textContent += ' Your own wording may also be right, so compare it with the answer key.';
+  });
+  /* Keyboard use for the matching games, memory tiles and step dots. */
+  function keys() {
+    document.querySelectorAll('.match-item, .memory-tile, .step-dot').forEach(function (el) {
+      el.setAttribute('role', 'button'); el.tabIndex = 0;
+    });
+  }
+  window.addEventListener('load', keys);
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('.match-item, .memory-tile, .step-dot')) { e.preventDefault(); e.target.click(); }
+  });
+  return { split: split, ok: ok, text: text, first: first, norm: norm };
+})();
+</script>
+
+<!-- SECTION: Top Navigation Bar -->
+<header class="nav-bar" id="navBar">
+  <button class="nav-btn nav-hamburger" id="navHamburger" aria-label="Open contents menu" aria-expanded="false">&#9776;</button>
+  <div class="nav-brand">
+    <span class="nav-brand-week">Grade 9 · Unit 2</span>
+    <span class="nav-brand-title">Unemployment &amp; Formal Writing</span>
+  </div>
+  <a class="nav-btn nav-home" href="../index.html" aria-label="Home: all grades"><span aria-hidden="true">&#8962;</span><span class="nav-home-text">Home</span></a>
+  <button class="nav-btn nav-top" id="navTopBtn" aria-label="Back to top">&#8593; Top</button>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+<aside class="nav-panel" id="navPanel" aria-hidden="true">
+  <div class="nav-panel-head"><span>On this page</span><button class="nav-btn nav-close" id="navClose" aria-label="Close menu">&#10005;</button></div>
+  <nav class="nav-panel-links" id="navPanelLinks"></nav>
+  <!-- Creator & branding section of the menu -->
+  <div class="nav-panel-brand">
+    <div class="brand-name">Bahar Esmaeelzadeh</div>
+    <div class="brand-line">Designed and created for English learners by Bahar Esmaeelzadeh.</div>
+    <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+    <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn &mdash; Bahar Esmaeelzadeh</a>
+    <div class="brand-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</div>
+  </div>
+</aside>
+
+<div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+
+<!-- SECTION: Masthead / Header -->
+<div class="masthead">
+  <div class="masthead-inner">
+    <p class="eyebrow">Grade 9 &middot; Unit 2 &middot; C1</p>
+    <h1 class="title">Unemployment &amp; Eradicating Poverty:<br>The Language of Formal Analysis</h1>
+    <p class="masthead-desc">Global Employment Policy Centre &middot; GEPC &middot; Geneva</p>
+    <div class="masthead-meta">
+      <div>Level: <span>C1</span></div>
+      <div>Grammar: <span>Passive Voice · Get-Passive · Nominalisation</span></div>
+      <div>Theme: <span>Unemployment · Poverty</span></div>
+      <div>Study time: <span>70–80 min</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <!-- SECTION: Table of Contents -->
+  <div class="toc">
+  <h2>&#128218; On this page</h2>
+  <ol>
+    <li><a href="#engage">1. Engage — formal vs. informal</a></li>
+    <li><a href="#ctx1">2. Context: the GEPC policy brief</a></li>
+    <li><a href="#nd1">3. Notice &amp; discover (passive)</a></li>
+    <li><a href="#s1">4. Study: Be-passive review</a></li>
+    <li><a href="#s2">5. Study: Get-passive</a></li>
+    <li><a href="#p1">6. Practice: passives</a></li>
+    <li><a href="#nd2">7. Notice &amp; discover (nominalisation)</a></li>
+    <li><a href="#s3">8. Study: Nominalisation</a></li>
+    <li><a href="#p2">9. Practice: nominalisation</a></li>
+    <li><a href="#vocab">10. Vocabulary: unemployment &amp; poverty</a></li>
+    <li><a href="#vp">11. Practice: vocabulary</a></li>
+    <li><a href="#together">12. Putting it together</a></li>
+    <li><a href="#speaking">13. Speaking practice</a></li>
+    <li><a href="#listening">14. Listening &amp; watching</a></li>
+    <li><a href="#explore">15. Explore on your own</a></li>
+    <li><a href="#ref">16. Quick reference</a></li>
+  </ol>
+</div>
+
+  <!-- SECTION: Formal vs. informal: the same information, differently packaged -->
+  <div class="tab-section" id="engage">
+    <div class="tab-header"><span class="tab-badge tb-engage">ENGAGE</span><h2 class="tab-title">Formal vs. informal: the same information, differently packaged</h2></div>
+    <hr class="tab-rule">
+    <div class="card">
+      <h3>Before you start</h3>
+      <p>Read these two versions of the same information. One is an informal summary. The other is from a formal policy document. They contain the same facts — but they sound completely different.</p>
+      <p><strong>Version A (informal):</strong><br>
+      <em>"They laid off over two million factory workers during the financial crisis. Everyone knows the government cut benefits, and it didn't really help anyone. The recession hit people in poorer regions the hardest — some areas still haven't recovered."</em></p>
+      <p><strong>Version B (formal — from this week's policy brief):</strong><br>
+      <em>"Over two million factory workers <span class="hl-blue">were made redundant</span> during the financial crisis of 2008–09. The <span class="hl-teal">elimination of certain welfare provisions</span> was widely contested. <span class="hl-teal">The disproportionate impact of economic contraction</span> on peripheral regions has been extensively documented."</em></p>
+      <p><strong>This week you will learn the two main tools that produce Version B:</strong> the passive voice (for objectivity, agent-removal, and focus) and nominalisation (converting verbs into nouns to create formal noun phrases).</p>
+    </div>
+    <div class="card">
+      <h3>Colour code for this week</h3>
+      <p><span class="hl-blue">Blue</span> = passive voice (be-passive and get-passive). &nbsp;<span class="hl-teal">Teal</span> = nominalisation. &nbsp;<span class="hl-amber">Amber</span> = unemployment &amp; poverty vocabulary.</p>
+      <p style="font-size:14px;color:var(--concrete);">Read the policy brief for meaning first. Re-read and notice the highlighted language.</p>
+    </div>
+  </div>
+
+  <!-- SECTION: Read first: the GEPC policy brief -->
+  <div class="tab-section" id="ctx1">
+    <div class="tab-header"><span class="tab-badge tb-context">CONTEXT</span><h2 class="tab-title">Read first: the GEPC policy brief</h2></div>
+    <hr class="tab-rule">
+    <div class="card"><p><strong>Before any grammar:</strong> What are the two main arguments in the brief? Where do Reyes and Okoro agree — and where does their framing differ? What policy does the brief ultimately recommend?</p></div>
+
+    <div class="brief">
+      <div class="brief-header">
+        <div class="institute">Global Employment Policy Centre · Policy Brief No. 47</div>
+        <div class="doc-title">Structural Unemployment and the Path to Poverty Eradication:<br>A Comparative Analysis</div>
+        <div class="doc-meta">Authors: Dr. Sofia Reyes (ILO, Geneva) &amp; James Okoro (Community Employment Initiative, Lagos) · Published 2024</div>
+      </div>
+      <div class="brief-body">
+        <p class="brief-section">Executive Summary</p>
+        <p>Structural unemployment <span class="hl-blue">is widely regarded</span> as one of the most persistent barriers to poverty eradication in both developed and developing economies. <span class="hl-teal">The inadequacy of short-term stimulus measures</span> in addressing long-term labour market displacement <span class="hl-blue">has been demonstrated</span> repeatedly in post-crisis contexts. This brief argues that sustained investment in retraining infrastructure and community-based employment programmes represents the most evidence-based pathway to <span class="hl-teal">the reduction of structural unemployment</span>.</p>
+
+        <p class="brief-section">1. The Scale of the Problem</p>
+        <p>Between 2008 and 2023, over forty million workers in OECD countries alone <span class="hl-blue">were displaced</span> by a combination of automation, offshoring, and post-crisis austerity measures. In sub-Saharan Africa, the picture is more complex: formal employment figures are consistently understated because large portions of the workforce remain in the informal sector and <span class="hl-blue">are not captured</span> in standard statistical frameworks.</p>
+        <p><span class="hl-teal">The concentration of unemployment</span> in specific demographic groups — young people, women, and workers in peripheral regions — <span class="hl-blue">has been extensively documented</span>. In the aftermath of the 2020 pandemic, <span class="hl-teal">the rate of long-term unemployment</span> among workers aged over fifty <span class="hl-blue">increased</span> by twenty-three percent across the EU. These workers <span class="hl-blue">are at particular risk of</span> permanent labour market exclusion once employment gaps exceed twenty-four months.</p>
+        <p>It should be noted that many of those who <span class="hl-blue">get laid off</span> during economic downturns do not <span class="hl-blue">get reabsorbed</span> into equivalent employment. Instead, they <span class="hl-blue">are pushed</span> toward precarious, lower-wage positions that do not restore pre-displacement income levels. <span class="hl-teal">The erosion of household income</span> following redundancy <span class="hl-blue">is compounded</span> by <span class="hl-teal">the inadequacy of unemployment benefit systems</span> in most lower-middle-income countries.</p>
+
+        <p class="brief-section">2. Policy Responses — What Has Been Tried</p>
+        <p>Active labour market policies (ALMPs) <span class="hl-blue">were introduced</span> across most OECD economies following the 2008 crisis. However, <span class="hl-teal">the effectiveness of these interventions</span> <span class="hl-blue">was limited</span> by short funding cycles and weak coordination between national and regional authorities. <span class="hl-teal">The transition from manufacturing to service-sector employment</span> <span class="hl-blue">was not adequately supported</span> by retraining infrastructure in most affected regions.</p>
+        <p>In contrast, community-based employment models — such as those piloted in James Okoro's programme in Lagos State — demonstrate that <span class="hl-teal">the integration of skills training with local enterprise support</span> can produce durable employment outcomes at significantly lower cost than centralised programmes. Workers who participate in such initiatives <span class="hl-blue">are not simply placed</span> in jobs: they <span class="hl-blue">are equipped</span> with transferable skills, <span class="hl-blue">are connected</span> to peer networks, and <span class="hl-blue">are supported</span> through the transition period.</p>
+
+        <p class="brief-section">3. Recommendations</p>
+        <p><span class="hl-teal">The elimination of structural unemployment</span> cannot <span class="hl-blue">be achieved</span> through any single policy intervention. It requires coordinated action across education, social protection, and enterprise development. Specifically, we recommend that retraining programmes <span class="hl-blue">be designed</span> with built-in flexibility to respond to sectoral shifts; that community-based models <span class="hl-blue">be scaled</span> using public-private partnerships; and that <span class="hl-teal">the measurement of employment outcomes</span> <span class="hl-blue">be broadened</span> to capture informal sector participation.</p>
+        <p><span class="hl-teal">The eradication of poverty</span> in any meaningful sense requires that employment — not merely <span class="hl-teal">the absence of unemployment</span> — <span class="hl-blue">be treated</span> as the policy target. Good work, fairly rewarded, remains the most reliable mechanism by which individuals <span class="hl-blue">are lifted</span> out of poverty.</p>
+      </div>
+      <div style="padding:0 20px 16px;">
+        <button class="tts-btn" onclick="Companion.speak(&quot;Structural unemployment is widely regarded as one of the most persistent barriers to poverty eradication in both developed and developing economies. The inadequacy of short-term stimulus measures in addressing long-term labour market displacement has been demonstrated repeatedly in post-crisis contexts. This brief argues that sustained investment in retraining infrastructure and community-based employment programmes represents the most evidence-based pathway to the reduction of structural unemployment.&quot;, this)">&#128266; Listen to the executive summary</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Comprehension check</h3>
+      <p>1. What does "structural unemployment" mean? How is it different from unemployment caused by a short recession?</p>
+      <p>2. The brief mentions two models: OECD-style ALMPs and James Okoro's community model. What is the main difference between them?</p>
+      <p>3. Why does the brief say "employment — not merely the absence of unemployment" should be the policy target? What is the difference?</p>
+      <p>4. Find one sentence in the brief that uses the informal sector. Why might formal unemployment statistics understate the real scale of the problem?</p>
+    </div>
+  </div>
+
+  <!-- SECTION: Look at the blue phrases — find the patterns -->
+  <div class="tab-section" id="nd1">
+    <div class="tab-header"><span class="tab-badge tb-notice">NOTICE &amp; DISCOVER</span><h2 class="tab-title">Look at the blue phrases — find the patterns</h2></div>
+    <hr class="tab-rule">
+    <div class="notice-box">
+      <h3>Two types of passive — notice the difference</h3>
+      <div class="notice-q">
+        Compare: <em>"Workers were displaced by automation."</em> vs. <em>"Many of those who get laid off do not get reabsorbed."</em><br>
+        Both are passive — but the verbs look different. What is the structural difference?
+        <button class="reveal-btn" onclick="this.nextElementSibling.style.display='block'">Reveal a hint</button>
+        <p class="notice-reveal">First sentence: be-passive — was/were + past participle. Second: get-passive — get + past participle. Both express that the subject receives the action. The get-passive often carries a different register connotation — see Study section 5.</p>
+      </div>
+      <div class="notice-q">
+        Look at: <em>"Active labour market policies were introduced across most OECD economies."</em><br>
+        Who introduced the policies? Why is the agent not mentioned?
+        <button class="reveal-btn" onclick="this.nextElementSibling.style.display='block'">Reveal a hint</button>
+        <p class="notice-reveal">The agent (governments) is omitted because (a) it's obvious from context, and (b) the writer wants to focus on the policies themselves, not on who introduced them. This is one of the main functions of the passive in formal writing: to shift focus from the actor to the action or result.</p>
+      </div>
+      <div class="notice-q">
+        Look at: <em>"Retraining programmes be designed with built-in flexibility…"</em><br>
+        This passive looks different — there's no is/are/was/were before "be designed." Why?
+        <button class="reveal-btn" onclick="this.nextElementSibling.style.display='block'">Reveal a hint</button>
+        <p class="notice-reveal">This is a passive subjunctive, used after "we recommend that…" In formal writing, "recommend/suggest/propose + that + subject + base form (without to)" is a pattern for formal recommendations. "Be designed" = bare infinitive passive — "we recommend that programmes be designed" = it should be designed. This is formal written English; spoken English often uses "should be designed" instead.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION: Be-Passive — Full Review at C1 -->
+  <div class="tab-section" id="s1">
+    <div class="tab-header"><span class="tab-badge tb-study">STUDY</span><h2 class="tab-title">Be-Passive — Full Review at C1</h2></div>
+    <hr class="tab-rule">
+    <div class="grammar-box">
+      <h3 class="blue">1. Be-Passive — Review</h3>
+      <p class="grammar-sub">The standard passive: be (in any tense) + past participle. Used across all registers — but especially important in formal academic and policy writing.</p>
+
+      <p><strong>Forms across tenses:</strong></p>
+      <div class="table-scroll"><table class="rule-table">
+        <tr><th>Tense</th><th>Active</th><th>Passive (be + p.p.)</th></tr>
+        <tr><td>Present simple</td><td>Governments <em>introduce</em> policies.</td><td>Policies <span class="hl-blue">are introduced</span> by governments.</td></tr>
+        <tr><td>Present perfect</td><td>Researchers <em>have documented</em> the gap.</td><td>The gap <span class="hl-blue">has been documented</span> extensively.</td></tr>
+        <tr><td>Past simple</td><td>Automation <em>displaced</em> workers.</td><td>Workers <span class="hl-blue">were displaced</span> by automation.</td></tr>
+        <tr><td>Past perfect</td><td>They <em>had designed</em> the programme.</td><td>The programme <span class="hl-blue">had been designed</span> carefully.</td></tr>
+        <tr><td>Future (will)</td><td>Experts <em>will publish</em> the data.</td><td>The data <span class="hl-blue">will be published</span> next year.</td></tr>
+        <tr><td>Modal</td><td>Authorities <em>must expand</em> access.</td><td>Access <span class="hl-blue">must be expanded</span> urgently.</td></tr>
+        <tr><td>Infinitive</td><td>We <em>need to reform</em> the system.</td><td>The system <span class="hl-blue">needs to be reformed</span>.</td></tr>
+        <tr><td>Subjunctive (formal)</td><td>We recommend that they <em>design</em> it flexibly.</td><td>We recommend that it <span class="hl-blue">be designed</span> flexibly.</td></tr>
+      </table></div>
+
+      <p style="margin-top:18px;"><strong>Four main functions of the passive in formal writing:</strong></p>
+      <div class="table-scroll"><table class="rule-table">
+        <tr><th>Function</th><th>Why</th><th>Example from the brief</th></tr>
+        <tr><td><strong>Remove the agent</strong></td><td>Agent is obvious, unimportant, or politically sensitive</td><td><em>"Workers were displaced by automation and austerity."</em></td></tr>
+        <tr><td><strong>Shift focus to the object</strong></td><td>The result or patient is more important than who did it</td><td><em>"The inadequacy of stimulus measures has been demonstrated repeatedly."</em></td></tr>
+        <tr><td><strong>Objectivity / impersonality</strong></td><td>Avoids "I/we" — maintains formal academic tone</td><td><em>"It should be noted that…" / "The gap has been documented."</em></td></tr>
+        <tr><td><strong>Continuity of topic</strong></td><td>Keeps the same subject across sentences without repetition</td><td><em>"Workers… are not simply placed in jobs. They are equipped… are connected… are supported."</em></td></tr>
+      </table></div>
+
+      <p style="margin-top:18px;"><strong>By + agent — when to include it:</strong></p>
+      <div class="chip-row">
+        <span class="chip blue">Include agent when: it's surprising, important, or adds meaning</span>
+        <span class="chip blue">"The programme was designed by a community of former redundant workers."</span>
+        <span class="chip amber">Omit agent when: it's obvious, unimportant, or you want objectivity</span>
+        <span class="chip amber">"Policies are introduced [by governments]." — obvious; agent adds nothing</span>
+      </div>
+
+      <p style="margin-top:18px;"><strong>⚠ Common errors at C1:</strong></p>
+      <div class="example-row"><span class="mark bad">✗</span><span><em>The policy was introduce by the ministry last year.</em><span class="note">WRONG — past participle needed: "was introduced."</span></span></div>
+      <div class="example-row"><span class="mark bad">✗</span><span><em>Workers are being displaced since 2008.</em><span class="note">WRONG — present continuous passive (are being displaced) is for actions happening right now; "since" requires present perfect: "have been displaced since 2008."</span></span></div>
+      <div class="example-row"><span class="mark ok">✓</span><span><em>Workers have been displaced from the formal sector since 2008.</em><span class="gloss">Present perfect passive + since = correct for ongoing situation starting at a past point.</span></span></div>
+    </div>
+  </div>
+
+  <!-- SECTION: Get-Passive — Extended -->
+  <div class="tab-section" id="s2">
+    <div class="tab-header"><span class="tab-badge tb-study">STUDY</span><h2 class="tab-title">Get-Passive — Extended</h2></div>
+    <hr class="tab-rule">
+    <div class="grammar-box">
+      <h3 class="blue">2. Get-Passive</h3>
+      <p class="grammar-sub">Get + past participle. Same passive meaning as be + past participle — but with important differences in register, connotation, and typical contexts.</p>
+
+      <p><strong>Form:</strong> get (conjugated) + past participle</p>
+      <div class="table-scroll"><table class="rule-table">
+        <tr><th>Tense</th><th>Structure</th><th>Example</th></tr>
+        <tr><td>Present simple</td><td>get/gets + p.p.</td><td><em>Many workers <span class="hl-blue">get laid off</span> in the first quarter.</em></td></tr>
+        <tr><td>Past simple</td><td>got + p.p.</td><td><em>She <span class="hl-blue">got promoted</span> despite the hiring freeze.</em></td></tr>
+        <tr><td>Present perfect</td><td>have/has gotten + p.p.</td><td><em>Too many workers <span class="hl-blue">have gotten caught</span> in the retraining gap.</em></td></tr>
+        <tr><td>Negative</td><td>don't/doesn't get + p.p.</td><td><em>Workers often <span class="hl-blue">don't get compensated</span> adequately.</em></td></tr>
+        <tr><td>Question</td><td>Did + subject + get + p.p.?</td><td><em>Did those workers <span class="hl-blue">get rehired</span>?</em></td></tr>
+      </table></div>
+
+      <p style="margin-top:18px;"><strong>Get-passive vs. Be-passive — the key differences:</strong></p>
+      <div class="table-scroll"><table class="rule-table">
+        <tr><th></th><th>Be-passive</th><th>Get-passive</th></tr>
+        <tr><td><strong>Register</strong></td><td>All registers — formal, neutral, informal</td><td>Informal to neutral; uncommon in formal academic writing</td></tr>
+        <tr><td><strong>Connotation</strong></td><td>Neutral — just describes the situation</td><td>Often implies the subject is affected negatively, or the event is unexpected/sudden</td></tr>
+        <tr><td><strong>Agent focus</strong></td><td>Focuses on the action or the object</td><td>Often implies the subject had some involvement or the event was accidental</td></tr>
+        <tr><td><strong>Typical contexts</strong></td><td>Academic papers, policy briefs, news</td><td>Conversation, news reports, personal narrative</td></tr>
+        <tr><td><strong>Example</strong></td><td><em>"The workers were dismissed."</em></td><td><em>"The workers got dismissed."</em></td></tr>
+      </table></div>
+
+      <p style="margin-top:18px;"><strong>Why is the brief unusual in using get-passive?</strong></p>
+      <div class="card" style="background:var(--amber-pale);border-left:4px solid var(--amber-deep);margin:0 0 16px;">
+        <p>The GEPC brief uses get-passive deliberately in section 1: <em>"many of those who get laid off… do not get reabsorbed."</em> In a formal policy document, this is a stylistic choice to foreground the human experience of displacement — to shift from abstract statistics to the felt reality of workers. It creates a brief register shift that draws the reader's attention before returning to formal language. This is an advanced rhetorical technique.</p>
+      </div>
+
+      <p><strong>Corpus note:</strong> Corpus data (COCA, BNC) confirms that get-passive is significantly more frequent in spoken English. Common get-passive collocations to know:</p>
+      <div class="chip-row">
+        <span class="chip blue">get laid off · get made redundant · get fired · get promoted</span>
+        <span class="chip blue">get paid · get hired · get replaced · get reabsorbed</span>
+        <span class="chip blue">get caught (in) · get left behind · get overlooked</span>
+        <span class="chip amber">get compensated · get supported · get connected</span>
+      </div>
+
+      <p style="margin-top:16px;"><strong>⚠ Register warning — get-passive in formal writing:</strong></p>
+      <div class="example-row"><span class="mark bad">✗</span><span><em>The policy was not effectively implemented and workers got ignored.</em><span class="note">WRONG register for formal writing — "were ignored" is more appropriate in a policy brief.</span></span></div>
+      <div class="example-row"><span class="mark ok">✓</span><span><em>Workers got laid off at twice the usual rate — a statistic that formal displacement data consistently fails to capture.</em><span class="gloss">Acceptable: get-passive used deliberately to signal human impact before pivoting back to formal register.</span></span></div>
+    </div>
+  </div>
+
+  <!-- SECTION: Try it: passive voice -->
+  <div class="tab-section" id="p1">
+    <div class="tab-header"><span class="tab-badge tb-practice">PRACTICE</span><h2 class="tab-title">Try it: passive voice</h2></div>
+    <hr class="tab-rule">
+    <div class="exercise">
+      <span class="ex-label blue">Exercise 1 · Transform to passive</span>
+      <h4>Rewrite each active sentence as a passive. Decide whether to include the agent — and whether to use be-passive or get-passive. Explain your choice.</h4>
+      <p class="instr">Context: all sentences relate to the GEPC policy brief scenario.</p>
+      <div class="q-row"><span class="q-num">1.</span><span>Automation and offshoring displaced forty million workers between 2008 and 2023.</span></div>
+      <input aria-label="Answer 1" type="text" class="blank-input wide-input" id="e1a" data-answer="forty million workers were displaced by automation and offshoring between 2008 and 2023" placeholder="Passive version…">
+      <div class="q-row" style="margin-top:8px;"><span class="q-num">2.</span><span>Researchers have extensively documented the concentration of unemployment in peripheral regions.</span></div>
+      <input aria-label="Answer 2" type="text" class="blank-input wide-input" id="e1b" data-answer="the concentration of unemployment in peripheral regions has been extensively documented" placeholder="Passive version…">
+      <div class="q-row" style="margin-top:8px;"><span class="q-num">3.</span><span>The crisis fired many contract workers before they could access redundancy payments.</span></div>
+      <input aria-label="Answer 3" type="text" class="blank-input wide-input" id="e1c" data-answer="many contract workers got fired|many contract workers were fired" placeholder="Be- or get-passive? Why?">
+      <div class="q-row" style="margin-top:8px;"><span class="q-num">4.</span><span>We recommend that policymakers broaden the measurement of employment outcomes.</span></div>
+      <input aria-label="Answer 4" type="text" class="blank-input wide-input" id="e1d" data-answer="we recommend that the measurement of employment outcomes be broadened" placeholder="Subjunctive passive…">
+      <button class="check-btn" onclick="checkEx1()">Check my answers</button>
+      <div class="feedback" id="fb-ex1"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">Forty million workers were displaced by automation and offshoring between 2008 and 2023.</span><span class="anote">Be-passive. Agent retained (by automation and offshoring) because it is key information — identifying the cause is the point of the sentence.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">The concentration of unemployment in peripheral regions has been extensively documented.</span><span class="anote">Present perfect passive. Agent omitted — "by researchers" is obvious and adds nothing. The nominalisation (concentration of unemployment) is preserved.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">Many contract workers got fired / were fired before they could access redundancy payments.</span><span class="anote">Both are grammatically correct. Get-passive is more appropriate if the register is informal or to foreground the sudden/negative human impact. Be-passive is more formal. Either is acceptable with justification.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">We recommend that the measurement of employment outcomes be broadened.</span><span class="anote">Subjunctive passive — no "should" in the that-clause. Note: "be broadened" not "should be broadened" or "is broadened." This is the formal recommendation structure.</span></div>
+    
+        </div>
+      </div>
+    </div>
+
+    <div class="exercise">
+      <span class="ex-label blue">Exercise 2 · Be- or get-passive? Register check</span>
+      <h4>Each sentence uses a passive. Mark it <strong>B</strong> (be-passive, formal), <strong>G</strong> (get-passive, informal/neutral), or <strong>G*</strong> (get-passive used for rhetorical effect in a formal context). Then decide: is the register appropriate for a policy brief?</h4>
+      <div class="q-row"><span class="q-num">1.</span><span>"Active labour market policies were introduced across most OECD economies."</span>
+        <input aria-label="Answer 5" type="text" class="blank-input" id="e2a" data-answer="b" placeholder="B/G/G*"></div>
+      <div class="q-row"><span class="q-num">2.</span><span>"Workers get left behind when retraining programmes don't match sectoral demand."</span>
+        <input aria-label="Answer 6" type="text" class="blank-input" id="e2b" data-answer="g|g*" placeholder="B/G/G*"></div>
+      <div class="q-row"><span class="q-num">3.</span><span>"Many redundant workers got paid a one-off settlement and were then ignored by the system."</span>
+        <input aria-label="Answer 7" type="text" class="blank-input" id="e2c" data-answer="g" placeholder="B/G/G*"></div>
+      <div class="q-row"><span class="q-num">4.</span><span>"It should be noted that informal sector workers are not captured in standard statistics."</span>
+        <input aria-label="Answer 8" type="text" class="blank-input" id="e2d" data-answer="b" placeholder="B/G/G*"></div>
+      <button class="check-btn" onclick="checkEx2()">Check my answers</button>
+      <div class="feedback" id="fb-ex2"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">B — be-passive</span><span class="anote">Standard formal be-passive. Appropriate for a policy brief.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">G or G*</span><span class="anote">"Get left behind" — get-passive. In a policy context, could be G* (deliberate register shift for rhetorical effect), or simply G (neutral informal). Both defensible.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">G — get-passive</span><span class="anote">"Got paid" and "were ignored" — mixed register. "Got paid" is informal. "Were ignored" is be-passive. For a formal policy brief, both should use be-passive: "were paid" and "were then ignored." The sentence would need rewriting for a formal document.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">B — be-passive</span><span class="anote">"Are not captured" — standard formal be-passive. Highly appropriate for a policy brief. "It should be noted that" is a classic formal distancing phrase.</span></div>
+    
+        </div>
+      </div>
+    </div>
+
+    <div class="exercise">
+      <span class="ex-label blue">Exercise 3 · Error correction</span>
+      <h4>Each sentence has one passive error. Find and fix it.</h4>
+      <div class="q-row"><span class="q-num">1.</span><span>The retraining infrastructure was not adequate support by government funding in most regions.</span></div>
+      <input aria-label="Answer 9" type="text" class="blank-input wide-input" id="e3a" data-answer="the retraining infrastructure was not adequately supported by government funding in most regions" placeholder="Corrected…">
+      <div class="q-row" style="margin-top:8px;"><span class="q-num">2.</span><span>Workers have been displace from the formal sector since the automation wave began.</span></div>
+      <input aria-label="Answer 10" type="text" class="blank-input wide-input" id="e3b" data-answer="workers have been displaced from the formal sector since the automation wave began" placeholder="Corrected…">
+      <div class="q-row" style="margin-top:8px;"><span class="q-num">3.</span><span>We recommend that all employment outcomes should be broadened to include informal sector data.</span></div>
+      <input aria-label="Answer 11" type="text" class="blank-input wide-input" id="e3c" data-answer="we recommend that all employment outcomes be broadened to include informal sector data" placeholder="Corrected (subjunctive)…">
+      <div class="q-row" style="margin-top:8px;"><span class="q-num">4.</span><span>The effectiveness of the interventions are limited by short funding cycles.</span></div>
+      <input aria-label="Answer 12" type="text" class="blank-input wide-input" id="e3d" data-answer="the effectiveness of the interventions is limited by short funding cycles|the effectiveness of the interventions was limited by short funding cycles" placeholder="Corrected…">
+      <button class="check-btn" onclick="checkEx3()">Check my answers</button>
+      <div class="feedback" id="fb-ex3"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">The retraining infrastructure was not adequately supported by government funding in most regions.</span><span class="anote">"adequate support" → "adequately supported" — the adverb (adequately) modifies the passive participle; the adjective form (adequate) cannot modify the verb.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">Workers have been displaced from the formal sector since the automation wave began.</span><span class="anote">"displace" → "displaced" — past participle required in the passive construction (have been + p.p.).</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">We recommend that all employment outcomes be broadened to include informal sector data.</span><span class="anote">"should be broadened" → "be broadened" — in formal subjunctive after "recommend that," no modal is used. The bare infinitive passive is required.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">The effectiveness of the interventions is / was limited by short funding cycles.</span><span class="anote">"are" → "is" — subject-verb agreement error. The head noun is "effectiveness" (singular), not "interventions." The prepositional phrase "of the interventions" does not change the number of the subject.</span></div>
+    
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION: Look at the teal phrases — from verb to noun -->
+  <div class="tab-section" id="nd2">
+    <div class="tab-header"><span class="tab-badge tb-notice">NOTICE &amp; DISCOVER</span><h2 class="tab-title">Look at the teal phrases — from verb to noun</h2></div>
+    <hr class="tab-rule">
+    <div class="notice-box">
+      <h3>Find the hidden verbs inside the teal noun phrases</h3>
+      <div class="notice-q">
+        Look at: <em>"<span class="hl-teal">The inadequacy of short-term stimulus measures</span> in addressing long-term labour market displacement has been demonstrated repeatedly."</em><br>
+        Can you rewrite this using a verb instead of a noun phrase? Which version sounds more formal?
+        <button class="reveal-btn" onclick="this.nextElementSibling.style.display='block'">Reveal a hint</button>
+        <p class="notice-reveal">Verbal: "Short-term stimulus measures are inadequate for addressing long-term displacement, and this has been demonstrated repeatedly." — three clauses. Nominal: one noun phrase as subject. The nominal version is more dense, more formal, and packages the idea as a single given fact before moving on. This "packing" is a key feature of academic writing.</p>
+      </div>
+      <div class="notice-q">
+        Look at: <em>"<span class="hl-teal">The eradication of poverty</span> in any meaningful sense requires that employment be treated as the policy target."</em><br>
+        What verb is hidden inside "eradication"? What ending (-tion, -ment, -ance…) was added to create it?
+        <button class="reveal-btn" onclick="this.nextElementSibling.style.display='block'">Reveal a hint</button>
+        <p class="notice-reveal">"Eradicate" → "eradication" (-tion suffix). The verb "eradicate" has been turned into a noun — this is nominalisation. The noun phrase can then take articles (the), prepositions (of), and adjectives (meaningful), which gives it more argumentative weight than a simple verb.</p>
+      </div>
+      <div class="notice-q">
+        Compare: <em>"Unemployment increased by 23%"</em> vs. <em>"<span class="hl-teal">The increase in unemployment</span> of 23% represents…"</em><br>
+        What changes — grammatically and stylistically — when you nominalise?
+        <button class="reveal-btn" onclick="this.nextElementSibling.style.display='block'">Reveal a hint</button>
+        <p class="notice-reveal">Grammatically: the verb "increased" becomes the noun "increase" + article "the" + preposition "in" + noun "unemployment." Stylistically: the nominalised version allows you to comment ON the increase as a thing, rather than simply reporting it happening. "The increase in unemployment represents…" — the increase is the subject of the new sentence, allowing further analysis. This is why academic and formal writers nominalise: to make an event or process into a thing that can be evaluated, described, and argued about.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION: Nominalisation — The C1 Writer's Tool -->
+  <div class="tab-section" id="s3">
+    <div class="tab-header"><span class="tab-badge tb-study3">STUDY</span><h2 class="tab-title">Nominalisation — The C1 Writer's Tool</h2></div>
+    <hr class="tab-rule">
+    <div class="grammar-box">
+      <h3 class="teal">3. Nominalisation</h3>
+      <p class="grammar-sub">Converting verbs (and sometimes adjectives) into nouns or noun phrases. A defining feature of academic, policy, and professional written English at C1 and above. Corpus research confirms it is one of the most significant differences between C1 and B2 learner writing.</p>
+
+      <p><strong>Key nominalisation suffixes:</strong></p>
+      <div class="table-scroll"><table class="nom-table">
+        <tr><th>Suffix</th><th>Verb/Adjective →</th><th>Noun</th><th>Example in use</th></tr>
+        <tr><td class="suffix">-tion / -sion</td><td class="verbal">eradicate · concentrate · eliminate · reduce · introduce · displace</td><td class="nominal">eradication · concentration · elimination · reduction · introduction · displacement</td><td><em>"The elimination of poverty requires sustained investment."</em></td></tr>
+        <tr><td class="suffix">-ment</td><td class="verbal">employ · measure · achieve · replace · commit</td><td class="nominal">employment · measurement · achievement · replacement · commitment</td><td><em>"The measurement of informal sector employment is complex."</em></td></tr>
+        <tr><td class="suffix">-ance / -ence</td><td class="verbal">adequate → inadequate · comply · depend</td><td class="nominal">inadequacy · compliance · dependence</td><td><em>"The inadequacy of benefit systems compounds the problem."</em></td></tr>
+        <tr><td class="suffix">-ity</td><td class="verbal">flexible · effective · productive · stable</td><td class="nominal">flexibility · effectiveness · productivity · stability</td><td><em>"The effectiveness of ALMPs was limited by short funding cycles."</em></td></tr>
+        <tr><td class="suffix">-al</td><td class="verbal">propose · approve · refuse · withdraw</td><td class="nominal">proposal · approval · refusal · withdrawal</td><td><em>"The proposal to expand community programmes was approved."</em></td></tr>
+        <tr><td class="suffix">Zero-derivation</td><td class="verbal">increase · rise · fall · decline · shift · report</td><td class="nominal">the increase · the rise · the fall · the decline · a shift · a report</td><td><em>"The rise in long-term unemployment was documented in 2022."</em></td></tr>
+      </table></div>
+
+      <p style="margin-top:20px;"><strong>The full nominalisation pattern:</strong></p>
+      <div class="card" style="background:var(--teal-pale);border-left:4px solid var(--teal, #1A5C5C);margin:0 0 16px;">
+        <p>Nominalised noun phrases in formal writing follow a predictable structure:<br>
+        <strong>[determiner] + [pre-modifier] + [noun] + [of-phrase or prepositional phrase]</strong></p>
+        <p style="margin-top:8px;">Examples:</p>
+        <p>→ <em><span class="hl-teal">the rapid increase in unemployment</span></em> = the + rapid (adj) + increase (nom.) + in unemployment (prep. phrase)</p>
+        <p>→ <em><span class="hl-teal">the inadequacy of current benefit systems</span></em> = the + inadequacy (nom.) + of current benefit systems (of-phrase)</p>
+        <p>→ <em><span class="hl-teal">a significant reduction in working hours</span></em> = a + significant (adj) + reduction (nom.) + in working hours (prep. phrase)</p>
+      </div>
+
+      <p><strong>Verb → nominalisation — full transformation:</strong></p>
+      <div class="table-scroll"><table class="nom-table">
+        <tr><th>Verbal sentence</th><th>Nominalised version</th><th>Effect</th></tr>
+        <tr><td class="verbal"><em>"Unemployment increased significantly."</em></td><td class="nominal"><em>"The significant increase in unemployment…"</em></td><td>Turns an event into a subject that can be analysed.</td></tr>
+        <tr><td class="verbal"><em>"They eliminated several welfare programmes."</em></td><td class="nominal"><em>"The elimination of several welfare programmes…"</em></td><td>Removes the agent (they); makes the action the subject.</td></tr>
+        <tr><td class="verbal"><em>"The system failed to support workers adequately."</em></td><td class="nominal"><em>"The inadequacy of system support for workers…"</em></td><td>Reframes failure as a property (inadequacy) — more neutral and analytical.</td></tr>
+        <tr><td class="verbal"><em>"Workers transitioned from manufacturing to services."</em></td><td class="nominal"><em>"The transition from manufacturing to service-sector employment…"</em></td><td>Packages a complex process as a single noun phrase.</td></tr>
+      </table></div>
+
+      <p style="margin-top:18px;"><strong>⚠ When NOT to over-nominalise:</strong></p>
+      <p>Academic writing can become impenetrable if nominalisation is overused — a phenomenon sometimes called "nominitis." At C1, the skill is not just to nominalise, but to know when to use a verb for clarity and when to use a nominal for density.</p>
+      <div class="example-row"><span class="mark bad">✗</span><span><em>The implementation of the facilitation of the transition of workers towards the acquisition of new skills…</em><span class="note">WRONG — "nominitis." Stack of noun phrases with no clear verb. Unreadable.</span></span></div>
+      <div class="example-row"><span class="mark ok">✓</span><span><em>The transition to new skills requires sustained support from employers and training providers.</em><span class="gloss">One nominalisation ("transition") + a clear main verb ("requires") + object. Formal but readable.</span></span></div>
+    </div>
+  </div>
+
+  <!-- SECTION: Try it: nominalisation -->
+  <div class="tab-section" id="p2">
+    <div class="tab-header"><span class="tab-badge tb-practice">PRACTICE</span><h2 class="tab-title">Try it: nominalisation</h2></div>
+    <hr class="tab-rule">
+    <div class="exercise">
+      <span class="ex-label teal">Exercise 4 · Convert verb to noun phrase</span>
+      <h4>Nominalise the underlined verb or adjective to create a formal noun phrase. Use the model: [the/a] + [adjective?] + [nominalized noun] + [of…].</h4>
+      <p class="instr">Do not change the overall meaning — only change the grammatical form.</p>
+      <div class="q-row"><span class="q-num">1.</span><span>Poverty <u>is widespread</u> in peripheral regions. → <u>The _______</u> of poverty in peripheral regions…</span></div>
+      <input aria-label="Answer 13" type="text" class="blank-input wide-input" id="e4a" data-answer="the prevalence|the widespread nature" placeholder="The _______ of poverty…">
+      <div class="q-row" style="margin-top:8px;"><span class="q-num">2.</span><span>Unemployment <u>increased</u> sharply after 2020. → <u>The sharp _______</u> in unemployment after 2020…</span></div>
+      <input aria-label="Answer 14" type="text" class="blank-input wide-input" id="e4b" data-answer="the sharp increase|increase" placeholder="The sharp _______ in unemployment…">
+      <div class="q-row" style="margin-top:8px;"><span class="q-num">3.</span><span>The government <u>failed to eliminate</u> structural unemployment. → <u>The government's failure to _______</u> / <u>The lack of _______</u>…</span></div>
+      <input aria-label="Answer 15" type="text" class="blank-input wide-input" id="e4c" data-answer="the government's failure to eliminate structural unemployment|the lack of elimination|failure to eliminate" placeholder="The _______ of structural unemployment…">
+      <div class="q-row" style="margin-top:8px;"><span class="q-num">4.</span><span>Workers <u>depend on</u> benefits during displacement. → <u>Workers' _______</u> on benefits during displacement…</span></div>
+      <input aria-label="Answer 16" type="text" class="blank-input wide-input" id="e4d" data-answer="workers' dependence" placeholder="Workers' _______ on benefits…">
+      <div class="q-row" style="margin-top:8px;"><span class="q-num">5.</span><span>The community model <u>integrates</u> skills training with enterprise support. → <u>The _______</u> of skills training with enterprise support…</span></div>
+      <input aria-label="Answer 17" type="text" class="blank-input wide-input" id="e4e" data-answer="the integration" placeholder="The _______ of skills training…">
+      <button class="check-btn" onclick="checkEx4()">Check my answers</button>
+      <div class="feedback" id="fb-ex4"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">The prevalence / widespread occurrence</span><span class="anote">"Is widespread" → the prevalence of poverty / the widespread nature of poverty. "Prevalence" is the standard academic collocation for "how widespread something is."</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">increase</span><span class="anote">"Increased" → the sharp increase in unemployment (zero-derivation: the verb "increase" becomes the noun "increase").</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">The government's failure to eliminate structural unemployment / The lack of progress in the elimination of…</span><span class="anote">Several nominalisations possible. "Failed to eliminate" → failure to eliminate / the absence of elimination. Accept any clear formal nominalisation of the idea.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">dependence</span><span class="anote">"Depend on" → dependence on. "Workers' dependence on benefits during displacement."</span></div>
+      <div class="ak-item"><span class="an">5.</span><span class="av">integration</span><span class="anote">"Integrates" → the integration of skills training with enterprise support. (-tion suffix)</span></div>
+    
+        </div>
+      </div>
+    </div>
+
+    <div class="exercise">
+      <span class="ex-label teal">Exercise 5 · Full sentence transformation</span>
+      <h4>Rewrite each informal/verbal sentence as a formal sentence using at least one nominalisation. You may also use the passive if appropriate.</h4>
+      <p class="instr">There is no single correct answer — compare it with the model answer.</p>
+      <div class="q-row"><span class="q-num">1.</span><span>"They reduced working hours across all sectors, which helped unemployment fall."</span></div>
+      <textarea aria-label="Your answer" class="response-box" id="e5a" style="min-height:70px;" placeholder="The reduction in working hours across all sectors contributed to a fall in unemployment…"></textarea>
+      <div class="q-row" style="margin-top:10px;"><span class="q-num">2.</span><span>"The government needs to measure employment better — not just count who has a job."</span></div>
+      <textarea aria-label="Your answer" class="response-box" id="e5b" style="min-height:70px;" placeholder="An improvement in the measurement of employment outcomes is required…"></textarea>
+      <div class="q-row" style="margin-top:10px;"><span class="q-num">3.</span><span>"Poverty is still a big problem in rural areas even though the economy grew."</span></div>
+      <textarea aria-label="Your answer" class="response-box" id="e5c" style="min-height:70px;" placeholder="The persistence of poverty in rural areas despite economic growth…"></textarea>
+      <p style="font-family:'Inter',Arial,sans-serif;font-size:13.5px;color:var(--concrete);margin-top:10px;font-style:italic;">Open-ended — compare your answer with the model below.</p>
+    </div>
+  </div>
+
+  <!-- SECTION: Unemployment & Poverty — The Full Word Set -->
+  <div class="tab-section" id="vocab">
+    <div class="tab-header"><span class="tab-badge tb-vocab">VOCABULARY</span><h2 class="tab-title">Unemployment &amp; Poverty — The Full Word Set</h2></div>
+    <hr class="tab-rule">
+    <div class="grammar-box">
+      <h3 class="amber">Core vocabulary</h3>
+      <div class="vocab-grid">
+        <div class="vocab-card amber"><span class="word">structural unemployment</span><span class="pos">noun phrase</span><div class="pron">/ˈstrʌktʃərəl ʌnɪmˈplɔɪmənt/</div><div class="def">unemployment caused by a mismatch between workers' skills and the skills needed in the economy — not cyclical (short-term recession) but embedded in the structure of the labour market.</div><div class="ex">"Structural unemployment persists long after economic recovery because retraining takes time."</div></div>
+        <div class="vocab-card amber"><span class="word">to be made redundant</span><span class="pos">passive phrase</span><div class="pron">/meɪd rɪˈdʌndənt/</div><div class="def">to lose your job because your position no longer exists — usually due to company restructuring, automation, or downsizing. More formal than "be fired." Used for job loss that is not the worker's fault.</div><div class="ex">"Over two million factory workers were made redundant during the 2008 crisis."</div></div>
+        <div class="vocab-card amber"><span class="word">labour market</span><span class="pos">noun phrase</span><div class="pron">/ˈleɪbə ˈmɑːkɪt/</div><div class="def">the supply and demand for employment — encompassing all workers, job seekers, employers, and the conditions under which labour is exchanged.</div><div class="ex">"Labour market participation rates fell sharply in the post-pandemic period."</div></div>
+        <div class="vocab-card amber"><span class="word">austerity</span><span class="pos">noun</span><div class="pron">/ɒˈsterɪti/</div><div class="def">government economic policy of reducing public spending, often during fiscal crises. Associated with cuts to welfare, public services, and employment programmes.</div><div class="ex">"Post-crisis austerity measures compounded the impact of displacement on vulnerable workers."</div></div>
+        <div class="vocab-card"><span class="word">displacement</span><span class="pos">noun</span><div class="pron">/dɪsˈpleɪsmənt/</div><div class="def">the forced removal of workers from their jobs — used technically in economics to describe job loss from automation, offshoring, or structural change.</div><div class="ex">"Labour market displacement has accelerated with the adoption of AI-assisted manufacturing."</div></div>
+        <div class="vocab-card"><span class="word">precarious employment</span><span class="pos">noun phrase</span><div class="pron">/prɪˈkeəriəs/</div><div class="def">work that is insecure, poorly paid, and lacking in rights or protections — zero-hours contracts, gig work, and informal sector work are typical forms.</div><div class="ex">"Workers pushed from formal to precarious employment often cannot access redundancy or pension rights."</div></div>
+        <div class="vocab-card"><span class="word">retraining</span><span class="pos">noun</span><div class="pron">/riːˈtreɪnɪŋ/</div><div class="def">the process of learning new skills to take a different job, usually after redundancy or sectoral change.</div><div class="ex">"The transition from manufacturing to service-sector employment was not adequately supported by retraining infrastructure."</div></div>
+        <div class="vocab-card"><span class="word">eradication</span><span class="pos">noun</span><div class="pron">/ɪˌrædɪˈkeɪʃən/</div><div class="def">the complete elimination of something — used for poverty, disease, and other large-scale social problems. Implies thoroughness; stronger than "reduction."</div><div class="ex">"The eradication of extreme poverty is UN Sustainable Development Goal 1."</div></div>
+      </div>
+    </div>
+
+    <div class="grammar-box">
+      <h3 class="amber">Extended vocabulary: policy &amp; economics</h3>
+      <div class="vocab-grid">
+        <div class="vocab-card teal"><span class="word">active labour market policy (ALMP)</span><span class="pos">noun phrase</span><div class="pron">/ˈæktɪv ˈleɪbə ˈmɑːkɪt ˈpɒlɪsi/</div><div class="def">government interventions to help unemployed people find work — including job search support, retraining, wage subsidies, and direct job creation.</div><div class="ex">"ALMPs were introduced across most OECD economies following the 2008 crisis, with mixed results."</div></div>
+        <div class="vocab-card teal"><span class="word">informal sector</span><span class="pos">noun phrase</span><div class="pron">/ɪnˈfɔːməl ˈsektə/</div><div class="def">economic activity outside formal contracts, taxes, and legal protections — includes street trading, day labour, domestic work, and subsistence farming. Very large in sub-Saharan Africa and South Asia.</div><div class="ex">"Workers in the informal sector are not captured in standard unemployment statistics."</div></div>
+        <div class="vocab-card teal"><span class="word">welfare provision</span><span class="pos">noun phrase</span><div class="pron">/ˈwelfeə prəˈvɪʒən/</div><div class="def">government-funded support for people without income — unemployment benefit, housing support, food assistance, etc.</div><div class="ex">"The inadequacy of welfare provision in lower-middle-income countries compounds the impact of displacement."</div></div>
+        <div class="vocab-card teal"><span class="word">fiscal policy</span><span class="pos">noun phrase</span><div class="pron">/ˈfɪskəl ˈpɒlɪsi/</div><div class="def">government decisions about spending and taxation — key lever for affecting employment. Expansionary fiscal policy (more spending) can stimulate job creation; contractionary (cuts) can raise unemployment.</div><div class="ex">"Contractionary fiscal policy during a demand-side recession is likely to worsen unemployment."</div></div>
+        <div class="vocab-card teal"><span class="word">offshoring</span><span class="pos">noun</span><div class="pron">/ˈɒfʃɔːrɪŋ/</div><div class="def">moving business operations (especially manufacturing) to another country to reduce costs. A major driver of structural unemployment in advanced economies since the 1990s.</div><div class="ex">"A combination of automation and offshoring displaced manufacturing workers throughout the Midwest."</div></div>
+        <div class="vocab-card teal"><span class="word">poverty trap</span><span class="pos">noun phrase</span><div class="pron">/ˈpɒvəti træp/</div><div class="def">a situation where taking a job causes someone to lose benefits worth more than the wage — creating a disincentive to work. A well-documented failure of poorly designed welfare systems.</div><div class="ex">"Poorly calibrated taper rates create poverty traps that actively discourage employment."</div></div>
+        <div class="vocab-card teal"><span class="word">gig economy</span><span class="pos">noun phrase</span><div class="pron">/ɡɪɡ ɪˈkɒnəmi/</div><div class="def">a labour market characterised by short-term contracts and freelance work, rather than permanent jobs. Workers in the gig economy often lack pension rights, sick pay, and job security.</div><div class="ex">"The growth of the gig economy has blurred the boundary between employment and self-employment."</div></div>
+        <div class="vocab-card teal"><span class="word">upskilling</span><span class="pos">noun</span><div class="pron">/ˈʌpˌskɪlɪŋ/</div><div class="def">learning additional or more advanced skills, usually while in employment. Distinct from retraining (which implies a complete career change).</div><div class="ex">"The integration of upskilling with enterprise support produced durable employment outcomes."</div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Word family — EMPLOY</h3>
+      <div class="table-scroll"><table class="rule-table">
+        <tr><th>Form</th><th>Word</th><th>Example</th></tr>
+        <tr><td>Verb</td><td>employ</td><td><em>"The programme employs over two hundred community trainers."</em></td></tr>
+        <tr><td>Noun (person)</td><td>employee · employer</td><td><em>"Employees in the informal sector lack access to pension rights."</em></td></tr>
+        <tr><td>Noun (situation)</td><td>employment · unemployment</td><td><em>"The rate of long-term unemployment increased by 23% after 2020."</em></td></tr>
+        <tr><td>Adjective</td><td>employed · unemployed · employable</td><td><em>"Workers who have been unemployed for over two years are less employable."</em></td></tr>
+        <tr><td>Noun (act/process)</td><td>employability</td><td><em>"Retraining programmes aim to restore employability to displaced workers."</em></td></tr>
+      </table></div>
+    </div>
+
+    <div class="card">
+      <h3>Key collocations</h3>
+      <div class="chip-row">
+        <span class="chip amber">structural / cyclical / long-term unemployment</span>
+        <span class="chip amber">made redundant / laid off / displaced</span>
+        <span class="chip amber">eradicate / tackle / address poverty</span>
+        <span class="chip amber">labour market participation / exclusion / flexibility</span>
+        <span class="chip teal">active labour market policy / fiscal stimulus</span>
+        <span class="chip teal">informal sector / formal employment</span>
+        <span class="chip teal">welfare provision / benefit system / safety net</span>
+        <span class="chip teal">upskilling / retraining / reskilling</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Quick game &mdash; match the word to its meaning</h3>
+      <p style="font-size:13.5px;color:var(--concrete);margin:0 0 10px;">Click two tiles to reveal them. Find all 6 pairs from this week's core vocabulary.</p>
+      <div class="memory-grid" id="memGridG9W2"></div>
+      <div class="memory-status" id="memStatusG9W2">0 of 6 pairs found</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const pairs = [
+        ['structural unemployment', 'unemployment from a skills mismatch, not a short recession'],
+        ['made redundant', 'lost a job because the position no longer exists'],
+        ['labour market', 'the supply and demand for employment'],
+        ['austerity', 'government policy of cutting public spending'],
+        ['displacement', 'forced removal of workers from their jobs'],
+        ['precarious employment', 'insecure, poorly paid work lacking protections']
+      ];
+      let tiles = [];
+      pairs.forEach((p, i) => { tiles.push({ text: p[0], pair: i }); tiles.push({ text: p[1], pair: i }); });
+      tiles.sort(() => Math.random() - 0.5);
+      const grid = document.getElementById('memGridG9W2');
+      if (!grid) return;
+      tiles.forEach(t => {
+        const el = document.createElement('div');
+        el.className = 'memory-tile'; el.dataset.pair = t.pair; el.dataset.state = 'hidden'; el.textContent = '?';
+        el.addEventListener('click', () => flip(el, t.text));
+        grid.appendChild(el);
+      });
+      let open = [], found = 0, lock = false;
+      function flip(el, text) {
+        if (lock || el.dataset.state !== 'hidden') return;
+        el.textContent = text; el.classList.add('flip'); el.dataset.state = 'flip';
+        open.push(el);
+        if (open.length === 2) {
+          lock = true;
+          if (open[0].dataset.pair === open[1].dataset.pair) {
+            open.forEach(o => { o.classList.remove('flip'); o.classList.add('matched'); o.dataset.state = 'matched'; });
+            found++;
+            document.getElementById('memStatusG9W2').textContent = found + ' of 6 pairs found' + (found === 6 ? ' — all matched! Well done.' : '.');
+            Companion.playCorrect();
+            open = []; lock = false;
+          } else {
+            Companion.playIncorrect();
+            setTimeout(() => { open.forEach(o => { o.textContent = '?'; o.classList.remove('flip'); o.dataset.state = 'hidden'; }); open = []; lock = false; }, 700);
+          }
+        }
+      }
+    })();
+  </script>
+
+  <!-- SECTION: Try it: vocabulary -->
+  <div class="tab-section" id="vp">
+    <div class="tab-header"><span class="tab-badge tb-vocab">PRACTICE</span><h2 class="tab-title">Try it: vocabulary</h2></div>
+    <hr class="tab-rule">
+    <div class="exercise">
+      <span class="ex-label amber">Exercise 6 · Gap-fill</span>
+      <h4>Complete each sentence with the correct word or phrase from the box.</h4>
+      <p class="instr"><em>structural unemployment · austerity · displacement · precarious · eradication · informal sector · retraining · labour market</em></p>
+      <div class="q-row"><span class="q-num">1.</span><span>Workers in the ____________ are not captured in standard employment statistics, which means official unemployment figures consistently understate the scale of the problem.</span>
+        <input aria-label="Answer 18" type="text" class="blank-input wide-input" id="e6a" data-answer="informal sector" placeholder="phrase…"></div>
+      <div class="q-row" style="margin-top:8px;"><span class="q-num">2.</span><span>____________ cannot be resolved through cyclical stimulus alone — it requires investment in skills and education over multiple decades.</span>
+        <input aria-label="Answer 19" type="text" class="blank-input wide-input" id="e6b" data-answer="structural unemployment" placeholder="phrase…"></div>
+      <div class="q-row" style="margin-top:8px;"><span class="q-num">3.</span><span>Many workers pushed from formal employment to ____________ work lose access to pension rights, sick pay, and legal protections.</span>
+        <input aria-label="Answer 20" type="text" class="blank-input wide-input" id="e6c" data-answer="precarious" placeholder="word…"></div>
+      <div class="q-row" style="margin-top:8px;"><span class="q-num">4.</span><span>Post-crisis ____________ measures reduced public spending on employment support at precisely the moment when it was most needed.</span>
+        <input aria-label="Answer 21" type="text" class="blank-input wide-input" id="e6d" data-answer="austerity" placeholder="word…"></div>
+      <div class="q-row" style="margin-top:8px;"><span class="q-num">5.</span><span>The ____________ of poverty is UN Sustainable Development Goal 1 — but progress has slowed significantly since 2020.</span>
+        <input aria-label="Answer 22" type="text" class="blank-input wide-input" id="e6e" data-answer="eradication" placeholder="word…"></div>
+      <div class="q-row" style="margin-top:8px;"><span class="q-num">6.</span><span>Access to affordable ____________ programmes is the single most effective intervention to reduce long-term ____________ following industrial closure.</span>
+        <input aria-label="Answer 23" type="text" class="blank-input wide-input" id="e6f" data-answer="retraining" placeholder="first word…">
+        <input aria-label="Answer 24" type="text" class="blank-input wide-input" id="e6g" data-answer="displacement|unemployment" placeholder="second word…" style="margin-top:4px;"></div>
+      <button class="check-btn" onclick="checkEx6()">Check my answers</button>
+      <div class="feedback" id="fb-ex6"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">informal sector</span><span class="anote">The informal sector is outside standard statistical frameworks.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">structural unemployment</span><span class="anote">The definition distinguishes structural (skills mismatch) from cyclical (recession-driven) unemployment.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">precarious</span><span class="anote">Precarious work = insecure, lacking rights and protections.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">austerity</span><span class="anote">Post-crisis austerity = reduction in public spending during fiscal crisis.</span></div>
+      <div class="ak-item"><span class="an">5.</span><span class="av">eradication</span><span class="anote">Eradication of poverty = UN SDG 1. Complete elimination, not mere reduction.</span></div>
+      <div class="ak-item"><span class="an">6.</span><span class="av">retraining / displacement</span><span class="anote">Retraining programmes reduce displacement (or long-term unemployment). Both words in the sentence must be from the vocabulary set.</span></div>
+    
+        </div>
+      </div>
+    </div>
+
+    <div class="exercise">
+      <span class="ex-label amber">Exercise 7 · Collocation + nominalisation combined</span>
+      <h4>Rewrite each phrase using a nominalised form AND a collocation from this week's vocabulary. Use the models as a guide.</h4>
+      <p class="instr"><em>Models: "unemployment rose" → "the rise in unemployment" / "they eradicated poverty" → "the eradication of poverty"</em></p>
+      <div class="q-row"><span class="q-num">1.</span><span>"Workers were excluded from the labour market."</span></div>
+      <input aria-label="Answer 25" type="text" class="blank-input wide-input" id="e7a" data-answer="the exclusion of workers from the labour market|labour market exclusion" placeholder="Nominalised…">
+      <div class="q-row" style="margin-top:8px;"><span class="q-num">2.</span><span>"Welfare provision was inadequate."</span></div>
+      <input aria-label="Answer 26" type="text" class="blank-input wide-input" id="e7b" data-answer="the inadequacy of welfare provision" placeholder="Nominalised…">
+      <div class="q-row" style="margin-top:8px;"><span class="q-num">3.</span><span>"Many workers were displaced by automation."</span></div>
+      <input aria-label="Answer 27" type="text" class="blank-input wide-input" id="e7c" data-answer="the displacement of workers by automation" placeholder="Nominalised…">
+      <div class="q-row" style="margin-top:8px;"><span class="q-num">4.</span><span>"Workers transitioned from manufacturing to services."</span></div>
+      <input aria-label="Answer 28" type="text" class="blank-input wide-input" id="e7d" data-answer="the transition from manufacturing to service-sector employment|the transition of workers from manufacturing to services" placeholder="Nominalised…">
+      <button class="check-btn" onclick="checkEx7()">Check my answers</button>
+      <div class="feedback" id="fb-ex7"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">The exclusion of workers from the labour market / labour market exclusion</span><span class="anote">"Were excluded from the labour market" → the exclusion of workers from the labour market. Key collocation: "labour market exclusion."</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">The inadequacy of welfare provision</span><span class="anote">"Was inadequate" → the inadequacy of welfare provision. (-acy suffix from "inadequate")</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">The displacement of workers by automation</span><span class="anote">"Were displaced" → the displacement of workers by automation. (-ment suffix)</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">The transition from manufacturing to service-sector employment</span><span class="anote">"Transitioned from manufacturing to services" → the transition from manufacturing to service-sector employment. (zero-derivation)</span></div>
+    
+        </div>
+      </div>
+    </div>
+
+    <div class="exercise">
+      <span class="ex-label amber">Exercise 8 &middot; Listening practice</span>
+      <p style="font-size:14px;color:var(--concrete, #7F8C8D);margin-bottom:14px;">Warm up with three quick listening checks, then try the complete listening task below.</p>
+            <h5 style="margin:18px 0 4px;font-size:14px;color:var(--concrete, #7F8C8D);">Quick checks</h5>
+          <div class="listen-ex-card">
+            <div class="listen-ex-meta">Listening &mdash; Grammar</div>
+            <h4>Catch the passive voice</h4>
+            <button class="tts-btn" onclick="Companion.speak(&quot;Over two million factory workers were made redundant during the financial crisis. Active labour market policies were introduced across most OECD economies following 2008.&quot;, this)">&#128266; Play</button>
+            <div class="listen-ex-task">
+              <div class="q-row"><span>1. &ldquo;Over two million factory workers <input aria-label="Answer 29" class="blank-input" data-answer="were made" style="width:130px;" placeholder="__________"> redundant during the financial crisis.&rdquo;</span></div>
+              <div class="q-row"><span>2. &ldquo;Active labour market policies <input aria-label="Answer 30" class="blank-input" data-answer="were introduced" style="width:150px;" placeholder="__________"> across most OECD economies following 2008.&rdquo;</span></div>
+              <button class="check-btn" onclick="checkListenGap('listenG9W2a')">Check</button>
+              <div class="feedback" id="feedback-listenG9W2a"></div>
+            </div>
+            <button class="listen-ex-transcript-btn" onclick="this.nextElementSibling.classList.toggle('open')">Show transcript</button>
+            <div class="listen-ex-transcript">&ldquo;Over two million factory workers were made redundant during the financial crisis. Active labour market policies were introduced across most OECD economies following 2008.&rdquo;</div>
+          </div>
+
+          <div class="listen-ex-card">
+            <div class="listen-ex-meta">Listening &mdash; Vocabulary</div>
+            <h4>Which word do you hear?</h4>
+            <button class="tts-btn" onclick="Companion.speak(&quot;Structural unemployment persists long after economic recovery. Post-crisis austerity measures compounded the impact of displacement on vulnerable workers.&quot;, this)">&#128266; Play</button>
+            <div class="listen-ex-task">
+              <p style="margin-bottom:8px;">Which word means &ldquo;government policy of reducing public spending&rdquo;, as used in the recording?</p>
+              <label class="mc-opt"><input type="radio" name="listenG9W2b" value="wrong1" onclick="checkListenMC(this,'correct','listenG9W2b')"> structural</label>
+              <label class="mc-opt"><input type="radio" name="listenG9W2b" value="correct" onclick="checkListenMC(this,'correct','listenG9W2b')"> austerity</label>
+              <label class="mc-opt"><input type="radio" name="listenG9W2b" value="wrong2" onclick="checkListenMC(this,'correct','listenG9W2b')"> displacement</label>
+              <div class="feedback"></div>
+            </div>
+            <button class="listen-ex-transcript-btn" onclick="this.nextElementSibling.classList.toggle('open')">Show transcript</button>
+            <div class="listen-ex-transcript">&ldquo;Structural unemployment persists long after economic recovery. Post-crisis austerity measures compounded the impact of displacement on vulnerable workers.&rdquo;</div>
+          </div>
+
+          <div class="listen-ex-card">
+            <div class="listen-ex-meta">Listening &mdash; Comprehension</div>
+            <h4>The Lagos programme</h4>
+            <button class="tts-btn" onclick="Companion.speak(&quot;James Okoro's community employment programme in Lagos State takes a different approach from most national policies. Rather than placing workers directly into jobs, the programme combines skills training with local enterprise support, connecting participants to peer networks that continue long after the formal training ends. Early results suggest the model produces more durable employment outcomes than centralised programmes, and at a significantly lower cost per participant.&quot;, this)">&#128266; Play</button>
+            <div class="listen-ex-task">
+              <p style="margin-bottom:8px;">1. How is the Lagos programme different from most national policies?</p>
+              <label class="mc-opt"><input type="radio" name="listenG9W2c1" value="wrong1" onclick="checkListenMC(this,'correct','listenG9W2c1')"> It only offers cash payments</label>
+              <label class="mc-opt"><input type="radio" name="listenG9W2c1" value="correct" onclick="checkListenMC(this,'correct','listenG9W2c1')"> It combines skills training with local enterprise support and peer networks</label>
+              <label class="mc-opt"><input type="radio" name="listenG9W2c1" value="wrong2" onclick="checkListenMC(this,'correct','listenG9W2c1')"> It focuses only on large companies</label>
+              <div class="feedback"></div>
+              <p style="margin:14px 0 8px;">2. What do early results suggest about the model?</p>
+              <label class="mc-opt"><input type="radio" name="listenG9W2c2" value="wrong1" onclick="checkListenMC(this,'correct','listenG9W2c2')"> It costs more than centralised programmes</label>
+              <label class="mc-opt"><input type="radio" name="listenG9W2c2" value="correct" onclick="checkListenMC(this,'correct','listenG9W2c2')"> It produces more durable outcomes at lower cost</label>
+              <label class="mc-opt"><input type="radio" name="listenG9W2c2" value="wrong2" onclick="checkListenMC(this,'correct','listenG9W2c2')"> It has shown no measurable results</label>
+              <div class="feedback"></div>
+            </div>
+            <button class="listen-ex-transcript-btn" onclick="this.nextElementSibling.classList.toggle('open')">Show transcript</button>
+            <div class="listen-ex-transcript">&ldquo;James Okoro's community employment programme in Lagos State takes a different approach from most national policies. Rather than placing workers directly into jobs, the programme combines skills training with local enterprise support, connecting participants to peer networks that continue long after the formal training ends. Early results suggest the model produces more durable employment outcomes than centralised programmes, and at a significantly lower cost per participant.&rdquo;</div>
+          </div>
+
+      <h5 style="margin:22px 0 4px;font-size:14px;color:var(--concrete, #7F8C8D);">Complete listening task</h5>
+      <h4>The retraining programme's first year</h4>
+      <p style="font-size:14px;color:var(--concrete, #7F8C8D);margin-bottom:14px;">Press play and listen once, without reading anything below. Answer all four questions using only what you hear, then reveal the transcript to check yourself.</p>
+      <button class="tts-btn" onclick="Companion.speak(&quot;The retraining programme's first-year results were presented to the committee this morning. Over two thousand workers displaced by automation were enrolled, and the reduction in structural unemployment across the pilot region was greater than expected. Funding was allocated based on the assumption that half the participants would find new employment within a year; in fact, closer to seventy percent were placed. Critics still question whether the scheme could be expanded nationally without a significant increase in cost, but the early data has silenced some of the loudest sceptics.&quot;, this)">&#128266; Play the passage</button>
+
+
+      <div class="listen-ex-task" style="margin-top:14px;">
+        <p><strong>1. Gist</strong> &mdash; What is this passage mainly about?</p>
+        <label class="mc-opt"><input type="radio" name="ex8g" value="wrong1" onclick="checkListenMC(this,'correct','ex8g')"> A proposal to cancel the retraining programme</label>
+        <label class="mc-opt"><input type="radio" name="ex8g" value="correct" onclick="checkListenMC(this,'correct','ex8g')"> Presenting stronger-than-expected first-year results for a retraining programme</label>
+        <label class="mc-opt"><input type="radio" name="ex8g" value="wrong2" onclick="checkListenMC(this,'correct','ex8g')"> A description of how automation displaces workers</label>
+        <div class="feedback"></div>
+
+        <p style="margin-top:18px;"><strong>2. Detail</strong> &mdash; fill in the exact word you hear.</p>
+        <div class="q-row"><span>&ldquo;Funding was <input aria-label="Answer 31" class="blank-input" data-answer="allocated" style="width:130px;" placeholder="____________"> based on the assumption that half the participants would find new employment within a year.&rdquo;</span></div>
+        <button class="check-btn" onclick="checkListenGap('ex8detail')">Check</button>
+        <div class="feedback" id="feedback-ex8detail"></div>
+
+        <p style="margin-top:18px;"><strong>3. Comprehension</strong> &mdash; What percentage of participants were actually placed in new employment?</p>
+        <label class="mc-opt"><input type="radio" name="ex8c" value="wrong1" onclick="checkListenMC(this,'correct','ex8c')"> Fifty percent, exactly as predicted</label>
+        <label class="mc-opt"><input type="radio" name="ex8c" value="correct" onclick="checkListenMC(this,'correct','ex8c')"> Closer to seventy percent</label>
+        <label class="mc-opt"><input type="radio" name="ex8c" value="wrong2" onclick="checkListenMC(this,'correct','ex8c')"> Under twenty percent</label>
+        <div class="feedback"></div>
+
+        <p style="margin-top:18px;"><strong>4. Critical thinking</strong> &mdash; Why might exceeding an original prediction (fifty percent vs. seventy percent) matter more to critics than the raw number alone? Write 2&ndash;3 sentences.</p>
+        <textarea aria-label="Your answer" style="width:100%;min-height:80px;padding:10px 12px;border-radius:8px;border:1px solid var(--paper-line, #E2DCCF);font-family:'Inter',Arial,sans-serif;font-size:14.5px;" placeholder="Type your answer here..."></textarea>
+        <button class="reveal-btn" style="margin-top:8px;" onclick="this.nextElementSibling.classList.toggle('open')">Show a model answer</button>
+        <div class="listen-ex-transcript">Sceptics often argue that a policy's supporters are too optimistic in their projections. When the actual result beats even the planners' own conservative estimate, it undercuts the specific argument that the scheme was oversold &mdash; the evidence isn't just positive, it's better than the programme's own designers expected.</div>
+      </div>
+
+      <button class="listen-ex-transcript-btn" style="margin-top:16px;" onclick="this.nextElementSibling.classList.toggle('open')">Show full transcript</button>
+      <div class="listen-ex-transcript">&ldquo;The retraining programme's first-year results were presented to the committee this morning. Over two thousand workers displaced by automation were enrolled, and the reduction in structural unemployment across the pilot region was greater than expected. Funding was allocated based on the assumption that half the participants would find new employment within a year; in fact, closer to seventy percent were placed. Critics still question whether the scheme could be expanded nationally without a significant increase in cost, but the early data has silenced some of the loudest sceptics.&rdquo;</div>
+    </div>
+  </div>
+
+<div class="tab-section" id="together">
+    <div class="tab-header"><span class="tab-badge tb-together">PUTTING IT TOGETHER</span><h2 class="tab-title">Write a formal policy paragraph</h2></div>
+    <hr class="tab-rule">
+    <div class="activate-box">
+      <h3>Writing task: a formal policy paragraph</h3>
+      <p>Write a formal policy paragraph (130–150 words) in the style of the GEPC brief. Choose one of the following positions:</p>
+      <p>A) Argue that community-based employment models are more effective than centralised ALMPs.<br>
+         B) Argue that the measurement of unemployment must be reformed to include the informal sector.<br>
+         C) Argue that poverty eradication requires a shift in policy focus from unemployment to employment quality.</p>
+      <p>Your paragraph must include:</p>
+      <p>✓ At least <strong>2 passive constructions</strong> (at least one be-passive; optionally one get-passive for effect)<br>
+         ✓ At least <strong>3 nominalisations</strong> — use the pattern: [the/a] + [adj?] + [nom. noun] + [of-phrase]<br>
+         ✓ At least <strong>4 vocabulary items</strong> from this week<br>
+         ✓ Formal register throughout — no casual language, no "I think"<br>
+         ✓ At least one recommendation (use the subjunctive passive: "we recommend that X be done")</p>
+      <p style="font-size:14px;color:rgba(255,255,255,.75);margin-top:8px;"><em>Starter: "The inadequacy of current approaches to [topic] has been demonstrated repeatedly in post-crisis contexts. The [nominalisation] of [X]…"</em></p>
+      <textarea aria-label="Your answer" class="response-box" id="togetherBox" placeholder="Write your formal policy paragraph here…" style="border-color:rgba(255,255,255,.4);background:rgba(255,255,255,.95);"></textarea>
+      <div class="word-count" id="togetherCount" style="color:rgba(255,255,255,.7);">0 words</div>
+    </div>
+    <div class="card">
+      <h3>Explore further</h3>
+      <p>Exchange paragraphs with a classmate. Identify: every passive (circle it and label be- or get-), every nominalisation (underline it), and every vocabulary item from this week (tick it). Then check: is the register consistently formal? Is there at least one subjunctive passive recommendation?</p>
+    </div>
+  </div>
+
+  <!-- 12. PUTTING IT TOGETHER -->
+
+  <!-- SECTION: Speaking Practice -->
+  <div class="tab-section" id="speaking">
+    <div class="tab-header"><span class="tab-badge tb-speak">SPEAKING PRACTICE</span><h2 class="tab-title">Formal register &mdash; out loud</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">Formal register isn't only for writing: briefings, presentations, and interviews all demand it in speech. These tasks push this week's passives, nominalisations, and vocabulary into spoken production. Use your phone's voice memo app throughout.</p>
+
+    <div class="speak-card">
+      <span class="speak-type">Roleplay scenario</span>
+      <h3>The adviser and the minister</h3>
+      <p><strong>Role A &mdash; Policy adviser:</strong> You must present the case for a national retraining subsidy for workers who have been made redundant by automation. Speak formally: use passives (<em>"funding would be allocated&hellip;"</em>) and nominalisations (<em>"the implementation of the scheme&hellip;"</em>).</p>
+      <p><strong>Role B &mdash; Finance minister:</strong> You are sceptical about the cost. Challenge the adviser: <em>"How will eligibility be determined? What evidence supports the projected reduction in structural unemployment?"</em></p>
+      <div class="speak-how"><strong>How:</strong> Find a speaking partner, or play both roles yourself, switching voices &mdash; record the whole exchange (3&ndash;4 minutes). <strong>When you listen back, count:</strong> how many passive constructions and how many nominalisations you produced in Role A. Did the register ever slip into informal phrasing?</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Retell task</span>
+      <h3>Brief a colleague on the GEPC report</h3>
+      <p>Re-read the GEPC policy brief in the Context section. Then close it and, from memory, retell its main findings in <strong>60&ndash;90 seconds</strong>, as if briefing a colleague who hasn't read it.</p>
+      <div class="speak-how"><strong>How:</strong> Record it without looking at the text. <strong>When you listen back, check:</strong> Did you keep the formal packaging &mdash; <em>"a rise in unemployment was recorded"</em> &mdash; or did you unconsciously translate everything into informal English (<em>"more people lost their jobs"</em>)? Both are correct English; the question is whether you can <em>choose</em> the register.</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Sentence challenge</span>
+      <h3>Five words, five sentences, five minutes</h3>
+      <p>Use each of the following items from this week's word set in a spoken sentence about your own country's economy. You have <strong>60 seconds per word</strong> &mdash; thinking time included:</p>
+      <ul>
+        <li><em>structural unemployment</em></li>
+        <li><em>to be made redundant</em></li>
+        <li><em>precarious employment</em></li>
+        <li><em>upskilling</em></li>
+        <li><em>welfare provision</em></li>
+      </ul>
+      <div class="speak-how"><strong>How:</strong> One continuous recording, timer visible. <strong>When you listen back, check:</strong> Was each word grammatically embedded correctly (e.g. <em>"she was made redundant,"</em> not <em>"she made redundant"</em>)? Re-record only the sentences that failed.</div>
+    </div>
+
+    <div class="tip-box">
+      <h3>Technique: upgrading register in real time</h3>
+      <ul>
+        <li>When you catch yourself starting an informal sentence, don't stop &mdash; finish it, then immediately say the formal version. This "echo upgrade" trains the switch faster than restarting.</li>
+        <li>In formal speech, slow down about 10%. Nominal style needs more processing time &mdash; for the listener and for you.</li>
+        <li>One passive or nominalisation per sentence is elegant; three is bureaucratic fog. Listen back for overload, not just presence.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Interactive scenario &mdash; choose what happens next</h3>
+      <p style="font-size:13.5px;color:var(--concrete);margin-bottom:10px;">No recording needed for this one &mdash; just read, choose, and see where each response leads.</p>
+      <div class="branch-game" id="branchG9W2">
+        <div class="branch-node active" data-node="start">
+          <p class="branch-text">A journalist asks you, as a policy spokesperson: &ldquo;So basically the government just gave up on these workers, right?&rdquo; How do you respond?</p>
+          <div class="branch-choices">
+            <button class="branch-choice" data-next="strong">&ldquo;That characterisation isn't accurate. Structural unemployment was addressed through sustained investment in retraining infrastructure &mdash; the outcomes were limited by funding cycles, not by intent.&rdquo;</button>
+            <button class="branch-choice" data-next="weak">&ldquo;No way, that's totally not true, we did loads of stuff.&rdquo;</button>
+          </div>
+        </div>
+        <div class="branch-node" data-node="strong">
+          <p class="branch-text">The journalist pauses to write that down. &ldquo;That's a more precise answer than I usually get,&rdquo; she says, and the interview continues on firmer ground.</p>
+          <div class="branch-outcome"><strong>Well handled.</strong> Rejecting the loaded framing directly, then backing it with passive/nominalised formal language ("was addressed through," "the outcomes were limited by") is exactly the register this week's grammar builds toward &mdash; precise and hard to misquote.</div>
+          <button class="branch-restart" onclick="document.querySelectorAll('#branchG9W2 .branch-node').forEach(n=>n.classList.toggle('active', n.dataset.node==='start'))">Try the other choice</button>
+        </div>
+        <div class="branch-node" data-node="weak">
+          <p class="branch-text">The journalist's eyebrows go up. &ldquo;Can you be more specific?&rdquo; she presses, and the quote that ends up in print is your casual, vague reply.</p>
+          <div class="branch-outcome"><strong>Missed opportunity.</strong> An informal, unspecific answer to a formal, pointed question gives a journalist nothing solid to work with &mdash; and invites exactly the follow-up question you don't want. Precision protects you here.</div>
+          <button class="branch-restart" onclick="document.querySelectorAll('#branchG9W2 .branch-node').forEach(n=>n.classList.toggle('active', n.dataset.node==='start'))">Try the other choice</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION: Write a formal policy paragraph -->
+  
+
+  <!-- 13. EXPLORE -->
+
+  <!-- SECTION: Listening & Watching -->
+  <div class="tab-section" id="listening">
+    <div class="tab-header"><span class="tab-badge tb-listen">LISTENING &amp; WATCHING</span><h2 class="tab-title">Formal English on the economy</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">This week's grammar &mdash; passives and nominalisation &mdash; is everywhere in serious journalism and academic talk about the economy. These real, free sources let you hear it at full C1 density, each with a specific task.</p>
+
+    <div class="media-card">
+      <div class="media-head"><h3>The Guardian Audio Long Reads</h3><span class="media-platform">Podcast &middot; theguardian.com</span></div>
+      <p><strong>Why this week:</strong> Long-form journalism about work, inequality, and the economy is written in precisely the register of the GEPC brief. Choose any episode on jobs, poverty, or economic policy.</p>
+      <div class="media-task"><strong>Your task:</strong> Listen for 10 minutes and note every passive you hear (<em>"was introduced," "has been criticised"</em>). For three of them, ask: <em>why</em> did the writer hide or delay the agent? Then summarise the episode's main claim in 2&ndash;3 sentences using vocabulary from this unit.</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>TED Talks</h3><span class="media-platform">ted.com &middot; YouTube</span></div>
+      <p><strong>Why this week:</strong> Search TED for a full-length talk on the future of work, automation, or universal basic income &mdash; a live demonstration of formal vocabulary (<em>displacement, retraining, the gig economy</em>) delivered to a general audience.</p>
+      <div class="media-task"><strong>Your task:</strong> Watch once without subtitles, then again with the transcript. Collect <strong>5 nominalisations</strong> the speaker uses (e.g. <em>the automation of&hellip;, the erosion of&hellip;</em>) and "unpack" each one back into a verb sentence. Note 3 words you didn't know.</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>In Our Time (BBC Radio 4)</h3><span class="media-platform">Podcast &middot; bbc.co.uk</span></div>
+      <p><strong>Why this week:</strong> Academics discussing history and economics at the highest natural register &mdash; dense, fast, and full of the hedged, nominal style of expert speech. Browse the archive for an episode on economic or social history.</p>
+      <div class="media-task"><strong>Your task:</strong> Listen to the first 15 minutes. Note 3 words or phrases you didn't know, and one expression an academic uses to disagree politely with another guest &mdash; add it to your active vocabulary. Shadow one 30-second stretch, copying the speaker's rhythm exactly.</div>
+    </div>
+
+  </div>
+
+  <script>
+    function checkListenGap(id) {
+      const fb = document.getElementById('feedback-' + id);
+      const container = fb.closest('.listen-ex-task');
+      const inputs = container.querySelectorAll('.blank-input');
+      let correct = 0;
+      inputs.forEach(input => {
+        const prevTag = input.nextElementSibling;
+        if (prevTag && prevTag.classList && prevTag.classList.contains('answer-reveal')) prevTag.remove();
+        const answers = LessonCheck.split(input.dataset.answer);
+        const val = input.value.trim().toLowerCase();
+        if (LessonCheck.ok(input, answers)) {
+          correct++;
+          input.style.borderColor = '#2A7A7A';
+        } else {
+          input.style.borderColor = '#9E3A5E';
+          const tag = document.createElement('span');
+          tag.className = 'answer-reveal';
+          tag.textContent = 'correct: ' + LessonCheck.first(input.dataset.answer);
+          input.insertAdjacentElement('afterend', tag);
+        }
+      });
+      fb.classList.add('show');
+      if (correct === inputs.length) {
+        fb.classList.add('good'); fb.classList.remove('bad');
+        fb.textContent = 'All correct! Well done catching the passive forms.';
+        Companion.playCorrect();
+      } else {
+        fb.classList.add('bad'); fb.classList.remove('good');
+        fb.textContent = correct + ' of ' + inputs.length + ' correct. The correct answer is shown next to each one you missed \u2014 try playing it again.';
+        Companion.playIncorrect();
+      }
+    }
+
+    function checkListenMC(radio, correctValue, groupName) {
+      const allRadios = document.querySelectorAll('input[name="' + groupName + '"]');
+      allRadios.forEach(r => r.closest('.mc-opt').classList.remove('correct-flash', 'wrong-flash'));
+      const lastLabel = allRadios[allRadios.length - 1].closest('.mc-opt');
+      const feedback = lastLabel.nextElementSibling;
+      feedback.classList.add('show');
+      if (radio.value === correctValue) {
+        radio.closest('.mc-opt').classList.add('correct-flash');
+        feedback.classList.add('good'); feedback.classList.remove('bad');
+        feedback.textContent = 'Correct!';
+        Companion.playCorrect();
+      } else {
+        radio.closest('.mc-opt').classList.add('wrong-flash');
+        feedback.classList.add('bad'); feedback.classList.remove('good');
+        feedback.textContent = 'Not quite \u2014 play it again and check the transcript below if needed.';
+        Companion.playIncorrect();
+      }
+    }
+  </script>
+
+  <!-- SECTION: Go further -->
+  <div class="tab-section" id="explore">
+    <div class="tab-header"><span class="tab-badge tb-explore">EXPLORE ON YOUR OWN</span><h2 class="tab-title">Go further</h2></div>
+    <hr class="tab-rule">
+    <div class="explore-card">
+      <span class="explore-tag">Corpus research</span>
+      <h3>Nominalisation in real academic writing</h3>
+      <p>Find any ILO (International Labour Organization) report at <strong>ilo.org</strong> — they are written in precisely the formal style this week targets. Read any two paragraphs and identify:</p>
+      <ul>
+        <li>All nominalisations — underline the noun phrase and identify which verbal or adjectival root it came from.</li>
+        <li>All passive constructions — be-passive or get-passive?</li>
+        <li>Are there any verb forms the ILO uses that you would have written as nominalisations, or vice versa? What is the effect of their choice?</li>
+      </ul>
+    </div>
+    <div class="explore-card">
+      <span class="explore-tag">Reading task</span>
+      <h3>The informal sector in numbers</h3>
+      <p>The ILO estimates that more than 60% of the global workforce is in the informal sector. Research this claim:</p>
+      <ul>
+        <li>Which regions have the highest informal sector employment? Why?</li>
+        <li>Find one country where informal sector employment has fallen significantly over the past decade. What policy changes drove that fall?</li>
+        <li>Write three nominalised sentences summarising what you found: "The expansion of the informal sector in X…" / "The decline in informal employment in Y resulted from the introduction of…"</li>
+      </ul>
+    </div>
+    <div class="explore-card">
+      <span class="explore-tag">Grammar extension</span>
+      <h3>Passivisation constraints</h3>
+      <p>Not all verbs can be passivised. Research which types of verbs cannot take the passive (hint: intransitive verbs, stative verbs used in certain ways). Then:</p>
+      <ul>
+        <li>Find three verbs from this week's context that CANNOT be passivised and explain why.</li>
+        <li>Try passivising "The policy arrived late." — why doesn't this work?</li>
+        <li>Compare: "She resembles her mother" — can this be passivised? What does this tell you about passivisation?</li>
+      </ul>
+    </div>
+    <div class="explore-card">
+      <span class="explore-tag">Writing challenge</span>
+      <h3>Rewrite the informal text formally</h3>
+      <p>Return to Version A from the Engage section: <em>"They laid off over two million factory workers during the financial crisis. Everyone knows the government cut benefits, and it didn't really help anyone. The recession hit people in poorer regions the hardest — some areas still haven't recovered."</em></p>
+      <ul>
+        <li>Rewrite this as a formal policy brief paragraph — same facts, formal register.</li>
+        <li>Use at least 3 nominalisations, 2 passives, and 2 vocabulary items from this week.</li>
+        <li>Keep both versions in your notes below to compare.</li>
+      </ul>
+    </div>
+    <div class="explore-card">
+      <span class="explore-tag">Listening</span>
+      <h3>Formal speech — passive and nominal density</h3>
+      <p>Watch any UN speech or ILO press conference on YouTube (search "ILO unemployment 2024" or "UN poverty SDG"). Listen for:</p>
+      <ul>
+        <li>How often does the speaker use passive voice? Does the register stay formal throughout?</li>
+        <li>Do they use nominalisations in speech — or do they simplify to verbal forms for clarity?</li>
+        <li>Write down three sentences that contain either a passive or a nominalisation. Add them to your notes below.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- SECTION: Everything on one page -->
+  <div class="tab-section" id="ref">
+    <div class="tab-header"><span class="tab-badge tb-ref">QUICK REFERENCE</span><h2 class="tab-title">Everything on one page</h2></div>
+    <hr class="tab-rule">
+    <div style="overflow-x:auto;">
+      <div class="table-scroll"><table class="ref-table">
+        <tr><th>Form</th><th>Structure</th><th>Key note</th><th>Example</th></tr>
+        <tr><td><strong>Be-passive (all tenses)</strong></td><td>be (conjugated) + past participle</td><td>All registers; agent with "by" optional</td><td><em>"Workers were displaced by automation."</em></td></tr>
+        <tr><td><strong>Present perfect passive</strong></td><td>has/have been + p.p.</td><td>Ongoing relevance to present; common in academic writing</td><td><em>"The gap has been extensively documented."</em></td></tr>
+        <tr><td><strong>Modal passive</strong></td><td>modal + be + p.p.</td><td>For recommendations and obligations in formal writing</td><td><em>"Access must be expanded urgently."</em></td></tr>
+        <tr><td><strong>Subjunctive passive</strong></td><td>recommend/suggest that + subject + be + p.p.</td><td>Formal recommendation — no modal in the that-clause</td><td><em>"We recommend that programmes be designed flexibly."</em></td></tr>
+        <tr><td><strong>Get-passive</strong></td><td>get (conjugated) + p.p.</td><td>Informal to neutral; implies negative impact or suddenness</td><td><em>"Workers get laid off / got laid off."</em></td></tr>
+        <tr><td><strong>Nominalisation pattern</strong></td><td>[the/a] + [adj?] + [nom. noun] + [of/in + NP]</td><td>Verb/adj → noun; creates formal density; avoids over-stacking</td><td><em>"The significant increase in unemployment…"</em></td></tr>
+        <tr><td><strong>Common suffixes</strong></td><td>-tion/-sion · -ment · -ance/-ence · -ity · -al · zero</td><td>Zero = increase, rise, fall, decline (noun = verb form)</td><td><em>displacement · employment · inadequacy · effectiveness</em></td></tr>
+      </table></div>
+    </div>
+  
+    <div class="wrapup">
+    <h3>Before moving on, make sure you can…</h3>
+    <ul>
+      <li>Form the be-passive in at least five tenses (including present perfect, modal, and subjunctive)</li>
+      <li>Explain the difference between be-passive and get-passive — in terms of form, register, and connotation</li>
+      <li>Use the subjunctive passive after "we recommend that…" — without a modal in the that-clause</li>
+      <li>Nominalise a verb or adjective using at least four different suffixes (-tion, -ment, -ance/-ence, -ity)</li>
+      <li>Construct a full nominalised noun phrase: [the/a] + [adjective?] + [noun] + [of/in + phrase]</li>
+      <li>Explain when nominalisation makes writing more effective — and when it makes it unreadable</li>
+      <li>Have the Putting It Together paragraph written and ready in your notes</li>
+    </ul>
+  </div>
+  </div>
+
+  
+
+</div>
+
+
+<!-- SECTION: Footer - Creator & Copyright -->
+<nav class="lesson-nav" aria-label="Lessons">
+  <a class="lesson-link" rel="prev" href="G9_W1_PreClass.html"><span>&larr; Previous unit</span><strong>Grade 9 · Unit 1</strong>Arguing a Position</a>
+  <a class="lesson-link lesson-home" href="../index.html"><span>&#8962; Home</span><strong>All grades</strong></a>
+  <a class="lesson-link lesson-next" rel="next" href="G9_W3_PreClass.html"><span>Next unit &rarr;</span><strong>Grade 9 · Unit 3</strong>Astrology &amp; Making Predictions</a>
+</nav>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p class="footer-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</p>
+    <p class="footer-line">Designed and created for English learners by Bahar Esmaeelzadeh.</p>
+    <p class="footer-links">
+      <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+      <span class="footer-dot">&middot;</span>
+      <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn</a>
+    </p>
+    <p class="footer-note">If you found this helpful, feel free to get in touch.</p>
+  </div>
+</footer>
+
+<script>
+// data bar
+
+// Progress bar is now driven by Companion pagination (see shared script block below)
+document.querySelectorAll('.reveal-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{btn.nextElementSibling.style.display='block';btn.style.display='none';});
+});
+
+function norm(v){return v.trim().toLowerCase().replace(/[.,!?'"]/g,'');}
+function matches(val, answers) { return LessonCheck.text(val, answers); }
+function checkGroup(ids,answers,fbId){
+  let ok=0;
+  ids.forEach((id,i)=>{
+    const el=document.getElementById(id);if(!el)return;
+    if(answers[i]==='open'&&el.value.trim()){el.style.borderColor='#1A7066';ok++;return;}
+    if(matches(el.value,answers[i])){ok++;el.style.borderColor='#1A7066';}
+    else{el.style.borderColor='#E8960A';}
+  });
+  const fb=document.getElementById(fbId);fb.classList.add('show');
+  if(ok===ids.length){fb.classList.remove('bad');fb.classList.add('good');fb.textContent='All correct!';Companion.playCorrect();}
+  else{fb.classList.remove('good');fb.classList.add('bad');fb.textContent=ok+' of '+ids.length+' correct — check amber borders. Then open “Show answers & explanations” for the full key.';Companion.playIncorrect();}
+}
+function checkEx1(){checkGroup(['e1a','e1b','e1c','e1d'],['forty million workers were displaced','the concentration of unemployment in peripheral regions has been extensively documented','many contract workers got fired|many contract workers were fired','we recommend that the measurement of employment outcomes be broadened'],'fb-ex1');}
+function checkEx2(){checkGroup(['e2a','e2b','e2c','e2d'],['b','g|g*','g','b'],'fb-ex2');}
+function checkEx3(){checkGroup(['e3a','e3b','e3c','e3d'],['the retraining infrastructure was not adequately supported','workers have been displaced from the formal sector since the automation wave began','we recommend that all employment outcomes be broadened','the effectiveness of the interventions is limited|the effectiveness of the interventions was limited'],'fb-ex3');}
+function checkEx4(){checkGroup(['e4a','e4b','e4c','e4d','e4e'],['the prevalence|the widespread nature|prevalence','the sharp increase|increase','the government\'s failure|failure to eliminate|lack of','workers\' dependence|dependence','the integration|integration'],'fb-ex4');}
+function checkEx6(){checkGroup(['e6a','e6b','e6c','e6d','e6e','e6f','e6g'],['informal sector','structural unemployment','precarious','austerity','eradication','retraining','displacement|unemployment'],'fb-ex6');}
+function checkEx7(){checkGroup(['e7a','e7b','e7c','e7d'],['the exclusion of workers|labour market exclusion','the inadequacy of welfare provision','the displacement of workers by automation','the transition from manufacturing'],'fb-ex7');}
+
+const box=document.getElementById('togetherBox');
+const cnt=document.getElementById('togetherCount');
+if(box&&cnt) box.addEventListener('input',()=>{
+  const w=box.value.trim().split(/\s+/).filter(x=>x.length>0);
+  cnt.textContent=(box.value.trim()===''?0:w.length)+' words';
+});
+
+/* Site frame (added): contents panel, back-to-top, table scroll hints */
+(function(){
+  var panel=document.getElementById('navPanel'),ov=document.getElementById('navOverlay'),
+      ham=document.getElementById('navHamburger'),closeB=document.getElementById('navClose'),
+      links=document.getElementById('navPanelLinks');
+  document.querySelectorAll('.toc a').forEach(function(a){
+    var n=document.createElement('a');
+    n.href=a.getAttribute('href');
+    n.textContent=a.textContent.replace(/^\s*\d+[a-z]?\.\s*/,'');
+    links.appendChild(n);
+  });
+  function openP(){panel.classList.add('open');ov.classList.add('open');ham.setAttribute('aria-expanded','true');panel.setAttribute('aria-hidden','false');}
+  function closeP(){panel.classList.remove('open');ov.classList.remove('open');ham.setAttribute('aria-expanded','false');panel.setAttribute('aria-hidden','true');}
+  ham.addEventListener('click',function(){panel.classList.contains('open')?closeP():openP();});
+  closeB.addEventListener('click',closeP);
+  ov.addEventListener('click',closeP);
+  links.addEventListener('click',function(e){if(e.target.tagName==='A')closeP();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeP();});
+  document.getElementById('navTopBtn').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  function hints(){document.querySelectorAll('.table-scroll').forEach(function(w){
+    if(w.scrollWidth>w.clientWidth+2){w.classList.add('has-overflow');}else{w.classList.remove('has-overflow');}
+  });}
+  window.addEventListener('resize',hints);window.addEventListener('load',hints);hints();
+  document.querySelectorAll('.table-scroll').forEach(function(w){
+    w.addEventListener('scroll',function(){if(w.scrollLeft>12)w.classList.remove('has-overflow');},{passive:true});
+  });
+})();
+
+
+function toggleAK(btn){var p=btn.nextElementSibling;if(p.hasAttribute('hidden')){p.removeAttribute('hidden');btn.setAttribute('aria-expanded','true');btn.textContent=btn.textContent.replace(/^Show/,'Hide');}else{p.setAttribute('hidden','');btn.setAttribute('aria-expanded','false');btn.textContent=btn.textContent.replace(/^Hide/,'Show');}}
+</script>
+<!-- ══════════════════════════════════════════════════════
+     SHARED COMPANION SYSTEM — Mascot · Sound · Pagination · TTS
+     ══════════════════════════════════════════════════════ -->
+<div id="mascotWidget">
+  <div class="mascot-bubble" id="mascotBubble">
+    <button class="mb-close" onclick="Companion.hideBubble()" aria-label="Close">&times;</button>
+    <span class="mb-name">Bahar</span>
+    <span id="mascotText"></span>
+  </div>
+  <div class="mascot-avatar-wrap">
+    <button class="mascot-mute-btn" id="mascotMuteBtn" onclick="Companion.toggleMute()" aria-label="Mute sound effects" title="Mute sound effects">&#128266;</button>
+    <button class="mascot-avatar-btn" onclick="Companion.toggleBubble()" aria-label="Open guide, Bahar">
+      <img src="data:image/jpeg;base64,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" alt="Bahar, your self-study guide">
+    </button>
+  </div>
+</div>
+
+<script>
+const Companion = (function () {
+  const STORE_KEY = 'selfstudy_grade9_unit2';
+
+  // Some viewers (chat-app in-app previews, sandboxed iframes, private-browsing
+  // modes) block localStorage entirely — accessing it can throw synchronously.
+  // Everything below must survive that: fall back to an in-memory store so the
+  // page still works fully within a single viewing session, just without
+  // remembering progress across visits.
+  const memoryStore = {};
+  const safeStorage = {
+    get(key) {
+      try { return localStorage.getItem(key); }
+      catch (e) { return Object.prototype.hasOwnProperty.call(memoryStore, key) ? memoryStore[key] : null; }
+    },
+    set(key, value) {
+      try { localStorage.setItem(key, value); }
+      catch (e) { memoryStore[key] = value; }
+    }
+  };
+
+  let muted = safeStorage.get(STORE_KEY + '_muted') === '1';
+  let audioCtx = null;
+
+  function ctx() {
+    if (!audioCtx) {
+      try { audioCtx = new (window.AudioContext || window.webkitAudioContext)(); }
+      catch (e) { return null; }
+    }
+    return audioCtx;
+  }
+  // Mobile browsers (iOS Safari, Chrome Android) require the AudioContext to be
+  // created AND resumed inside a direct user-gesture handler, or it stays 'suspended'
+  // and no sound will ever play. Unlock it on the very first tap/click anywhere.
+  function unlockAudio() {
+    const ac = ctx();
+    if (ac && ac.state === 'suspended') { ac.resume().catch(() => {}); }
+  }
+  ['touchend', 'click'].forEach(evt => {
+    document.addEventListener(evt, unlockAudio, { once: true, passive: true });
+  });
+
+  function tone(freq, start, dur, type, gainVal) {
+    if (muted) return;
+    try {
+      const ac = ctx();
+      if (!ac) return;
+      if (ac.state === 'suspended') { ac.resume().catch(() => {}); }
+      const osc = ac.createOscillator();
+      const gain = ac.createGain();
+      osc.type = type || 'sine';
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0, ac.currentTime + start);
+      gain.gain.linearRampToValueAtTime(gainVal || 0.08, ac.currentTime + start + 0.01);
+      gain.gain.exponentialRampToValueAtTime(0.0001, ac.currentTime + start + dur);
+      osc.connect(gain); gain.connect(ac.destination);
+      osc.start(ac.currentTime + start);
+      osc.stop(ac.currentTime + start + dur + 0.02);
+    } catch (e) { /* audio unavailable, fail silently */ }
+  }
+  function playCorrect() { tone(523.25, 0, 0.12, 'sine', 0.09); tone(783.99, 0.1, 0.18, 'sine', 0.09); }
+  function playIncorrect() { tone(220, 0, 0.18, 'triangle', 0.07); }
+  function playSectionComplete() { tone(392, 0, 0.1, 'sine', 0.07); tone(523.25, 0.09, 0.1, 'sine', 0.07); tone(659.25, 0.18, 0.22, 'sine', 0.08); }
+  function playUnitComplete() {
+    [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => tone(f, i * 0.13, 0.28, 'sine', 0.09));
+  }
+
+  function toggleMute() {
+    muted = !muted;
+    safeStorage.set(STORE_KEY + '_muted', muted ? '1' : '0');
+    document.getElementById('mascotMuteBtn').textContent = muted ? '\u{1F507}' : '\u{1F50A}';
+    document.getElementById('mascotMuteBtn').title = muted ? 'Unmute sound effects' : 'Mute sound effects';
+  }
+
+  function say(text) {
+    const bubble = document.getElementById('mascotBubble');
+    document.getElementById('mascotText').textContent = text;
+    bubble.classList.add('show');
+    clearTimeout(say._t);
+    say._t = setTimeout(() => bubble.classList.remove('show'), 7000);
+  }
+  function hideBubble() { document.getElementById('mascotBubble').classList.remove('show'); }
+  function toggleBubble() {
+    const bubble = document.getElementById('mascotBubble');
+    bubble.classList.contains('show') ? hideBubble() : bubble.classList.add('show');
+  }
+
+  const TIPS = {
+    engage: "Read the opening scene once for the gist, then again to notice the language. No need to understand every word yet.",
+    'notice1': "Before you check the answers below — take your best guess first. Noticing patterns yourself makes them stick.",
+    'study-register': "Tip: read this section out loud once. Formal register often *sounds* different before you can explain why.",
+    'study-vocab': "Common mistake: mixing a formal verb with an informal contraction in the same sentence. Keep register consistent.",
+    'notice2': "Look back at the letter and the text messages before reading on — see if you can spot the pattern yourself first.",
+    'study-ever': "Tip: -ever clauses almost always mean 'it doesn't matter which/who/when/where/how.' Say that phrase in your head as a test.",
+    'study-ifunless': "Common mistake: 'unless...don't' — remember, unless already means 'if not.' Never stack two negatives.",
+    'study-inverted': "These three inverted forms are a favourite in formal writing tests. Worth learning the patterns by heart.",
+    vocab: "New words stick best in pairs. As you read, try pairing each word with someone from the gala scene.",
+    collocations: "Collocation errors stand out more than grammar errors to a native reader. Learn these as whole chunks, not single words.",
+    speaking: "Recording yourself feels awkward at first — everyone thinks that. It's still the fastest way to hear your own patterns.",
+    exercises: "Take your time on these. Getting one wrong first and then fixing it teaches you more than getting it right by luck.",
+    listening: "Put one of these on in the background today, even for five minutes. Repeated exposure matters more than perfect focus.",
+    autonomy: "These tasks are yours to shape — pick the one that interests you most rather than working through them in order.",
+    summary: "You made it through the whole unit. Take thirty seconds to skim this summary before you close the page."
+  };
+  const CELEBRATE = [
+    "Nicely done — that section's complete.",
+    "Good work. On to the next part.",
+    "That's another one finished — keep the momentum going.",
+    "Solid progress. You're moving through this steadily."
+  ];
+
+  // ---------------- Pagination ----------------
+  let pages = [], current = 0;
+  function initPagination() {
+    pages = Array.from(document.querySelectorAll('.wrap > .tab-section'));
+    if (!pages.length) return;
+    const saved = parseInt(safeStorage.get(STORE_KEY + '_page') || '0', 10);
+    current = (saved >= 0 && saved < pages.length) ? saved : 0;
+
+    const bar = document.createElement('div');
+    bar.className = 'pager-bar';
+    bar.innerHTML = '<button class="pager-btn secondary" id="pagerBack">&larr; Back</button>' +
+      '<div class="pager-status"><strong id="pagerCount"></strong><span class="pager-section-name" id="pagerName"></span></div>' +
+      '<button class="pager-btn" id="pagerNext">Next &rarr;</button>';
+    const wrap = document.querySelector('.wrap');
+    wrap.appendChild(bar);
+
+    const rail = document.createElement('div');
+    rail.className = 'step-rail';
+    rail.id = 'stepRail';
+    const tocEl = wrap.querySelector('.toc');
+    if (tocEl && tocEl.nextSibling) wrap.insertBefore(rail, tocEl.nextSibling);
+    else wrap.insertBefore(rail, pages[0]);
+    pages.forEach((p, i) => {
+      const dot = document.createElement('div');
+      dot.className = 'step-dot';
+      dot.title = sectionLabel(p);
+      dot.addEventListener('click', () => goTo(i));
+      rail.appendChild(dot);
+    });
+
+    document.getElementById('pagerBack').addEventListener('click', () => goTo(current - 1));
+    document.getElementById('pagerNext').addEventListener('click', () => goTo(current + 1));
+
+    // Intercept internal TOC / nav-panel links so they page instead of scroll-jump
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const id = a.getAttribute('href').slice(1);
+        const idx = pages.findIndex(p => p.id === id);
+        if (idx >= 0) { e.preventDefault(); goTo(idx); }
+      });
+    });
+
+    render(true);
+  }
+  function sectionLabel(section) {
+    const h = section.querySelector('.tab-title');
+    return h ? h.textContent : section.id;
+  }
+  function goTo(idx) {
+    if (idx < 0 || idx >= pages.length || idx === current && document.querySelector('.page-active')) return;
+    const advancing = idx > current;
+    stopSpeak();
+    if (advancing && idx <= pages.length - 1 && idx > 0) playSectionComplete();
+    current = idx;
+    safeStorage.set(STORE_KEY + '_page', String(current));
+    render();
+    if (current === pages.length - 1) { setTimeout(() => { playUnitComplete(); say("You've reached the end of this unit. Well done — that's the whole thing covered."); }, 250); }
+  }
+  function render(initial) {
+    pages.forEach((p, i) => p.classList.toggle('page-active', i === current));
+    const fill = document.getElementById('progressFill');
+    if (fill) fill.style.width = (((current + 1) / pages.length) * 100) + '%';
+    document.getElementById('pagerCount').textContent = 'Step ' + (current + 1) + ' of ' + pages.length;
+    document.getElementById('pagerName').textContent = sectionLabel(pages[current]);
+    document.getElementById('pagerBack').disabled = current === 0;
+    document.getElementById('pagerNext').textContent = current === pages.length - 1 ? 'Finish \u2713' : 'Next \u2192';
+    document.getElementById('pagerNext').disabled = current === pages.length - 1;
+    document.querySelectorAll('.step-dot').forEach((d, i) => {
+      d.classList.toggle('active', i === current);
+      d.classList.toggle('done', i < current);
+    });
+    if (!initial) {
+      const railEl = document.getElementById('stepRail');
+      if (railEl) window.scrollTo({ top: Math.max(0, railEl.getBoundingClientRect().top + window.scrollY - 70), behavior: 'smooth' });
+    }
+    const tip = TIPS[pages[current].id];
+    if (tip) setTimeout(() => say(tip), initial ? 600 : 300);
+    if (typeof markScrollableTables === 'function') setTimeout(markScrollableTables, 50);
+  }
+
+  // ---------------- Text-to-speech ----------------
+  let speakRun = 0, speakQueue = [];
+  function stopSpeak() {
+    speakRun++;
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    document.querySelectorAll('.tts-btn.speaking').forEach(b => b.classList.remove('speaking'));
+  }
+  // Reads the text in short parts, because some browsers stop a long reading after about 15 seconds.
+  function speak(text, btn) {
+    if (!('speechSynthesis' in window)) { say("Your browser doesn't support read-aloud — try Chrome or Edge."); return; }
+    const synth = window.speechSynthesis;
+    const wasSpeaking = synth.speaking || synth.pending;
+    const sameButton = btn && btn.classList.contains('speaking');
+    stopSpeak();
+    if (sameButton) return;
+    const run = speakRun, parts = [];
+    (text.match(/(?:\b(?:Dr|Mr|Mrs|Ms|St)\.|[^.!?…])+[.!?…]*["'”’)]*\s*|[.!?…]+\s*/g) || [text]).map(s => s.trim()).filter(Boolean).forEach(s => {
+      const last = parts.length - 1;
+      if (last >= 0 && (parts[last] + ' ' + s).length < 160) parts[last] += ' ' + s; else parts.push(s);
+    });
+    const voices = synth.getVoices();
+    const voice = voices.find(v => /^en[-_]GB/i.test(v.lang)) || voices.find(v => /^en/i.test(v.lang));
+    speakQueue = parts.map((part, i) => {
+      const u = new SpeechSynthesisUtterance(part);
+      u.lang = voice ? voice.lang : 'en-GB'; if (voice) u.voice = voice; u.rate = 0.95;
+      u.onend = u.onerror = () => {
+        if (run !== speakRun) return;
+        if (i + 1 < speakQueue.length) synth.speak(speakQueue[i + 1]);
+        else if (btn) btn.classList.remove('speaking');
+      };
+      return u;
+    });
+    if (btn) btn.classList.add('speaking');
+    if (wasSpeaking) setTimeout(() => { if (run === speakRun) synth.speak(speakQueue[0]); }, 80);
+    else synth.speak(speakQueue[0]);
+  }
+
+
+  function boot() {
+    try {
+      const muteBtn = document.getElementById('mascotMuteBtn');
+      if (muteBtn) muteBtn.textContent = muted ? '\u{1F507}' : '\u{1F50A}';
+    } catch (e) { console.error('Companion mute-btn init failed:', e); }
+    try {
+      initPagination();
+    } catch (e) {
+      console.error('Companion pagination init failed:', e);
+      document.querySelectorAll('.wrap > .tab-section').forEach(s => s.classList.add('page-active'));
+    }
+    try {
+      document.querySelectorAll('.branch-game').forEach(game => {
+        game.querySelectorAll('.branch-choice').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const next = btn.dataset.next;
+            if (!next) return;
+            game.querySelectorAll('.branch-node').forEach(n => n.classList.toggle('active', n.dataset.node === next));
+            playCorrect();
+          });
+        });
+      });
+    } catch (e) { console.error('Companion branch-game init failed:', e); }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', boot);
+  } else {
+    boot();
+  }
+
+  return { toggleMute, say, hideBubble, toggleBubble, speak, playCorrect, playIncorrect, playSectionComplete, playUnitComplete, goTo: () => goTo, celebrate: () => CELEBRATE[Math.floor(Math.random() * CELEBRATE.length)] };
+})();
+</script>
+</body>
+</html>
