@@ -1,0 +1,2234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,700&amp;family=Vazirmatn:wght@400;700&amp;display=swap" rel="stylesheet">
+<title>Grade 2 · Unit 5 — Riverside Café: Instructions &amp; Dates</title>
+<style>
+  :root {
+    --ink:#28344A; --ink-soft:#4A5775; --paper:#F7F3E8; --paper-line:#E3DCC8;
+    --chalk-green:#1F3A2E; --chalk-green-light:#2E5240;
+    --chalk-yellow:#E8B84B; --chalk-yellow-deep:#C99423;
+    --coral:#D8694F; --coral-deep:#B14B34;
+    --blue:#3D6E8C; --blue-deep:#285067;
+    --purple:#6B4C8A; --purple-light:#F2EBF7;
+    --teal:#1A6B6B; --teal-light:#E4F3F3;
+    --orange:#C0622A; --orange-light:#FCEEE5;
+    --white:#FFFFFF;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--paper);background-image:repeating-linear-gradient(transparent,transparent 35px,var(--paper-line) 35px,var(--paper-line) 36px);color:var(--ink);font-family:'Inter',Calibri,Arial,sans-serif;font-size:17px;line-height:1.65;}
+  .wrap{max-width:920px;margin:0 auto;padding:0 24px 80px;}
+
+  /* PROGRESS */
+  .progress-track{position:sticky;top:0;height:5px;background:var(--paper-line);z-index:50;}
+  .progress-fill{height:100%;width:0%;background:var(--blue);transition:width 0.1s ease;}
+
+  /* MASTHEAD */
+  .masthead{background:var(--plum-deep, #5B3A6B);color:var(--paper);margin:0 -24px 0;padding:38px 24px 30px;position:relative;overflow:hidden;}
+  .masthead::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:var(--plum,#7D5BA6);opacity:0.4;}
+  .masthead::before{content:"The Riverside Café";position:absolute;right:20px;bottom:-10px;font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:72px;font-weight:bold;color:rgba(255,255,255,0.04);white-space:nowrap;pointer-events:none;}
+  .masthead-inner{max-width:872px;margin:0 auto;position:relative;z-index:1;}
+  .eyebrow{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:14px;letter-spacing:0.12em;text-transform:uppercase;color:var(--chalk-yellow);margin:0 0 10px;}
+  h1.title{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:36px;line-height:1.2;margin:0 0 14px;max-width:640px;}
+  .masthead-meta{display:flex;gap:24px;flex-wrap:wrap;font-size:14px;color:#C8D8E8;margin-top:16px;}
+  .masthead-meta span{font-weight:bold;color:var(--paper);}
+
+  /* TOC */
+  .toc{background:var(--white);border-radius:10px;margin-top:-18px;padding:20px 26px;box-shadow:0 4px 16px rgba(40,52,74,0.12);position:relative;z-index:2;}
+  .toc h2{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:16px;margin:0 0 10px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:0.06em;}
+  .toc ol{margin:0;padding-left:20px;columns:2;column-gap:30px;font-size:14px;list-style:none;}
+  .toc li{margin-bottom:6px;}
+  .toc a{color:var(--blue-deep);text-decoration:none;font-weight:bold;}
+  .toc a:hover{text-decoration:underline;}
+
+  /* TAB SECTIONS */
+  .tab-section{margin-top:46px;}
+  .tab-header{display:flex;align-items:center;gap:14px;margin-bottom:4px;flex-wrap:wrap;}
+  .tab-num{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:14px;font-weight:bold;color:var(--white);background:var(--chalk-green);border-radius:6px;padding:6px 14px;white-space:nowrap;}
+  .tab-header.study .tab-num{background:var(--blue-deep);}
+  .tab-header.vocab .tab-num{background:var(--coral-deep);}
+  .tab-header.exercise .tab-num{background:var(--chalk-yellow-deep);color:var(--ink);}
+  .tab-header.autonomy .tab-num{background:var(--purple);}
+  .tab-header.activate .tab-num{background:var(--chalk-green);}
+  .tab-header.summary-hd .tab-num{background:var(--blue);}
+  h2.tab-title{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:24px;margin:0;color:var(--ink);}
+  .tab-rule{border:none;border-top:2px solid var(--paper-line);margin:14px 0 22px;}
+
+  /* CARDS */
+  .card{background:var(--white);border-radius:10px;padding:22px 26px;margin-bottom:20px;box-shadow:0 2px 10px rgba(40,52,74,0.08);}
+  .card h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:19px;margin:0 0 10px;color:var(--blue-deep);}
+  .card p{margin:0 0 10px;}.card p:last-child{margin-bottom:0;}
+
+  /* HOOK BOX */
+  .hook-box{background:var(--blue-deep);color:var(--paper);border-radius:10px;padding:26px 28px;margin-bottom:20px;}
+  .hook-box h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;margin:0 0 12px;color:var(--chalk-yellow);font-size:19px;}
+  .hook-box p{margin:0 0 10px;color:#C8D8E8;font-size:16px;}
+
+  /* T/F */
+  .tf-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px;}
+  .tf-card{background:var(--blue-deep);border-radius:8px;padding:16px 18px;}
+  .tf-statement{margin:0 0 12px;font-size:14.5px;color:var(--paper);}
+  .tf-buttons{display:flex;gap:10px;}
+  .tf-btn{flex:1;border:2px solid var(--chalk-yellow);color:var(--chalk-yellow);background:transparent;border-radius:6px;padding:7px 0;font-size:13px;font-weight:bold;cursor:pointer;transition:all 0.15s ease;font-family:'Inter',Calibri,sans-serif;}
+  .tf-btn:hover{background:var(--chalk-yellow);color:var(--blue-deep);}
+  .tf-btn.correct-guess{background:#2E5240;border-color:#2E5240;color:var(--white);}
+  .tf-btn.wrong-guess{background:var(--coral-deep);border-color:var(--coral-deep);color:var(--white);}
+  .tf-card.answered .tf-btn{cursor:default;pointer-events:none;}
+  .tf-reveal{display:none;margin:10px 0 0;font-size:13px;color:#C8D8E8;font-style:italic;border-left:3px solid var(--chalk-yellow);padding-left:10px;}
+  .tf-card.answered .tf-reveal{display:block;}
+
+  /* REALIA */
+  .realia{background:var(--white);border-radius:10px;padding:0;margin-bottom:20px;box-shadow:0 4px 16px rgba(40,52,74,0.12);overflow:hidden;border:1px solid var(--paper-line);}
+  .realia-header{background:var(--blue-deep);color:var(--white);padding:14px 26px;display:flex;align-items:center;gap:12px;}
+  .realia-header.green-hd{background:var(--chalk-green);}
+  .realia-header.coral-hd{background:var(--coral-deep);}
+  .realia-header.teal-hd{background:var(--teal);}
+  .realia-header.orange-hd{background:var(--orange);}
+  .realia-header .doctype{font-size:11px;font-weight:bold;letter-spacing:0.08em;text-transform:uppercase;background:rgba(255,255,255,0.2);border-radius:4px;padding:3px 9px;}
+  .realia-header .docname{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:17px;}
+  .realia-body{padding:22px 28px;font-size:15.5px;line-height:1.75;}
+  .realia-body p{margin:0 0 12px;}.realia-body p:last-child{margin-bottom:0;}
+
+  /* CHAT */
+  .chat-thread{padding:0;}
+  .chat-msg{padding:12px 24px;display:flex;gap:12px;border-bottom:1px solid var(--paper-line);align-items:flex-start;}
+  .chat-msg:last-child{border-bottom:none;}
+  .chat-avatar{width:36px;height:36px;border-radius:50%;background:var(--chalk-yellow);color:var(--ink);display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:13px;flex-shrink:0;margin-top:2px;}
+  .chat-msg.b .chat-avatar{background:var(--blue-deep);color:var(--white);}
+  .chat-msg.c .chat-avatar{background:var(--coral-deep);color:var(--white);}
+  .chat-msg.d .chat-avatar{background:var(--purple);color:var(--white);}
+  .chat-msg.e .chat-avatar{background:var(--teal);color:var(--white);}
+  .chat-name{font-weight:bold;font-size:13.5px;color:var(--ink);}
+  .chat-time{font-size:11px;color:var(--ink-soft);margin-left:6px;}
+  .chat-text{margin-top:3px;font-size:15.5px;line-height:1.6;}
+  .hl1{background:#DDEEF7;color:var(--blue-deep);padding:1px 5px;border-radius:3px;font-weight:bold;}
+  .hl2{background:#FBEDE9;color:var(--coral-deep);padding:1px 5px;border-radius:3px;font-weight:bold;}
+  .hl3{background:#FDF4E0;color:var(--chalk-yellow-deep);padding:1px 5px;border-radius:3px;font-weight:bold;}
+  .hl4{background:#F2EBF7;color:var(--purple);padding:1px 5px;border-radius:3px;font-weight:bold;}
+
+  /* NOTICE */
+  .notice-box{background:#FFF8E8;border:2px dashed var(--chalk-yellow-deep);border-radius:10px;padding:20px 26px;margin-bottom:20px;}
+  .notice-box h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:18px;margin:0 0 12px;color:var(--chalk-yellow-deep);}
+  .notice-q{margin-bottom:14px;padding-left:30px;position:relative;}
+  .notice-q::before{content:"?";position:absolute;left:0;top:-2px;width:20px;height:20px;border-radius:50%;background:var(--chalk-yellow-deep);color:var(--white);font-size:13px;font-weight:bold;text-align:center;line-height:20px;}
+  .notice-reveal{margin-top:6px;font-size:14px;color:var(--ink-soft);font-style:italic;border-left:3px solid var(--chalk-yellow-deep);padding-left:10px;display:none;}
+  .notice-reveal.show{display:block;}
+  .reveal-btn{background:none;border:1px solid var(--chalk-yellow-deep);color:var(--chalk-yellow-deep);border-radius:5px;padding:3px 10px;font-size:12px;cursor:pointer;margin-top:4px;font-family:'Inter',Calibri,sans-serif;}
+  .reveal-btn:hover{background:var(--chalk-yellow-deep);color:var(--white);}
+
+  /* GRAMMAR BOX */
+  .grammar-box{background:var(--white);border-radius:10px;padding:24px 28px;margin-bottom:22px;box-shadow:0 2px 10px rgba(40,52,74,0.08);}
+  .grammar-box h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:21px;margin:0 0 6px;color:var(--blue-deep);}
+  .grammar-sub{font-size:14px;color:var(--ink-soft);margin:0 0 18px;font-style:italic;}
+
+  /* FORMULA BOX */
+  .formula-box{background:var(--blue-deep);color:var(--paper);border-radius:8px;padding:18px 22px;margin:16px 0;font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:16px;}
+  .formula-box .f-label{font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--chalk-yellow);margin-bottom:8px;font-family:'Inter',Calibri,sans-serif;font-weight:bold;}
+  .formula-box .f-line{margin-bottom:6px;}
+  .formula-box .f-slot{color:var(--chalk-yellow);font-weight:bold;}
+  .formula-box .f-ex{font-size:14px;color:#C8D8E8;font-style:italic;margin-top:10px;font-family:'Inter',Calibri,sans-serif;}
+
+  /* EXAMPLE ROWS */
+  .example-row{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:start;margin-bottom:10px;padding:10px 14px;background:var(--paper);border-radius:8px;}
+  .example-row .mark{font-weight:bold;color:var(--blue-deep);font-size:17px;}
+  .example-row .txt strong{color:var(--chalk-green);}
+  .example-row .gloss{display:block;font-size:13px;color:var(--ink-soft);margin-top:3px;}
+
+  /* RULE PILLS */
+  .rule-pill{display:inline-block;background:var(--chalk-yellow);color:var(--ink);font-weight:bold;font-size:13px;border-radius:6px;padding:4px 10px;margin:3px 5px 3px 0;}
+  .rule-pill.blue{background:var(--blue-deep);color:var(--white);}
+  .rule-pill.coral{background:var(--coral-deep);color:var(--white);}
+  .rule-pill.green{background:var(--chalk-green);color:var(--paper);}
+  .rule-pill.teal{background:var(--teal);color:var(--white);}
+  .rule-pill.purple{background:var(--purple);color:var(--white);}
+  .rule-pill.orange{background:var(--orange);color:var(--white);}
+
+  /* TABLES */
+  table.conj-table{width:100%;border-collapse:collapse;margin:14px 0 6px;font-size:15px;}
+  table.conj-table th{background:var(--blue-deep);color:var(--paper);padding:9px 12px;text-align:left;font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:14px;}
+  table.conj-table td{padding:9px 12px;border-bottom:1px solid var(--paper-line);}
+  table.conj-table tr:nth-child(even) td{background:var(--paper);}
+  .ref-table-wrap{overflow-x:auto;margin:14px 0;}
+  table.ref-table{width:100%;border-collapse:collapse;font-size:14.5px;}
+  table.ref-table th{background:var(--ink);color:var(--paper);padding:10px 14px;text-align:left;font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:13.5px;}
+  table.ref-table td{padding:10px 14px;border-bottom:1px solid var(--paper-line);vertical-align:top;background:var(--white);}
+  table.ref-table tr:nth-child(even) td{background:var(--paper);}
+  table.ref-table .ok{color:var(--chalk-green);font-weight:bold;}
+  table.ref-table .bad{color:var(--coral-deep);font-weight:bold;}
+
+  /* CALLOUT */
+  .callout{border-radius:8px;padding:14px 18px;margin:14px 0;font-size:15px;border-left:4px solid;}
+  .callout.yellow{background:#FDF4E0;border-color:var(--chalk-yellow-deep);}
+  .callout.blue{background:#DDEEF7;border-color:var(--blue-deep);}
+  .callout.coral{background:#FBEDE9;border-color:var(--coral-deep);}
+  .callout.green{background:#E3F0E5;border-color:var(--chalk-green);}
+  .callout.teal{background:var(--teal-light);border-color:var(--teal);}
+  .callout.purple{background:var(--purple-light);border-color:var(--purple);}
+  .callout.orange{background:var(--orange-light);border-color:var(--orange);}
+  .callout strong{display:block;margin-bottom:4px;font-size:14px;}
+
+  /* VOCAB */
+  .vocab-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:14px 0;}
+  .vocab-card{background:var(--paper);border-radius:8px;padding:14px 16px;border:1px solid var(--paper-line);}
+  .vocab-card .word{font-weight:bold;color:var(--blue-deep);font-size:16px;}
+  .vocab-card .pron{font-family:"Courier New",monospace;font-size:12px;background:var(--ink);color:var(--paper);border-radius:3px;padding:1px 7px;margin-left:6px;}
+  .vocab-card .pos{font-size:11px;color:var(--ink-soft);text-transform:uppercase;margin-left:6px;}
+  .vocab-card .def{font-size:14px;margin-top:5px;color:var(--ink);}
+  .vocab-card .ex{font-size:13px;color:var(--ink-soft);margin-top:5px;font-style:italic;border-left:2px solid var(--chalk-yellow-deep);padding-left:8px;}
+  .vocab-card .collocations{font-size:12px;color:var(--blue-deep);margin-top:5px;}
+
+  /* DISCOURSE MARKER CARDS */
+  .dm-card{background:var(--white);border-radius:10px;padding:18px 22px;margin-bottom:16px;border-left:5px solid var(--blue);box-shadow:0 2px 10px rgba(40,52,74,0.08);}
+  .dm-card h4{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:18px;margin:0 0 4px;color:var(--blue-deep);}
+  .dm-card .dm-func{font-size:13px;color:var(--ink-soft);margin-bottom:10px;font-style:italic;}
+  .dm-example{background:var(--paper);border-radius:6px;padding:8px 14px;margin:6px 0;font-size:14px;font-style:italic;color:var(--ink);}
+  .dm-warning{font-size:13px;color:var(--coral-deep);margin-top:8px;padding:8px 12px;background:#FBEDE9;border-radius:5px;}
+
+  /* EXERCISES */
+  .exercise{background:var(--white);border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(40,52,74,0.08);}
+  .exercise-label{display:inline-block;font-size:12px;font-weight:bold;letter-spacing:0.06em;text-transform:uppercase;color:var(--white);background:var(--blue-deep);border-radius:5px;padding:3px 10px;margin-bottom:10px;}
+  .exercise h4{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:17px;margin:0 0 6px;color:var(--ink);}
+  .exercise .instr{font-size:14px;color:var(--ink-soft);margin-bottom:14px;font-style:italic;}
+  .q-row{display:flex;align-items:baseline;gap:10px;margin-bottom:12px;flex-wrap:wrap;}
+  .q-num{font-weight:bold;color:var(--blue-deep);min-width:22px;}
+  .q-text{flex:1;min-width:220px;}
+  .blank-input{border:none;border-bottom:2px solid var(--chalk-yellow-deep);background:var(--paper);font-family:'Inter',Calibri,sans-serif;font-size:15px;padding:4px 8px;width:180px;color:var(--ink);}
+  .blank-input:focus{outline:none;border-color:var(--blue-deep);}
+  .check-btn{background:var(--chalk-yellow);color:var(--ink);border:none;border-radius:6px;padding:9px 20px;font-weight:bold;font-size:14px;cursor:pointer;margin-top:8px;font-family:'Inter',Calibri,sans-serif;}
+  .check-btn:hover{background:var(--chalk-yellow-deep);}
+  .feedback{margin-top:12px;font-size:14px;border-radius:6px;padding:10px 14px;display:none;}
+  .feedback.show{display:block;}
+  .feedback.good{background:#E3F0E5;color:var(--chalk-green);}
+  .feedback.bad{background:#F8E4DE;color:var(--coral-deep);}
+  .mc-opt{display:block;background:var(--paper);border:2px solid var(--paper-line);border-radius:8px;padding:10px 14px;margin-bottom:8px;cursor:pointer;font-size:15px;transition:border-color 0.15s ease;width:100%;text-align:left;font-family:'Inter',Calibri,sans-serif;}
+  .mc-opt:hover{border-color:var(--blue-deep);}
+  .mc-opt.correct-flash{border-color:var(--chalk-green);background:#E3F0E5;}
+  .mc-opt.wrong-flash{border-color:var(--coral-deep);background:#F8E4DE;}
+  .match-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0;}
+  .match-item{background:var(--paper);border-radius:8px;padding:10px 14px;font-size:14.5px;cursor:pointer;border:2px solid transparent;transition:all 0.15s ease;user-select:none;}
+  .match-item:hover{border-color:var(--chalk-yellow-deep);}
+  .match-item.selected{border-color:var(--blue-deep);background:#DDEEF7;}
+  .match-item.matched{border-color:var(--chalk-green);background:#E3F0E5;pointer-events:none;}
+  .match-item.wrong-flash{border-color:var(--coral-deep);background:#F8E4DE;}
+
+  /* ACTIVATE */
+  .activate-box{background:var(--chalk-yellow);border-radius:10px;padding:26px 28px;margin-bottom:20px;}
+  .activate-box h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;margin:0 0 12px;color:var(--ink);font-size:19px;}
+  .activate-box p{color:var(--ink);margin:0 0 10px;}
+  textarea.response-box{width:100%;min-height:110px;border-radius:8px;border:2px solid var(--chalk-yellow-deep);padding:12px 14px;font-family:'Inter',Calibri,sans-serif;font-size:15px;resize:vertical;background:var(--white);color:var(--ink);}
+  textarea.response-box:focus{outline:none;border-color:var(--blue-deep);}
+  .word-count{font-size:12px;color:var(--ink-soft);margin-top:6px;text-align:right;}
+
+  /* RESEARCH */
+  .research-card{background:var(--purple-light);border-radius:10px;padding:22px 26px;margin-bottom:18px;border:1px solid #DCC8EA;}
+  .research-card h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:18px;margin:0 0 10px;color:var(--purple);}
+  .research-card p{margin:0 0 8px;font-size:15px;}
+  .research-card ul{margin:8px 0;padding-left:22px;}
+  .research-card li{margin-bottom:6px;font-size:15px;}
+  .research-tag{display:inline-block;font-size:11px;font-weight:bold;letter-spacing:0.05em;text-transform:uppercase;background:var(--purple);color:var(--white);border-radius:4px;padding:3px 9px;margin-bottom:10px;}
+
+  /* WRAPUP */
+  .wrapup{background:var(--ink);color:var(--paper);border-radius:10px;padding:24px 28px;margin-top:40px;}
+  .wrapup h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;color:var(--chalk-yellow);margin:0 0 10px;font-size:18px;}
+  .wrapup ul{margin:0;padding-left:20px;}
+  .wrapup li{margin-bottom:7px;font-size:15px;}
+
+  /* COMPARE COLS */
+  .compare-cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0;}
+  .compare-col{padding:16px 18px;border-radius:8px;}
+  .compare-col.col-a{background:#DDEEF7;border:1px solid #A8C8E0;}
+  .compare-col.col-b{background:#FBEDE9;border:1px solid #F0CABA;}
+  .compare-col.col-c{background:#FDF4E0;border:1px solid #E8D08A;}
+  .compare-col h4{margin:0 0 10px;font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:15px;}
+  .compare-col.col-a h4{color:var(--blue-deep);}
+  .compare-col.col-b h4{color:var(--coral-deep);}
+  .compare-col.col-c h4{color:var(--chalk-yellow-deep);}
+  .compare-col ul{margin:0;padding-left:18px;font-size:14.5px;}
+  .compare-col li{margin-bottom:7px;line-height:1.5;}
+
+  /* ERROR CLINIC */
+  .error-row{display:grid;grid-template-columns:24px 1fr;gap:10px;padding:10px 14px;margin-bottom:8px;background:var(--paper);border-radius:8px;border-left:3px solid;}
+  .error-row.wrong{border-color:var(--coral-deep);}
+  .error-row.right{border-color:var(--chalk-green);}
+  .error-icon{font-weight:bold;font-size:16px;}
+  .error-row.wrong .error-icon{color:var(--coral-deep);}
+  .error-row.right .error-icon{color:var(--chalk-green);}
+  .error-explain{font-size:13px;color:var(--ink-soft);margin-top:3px;font-style:italic;display:none;}
+  .error-explain.show{display:block;}
+
+  /* SUMMARY */
+  .summary-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:18px 0;}
+  .sum-card{background:var(--white);border-radius:10px;padding:18px 16px;box-shadow:0 2px 10px rgba(40,52,74,0.08);text-align:center;}
+  .sum-card .sum-icon{font-size:32px;margin-bottom:8px;}
+  .sum-card h4{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:15px;margin:0 0 6px;color:var(--blue-deep);}
+  .sum-card p{font-size:13px;color:var(--ink-soft);margin:0;line-height:1.5;}
+
+  /* SELF CHECK */
+  .self-check{background:#DDEEF7;border-radius:10px;padding:20px 24px;margin:20px 0;}
+  .self-check h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;color:var(--blue-deep);margin:0 0 12px;}
+  .check-item{display:flex;align-items:flex-start;gap:10px;margin-bottom:10px;font-size:15px;}
+  .check-item input[type=checkbox]{width:18px;height:18px;margin-top:2px;flex-shrink:0;accent-color:var(--blue-deep);}
+
+  /* SVG WRAP */
+  .svg-wrap{margin:18px 0;text-align:center;}
+  .svg-wrap svg{max-width:100%;border-radius:10px;}
+
+  /* HOTEL DOC */
+  .hotel-doc{background:var(--white);border:2px solid var(--blue);border-radius:10px;padding:0;margin-bottom:20px;overflow:hidden;}
+  .hotel-doc-header{background:var(--blue-deep);color:var(--white);padding:14px 24px;font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:16px;}
+  .hotel-doc-body{padding:20px 24px;font-size:15px;line-height:1.75;}
+  .hotel-row{display:flex;gap:16px;margin-bottom:8px;flex-wrap:wrap;}
+  .hotel-label{font-size:11px;font-weight:bold;text-transform:uppercase;letter-spacing:0.05em;color:var(--ink-soft);margin-bottom:2px;}
+  .hotel-val{font-size:15px;color:var(--ink);font-weight:bold;}
+
+  @media(max-width:600px){
+    h1.title{font-size:26px;}
+    .card,.grammar-box,.exercise,.hook-box,.activate-box,.research-card{padding:16px 18px;}
+    .vocab-grid,.match-grid,.compare-cols,.tf-grid,.summary-grid{grid-template-columns:1fr;}
+    .toc ol{columns:1;}
+  }
+
+/* ============================================================
+   SITE FRAME (added): fixed top nav + progress bar, slide-out
+   contents panel with creator branding, sticky section headers,
+   responsive & overflow fixes, footer, speaking/listening cards
+   ============================================================ */
+:root{--navh:52px;}
+html{scroll-behavior:smooth;}
+body{overflow-x:hidden;padding-top:calc(var(--navh) + 4px);}
+[id]{scroll-margin-top:calc(var(--navh) + 20px);}
+img,svg,table{max-width:100%;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{overflow-wrap:break-word;word-break:break-word;}
+.masthead{margin-left:0;margin-right:0;}
+.debate-band{margin-left:0;margin-right:0;}
+
+/* Progress bar: fixed, always visible below the nav */
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;z-index:120;}
+
+/* Top navigation bar */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--blue-deep);color:#FFFFFF;display:flex;align-items:center;gap:10px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);}
+.nav-btn{min-width:44px;min-height:44px;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;transition:background .15s;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.75;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+/* Slide-out contents panel */
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:135;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:var(--navh);left:0;right:0;bottom:auto;width:auto;background:#FFFFFF;z-index:140;max-height:0;overflow:hidden;transition:max-height .3s ease;display:flex;flex-direction:column;box-shadow:0 10px 28px rgba(0,0,0,.22);}
+.nav-panel.open{max-height:86vh;overflow-y:auto;-webkit-overflow-scrolling:touch;}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--paper-line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{flex:1;overflow-y:auto;padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--paper);color:var(--orange);}
+/* Branding zone: visually separated from navigation */
+.nav-panel-brand{border-top:2px solid var(--paper-line);background:var(--paper);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--orange);text-decoration:none;font-weight:600;}
+.nav-panel-brand a:hover{text-decoration:underline;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--ink-soft);}
+
+/* Sticky section headers: current section title stays visible */
+.tab-header{position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--paper);padding:10px 0 8px;}
+
+/* Scrollable table wrapper with mobile hint */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;}
+.table-scroll table{max-width:none;}
+.table-scroll.has-overflow{background:linear-gradient(to left,rgba(0,0,0,.12),rgba(0,0,0,0) 26px) right center / 26px 100% no-repeat;}
+.table-scroll.has-overflow::before{content:'scroll \2192';display:block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--ink-soft);text-align:right;padding:0 6px 4px;}
+
+/* Speaking & Listening sections */
+.tb-speak{background:var(--blue-deep);color:#FFFFFF;}
+.tb-listen{background:var(--orange);color:#FFFFFF;}
+.section-intro{font-family:'Inter',Arial,sans-serif;font-size:14.5px;color:var(--ink-soft);margin:0 0 18px;line-height:1.65;}
+.speak-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--blue-deep);}
+.speak-type{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-deep);margin-bottom:8px;}
+.speak-card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0 0 10px;color:var(--ink);}
+.speak-card p{margin:0 0 10px;}
+.speak-card ul{margin:0 0 10px 20px;padding:0;}
+.speak-card li{margin-bottom:6px;}
+.speak-how{background:var(--paper);border-radius:8px;padding:12px 16px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:12px;}
+.media-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--orange);}
+.media-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px;}
+.media-head h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0;color:var(--ink);}
+.media-platform{font-family:'Inter',Arial,sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--orange);}
+.media-card p{margin:0 0 10px;}
+.media-task{border-left:3px solid var(--orange);background:var(--paper);padding:10px 14px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:10px;border-radius:0 8px 8px 0;}
+.tip-box{border:2px dashed var(--blue-deep);border-radius:10px;padding:18px 22px;background:#FFFFFF;margin-top:6px;}
+.tip-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;margin:0 0 10px;color:var(--blue-deep);}
+.tip-box ul{margin:0 0 0 20px;padding:0;}
+.tip-box li{margin-bottom:6px;font-size:14.5px;}
+
+/* Footer */
+.site-footer{background:var(--blue-deep);color:#FFFFFF;margin-top:56px;padding:34px 24px 40px;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;opacity:.88;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-links a:hover{border-bottom-color:#FFFFFF;}
+.footer-dot{opacity:.5;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.72;margin:0;}
+
+/* Mobile refinements (375px-safe) */
+@media(max-width:600px){
+  .wrap{padding-left:18px;padding-right:18px;}
+  .masthead{padding:34px 20px 28px;}
+  .grammar-box,.card{padding:20px 18px;}
+  .oped-body{padding:20px 18px;}
+  .speak-card,.media-card{padding:18px 16px;}
+  .check-btn,.reveal-btn,.rev-btn,.poll-opt{min-height:44px;}
+  .vs-table{grid-template-columns:1fr;}
+  .vs-divider{display:none;}
+  table.rule-table{font-size:13.5px;}
+  .nav-top{font-size:12px;}
+  .site-footer{padding:28px 18px 34px;}
+}
+
+.answer-reveal { display: inline-block; margin-left: 8px; font-size: 12.5px; font-style: italic; color: var(--coral-deep, #B14B34); }
+
+
+/* ══════════════════════════════════════════════════════
+   SHARED COMPANION SYSTEM — Mascot, Sound, Pagination, TTS
+   Built once, applied identically across all self-study units.
+   ══════════════════════════════════════════════════════ */
+
+/* ---- Pagination ---- */
+.tab-section { display: none; }
+.tab-section.page-active { display: block; animation: pageIn .45s cubic-bezier(.22,.9,.32,1); }
+@keyframes pageIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+.pager-btn, .step-dot { transition: background .2s ease, transform .15s ease, opacity .2s ease; }
+.pager-btn:active { transform: scale(.96); }
+
+.pager-bar {
+  position: sticky; bottom: 0; left: 0; right: 0; z-index: 400;
+  background: var(--white, #FFFFFF); border-top: 1px solid var(--paper-line, #E2DCCF);
+  box-shadow: 0 -4px 18px rgba(15,28,51,0.10);
+  margin: 40px -24px 0; padding: 12px 24px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.pager-btn {
+  background: var(--navy, #0F1C33); color: var(--paper, #F5F2EC); border: none; border-radius: 8px;
+  padding: 10px 18px; font-weight: bold; font-size: 14px; cursor: pointer;
+  font-family: 'Inter', Calibri, sans-serif; white-space: nowrap;
+}
+.pager-btn.secondary { background: var(--paper, #F5F2EC); color: var(--ink, #1A1F2E); border: 1px solid var(--paper-line, #E2DCCF); }
+.pager-btn:disabled { opacity: 0.35; cursor: default; }
+.pager-btn:not(:disabled):hover { background: var(--gold-deep, #A87A20); }
+.pager-btn.secondary:not(:disabled):hover { background: var(--paper-line, #E2DCCF); color: var(--ink, #1A1F2E); }
+.pager-status { text-align: center; font-size: 13px; color: var(--ink-soft, #4A5268); flex: 1; }
+.pager-status strong { color: var(--ink, #1A1F2E); }
+.pager-status .pager-section-name { display: block; font-size: 15px; font-weight: 600; color: var(--navy-mid, #1E2E4A); font-family: 'Playfair Display', Georgia, serif; margin-top: 2px; }
+
+.step-rail { display: flex; gap: 4px; overflow-x: auto; padding: 10px 24px 0; margin: 0 -24px; scrollbar-width: thin; }
+.step-dot { flex: 1 0 14px; min-width: 14px; height: 6px; border-radius: 3px; background: var(--paper-line, #E2DCCF); cursor: pointer; transition: background .15s; }
+.step-dot.done { background: var(--sage, #2E5230); }
+.step-dot.active { background: var(--gold-deep, #A87A20); }
+
+@media (max-width: 600px) {
+  .pager-bar { margin: 28px -16px 0; padding: 10px 14px; flex-wrap: wrap; }
+  .pager-status { order: 3; flex-basis: 100%; }
+  .pager-btn { flex: 1; padding: 10px 10px; font-size: 13px; }
+  .decision-grid > div { padding: 16px 14px !important; }
+}
+
+/* ---- Mascot widget ---- */
+#mascotWidget { position: fixed; right: 18px; bottom: max(18px, env(safe-area-inset-bottom) + 10px); z-index: 1600; display: flex; align-items: flex-end; gap: 10px; font-family: 'Inter', Calibri, sans-serif; touch-action: manipulation; }
+#mascotWidget.hide-mascot .mascot-avatar-btn { opacity: 0.35; }
+.mascot-bubble {
+  max-width: 260px; background: var(--white, #FFFFFF); border-radius: 14px 14px 4px 14px;
+  box-shadow: 0 8px 28px rgba(15,28,51,0.22); padding: 12px 15px; font-size: 13.5px;
+  color: var(--ink, #1A1F2E); line-height: 1.5; display: none; position: relative; margin-bottom: 4px;
+}
+.mascot-bubble.show { display: block; animation: bubbleIn .3s cubic-bezier(.22,.9,.32,1); }
+@keyframes bubbleIn { from { opacity: 0; transform: translateY(6px) scale(.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
+.mascot-bubble .mb-name { font-weight: 700; color: var(--gold-deep, #A87A20); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; display: block; margin-bottom: 4px; }
+.mascot-bubble .mb-close { position: absolute; top: 6px; right: 8px; border: none; background: none; color: var(--ink-soft, #4A5268); cursor: pointer; font-size: 13px; }
+.mascot-avatar-btn { width: 56px; height: 56px; border-radius: 50%; border: 3px solid var(--gold, #C8993A); overflow: hidden; cursor: pointer; padding: 0; background: var(--white, #FFFFFF); box-shadow: 0 6px 18px rgba(15,28,51,0.25); flex-shrink: 0; touch-action: manipulation; -webkit-tap-highlight-color: transparent; position: relative; z-index: 2; }
+.mascot-avatar-btn img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mascot-mute-btn { position: absolute; top: -8px; right: -8px; width: 26px; height: 26px; border-radius: 50%; background: var(--navy, #0F1C33); color: var(--paper, #F5F2EC); border: 2px solid var(--white, #FFFFFF); font-size: 11px; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0; touch-action: manipulation; -webkit-tap-highlight-color: transparent; z-index: 3; }
+.mascot-avatar-wrap { position: relative; }
+@media (max-width: 600px) {
+  #mascotWidget { right: 10px; bottom: calc(74px + env(safe-area-inset-bottom)); }
+  .mascot-bubble { max-width: 200px; font-size: 13px; }
+  .mascot-avatar-btn { width: 48px; height: 48px; }
+}
+
+/* ---- TTS buttons ---- */
+.tts-btn { display: inline-flex; align-items: center; gap: 5px; background: var(--teal-soft, #E4F3F3); color: var(--teal, #1A5C5C); border: 1px solid rgba(26,92,92,0.3); border-radius: 999px; padding: 4px 12px; font-size: 12.5px; font-weight: 600; cursor: pointer; font-family: 'Inter', Calibri, sans-serif; margin: 8px 0; }
+.tts-btn:hover { background: var(--teal, #1A5C5C); color: var(--white, #FFFFFF); }
+.tts-btn.speaking { background: var(--gold-deep, #A87A20); color: var(--white, #FFFFFF); border-color: var(--gold-deep, #A87A20); }
+
+
+
+/* ---- Enriched vocab card ---- */
+.vocab-card2 { background: var(--white, #FFFFFF); border-radius: 10px; padding: 16px 20px; margin-bottom: 12px; box-shadow: 0 2px 10px rgba(15,28,51,0.07); border-left: 4px solid var(--rose, #7A2A4A); }
+.vocab-card2 .vc-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 4px; }
+.vocab-card2 .vc-word { font-family: 'Playfair Display', Georgia, serif; font-size: 18px; color: var(--navy-mid, #1E2E4A); font-weight: 700; }
+.vocab-card2 .vc-pos { font-size: 11.5px; font-style: italic; color: var(--white, #FFFFFF); background: var(--rose, #7A2A4A); border-radius: 4px; padding: 1px 8px; }
+.vocab-card2 .vc-ipa { font-size: 13.5px; color: var(--ink-soft, #4A5268); font-family: 'Inter', monospace; }
+.vocab-card2 .vc-mean { font-size: 14.5px; margin: 6px 0; }
+.vocab-card2 .vc-fam { font-size: 12.5px; color: var(--teal, #1A5C5C); margin: 4px 0; }
+.vocab-card2 .vc-colloc { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.vocab-card2 .vc-colloc span { background: var(--rose-soft, #F5E8EE); color: var(--rose, #7A2A4A); border-radius: 999px; padding: 3px 10px; font-size: 12px; }
+
+/* ---- Memory match game ---- */
+.memory-wrap { margin: 16px 0; }
+.memory-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.memory-tile { aspect-ratio: 1.1; background: var(--navy, #0F1C33); color: var(--paper, #F5F2EC); border-radius: 10px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12.5px; line-height: 1.25; padding: 8px 6px; cursor: pointer; font-weight: 600; user-select: none; transition: transform .18s ease, background .18s ease; }
+.memory-tile:active { transform: scale(.94); }
+.memory-tile[data-state="hidden"] { font-size: 30px; }
+.memory-tile.flip, .memory-tile.matched { font-size: 12.5px; animation: tileFlip .3s ease; }
+@keyframes tileFlip { from { transform: rotateY(90deg); } to { transform: rotateY(0deg); } }
+.memory-tile.flip { background: var(--gold-light, #F0DCA0); color: var(--ink, #1A1F2E); }
+.memory-tile.matched { background: var(--sage-soft, #E8F0E8); color: var(--sage, #2E5230); cursor: default; }
+.memory-status { font-size: 13px; color: var(--ink-soft, #4A5268); margin-top: 8px; }
+@media (max-width: 600px) { .memory-grid { grid-template-columns: repeat(3, 1fr); } }
+
+/* ---- AVA icons ---- */
+.ava-icon { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 8px; background: var(--gold-light, #F0DCA0); color: var(--amber, #7A4A10); font-size: 15px; margin-right: 8px; vertical-align: middle; flex-shrink: 0; }
+
+/* ---- Mobile touch reliability ---- */
+.tf-btn, .mc-opt, .match-item, .memory-tile, .chip, .tts-btn, .pager-btn, .step-dot,
+.check-btn, .reveal-btn, .vp-toggle, .toc a, .nav-panel-list a {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(201,162,39,0.25);
+}
+.memory-tile { min-height: 44px; }
+
+/* ---- Wrong-answer inline correction tags (gap-fill exercises) ---- */
+.answer-reveal { display: inline-block; font-size: 12.5px; font-weight: 600; color: #9E3A5E; background: #F5E8EE; border-radius: 5px; padding: 2px 7px; margin-left: 5px; }
+
+
+
+/* ---- Branching "choose what happens next" scenario game ---- */
+.branch-game { background: var(--white, #FFFFFF); border-radius: 12px; padding: 20px 22px; box-shadow: 0 2px 12px rgba(15,28,51,0.08); margin: 18px 0; }
+.branch-node { display: none; }
+.branch-node.active { display: block; animation: pageIn .35s ease; }
+.branch-text { font-size: 15px; margin-bottom: 14px; line-height: 1.6; }
+.branch-choices { display: flex; flex-direction: column; gap: 8px; }
+.branch-choice { text-align: left; background: var(--paper, #F5F2EC); border: 2px solid var(--paper-line, #E2DCCF); border-radius: 8px; padding: 11px 14px; font-size: 14.5px; cursor: pointer; font-family: 'Inter', Calibri, sans-serif; touch-action: manipulation; }
+.branch-choice:hover, .branch-choice:active { border-color: var(--gold-deep, #A87A20); background: var(--gold-light, #F0DCA0); }
+.branch-outcome { font-size: 13.5px; color: var(--teal, #1A5C5C); margin-top: 4px; padding: 12px 14px; background: var(--teal-soft, #E4F3F3); border-radius: 8px; line-height: 1.5; }
+.branch-restart { margin-top: 14px; background: none; border: 1px solid var(--gold-deep, #A87A20); color: var(--gold-deep, #A87A20); border-radius: 6px; padding: 6px 14px; font-size: 13px; cursor: pointer; font-family: 'Inter', Calibri, sans-serif; }
+.branch-restart:hover { background: var(--gold-deep, #A87A20); color: var(--white, #FFFFFF); }
+
+/* ---- New in-page listening exercises (TTS + hidden transcript) ---- */
+.listen-ex-card { background: var(--white, #FFFFFF); border-radius: 10px; padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 2px 12px rgba(15,28,51,0.08); border-left: 4px solid var(--teal, #1A5C5C); }
+.listen-ex-meta { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--teal, #1A5C5C); font-weight: 700; margin-bottom: 4px; }
+.listen-ex-card h4 { margin: 0 0 10px; font-family: 'Playfair Display', Georgia, serif; }
+.listen-ex-task { margin: 12px 0; }
+.listen-ex-transcript-btn { background: none; border: 1px solid var(--ink-soft, #4A5268); color: var(--ink-soft, #4A5268); border-radius: 5px; padding: 5px 12px; font-size: 12px; cursor: pointer; margin-top: 10px; font-family: 'Inter', Calibri, sans-serif; touch-action: manipulation; }
+.listen-ex-transcript-btn:hover { background: var(--ink-soft, #4A5268); color: var(--white, #FFFFFF); }
+.listen-ex-transcript { display: none; margin-top: 10px; padding: 12px 16px; background: var(--paper, #F5F2EC); border-left: 3px solid var(--ink-soft, #4A5268); border-radius: 0 8px 8px 0; font-size: 13.5px; color: var(--ink-soft, #4A5268); line-height: 1.6; font-style: italic; }
+.listen-ex-transcript.open { display: block; }
+.listen-ex-card .mc-opt { margin-bottom: 6px; }
+
+/* ---- Reveal buttons (native "Reveal a hint" + listening-exercise model answers) ---- */
+.reveal-btn, .rev-btn { display: inline-block; background: none; border: 1px solid var(--gold-deep, #A87A20); color: var(--gold-deep, #A87A20); border-radius: 5px; padding: 5px 12px; font-size: 13px; cursor: pointer; margin-top: 6px; font-family: 'Inter', Arial, sans-serif; }
+.reveal-btn:hover, .rev-btn:hover { background: var(--gold-deep, #A87A20); color: var(--white, #FFFFFF); }
+
+/* ---- Show answers & explanations toggle panels ---- */
+.ak-item { display: grid; grid-template-columns: 48px 1fr 1fr; gap: 8px; padding: 8px 4px; border-bottom: 1px solid var(--paper-line, #E2DCCF); font-size: 14px; }
+.an { white-space: nowrap; }
+.ak-item:last-child { border-bottom: none; }
+.an { font-family: 'Inter', Arial, sans-serif; font-weight: bold; color: var(--red, #9E3A5E); }
+.av { font-weight: bold; color: var(--sage, #2E5230); }
+.anote { font-family: 'Inter', Arial, sans-serif; font-size: 13px; color: var(--concrete, #7F8C8D); font-style: italic; }
+.ak-inline { margin-top: 12px; }
+.ak-toggle { font-family: 'Inter', Arial, sans-serif; font-size: 13.5px; font-weight: bold; color: #946f10; background: transparent; border: 1.5px solid #946f10; border-radius: 6px; padding: 9px 16px; cursor: pointer; min-height: 40px; }
+.ak-toggle:hover { background: #946f10; color: var(--white, #FFFFFF); }
+.ak-panel { margin-top: 10px; background: var(--white, #FFFFFF); border: 1.5px solid #946f10; border-radius: 8px; padding: 12px 16px; }
+.ak-panel .ak-item { font-size: 14px; }
+@media (max-width: 600px) { .ak-item { grid-template-columns: 48px 1fr; } .ak-item .anote { grid-column: 2; } .ak-item .av { grid-column: 2; } }
+
+/* ---- Vocabulary phonetics ---- */
+.vocab-card .pron { font-family: 'Inter', Arial, sans-serif; font-size: 12.5px; color: var(--concrete, #7F8C8D); margin: 2px 0 6px; }
+.vocab-card > div > .word + .pron { margin-left: 8px; margin-top: 0; margin-bottom: 0; display: inline-block; }
+.connector-card .pron { font-family: 'Inter', Arial, sans-serif; font-size: 12.5px; color: var(--concrete, #7F8C8D); margin: 2px 0 6px; }
+
+
+  /* TIMELINE DIAGRAMS */
+  .tl-diagram{background:var(--white);border:1px solid var(--paper-line);border-radius:10px;padding:16px 18px;margin:16px 0;}
+  .tl-diagram-title{font-family:"Playfair Display",Georgia,serif;font-size:15px;color:var(--ink);margin-bottom:8px;}
+  .tl-diagram svg{width:100%;height:auto;display:block;}
+  .tl-caption{font-size:13.5px;color:var(--ink-soft);margin-top:8px;font-style:italic;}
+  /* SORT3 GRID (ordinal number endings) */
+  .sort3-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0;}
+  .sort3-col{border-radius:10px;padding:12px 14px;}
+  .sort3-col h4{margin:0 0 8px;font-family:'Playfair Display',Georgia,serif;font-size:16px;}
+  .sort3-col .item{font-size:13px;padding:4px 0;}
+  @media (max-width:600px){.sort3-grid{grid-template-columns:1fr 1fr;}}
+  /* PUNCTUATION GRID */
+  .punct-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0;}
+  .punct-card{background:var(--white);border:1px solid var(--paper-line);border-radius:8px;padding:12px 14px;font-size:13.5px;line-height:1.5;}
+  @media (max-width:600px){.punct-grid{grid-template-columns:1fr;}}
+
+/* ============================================================
+   SHARED LESSON DESIGN: the same in all 50 lessons.
+   --accent is the colour of this grade, as on the homepage.
+   ============================================================ */
+:root{--accent:#96590F;--accent-soft:#FDF5E6;--navh:52px;--paper:#F7F3E8;--paper-line:#E3DCC8;--ink:#28344A;--ink-soft:#4A5775;--white:#FFFFFF;}
+body{margin:0;padding-top:calc(var(--navh) + 4px);overflow-x:hidden;background-color:var(--paper);background-image:repeating-linear-gradient(transparent,transparent 35px,var(--paper-line) 35px,var(--paper-line) 36px);color:var(--ink);font-family:'Inter',Calibri,Arial,sans-serif;}
+.wrap{max-width:920px;margin:0 auto;padding:0 24px 40px;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{word-break:normal;overflow-wrap:break-word;}
+
+/* Top bar and menu */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--accent);color:#FFFFFF;display:flex;align-items:center;justify-content:flex-start;gap:6px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);border:0;}
+.nav-btn{min-width:44px;min-height:44px;width:auto;height:auto;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;text-decoration:none;padding:0;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top,.nav-home{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;gap:5px;}
+.nav-home > span:first-child{font-size:20px;line-height:1;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;text-align:left;padding:0;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.85;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:125;display:block;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:var(--navh);left:0;right:0;bottom:auto;width:auto;background:#FFFFFF;z-index:140;max-height:0;overflow:hidden;visibility:hidden;transform:none;padding:0;margin:0;transition:max-height .3s ease,visibility .3s;display:flex;flex-direction:column;box-shadow:0 12px 30px rgba(0,0,0,.18);}
+.nav-panel.open{padding:0;max-height:86vh;overflow-y:auto;visibility:visible;-webkit-overflow-scrolling:touch;}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--paper-line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--accent-soft);color:var(--accent);}
+.nav-panel-brand{border-top:2px solid var(--paper-line);background:var(--paper);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--accent);text-decoration:none;font-weight:600;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--ink-soft);}
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;background:var(--paper-line);z-index:120;}
+.progress-fill{height:100%;width:0;background:#E8B84B;transition:width .2s ease;}
+
+/* Lesson header */
+.masthead{background:var(--accent);color:#FFFFFF;margin:0;padding:38px 24px 40px;position:relative;overflow:hidden;border:0;}
+.masthead::before{content:none;}
+.masthead::after{content:"";position:absolute;left:auto;bottom:auto;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:#FFFFFF;opacity:.10;}
+.masthead-inner{max-width:872px;margin:0 auto;padding:0;position:relative;z-index:1;}
+.masthead .eyebrow{font-family:'Playfair Display',Georgia,serif;font-size:14px;font-weight:400;letter-spacing:.12em;text-transform:uppercase;color:#FFE3A3;margin:0 0 10px;}
+.masthead h1.title{font-family:'Playfair Display',Georgia,serif;font-size:36px;font-weight:700;line-height:1.2;margin:0 0 14px;max-width:700px;color:#FFFFFF;}
+.masthead h1.title em{color:inherit;}
+.masthead-desc{font-family:'Inter',Calibri,Arial,sans-serif;font-size:16px;line-height:1.6;color:#FFFFFF;opacity:.94;margin:0 0 8px;max-width:760px;}
+.masthead-meta{display:flex;gap:8px 24px;flex-wrap:wrap;font-family:'Inter',Calibri,Arial,sans-serif;font-size:14px;color:rgba(255,255,255,.88);margin-top:16px;}
+.masthead-meta span{font-weight:700;color:#FFFFFF;}
+
+/* Contents list */
+.toc{background:#FFFFFF;border:0;border-radius:10px;margin:-18px 0 0;padding:20px 26px;box-shadow:0 4px 16px rgba(40,52,74,.12);position:relative;z-index:2;}
+.toc h2{font-family:'Playfair Display',Georgia,serif;font-size:16px;font-weight:700;margin:0 0 10px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.06em;}
+.toc ol{margin:0;padding-left:4px;columns:2;column-gap:30px;font-family:'Inter',Calibri,Arial,sans-serif;font-size:14px;list-style:none;counter-reset:none;}
+.toc li{margin-bottom:6px;break-inside:avoid;}
+.toc li::before{content:none;}
+.toc a{color:var(--accent);text-decoration:none;font-weight:700;border:0;}
+.toc a:hover{text-decoration:underline;}
+
+/* Section headings */
+.tab-section{margin-top:34px;}
+.tab-header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:4px;position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--paper);padding:10px 0 8px;border:0;}
+.wrap .tab-section .tab-header .tab-num,.wrap .tab-section .tab-header .tab-badge{font-family:'Playfair Display',Georgia,serif;font-size:14px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:#FFFFFF;background:var(--accent);border:0;border-radius:6px;padding:6px 14px;white-space:nowrap;}
+h2.tab-title{font-family:'Playfair Display',Georgia,serif;font-size:24px;font-weight:700;line-height:1.3;margin:0;color:var(--ink);}
+.tab-rule{border:none;border-top:2px solid var(--paper-line);margin:14px 0 22px;}
+.exercise .exercise-label,.exercise .ex-label,.exercise .ex-lbl,.exercise .ex-tag{display:inline-block;font-family:'Inter',Calibri,Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#FFFFFF;background:var(--accent);border-radius:5px;padding:3px 10px;margin-bottom:10px;}
+
+/* Buttons */
+.check-btn,.chk-btn{background:#E8B84B;color:#28344A;border:none;border-radius:6px;padding:10px 20px;font-family:'Inter',Calibri,sans-serif;font-weight:700;font-size:14px;cursor:pointer;margin-top:8px;}
+.check-btn:hover,.chk-btn:hover{background:#D9A63A;color:#28344A;}
+.pager-bar{z-index:100;}
+.pager-btn{background:var(--accent);color:#FFFFFF;}
+.pager-btn:not(:disabled):hover{background:var(--accent);opacity:.88;}
+.step-dot.active{background:#C99423;}
+.step-dot.done{background:var(--accent);}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #E8B84B;outline-offset:2px;}
+
+/* Quick explanation box */
+.quick-note{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:0 10px 10px 0;padding:16px 20px;margin:16px 0 18px;font-family:'Inter',Calibri,Arial,sans-serif;}
+.quick-note p{margin:0;font-size:15px;line-height:1.7;color:var(--ink);}
+.quick-note p.quick-note-title{font-weight:700;color:var(--accent);margin-bottom:6px;}
+
+/* Error clinic: no colour clue before the answer is opened */
+.exercise .error-row{border-color:#B9B2A0;}
+.exercise .error-row .error-icon{color:#8A8370;}
+.exercise .error-row.wrong:has(.error-explain.show){border-color:#B14B34;}
+.exercise .error-row.right:has(.error-explain.show){border-color:#1F3A2E;}
+
+/* Guide: stays above the Back and Next buttons */
+#mascotWidget{z-index:115;bottom:calc(92px + env(safe-area-inset-bottom));pointer-events:none;}
+#mascotWidget > *{pointer-events:auto;}
+
+/* Links to the other lessons */
+.lesson-nav{max-width:872px;margin:24px auto 0;padding:0 24px;display:grid;grid-template-columns:1fr auto 1fr;gap:14px;font-family:'Inter',Calibri,Arial,sans-serif;}
+.lesson-link{display:block;background:#FFFFFF;border:1px solid var(--paper-line);border-radius:10px;padding:14px 18px;color:var(--ink);text-decoration:none;font-size:13.5px;line-height:1.5;}
+.lesson-link:hover{border-color:var(--accent);}
+.lesson-link span{display:block;font-weight:700;color:var(--accent);}
+.lesson-link strong{display:block;font-size:14.5px;}
+.lesson-next{text-align:right;}
+.lesson-home{text-align:center;}
+.lesson-link.is-empty{visibility:hidden;}
+
+/* Footer */
+.site-footer{background:var(--accent);color:#FFFFFF;margin-top:40px;padding:34px 24px 40px;text-align:center;border:0;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.site-footer p{color:#FFFFFF;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.9;margin:0;}
+
+@media(max-width:600px){
+  .wrap{padding-left:18px;padding-right:18px;}
+  .masthead{padding:30px 20px 38px;}
+  .masthead h1.title{font-size:26px;}
+  .masthead-meta{flex-direction:column;}
+  .toc{padding:18px 18px;}
+  .toc ol{columns:1;}
+  .nav-home-text{display:none;}
+  .nav-bar{padding:0 6px;gap:2px;}
+  .nav-top{padding:0 6px;}
+  h2.tab-title{font-size:20px;}
+  .tab-header{gap:8px;}
+  .pager-bar{margin-left:-18px;margin-right:-18px;}
+  .step-rail{margin-left:0;margin-right:0;padding-left:0;padding-right:0;}
+  .match-grid{grid-template-columns:1fr 1fr;gap:8px;}
+  .match-item{padding:10px;font-size:13.5px;}
+  #mascotWidget{bottom:calc(124px + env(safe-area-inset-bottom));}
+  .lesson-nav{grid-template-columns:1fr;padding:0 18px;}
+  .lesson-link,.lesson-next{text-align:left;}
+  .lesson-link.is-empty{display:none;}
+}
+
+/* ---- Persian learner notes ---- */
+.farsi-note{direction:rtl;text-align:right;font-family:'Vazirmatn',Tahoma,'Segoe UI',Arial,sans-serif;font-size:14.5px;line-height:1.95;color:var(--ink);background:#F4F7FA;border-right:4px solid #3D6E8C;border-radius:8px;padding:10px 16px;margin:10px 0 16px;}
+.farsi-note .farsi-label{font-weight:700;color:#285067;margin-left:4px;}
+.farsi-note--grammar{background:#EEF6F1;border-right-color:#2F7A4F;}
+.farsi-note--grammar .farsi-label{color:#245F3D;}
+.farsi-note--hint{background:#FFF8E8;border-right-color:#C99423;}
+.farsi-note--hint .farsi-label{color:#7D5A0B;}
+</style>
+</head>
+<body>
+<script>
+/* Shared answer checking: accepts curly or straight apostrophes, full or short forms,
+   British or American spelling, and ignores capitals and end punctuation. */
+var LessonCheck = (function () {
+  var needsHelp = false;
+  function norm(s, keepCommas) {
+    s = String(s == null ? '' : s).toLowerCase()
+      .replace(/[\u2018\u2019\u02BC\u00B4`]/g, "'").replace(/[\u201C\u201D"]/g, '')
+      .replace(/\u2026/g, '...').replace(/[\u2010-\u2015-]/g, ' ');
+    s = keepCommas ? s.replace(/[.!?;:]/g, ' ').replace(/\s*,\s*/g, ' , ') : s.replace(/[.,!?;:]/g, ' ');
+    s = s.replace(/\s+/g, ' ').trim();
+    if (!/n't (?:i|you|he|she|it|we|they)$/.test(s)) {
+      s = s.replace(/\bcan't\b/g, 'can not').replace(/\bcannot\b/g, 'can not')
+        .replace(/\bwon't\b/g, 'will not').replace(/n't\b/g, ' not');
+    }
+    s = s.replace(/(^|\w)'ve\b/g, '$1 have').replace(/(^|\w)'re\b/g, '$1 are')
+      .replace(/(^|\w)'ll\b/g, '$1 will').replace(/(^|\bi)'m\b/g, '$1 am')
+      .replace(/(^|\b(?:i|you|he|she|it|we|they))'d (?=like\b|rather\b|love\b)/g, '$1 would ')
+      .replace(/(^|\b(?:he|she|it|that|there|what|who|where|when|how))'s (?=got\b|been\b)/g, '$1 has ')
+      .replace(/\b(he|she|it|that|there|what|who|where|when|how)'s\b/g, '$1 is')
+      .replace(/^'s (?=going\b)/, 'is ');
+    return s.replace(/(\w)is(e|ed|es|ing|ation)\b/g, '$1iz$2').replace(/yse(d|s)?\b/g, 'yze$1').replace(/ysing\b/g, 'yzing')
+      .replace(/colour/g, 'color').replace(/(travel|cancel)l(ed|ing|er|ers)\b/g, '$1$2')
+      .replace(/\s+/g, ' ').trim();
+  }
+  function split(answer) {
+    return answer.indexOf('|') > -1 ? answer.split('|') : answer.split(/,(?=\S)/);
+  }
+  function ok(input, answers) {
+    var strict = input.hasAttribute('data-commas'), v = norm(input.value, strict);
+    return v !== '' && answers.some(function (a) { return norm(a, strict) === v; });
+  }
+  /* Answers with several accepted wordings. A short key phrase may sit inside a longer answer. */
+  function text(value, answers) {
+    var v = norm(value), found, longKey = false;
+    if (v === '') return false;
+    found = answers.split('|').some(function (a) {
+      if (/\u2026|\.\.\./.test(a)) {
+        var at = 0;
+        return a.split(/\u2026|\.\.\./).map(function (p) { return norm(p); }).every(function (p) {
+          var i = (' ' + v + ' ').indexOf(' ' + p + ' ', at); at = i + p.length; return i > -1;
+        });
+      }
+      a = norm(a);
+      if (a.split(' ').length > 5) longKey = true;
+      return a === v || (a.indexOf(' ') > 0 && (' ' + v + ' ').indexOf(' ' + a + ' ') > -1);
+    });
+    if (!found && longKey) needsHelp = true;
+    return found;
+  }
+  function first(answer) {
+    var a = split(answer)[0].trim();
+    if (a.split(' ').length > 4) {
+      a = a.charAt(0).toUpperCase() + a.slice(1);
+      a = a.replace(/\bi\b/g, 'I').replace(/\b(harrowfield festival|friday|december)\b/gi, function (m) {
+        return m.replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+      });
+    }
+    return a;
+  }
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest) return;
+    /* Matching games: ignore clicks while a wrong pair is still showing. */
+    var item = e.target.closest('.match-item');
+    if (item && item.parentElement.querySelector('.wrong-flash, .match-item.wrong')) { e.stopPropagation(); e.preventDefault(); }
+    if (e.target.closest('.check-btn, .chk-btn')) needsHelp = false;
+  }, true);
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('.check-btn, .chk-btn');
+    if (!btn || !needsHelp) return;
+    needsHelp = false;
+    var box = btn.closest('.exercise, .ex-block') || btn.parentElement, fb = box.querySelector('.feedback.bad, .fb.bad');
+    if (fb) fb.textContent += ' Your own wording may also be right, so compare it with the answer key.';
+  });
+  /* Keyboard use for the matching games, memory tiles and step dots. */
+  function keys() {
+    document.querySelectorAll('.match-item, .memory-tile, .step-dot').forEach(function (el) {
+      el.setAttribute('role', 'button'); el.tabIndex = 0;
+    });
+  }
+  window.addEventListener('load', keys);
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('.match-item, .memory-tile, .step-dot')) { e.preventDefault(); e.target.click(); }
+  });
+  return { split: split, ok: ok, text: text, first: first, norm: norm };
+})();
+</script>
+<!-- SECTION: Top Navigation Bar -->
+<header class="nav-bar" id="navBar">
+  <button class="nav-btn nav-hamburger" id="navHamburger" aria-label="Open contents menu" aria-expanded="false">&#9776;</button>
+  <div class="nav-brand">
+    <span class="nav-brand-week">Grade 2 · Unit 5</span>
+    <span class="nav-brand-title">The Riverside Café</span>
+  </div>
+  <a class="nav-btn nav-home" href="../index.html" aria-label="Home: all grades"><span aria-hidden="true">&#8962;</span><span class="nav-home-text">Home</span></a>
+  <button class="nav-btn nav-top" id="navTopBtn" aria-label="Back to top">&#8593; Top</button>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+<aside class="nav-panel" id="navPanel" aria-hidden="true">
+  <div class="nav-panel-head"><span>On this page</span><button class="nav-btn nav-close" id="navClose" aria-label="Close menu">&#10005;</button></div>
+  <nav class="nav-panel-links" id="navPanelLinks"></nav>
+  <!-- Creator & branding section of the menu -->
+  <div class="nav-panel-brand">
+    <div class="brand-name">Bahar Esmaeelzadeh</div>
+    <div class="brand-line">Designed and created for English learners by Bahar Esmaeelzadeh.</div>
+    <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+    <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn &mdash; Bahar Esmaeelzadeh</a>
+    <div class="brand-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</div>
+  </div>
+</aside>
+
+<div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+
+<!-- SECTION: Masthead / Header -->
+<div class="masthead">
+  <div class="masthead-inner">
+    <p class="eyebrow">Grade 2 &middot; Unit 5 &middot; A1–A2</p>
+    <h1 class="title">The Riverside Caf&eacute; &mdash; instructions &amp; dates</h1>
+    <p class="masthead-desc">Pablo starts his first shift at the caf&eacute; and learns the cappuccino recipe by heart. Then he and Jack plan Sofia's birthday, working out exactly which date to celebrate. Their story is your classroom this week.</p>
+    <div class="masthead-meta">
+      <div>Level: <span>A1–A2</span></div>
+      <div>Grammar: <span>Imperatives &middot; Dates &amp; Ordinal Numbers &middot; Punctuation</span></div>
+      <div>Theme: <span>Caf&eacute; Life &amp; Celebrations</span></div>
+      <div>Study time: <span>90&ndash;120 min</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+<!-- SECTION: Table of Contents -->
+
+<div class="toc">
+  <h2>&#128218; On this page</h2>
+  <ol>
+    <li><a href="#engage">1. Pablo's First Shift &mdash; Documents</a></li>
+    <li><a href="#notice">2. Notice the Pattern</a></li>
+    <li><a href="#study1">3. Imperatives &middot; Punctuation</a></li>
+    <li><a href="#dates">4. Dates &amp; Ordinal Numbers</a></li>
+    <li><a href="#vocab1">5. Vocabulary &mdash; The Caf&eacute;</a></li>
+    <li><a href="#exercises">6. Exercises 1&ndash;6</a></li>
+    <li><a href="#activate">7. Activate &mdash; write instructions</a></li>
+    <li><a href="#speaking">8. Speaking practice</a></li>
+    <li><a href="#listening">9. Listening &amp; watching</a></li>
+    <li><a href="#autonomy">10. Explore further &mdash; independent learning</a></li>
+    <li><a href="#summary">11. Unit summary &amp; self-check</a></li>
+  </ol>
+</div>
+
+
+<!-- SECTION: Group chat &mdash; Marco is back -->
+<div class="tab-section" id="engage">
+  <div style="background:var(--white);border-left:4px solid var(--plum-deep, #5B3A6B);padding:14px 20px;margin-top:0;margin-bottom:20px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+    <strong style="color:var(--plum-deep, #5B3A6B);">&#8599; How to use this file.</strong>
+    Read the caf&eacute;'s training card, then the chat about Sofia's birthday. Just try to follow the story &mdash; we'll look at the grammar afterwards.
+  </div>
+  <div class="tab-header">
+    <span class="tab-num">ENGAGE</span>
+    <h2 class="tab-title">Pablo's First Shift &mdash; Documents</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <p style="font-size:15.5px;line-height:1.7;margin-bottom:20px;">Pablo starts a new job at the Riverside Caf&eacute;. Below is his staff training card, followed by his chat with Jack about Sofia's birthday &mdash; read them in order.</p>
+
+  <div class="hotel-doc">
+    <div class="hotel-doc-header">&#128221; Riverside Caf&eacute; &mdash; How to Make a Cappuccino &mdash; New staff, please read carefully!</div>
+    <div class="hotel-doc-body">
+      <ol>
+        <li><span class="hl1">Add</span> two spoons of coffee to the machine.</li>
+        <li><span class="hl1">Pour</span> in the hot water.</li>
+        <li><span class="hl1">Heat</span> the milk until it's warm.</li>
+        <li><span class="hl1">Stir</span> gently, and pour the milk on top.</li>
+      </ol>
+      <p><span class="hl2">Don&rsquo;t forget</span> to smile at every customer! <span class="hl2">Don&rsquo;t add</span> sugar unless the customer asks for it. <span class="hl2">Always wash</span> your hands before starting a shift.</p>
+    </div>
+  </div>
+
+  <div class="card" style="padding:0;overflow:hidden;margin-top:20px;">
+    <div class="chat-msg b">
+      <div class="chat-avatar">J</div>
+      <div><div style="font-size:12px;color:var(--ink-soft);margin-bottom:2px;">Jack</div>How was your first shift?</div>
+    </div>
+    <div class="chat-msg c">
+      <div class="chat-avatar">P</div>
+      <div><div style="font-size:12px;color:var(--ink-soft);margin-bottom:2px;">Pablo</div>Good, I think! I made three cappuccinos and nobody complained &#128516; By the way &mdash; when's Sofia's birthday exactly?</div>
+    </div>
+    <div class="chat-msg b">
+      <div class="chat-avatar">J</div>
+      <div><div style="font-size:12px;color:var(--ink-soft);margin-bottom:2px;">Jack</div>It's on the <span class="hl3">21st of July</span>. Should we celebrate at the caf&eacute;?</div>
+    </div>
+    <div class="chat-msg c">
+      <div class="chat-avatar">P</div>
+      <div><div style="font-size:12px;color:var(--ink-soft);margin-bottom:2px;">Pablo</div>Perfect! My shift finishes at 5pm on the <span class="hl3">21st</span>, so let's meet there <span class="hl3">after that</span>.</div>
+    </div>
+    <div class="chat-msg b">
+      <div class="chat-avatar">J</div>
+      <div><div style="font-size:12px;color:var(--ink-soft);margin-bottom:2px;">Jack</div>Great &mdash; I'll order a coffee and a slice of cake for her. What's her <span class="hl3">1st</span> choice of cake, do you know?</div>
+    </div>
+    <div class="chat-msg c">
+      <div class="chat-avatar">P</div>
+      <div><div style="font-size:12px;color:var(--ink-soft);margin-bottom:2px;">Pablo</div>Chocolate, always! It's the <span class="hl3">3rd</span> time this month she's mentioned it.</div>
+    </div>
+  </div>
+
+  <div class="callout yellow" style="margin-top:20px;">
+    <strong>&#128064; Notice</strong>
+    The training card uses short instructions like "Add..." and "Don't forget..." with no subject like "I" or "you" &mdash; these are called imperatives. Jack and Pablo also use numbers like "21st", "1st" and "3rd" to talk about dates and order.
+  </div>
+
+  <div style="padding:14px 0;">
+    <button class="tts-btn" onclick="Companion.speak(&quot;How was your first shift? Good, I think! I made three cappuccinos and nobody complained. By the way, when's Sofia's birthday exactly? It's on the 21st of July. Should we celebrate at the caf&eacute;? Perfect! My shift finishes at 5pm on the 21st, so let's meet there after that.&quot;, this)">&#128266; Listen to the chat</button>
+  </div>
+
+</div>
+
+
+<div class="tab-section" id="notice">
+  <div style="background:var(--white);border-left:4px solid var(--chalk-yellow-deep);padding:14px 20px;margin-top:0;margin-bottom:20px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+    <strong style="color:var(--chalk-yellow-deep);">&#8599; Now zoom in.</strong>
+    You have read the training card and the chat. Look back at the highlighted words. The questions below will help you discover the grammar pattern before we name it.
+  </div>
+  <div class="tab-header">
+    <span class="tab-num">NOTICE</span>
+    <h2 class="tab-title">What did you notice?</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="notice-box">
+    <h3>&#128064; Notice &amp; discover</h3>
+
+    <div class="notice-q">
+      <strong>1.</strong> Look at "Add two spoons", "Pour in the hot water", "Stir gently". Do these sentences have a subject like "I" or "you"? Where does the verb go?
+      <br><button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+      <div class="notice-reveal">No subject at all &mdash; the verb comes right at the start of the sentence.</div>
+    </div>
+
+    <div class="notice-q">
+      <strong>2.</strong> Find "Don't forget" and "Don't add". How do we make an instruction negative?
+      <br><button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+      <div class="notice-reveal">We add "Don't" before the base verb.</div>
+    </div>
+
+    <div class="notice-q">
+      <strong>3.</strong> Look at "21st of July", "1st choice" and "3rd time". These numbers have letters after them (st, rd). Why do you think 1, 3 and 21 don't all use the same letters?
+      <br><button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+      <div class="notice-reveal">Different numbers use different endings (-st, -nd, -rd, -th) depending on the last digit &mdash; you'll learn the exact pattern in Section 4.</div>
+    </div>
+
+    <div class="notice-q">
+      <strong>4.</strong> Look at the training card again. Is it written as full paragraphs, or as short, separated instructions? Why might that be easier for new staff to read quickly?
+      <br><button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+      <div class="notice-reveal">It's written as short, separated steps &mdash; this makes it much faster to scan and follow while working, compared to a dense paragraph.</div>
+    </div>
+    <div class="farsi-note farsi-note--hint" dir="rtl" lang="fa"><span class="farsi-label">نکته:</span> قبل از زدن دکمه‌ی «Reveal»، اول خودت حدس بزن. حدس‌زدن قبل از دیدن جواب کمک می‌کنه قاعده تو ذهنت بمونه.</div>
+  </div>
+</div>
+
+
+<!-- SECTION: Imperatives, Punctuation -->
+<div class="tab-section" id="study1">
+    <div style="background:var(--white);border-left:4px solid var(--plum-deep, #5B3A6B);padding:14px 20px;margin-bottom:24px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+  <strong style="color:var(--plum-deep, #5B3A6B);">&#8599; From observation to structure.</strong>
+  You have already noticed the no-subject instructions and the "don't" negatives. Now here is the full picture.
+</div>
+  <div class="tab-header study">
+    <span class="tab-num">STUDY 1</span>
+    <h2 class="tab-title">Imperatives &middot; Punctuation</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="grammar-box">
+    <h3>3.1 &mdash; Imperatives</h3>
+    <p>We use imperatives to give instructions, directions, recipes, or rules. There is no subject &mdash; the sentence starts directly with the verb.</p>
+    <div class="farsi-note farsi-note--grammar" dir="rtl" lang="fa"><span class="farsi-label">گرامر:</span> برای دستور دادن یا توضیح مراحل (مثل دستور پخت)، فعل «اصلی» («base verb») رو مستقیم اول جمله میاریم، بدون فاعل و بدون «-s»؛ مثل «Add the coffee». برای منفی‌کردنش، «Don't» رو جلوی فعل اضافه می‌کنیم: «Don't add sugar».</div>
+
+    <div class="tl-diagram">
+      <div class="tl-diagram-title">How to make a cappuccino: instructions in order</div>
+      <svg viewBox="0 0 700 190" xmlns="http://www.w3.org/2000/svg">
+        <rect x="10" y="30" width="160" height="70" rx="10" fill="#5b4636"/>
+        <text x="90" y="58" font-size="14" fill="#fff" font-family="Calibri" font-weight="bold" text-anchor="middle">1. Add coffee</text>
+        <text x="90" y="78" font-size="11" fill="#e8ddd0" font-family="Calibri" text-anchor="middle">to the machine</text>
+        <polygon points="178,60 195,54 195,66" fill="#5c5346"/>
+        <rect x="200" y="30" width="160" height="70" rx="10" fill="#c17f59"/>
+        <text x="280" y="58" font-size="14" fill="#fff" font-family="Calibri" font-weight="bold" text-anchor="middle">2. Pour water</text>
+        <text x="280" y="78" font-size="11" fill="#f3e0d3" font-family="Calibri" text-anchor="middle">hot, not boiling</text>
+        <polygon points="368,60 385,54 385,66" fill="#5c5346"/>
+        <rect x="390" y="30" width="160" height="70" rx="10" fill="#4a6fa5"/>
+        <text x="470" y="58" font-size="14" fill="#fff" font-family="Calibri" font-weight="bold" text-anchor="middle">3. Heat milk</text>
+        <text x="470" y="78" font-size="11" fill="#dde6f0" font-family="Calibri" text-anchor="middle">until warm</text>
+        <polygon points="558,60 575,54 575,66" fill="#5c5346"/>
+        <rect x="580" y="30" width="115" height="70" rx="10" fill="#7d5ba6"/>
+        <text x="637" y="58" font-size="14" fill="#fff" font-family="Calibri" font-weight="bold" text-anchor="middle">4. Stir</text>
+        <text x="637" y="78" font-size="11" fill="#e8dff2" font-family="Calibri" text-anchor="middle">gently</text>
+        <text x="350" y="135" font-size="13" fill="#2b2620" font-family="Calibri" text-anchor="middle">Every step starts with the base verb &mdash; no &quot;I&quot;, no &quot;you&quot;, no &quot;-s&quot;.</text>
+        <text x="350" y="158" font-size="13" fill="#8c2c2c" font-family="Calibri" font-style="italic" text-anchor="middle">Negative: Don&rsquo;t forget to smile. Don&rsquo;t add sugar unless asked.</text>
+      </svg>
+      <div class="tl-caption">Positive imperatives = base verb first. Negative imperatives = Don't + base verb.</div>
+    </div>
+
+    <div class="table-scroll"><table class="conj-table">
+      <tr><th>Form</th><th>Example</th></tr>
+      <tr><td>Positive: base verb first</td><td><strong>Add</strong> the coffee. <strong>Stir</strong> gently.</td></tr>
+      <tr><td>Negative: <strong>Don&rsquo;t</strong> + base verb</td><td><strong>Don&rsquo;t add</strong> sugar. <strong>Don&rsquo;t forget</strong> to smile.</td></tr>
+      <tr><td>Softer instructions</td><td><strong>Please</strong> wash your hands. Wash your hands, <strong>please</strong>.</td></tr>
+    </table></div>
+
+    <div class="quick-note">
+      <p class="quick-note-title">&#128161; Quick explanation: giving instructions with imperatives</p>
+      <p>When we give instructions, directions, or recipe steps, we drop the subject entirely and start straight with the verb: 'Add the coffee', not 'You add the coffee'. And the verb never takes an -s, no matter who's reading it. To make an instruction negative, just add don't in front: 'Don't add sugar'. It's one of the simplest structures in English, and one of the most useful.</p>
+    </div>
+
+    <div class="callout yellow">
+      <strong>&#9888; No Subject, No &ldquo;-s&rdquo;!</strong>
+      <div class="table-scroll" style="margin-top:10px;"><table class="conj-table">
+        <tr><th>&#10007; Incorrect</th><th>&#10003; Correct</th></tr>
+        <tr><td>You add the coffee.</td><td><strong>Add</strong> the coffee. (no subject needed)</td></tr>
+        <tr><td>Adds the coffee.</td><td><strong>Add</strong> the coffee. (no "-s" on imperatives)</td></tr>
+      </table></div>
+    </div>
+
+    <h3 style="margin-top:22px;">3.2 &mdash; Punctuation in Your Writing</h3>
+    <p>From now on, punctuation is something to check <strong>every time you write</strong> &mdash; not a separate rule to learn once. Here's a quick reference.</p>
+    <div class="farsi-note farsi-note--grammar" dir="rtl" lang="fa"><span class="farsi-label">گرامر:</span> این بخش نکته‌های نگارشی مهم رو مرور می‌کنه: حرف بزرگ اول جمله و اسم‌ها، روزها و ماه‌ها، نقطه‌ی آخر جمله، علامت سؤال، ویرگول تو لیست و تاریخ، و آپاستروف تو کوتاه‌نویسی‌ها و مالکیت.</div>
+    <div class="punct-grid">
+      <div class="punct-card"><strong>Capital letters</strong> &mdash; start of every sentence, names (Pablo, Riverside Caf&eacute;), days and months (Monday, July)</div>
+      <div class="punct-card"><strong>Full stops (.)</strong> &mdash; at the end of a statement or an instruction</div>
+      <div class="punct-card"><strong>Question marks (?)</strong> &mdash; at the end of every question</div>
+      <div class="punct-card"><strong>Commas (,)</strong> &mdash; between items in a list, and in dates ("21st of July, 2026")</div>
+      <div class="punct-card"><strong>Apostrophes (&rsquo;)</strong> &mdash; in contractions (don't, it's) and possession (Sofia's birthday)</div>
+      <div class="punct-card"><strong>New line / list</strong> &mdash; for instructions, use a new line for each step (like the training card)</div>
+    </div>
+
+    <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Try it: imperative or not?</button>
+    <span class="notice-reveal">1. <strong>Add</strong> two spoons of coffee. (positive imperative)<br>2. <strong>Don&rsquo;t forget</strong> to smile. (negative imperative)<br>3. She <strong>adds</strong> coffee every morning. (NOT an imperative &mdash; has a subject and -s)<br>4. <strong>Stir</strong> gently, please. (positive imperative, softened)</span>
+  </div>
+</div>
+
+
+<!-- SECTION: Dates & Ordinal Numbers -->
+<div class="tab-section" id="dates">
+  <div class="tab-header">
+    <span class="tab-num">DATES</span>
+    <h2 class="tab-title">Dates &amp; Ordinal Numbers</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="grammar-box">
+    <p>Ordinal numbers (1st, 2nd, 3rd&hellip;) tell us the position or order of something &mdash; including the day in a date.</p>
+    <div class="farsi-note farsi-note--grammar" dir="rtl" lang="fa"><span class="farsi-label">گرامر:</span> عددهای ترتیبی («ordinal numbers») مثل «1st»، «2nd»، «3rd» و «4th» موقعیت یا ترتیب چیزی رو نشون می‌دن؛ برای روز تو تاریخ هم همیشه از همین شکل استفاده می‌کنیم، مثل «the 21st of July».</div>
+
+    <div class="sort3-grid">
+      <div class="sort3-col" style="background:#DDE6F0;">
+        <h4 style="color:#4A6FA5;">-st</h4>
+        <div class="item">1st (first)</div>
+        <div class="item">21st (twenty-first)</div>
+        <div class="item">31st (thirty-first)</div>
+      </div>
+      <div class="sort3-col" style="background:#F3E0D3;">
+        <h4 style="color:#C17F59;">-nd</h4>
+        <div class="item">2nd (second)</div>
+        <div class="item">22nd (twenty-second)</div>
+      </div>
+      <div class="sort3-col" style="background:#E8DFF2;">
+        <h4 style="color:#7D5BA6;">-rd</h4>
+        <div class="item">3rd (third)</div>
+        <div class="item">23rd (twenty-third)</div>
+      </div>
+      <div class="sort3-col" style="background:#F0E4C8;">
+        <h4 style="color:#A68B3C;">-th</h4>
+        <div class="item">4th &ndash; 20th</div>
+        <div class="item">24th &ndash; 30th</div>
+      </div>
+    </div>
+
+    <div class="table-scroll"><table class="conj-table">
+      <tr><th>How to write it</th><th>How to say it</th></tr>
+      <tr><td>21st July / July 21st</td><td>&ldquo;the twenty-first of July&rdquo; / &ldquo;July the twenty-first&rdquo;</td></tr>
+      <tr><td>3rd March</td><td>&ldquo;the third of March&rdquo;</td></tr>
+    </table></div>
+
+    <h3 style="margin-top:22px;">The 12 Months of the Year</h3>
+    <div class="table-scroll"><table class="conj-table">
+      <tr><th>#</th><th>Month</th><th>Short form</th></tr>
+      <tr><td>1</td><td>January</td><td>Jan</td></tr>
+      <tr><td>2</td><td>February</td><td>Feb</td></tr>
+      <tr><td>3</td><td>March</td><td>Mar</td></tr>
+      <tr><td>4</td><td>April</td><td>Apr</td></tr>
+      <tr><td>5</td><td>May</td><td>May</td></tr>
+      <tr><td>6</td><td>June</td><td>Jun</td></tr>
+      <tr><td>7</td><td>July</td><td>Jul</td></tr>
+      <tr><td>8</td><td>August</td><td>Aug</td></tr>
+      <tr><td>9</td><td>September</td><td>Sep</td></tr>
+      <tr><td>10</td><td>October</td><td>Oct</td></tr>
+      <tr><td>11</td><td>November</td><td>Nov</td></tr>
+      <tr><td>12</td><td>December</td><td>Dec</td></tr>
+    </table></div>
+    <p style="font-size:14px;">Months are always written with a capital letter, just like days of the week: <strong>J</strong>anuary, not january.</p>
+
+    <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Try it: which ending?</button>
+    <span class="notice-reveal">1. 2 &rarr; <strong>2nd</strong> (-nd)<br>2. 15 &rarr; <strong>15th</strong> (-th, most numbers)<br>3. 21 &rarr; <strong>21st</strong> (-st)<br>4. 3 &rarr; <strong>3rd</strong> (-rd)</span>
+  </div>
+</div>
+
+
+<div class="tab-section" id="vocab1">
+  <div style="background:var(--white);border-left:4px solid var(--plum-deep, #5B3A6B);padding:14px 20px;margin-top:0;margin-bottom:20px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+    <strong style="color:var(--plum-deep, #5B3A6B);">&#8599; Now the vocabulary.</strong>
+    Every word below connects to this week's caf&eacute; theme. Read the example before the definition &mdash; figure out the meaning from context first.
+  </div>
+  <div class="tab-header vocab">
+    <span class="tab-num">VOCABULARY</span>
+    <h2 class="tab-title">The caf&eacute;</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="grammar-box">
+    <h3>5.1 &mdash; Coffee Shop Menu</h3>
+    <div class="vocab-grid">
+      <div class="vocab-card"><span class="emoji">&#9749;</span><div><strong>espresso</strong><div class="def">a small, strong coffee</div></div></div>
+      <div class="vocab-card"><span class="emoji">&#129371;</span><div><strong>latte</strong><div class="def">coffee with a lot of milk</div></div></div>
+      <div class="vocab-card"><span class="emoji">&#127851;</span><div><strong>hot chocolate</strong><div class="def">a hot, sweet chocolate drink</div></div></div>
+      <div class="vocab-card"><span class="emoji">&#129360;</span><div><strong>croissant</strong><div class="def">a light, flaky pastry</div></div></div>
+      <div class="vocab-card"><span class="emoji">&#129473;</span><div><strong>muffin</strong><div class="def">a small, sweet baked cake</div></div></div>
+      <div class="vocab-card"><span class="emoji">&#127850;</span><div><strong>cookie</strong><div class="def">a small, sweet baked biscuit</div></div></div>
+      <div class="vocab-card"><span class="emoji">&#129386;</span><div><strong>sandwich</strong><div class="def">bread with filling inside</div></div></div>
+      <div class="vocab-card"><span class="emoji">&#127856;</span><div><strong>a slice of cake</strong><div class="def">one piece of a cake</div></div></div>
+    </div>
+
+    <h3 style="margin-top:22px;">5.2 &mdash; More Related Vocabulary to Recognise</h3>
+    <p style="font-size:14.5px;">a barista &middot; a shift &middot; to take an order &middot; to serve &middot; a customer &middot; a receipt &middot; takeaway / to stay in &middot; a birthday &middot; to celebrate</p>
+  </div>
+
+  <div class="card">
+    <h3>Quick game &mdash; match the word to its meaning</h3>
+    <p style="font-size:13.5px;color:var(--ink-soft);margin:0 0 10px;">Click two tiles to reveal them. Find all 6 pairs from this week's core vocabulary.</p>
+    <div class="memory-grid" id="memGridG2W5"></div>
+    <div class="memory-status" id="memStatusG2W5">0 of 6 pairs found</div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    const pairs = [
+      ['a barista', 'a person who makes coffee at a café'],
+      ['a shift', 'a period of time you work'],
+      ['to take an order', 'to write down what a customer wants'],
+      ['a receipt', 'a small paper showing what you paid for'],
+      ['takeaway', 'food or drink you carry away, not eaten there'],
+      ['to celebrate', 'to do something special for a happy occasion']
+    ];
+    let tiles = [];
+    pairs.forEach((p, i) => { tiles.push({ text: p[0], pair: i }); tiles.push({ text: p[1], pair: i }); });
+    tiles.sort(() => Math.random() - 0.5);
+    const grid = document.getElementById('memGridG2W5');
+    if (grid) {
+    tiles.forEach(t => {
+      const el = document.createElement('div');
+      el.className = 'memory-tile'; el.dataset.pair = t.pair; el.dataset.state = 'hidden'; el.textContent = '?';
+      el.addEventListener('click', () => flip(el, t.text));
+      grid.appendChild(el);
+    });
+    }
+    let open = [], found = 0, lock = false;
+    function flip(el, text) {
+      if (lock || el.dataset.state !== 'hidden') return;
+      el.textContent = text; el.classList.add('flip'); el.dataset.state = 'flip';
+      open.push(el);
+      if (open.length === 2) {
+        lock = true;
+        if (open[0].dataset.pair === open[1].dataset.pair) {
+          open.forEach(o => { o.classList.remove('flip'); o.classList.add('matched'); o.dataset.state = 'matched'; });
+          found++;
+          document.getElementById('memStatusG2W5').textContent = found + ' of 6 pairs found' + (found === 6 ? ' — all matched! Well done.' : '.');
+          if (typeof Companion !== 'undefined') Companion.playCorrect();
+          open = []; lock = false;
+        } else {
+          if (typeof Companion !== 'undefined') Companion.playIncorrect();
+          setTimeout(() => { open.forEach(o => { o.textContent = '?'; o.classList.remove('flip'); o.dataset.state = 'hidden'; }); open = []; lock = false; }, 700);
+        }
+      }
+    }
+  })();
+</script>
+
+<div class="tab-section" id="exercises">
+    <div style="background:var(--white);border-left:4px solid var(--chalk-yellow-deep);padding:14px 20px;margin-bottom:24px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+  <strong style="color:var(--chalk-yellow-deep);">&#8599; From input to output.</strong>
+  Six exercises test the grammar and vocabulary from this week. Attempt each one without looking back. Use Section 1 if you need to orientate yourself &mdash; but try to work from memory first.
+</div>
+  <div class="tab-header exercise">
+    <span class="tab-num">EXERCISES</span>
+    <h2 class="tab-title">Practice</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <!-- EX 1: Fill in the blank -->
+  <div class="exercise" id="ex1block">
+    <span class="exercise-label">Exercise 1</span>
+    <h4>Fill in the blank</h4>
+    <p class="instr">Complete each sentence with the correct form.</p>
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> جای خالی‌ها رو با فعل امری درست یا عدد ترتیبی درست پر کن؛ فعل یا عدد داخل پرانتز راهنماته.</div>
+    <div class="q-row"><span class="q-num">1.</span><span class="q-text"><input aria-label="Answer 1" class="blank-input" data-answer="Add" style="width:90px;"> two spoons of coffee. (add)</span></div>
+    <div class="q-row"><span class="q-num">2.</span><span class="q-text"><input aria-label="Answer 2" class="blank-input" data-answer="Don't" style="width:90px;"> forget to smile!</span></div>
+    <div class="q-row"><span class="q-num">3.</span><span class="q-text">Her birthday is on the <input aria-label="Answer 3" class="blank-input" data-answer="21st,twenty-first,twenty first" style="width:90px;"> of July. (21)</span></div>
+    <div class="q-row"><span class="q-num">4.</span><span class="q-text">It's the <input aria-label="Answer 4" class="blank-input" data-answer="3rd,third" style="width:90px;"> time this month! (3)</span></div>
+    <div class="q-row"><span class="q-num">5.</span><span class="q-text"><input aria-label="Answer 5" class="blank-input" data-answer="Stir" style="width:90px;"> gently. (stir)</span></div>
+    <button class="check-btn" onclick="checkExercise(1)">Check answers</button>
+    <div class="feedback" id="feedback1"></div>
+
+    <div class="ak-inline">
+      <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+      <div class="ak-panel" hidden>
+        <div class="ak-item"><span class="an">1</span><span class="av">Add</span><span class="anote">Positive imperative &mdash; base verb.</span></div>
+        <div class="ak-item"><span class="an">2</span><span class="av">Don't</span><span class="anote">Negative imperative.</span></div>
+        <div class="ak-item"><span class="an">3</span><span class="av">21st</span><span class="anote">21 ends in 1, but takes -st (special case).</span></div>
+        <div class="ak-item"><span class="an">4</span><span class="av">3rd</span><span class="anote">3 takes -rd.</span></div>
+        <div class="ak-item"><span class="an">5</span><span class="av">Stir</span><span class="anote">Positive imperative &mdash; base verb.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EX 2: T/F -->
+  <div class="exercise" id="ex2block">
+    <span class="exercise-label">Exercise 2</span>
+    <h4>True or false</h4>
+    <p class="instr">Based on the documents in Section 1.</p>
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> با توجه به کارت آموزشی و چت بالا، هر جمله رو «درست» یا «غلط» علامت بزن.</div>
+    <div class="tf-grid">
+      <div class="tf-card">
+        <div class="tf-statement">The recipe says to add three spoons of coffee.</div>
+        <div class="tf-buttons"><button class="tf-btn" onclick="tfCheck(this,'F')">True</button><button class="tf-btn" onclick="tfCheck(this,'F')">False</button></div>
+        <p class="tf-reveal"><strong>False.</strong> It says two spoons of coffee.</p>
+      </div>
+      <div class="tf-card">
+        <div class="tf-statement">Staff should add sugar unless the customer asks for it.</div>
+        <div class="tf-buttons"><button class="tf-btn" onclick="tfCheck(this,'F')">True</button><button class="tf-btn" onclick="tfCheck(this,'F')">False</button></div>
+        <p class="tf-reveal"><strong>False.</strong> Staff should NOT add sugar unless asked.</p>
+      </div>
+      <div class="tf-card">
+        <div class="tf-statement">Pablo made three cappuccinos on his first shift.</div>
+        <div class="tf-buttons"><button class="tf-btn" onclick="tfCheck(this,'T')">True</button><button class="tf-btn" onclick="tfCheck(this,'T')">False</button></div>
+        <p class="tf-reveal"><strong>True.</strong> He says exactly this.</p>
+      </div>
+      <div class="tf-card">
+        <div class="tf-statement">Sofia's birthday is on the 21st of July.</div>
+        <div class="tf-buttons"><button class="tf-btn" onclick="tfCheck(this,'T')">True</button><button class="tf-btn" onclick="tfCheck(this,'T')">False</button></div>
+        <p class="tf-reveal"><strong>True.</strong> Jack confirms this.</p>
+      </div>
+      <div class="tf-card">
+        <div class="tf-statement">Pablo's shift finishes at 6pm.</div>
+        <div class="tf-buttons"><button class="tf-btn" onclick="tfCheck(this,'F')">True</button><button class="tf-btn" onclick="tfCheck(this,'F')">False</button></div>
+        <p class="tf-reveal"><strong>False.</strong> His shift finishes at 5pm.</p>
+      </div>
+      <div class="tf-card">
+        <div class="tf-statement">Sofia's favourite cake flavour is chocolate.</div>
+        <div class="tf-buttons"><button class="tf-btn" onclick="tfCheck(this,'T')">True</button><button class="tf-btn" onclick="tfCheck(this,'T')">False</button></div>
+        <p class="tf-reveal"><strong>True.</strong> Pablo confirms it's always chocolate.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- EX 3: Match the café word to its meaning -->
+  <div class="exercise" id="ex3block">
+    <span class="exercise-label">Exercise 3</span>
+    <h4>Match the word to its meaning</h4>
+    <p class="instr">Click a word on the left, then its matching definition on the right.</p>
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> اول رو کلمه‌ی سمت چپ کلیک کن، بعد معنی‌ای که باهاش جفت می‌شه رو سمت راست پیدا کن.</div>
+    <div class="match-grid" id="matchGrid3">
+      <div class="match-item" data-pair="1">a barista</div>
+      <div class="match-item" data-pair="2">a period of time you work</div>
+      <div class="match-item" data-pair="2">a shift</div>
+      <div class="match-item" data-pair="4">food or drink you carry away, not eaten there</div>
+      <div class="match-item" data-pair="3">a receipt</div>
+      <div class="match-item" data-pair="1">a person who makes coffee at a caf&eacute;</div>
+      <div class="match-item" data-pair="4">takeaway</div>
+      <div class="match-item" data-pair="3">a small paper showing what you paid for</div>
+      <div class="match-item" data-pair="5">to celebrate</div>
+      <div class="match-item" data-pair="5">to do something special for a happy occasion</div>
+    </div>
+    <div class="feedback" id="feedback3"></div>
+
+    <div class="ak-inline">
+      <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+      <div class="ak-panel" hidden>
+        <div class="ak-item"><span class="an">1</span><span class="av">a barista</span><span class="anote">A person who makes coffee at a caf&eacute;.</span></div>
+        <div class="ak-item"><span class="an">2</span><span class="av">a shift</span><span class="anote">A period of time you work.</span></div>
+        <div class="ak-item"><span class="an">3</span><span class="av">a receipt</span><span class="anote">A small paper showing what you paid for.</span></div>
+        <div class="ak-item"><span class="an">4</span><span class="av">takeaway</span><span class="anote">Food or drink you carry away, not eaten there.</span></div>
+        <div class="ak-item"><span class="an">5</span><span class="av">to celebrate</span><span class="anote">To do something special for a happy occasion.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EX 4: MC -->
+  <div class="exercise" id="ex4block">
+    <span class="exercise-label">Exercise 4</span>
+    <h4>Multiple choice</h4>
+    <p class="instr">Choose the correct option.</p>
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> تو هر سؤال گزینه‌ی درست رو انتخاب کن؛ درباره‌ی فعل امری، عدد ترتیبی و نگارش درست هستن.</div>
+
+    <p><strong>1.</strong> Choose the correct instruction:</p>
+    <button class="mc-opt" onclick="mcW3(this,'A','mc4fb1','Correct! No subject needed for imperatives.','Not quite. Imperatives need no subject: Add the coffee.')">A. Add the coffee.</button>
+    <button class="mc-opt" onclick="mcW3(this,'A','mc4fb1','Correct! No subject needed for imperatives.','Not quite. Imperatives need no subject: Add the coffee.')">B. You add the coffee.</button>
+    <button class="mc-opt" onclick="mcW3(this,'A','mc4fb1','Correct! No subject needed for imperatives.','Not quite. Imperatives need no subject: Add the coffee.')">C. Adds the coffee.</button>
+    <div class="feedback" id="mc4fb1"></div>
+
+    <p style="margin-top:16px;"><strong>2.</strong> Her birthday is on the ___ of May.</p>
+    <button class="mc-opt" onclick="mcW3(this,'A','mc4fb2','Correct! 2 takes -nd.','Not quite. The number 2 takes the ending -nd: 2nd.')">A. 2nd</button>
+    <button class="mc-opt" onclick="mcW3(this,'A','mc4fb2','Correct! 2 takes -nd.','Not quite. The number 2 takes the ending -nd: 2nd.')">B. 2th</button>
+    <button class="mc-opt" onclick="mcW3(this,'A','mc4fb2','Correct! 2 takes -nd.','Not quite. The number 2 takes the ending -nd: 2nd.')">C. 2rd</button>
+    <div class="feedback" id="mc4fb2"></div>
+
+    <p style="margin-top:16px;"><strong>3.</strong> Choose the negative instruction:</p>
+    <button class="mc-opt" onclick="mcW3(this,'C','mc4fb3','Correct! &quot;Don&rsquo;t&quot; + base verb for negative imperatives.','Not quite. Negative imperatives use &quot;Don&rsquo;t&quot; + base verb.')">A. Not add sugar.</button>
+    <button class="mc-opt" onclick="mcW3(this,'C','mc4fb3','Correct! &quot;Don&rsquo;t&quot; + base verb for negative imperatives.','Not quite. Negative imperatives use &quot;Don&rsquo;t&quot; + base verb.')">B. Adds not sugar.</button>
+    <button class="mc-opt" onclick="mcW3(this,'C','mc4fb3','Correct! &quot;Don&rsquo;t&quot; + base verb for negative imperatives.','Not quite. Negative imperatives use &quot;Don&rsquo;t&quot; + base verb.')">C. Don't add sugar.</button>
+    <div class="feedback" id="mc4fb3"></div>
+
+    <p style="margin-top:16px;"><strong>4.</strong> Which sentence has correct punctuation?</p>
+    <button class="mc-opt" onclick="mcW3(this,'B','mc4fb4','Correct! Capital letters for sentence start, names, and days.','Not quite. Sentences, names, and days always need capital letters.')">A. my shift starts on monday.</button>
+    <button class="mc-opt" onclick="mcW3(this,'B','mc4fb4','Correct! Capital letters for sentence start, names, and days.','Not quite. Sentences, names, and days always need capital letters.')">B. My shift starts on Monday.</button>
+    <button class="mc-opt" onclick="mcW3(this,'B','mc4fb4','Correct! Capital letters for sentence start, names, and days.','Not quite. Sentences, names, and days always need capital letters.')">C. My shift starts on monday.</button>
+    <div class="feedback" id="mc4fb4"></div>
+  </div>
+
+  <!-- EX 5: Error clinic -->
+  <div class="exercise" id="ex5block">
+    <span class="exercise-label">Exercise 5</span>
+    <h4>Error clinic &mdash; find the mistake (or don&rsquo;t!)</h4>
+    <p class="instr">Each sentence below may contain an error. Find it and write the correction. <strong>One sentence is already correct</strong> &mdash; identify it without over-correcting.</p>
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> تو هر جمله دنبال اشتباه بگرد و درستش کن؛ ولی حواست باشه، یکی از جمله‌ها ممکنه از اول درست باشه و نیازی به تصحیح نداشته باشه.</div>
+
+    <div class="error-row wrong">
+      <div class="error-icon">?</div>
+      <div>
+        <strong>1.</strong> &ldquo;You add the coffee to the machine.&rdquo;
+        <button class="reveal-btn" style="margin-left:10px;" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+        <div class="error-explain">&#10007; Error: no subject needed for an instruction. &#10003; Correct: <em>&ldquo;Add the coffee to the machine.&rdquo;</em></div>
+      </div>
+    </div>
+    <div class="error-row wrong">
+      <div class="error-icon">?</div>
+      <div>
+        <strong>2.</strong> &ldquo;Adds the milk slowly.&rdquo;
+        <button class="reveal-btn" style="margin-left:10px;" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+        <div class="error-explain">&#10007; Error: no "-s" on imperatives. &#10003; Correct: <em>&ldquo;Add the milk slowly.&rdquo;</em></div>
+      </div>
+    </div>
+    <div class="error-row right">
+      <div class="error-icon">?</div>
+      <div>
+        <strong>3.</strong> &ldquo;Don't forget to smile.&rdquo;
+        <button class="reveal-btn" style="margin-left:10px;" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+        <div class="error-explain">&#10003; <strong>Already correct.</strong> "Don't" + base verb is the correct negative imperative form. Resist the urge to change anything.</div>
+      </div>
+    </div>
+    <div class="error-row wrong">
+      <div class="error-icon">?</div>
+      <div>
+        <strong>4.</strong> &ldquo;Her birthday is on the 2th of May.&rdquo;
+        <button class="reveal-btn" style="margin-left:10px;" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+        <div class="error-explain">&#10007; Error: "2" needs "-nd". &#10003; Correct: <em>&ldquo;Her birthday is on the 2nd of May.&rdquo;</em></div>
+      </div>
+    </div>
+    <div class="error-row wrong">
+      <div class="error-icon">?</div>
+      <div>
+        <strong>5.</strong> &ldquo;my shift starts at 9am on monday.&rdquo;
+        <button class="reveal-btn" style="margin-left:10px;" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+        <div class="error-explain">&#10007; Error: capital letters needed. &#10003; Correct: <em>&ldquo;My shift starts at 9am on Monday.&rdquo;</em></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EX 6: Listening -->
+  <div class="exercise" id="ex6block">
+    <span class="exercise-label">Exercise 6</span>
+    <h4>Listening practice</h4>
+    <p class="instr">Warm up with three quick listening checks, then try the complete listening task below. No audio file needed &mdash; press play to hear your browser read the passage aloud.</p>
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> اول سه تا تمرین کوتاه شنیداری رو انجام بده، بعد بخش اصلی رو گوش کن و به چهار تا سؤالش جواب بده؛ متن نوشته‌شده رو فقط بعد از تلاش خودت باز کن.</div>
+
+    <h5 style="margin:6px 0 4px;font-size:14px;color:var(--ink-soft);">Quick checks</h5>
+
+    <div class="listen-ex-card">
+      <div class="listen-ex-meta">Listening &mdash; Grammar</div>
+      <h4>Catch the imperative</h4>
+      <button class="tts-btn" onclick="Companion.speak(&quot;Press the button, and wait for the light to turn green.&quot;, this)">&#128266; Play</button>
+      <div class="listen-ex-task">
+        <div class="q-row"><span>1. &ldquo;<input aria-label="Answer 6" class="blank-input" data-answer="Press" style="width:100px;" placeholder="______________"> the button.&rdquo;</span></div>
+        <div class="q-row"><span>2. &ldquo;<input aria-label="Answer 7" class="blank-input" data-answer="Wait" style="width:100px;" placeholder="______________"> for the light to turn green.&rdquo;</span></div>
+        <button class="check-btn" onclick="checkListenGap('lw5a')">Check</button>
+        <div class="feedback" id="feedback-lw5a"></div>
+      </div>
+      <button class="listen-ex-transcript-btn" onclick="this.nextElementSibling.classList.toggle('open')">Show transcript</button>
+      <div class="listen-ex-transcript">&ldquo;Press the button, and wait for the light to turn green.&rdquo;</div>
+    </div>
+
+    <div class="listen-ex-card">
+      <div class="listen-ex-meta">Listening &mdash; Vocabulary</div>
+      <h4>Which word do you hear?</h4>
+      <button class="tts-btn" onclick="Companion.speak(&quot;Could I have the receipt, please? I need it for work.&quot;, this)">&#128266; Play</button>
+      <div class="listen-ex-task">
+        <p style="margin-bottom:8px;">Which word means "a small paper showing what you paid for", as used in the recording?</p>
+        <label class="mc-opt"><input type="radio" name="lw5b" value="correct" onclick="checkListenMC(this,'correct','lw5b')"> receipt</label>
+        <label class="mc-opt"><input type="radio" name="lw5b" value="wrong1" onclick="checkListenMC(this,'correct','lw5b')"> shift</label>
+        <label class="mc-opt"><input type="radio" name="lw5b" value="wrong2" onclick="checkListenMC(this,'correct','lw5b')"> takeaway</label>
+        <div class="feedback"></div>
+      </div>
+      <button class="listen-ex-transcript-btn" onclick="this.nextElementSibling.classList.toggle('open')">Show transcript</button>
+      <div class="listen-ex-transcript">&ldquo;Could I have the receipt, please? I need it for work.&rdquo;</div>
+    </div>
+
+    <div class="listen-ex-card">
+      <div class="listen-ex-meta">Listening &mdash; Comprehension</div>
+      <h4>Planning a birthday</h4>
+      <button class="tts-btn" onclick="Companion.speak(&quot;My birthday is on the fourteenth of September. Could we celebrate at the caf&eacute;? I'd love a chocolate cake, and maybe a latte too.&quot;, this)">&#128266; Play</button>
+      <div class="listen-ex-task">
+        <p style="margin-bottom:8px;">1. When is the speaker's birthday?</p>
+        <label class="mc-opt"><input type="radio" name="lw5c1" value="correct" onclick="checkListenMC(this,'correct','lw5c1')"> The 14th of September</label>
+        <label class="mc-opt"><input type="radio" name="lw5c1" value="wrong1" onclick="checkListenMC(this,'correct','lw5c1')"> The 4th of September</label>
+        <label class="mc-opt"><input type="radio" name="lw5c1" value="wrong2" onclick="checkListenMC(this,'correct','lw5c1')"> The 14th of October</label>
+        <div class="feedback"></div>
+        <p style="margin:14px 0 8px;">2. What drink do they want?</p>
+        <label class="mc-opt"><input type="radio" name="lw5c2" value="correct" onclick="checkListenMC(this,'correct','lw5c2')"> A latte</label>
+        <label class="mc-opt"><input type="radio" name="lw5c2" value="wrong1" onclick="checkListenMC(this,'correct','lw5c2')"> An espresso</label>
+        <label class="mc-opt"><input type="radio" name="lw5c2" value="wrong2" onclick="checkListenMC(this,'correct','lw5c2')"> Hot chocolate</label>
+        <div class="feedback"></div>
+      </div>
+      <button class="listen-ex-transcript-btn" onclick="this.nextElementSibling.classList.toggle('open')">Show transcript</button>
+      <div class="listen-ex-transcript">&ldquo;My birthday is on the fourteenth of September. Could we celebrate at the caf&eacute;? I'd love a chocolate cake, and maybe a latte too.&rdquo;</div>
+    </div>
+
+    <h5 style="margin:22px 0 4px;font-size:14px;color:var(--ink-soft);">Complete listening task</h5>
+    <h4 style="margin-bottom:6px;">Pablo trains a new colleague</h4>
+    <p style="font-size:14px;color:var(--ink-soft);margin-bottom:14px;">Press play and listen once, without reading anything below. Answer all four questions using only what you hear, then reveal the transcript to check yourself.</p>
+    <button class="tts-btn" onclick="Companion.speak(&quot;OK, so first, always say hello with a smile, it makes a big difference. Then, take the order carefully, and repeat it back so there's no mistake. Don't rush, even when it's busy, people notice if you seem stressed. And finally, don't forget to thank every single customer before they leave. It's the twenty-third of the month today, so we're pretty busy with end-of-month orders, good luck!&quot;, this)">&#128266; Play the passage</button>
+
+    <div class="listen-ex-task" style="margin-top:14px;">
+      <p><strong>1. Gist</strong> &mdash; What is this passage mainly about?</p>
+      <label class="mc-opt"><input type="radio" name="lw5g" value="wrong1" onclick="checkListenMC(this,'correct','lw5g')"> Pablo complaining about a busy day</label>
+      <label class="mc-opt"><input type="radio" name="lw5g" value="correct" onclick="checkListenMC(this,'correct','lw5g')"> Pablo giving instructions to a new colleague</label>
+      <label class="mc-opt"><input type="radio" name="lw5g" value="wrong2" onclick="checkListenMC(this,'correct','lw5g')"> Pablo asking for the day off</label>
+      <div class="feedback"></div>
+
+      <p style="margin-top:18px;"><strong>2. Detail</strong> &mdash; fill in the exact words you hear.</p>
+      <div class="q-row"><span>&ldquo;<input aria-label="Answer 8" class="blank-input" data-answer="Don't rush" style="width:130px;" placeholder="______________">, even when it's busy.&rdquo;</span></div>
+      <button class="check-btn" onclick="checkListenGap('lw5detail')">Check</button>
+      <div class="feedback" id="feedback-lw5detail"></div>
+
+      <p style="margin-top:18px;"><strong>3. Comprehension</strong> &mdash; What date does Pablo mention?</p>
+      <label class="mc-opt"><input type="radio" name="lw5c" value="correct" onclick="checkListenMC(this,'correct','lw5c')"> The 23rd of the month</label>
+      <label class="mc-opt"><input type="radio" name="lw5c" value="wrong1" onclick="checkListenMC(this,'correct','lw5c')"> The 3rd of the month</label>
+      <label class="mc-opt"><input type="radio" name="lw5c" value="wrong2" onclick="checkListenMC(this,'correct','lw5c')"> The 13th of the month</label>
+      <div class="feedback"></div>
+
+      <p style="margin-top:18px;"><strong>4. Critical thinking</strong> &mdash; Pablo mentions that people "notice if you seem stressed." Why might staying calm matter even during a busy shift? Write 2&ndash;3 sentences.</p>
+      <textarea aria-label="Your answer" style="width:100%;min-height:80px;padding:10px 12px;border-radius:8px;border:1px solid var(--paper-line, #E2DCCF);font-family:'Inter',Arial,sans-serif;font-size:14.5px;" placeholder="Type your answer here..."></textarea>
+      <button class="reveal-btn" style="margin-top:8px;" onclick="this.nextElementSibling.classList.toggle('show')">Show a model answer</button>
+      <span class="notice-reveal">Customers often pick up on a staff member's mood, even without anyone saying anything directly. Staying calm helps customers feel comfortable and well looked after, even when the caf&eacute; itself is genuinely busy behind the counter.</span>
+    </div>
+
+    <button class="listen-ex-transcript-btn" style="margin-top:16px;" onclick="this.nextElementSibling.classList.toggle('open')">Show full transcript</button>
+    <div class="listen-ex-transcript">&ldquo;OK, so first, always say hello with a smile, it makes a big difference. Then, take the order carefully, and repeat it back so there's no mistake. Don't rush, even when it's busy, people notice if you seem stressed. And finally, don't forget to thank every single customer before they leave. It's the twenty-third of the month today, so we're pretty busy with end-of-month orders, good luck!&rdquo;</div>
+  </div>
+</div>
+
+<script>
+  function checkListenGap(id) {
+    const fb = document.getElementById('feedback-' + id);
+    const container = fb.closest('.listen-ex-task');
+    const inputs = container.querySelectorAll('.blank-input');
+    let correct = 0;
+    inputs.forEach(input => {
+      const prevTag = input.nextElementSibling;
+      if (prevTag && prevTag.classList && prevTag.classList.contains('answer-reveal')) prevTag.remove();
+      const answers = LessonCheck.split(input.dataset.answer);
+      const val = input.value.trim().toLowerCase();
+      if (LessonCheck.ok(input, answers)) {
+        correct++;
+        input.style.borderColor = '#1F3A2E';
+      } else {
+        input.style.borderColor = '#B14B34';
+        const tag = document.createElement('span');
+        tag.className = 'answer-reveal';
+        tag.textContent = 'correct: ' + LessonCheck.first(input.dataset.answer);
+        input.insertAdjacentElement('afterend', tag);
+      }
+    });
+    fb.classList.add('show');
+    if (correct === inputs.length) {
+      fb.classList.add('good'); fb.classList.remove('bad');
+      fb.textContent = 'All correct! Well done.';
+    } else {
+      fb.classList.add('bad'); fb.classList.remove('good');
+      fb.textContent = correct + ' of ' + inputs.length + ' correct. The correct answer is shown next to each one you missed.';
+    }
+  }
+
+  function checkListenMC(radio, correctValue, groupName) {
+    const allRadios = document.querySelectorAll('input[name="' + groupName + '"]');
+    allRadios.forEach(r => r.closest('.mc-opt').classList.remove('correct-flash', 'wrong-flash'));
+    const lastLabel = allRadios[allRadios.length - 1].closest('.mc-opt');
+    const feedback = lastLabel.nextElementSibling;
+    feedback.classList.add('show');
+    if (radio.value === correctValue) {
+      radio.closest('.mc-opt').classList.add('correct-flash');
+      feedback.classList.add('good'); feedback.classList.remove('bad');
+      feedback.textContent = 'Correct!';
+    } else {
+      radio.closest('.mc-opt').classList.add('wrong-flash');
+      feedback.classList.add('bad'); feedback.classList.remove('good');
+      feedback.textContent = 'Not quite — play it again and check the transcript below if needed.';
+    }
+  }
+</script>
+
+
+<div class="tab-section" id="activate">
+    <div style="background:var(--white);border-left:4px solid var(--chalk-green);padding:14px 20px;margin-bottom:24px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+  <strong style="color:var(--chalk-green);">&#8599; From practice to production.</strong>
+  The exercises test accuracy in controlled contexts. The Activate task below is open &mdash; you choose the details. This is where the language becomes truly yours.
+</div>
+  <div class="tab-header activate">
+    <span class="tab-num">ACTIVATE</span>
+    <h2 class="tab-title">Write instructions</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="activate-box">
+    <h3>&#128172; You are writing a training card, like Pablo's cappuccino recipe.</h3>
+    <p>Write a short set of instructions (50&ndash;70 words) for making a simple drink or snack (e.g. tea, a sandwich, a smoothie). Use at least <strong>4 imperatives</strong> (2 positive, 2 negative with "don't"), and mention <strong>one date</strong> using an ordinal number. Check your punctuation carefully &mdash; capital letters, full stops, and commas in your list of steps.</p>
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> یه دستورالعمل کوتاه (۵۰ تا ۷۰ کلمه) برای درست‌کردن یه نوشیدنی یا خوراکی ساده بنویس؛ حداقل ۴ تا فعل امری (۲ تا مثبت، ۲ تا منفی با «don't») و یه تاریخ با عدد ترتیبی به‌کار ببر.</div>
+    <textarea aria-label="Your answer" class="response-box" id="activateBox" oninput="updateWC('activateBox','wc_act')" placeholder="Start writing here..."></textarea>
+    <div class="word-count" id="wc_act">0 words</div>
+    <div class="notice-q" style="margin-top:14px;"><strong>Self-check before you submit:</strong> Did every instruction start with the base verb, no subject? Did negative instructions use "don't"? Did you capitalise the start of every sentence, and any days/months? Did you use the correct ordinal ending (-st/-nd/-rd/-th)?</div>
+    <div class="farsi-note farsi-note--hint" dir="rtl" lang="fa"><span class="farsi-label">نکته:</span> قبل از فرستادن جواب، این چک‌لیست رو خودت مرور کن: هر دستور با فعل امری و بدون فاعل شروع شده؟ منفی‌ها «don't» دارن؟ حرف بزرگ اول جمله و روزها/ماه‌ها رو رعایت کردی؟ عدد ترتیبی درست به‌کار رفته؟</div>
+  </div>
+
+  <div class="card">
+    <h3>Then: write today's date</h3>
+    <p>Write today's date in full, using an ordinal number, both ways: "the ___ of ___" and "___ the ___".</p>
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> تاریخ امروز رو کامل، با عدد ترتیبی، به هر دو شکل «the ___ of ___» و «___ the ___» بنویس.</div>
+    <textarea aria-label="Your answer" class="response-box" id="activateBox2" oninput="updateWC('activateBox2','wc_act2')" placeholder="Today is..."></textarea>
+    <div class="word-count" id="wc_act2">0 words</div>
+  </div>
+</div>
+
+
+<!-- SECTION: Speaking Practice --><!-- SECTION: Speaking Practice -->
+  <div class="tab-section" id="speaking">
+    <div class="tab-header"><span class="tab-badge tb-speak">SPEAKING PRACTICE</span><h2 class="tab-title">The Riverside Caf&eacute; &mdash; out loud</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">At the Riverside Caf&eacute;, people give instructions (<em>First, press the button&hellip;</em>) and talk about dates (<em>on the third of May</em>). This week your voice learns both. Voice memo app ready!</p>
+
+    <div class="speak-card">
+      <span class="speak-type">Give instructions</span>
+      <h3>How to make my favourite drink</h3>
+      <p>Think of a drink you make often &mdash; tea, coffee, anything. Explain how to make it in <strong>about 45 seconds</strong>, step by step, with imperatives and order words: <em>"First, boil the water. Then, add&hellip; Next,&hellip; Finally, enjoy!"</em></p>
+      <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> یه نوشیدنی که زیاد درست می‌کنی رو انتخاب کن و تو حدود ۴۵ ثانیه، قدم‌به‌قدم با فعل امری و کلمه‌های ترتیب («First، Then، Next، Finally») توضیح بده چطور درست می‌شه.</div>
+      <div class="speak-how"><strong>How:</strong> Record it &mdash; even better, record it while you really make the drink. <strong>When you listen back, check:</strong> instructions start with the verb &mdash; <em>"Boil the water,"</em> not <em>"You boil."</em> And each step gets its order word.</div>
+      <div class="farsi-note farsi-note--hint" dir="rtl" lang="fa"><span class="farsi-label">نکته:</span> وقتی ضبطت رو گوش می‌دی، دقت کن دستورها با فعل شروع بشن («Boil the water»)، نه «You boil»، و هر مرحله کلمه‌ی ترتیبش رو داشته باشه.</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Dates challenge</span>
+      <h3>Six dates from your life</h3>
+      <p>Say six important dates aloud &mdash; with ordinal numbers, the caf&eacute; way: <em>"My birthday is on the twelfth of March."</em> Up to <strong>60 seconds each</strong>:</p>
+      <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> ۶ تا تاریخ مهم زندگیت رو با عدد ترتیبی بلند بگو، مثل «My birthday is on the twelfth of March»؛ تا ۶۰ ثانیه برای هر کدوم وقت داری.</div>
+      <ul>
+        <li>Your birthday</li>
+        <li>A family member's birthday</li>
+        <li>A holiday you love</li>
+        <li>Today's date</li>
+        <li>A date you're looking forward to</li>
+        <li>One date you will never forget</li>
+      </ul>
+      <div class="speak-how"><strong>How:</strong> One recording, timer on. <strong>When you listen back, check the endings:</strong> <em>first, second, third, fourth&hellip; twelfth, twentieth.</em> The "-th" sound needs your tongue between your teeth!</div>
+      <div class="farsi-note farsi-note--hint" dir="rtl" lang="fa"><span class="farsi-label">نکته:</span> وقتی گوش می‌دی، آخر عددها رو چک کن: «first, second, third, fourth… twelfth, twentieth». صدای «-th» نیاز داره زبونت بین دندونات باشه!</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Shadowing drill</span>
+      <h3>Copy the caf&eacute; dialogue</h3>
+      <p>Choose 4 lines from this week's caf&eacute; dialogue &mdash; instructions or dates. Read them aloud <strong>three times</strong>:</p>
+      <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> ۴ تا جمله از دیالوگ کافه‌ی این هفته (دستور یا تاریخ) انتخاب کن و هر کدوم رو ۳ بار بلند بخون: آروم، با سرعت عادی، و مثل یه باریستای مهربون تو یه صبح شلوغ.</div>
+      <ul>
+        <li>Slowly and clearly;</li>
+        <li>at normal speed;</li>
+        <li>like a friendly barista on a busy morning.</li>
+      </ul>
+      <div class="speak-how"><strong>How:</strong> Record the third time. <strong>When you listen back, check:</strong> a small pause after each order word &mdash; <em>"First, | press the button."</em> The pause makes instructions easy to follow.</div>
+      <div class="farsi-note farsi-note--hint" dir="rtl" lang="fa"><span class="farsi-label">نکته:</span> بعد از هر کلمه‌ی ترتیب یه مکث کوچیک بذار، مثل «First, | press the button.» این مکث دستورها رو راحت‌تر قابل‌دنبال‌کردن می‌کنه.</div>
+    </div>
+
+    <div class="tip-box">
+      <h3>Tips: clear steps, clear dates</h3>
+      <div class="farsi-note farsi-note--hint" dir="rtl" lang="fa"><span class="farsi-label">نکته:</span> فقط چهار تا کلمه‌ی ترتیب («First, Then, Next, Finally») برای هر دستورالعملی کافیه؛ اینا رو با هم یاد بگیر.</div>
+      <ul>
+        <li>Four order words are enough for any instructions: <em>First, Then, Next, Finally.</em> Learn them as a team.</li>
+        <li>Practise dates with your own calendar: every morning, say today's date aloud. Ten seconds, real progress.</li>
+        <li>The "-th" in <em>fourth, fifth</em> is hard in every language. Slow is fine &mdash; clear beats fast.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Interactive scenario &mdash; choose what happens next</h3>
+      <p style="font-size:13.5px;color:var(--ink-soft);margin-bottom:10px;">No recording needed for this one &mdash; just read, choose, and see where each response leads.</p>
+      <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> بخون، یه جواب انتخاب کن و ببین چی می‌شه؛ نیازی به ضبط‌کردن نیست، فقط با کلیک گزینه‌ها رو امتحان کن.</div>
+      <div class="branch-game" id="branchG2W5">
+        <div class="branch-node active" data-node="start">
+          <p class="branch-text">A customer asks: &ldquo;How do I use this coffee machine?&rdquo; How do you answer?</p>
+          <div class="branch-choices">
+            <button class="branch-choice" data-next="strong">&ldquo;Sure! First, press this button. Then, wait for the light to turn green.&rdquo;</button>
+            <button class="branch-choice" data-next="weak">&ldquo;You just press stuff.&rdquo;</button>
+          </div>
+        </div>
+        <div class="branch-node" data-node="strong">
+          <p class="branch-text">&ldquo;Great, thank you, that's really clear!&rdquo;</p>
+          <div class="branch-outcome"><strong>Well answered.</strong> Clear imperatives with order words (First, Then) give the customer exactly what they need to follow along &mdash; just like the training card.</div>
+          <button class="branch-restart" onclick="document.querySelectorAll('#branchG2W5 .branch-node').forEach(n=>n.classList.toggle('active', n.dataset.node==='start'))">Try the other choice</button>
+        </div>
+        <div class="branch-node" data-node="weak">
+          <p class="branch-text">&ldquo;Sorry, which button first?&rdquo;</p>
+          <div class="branch-outcome"><strong>Missed opportunity.</strong> A vague answer like "just press stuff" leaves the customer without a clear order to follow. Specific steps in order work much better.</div>
+          <button class="branch-restart" onclick="document.querySelectorAll('#branchG2W5 .branch-node').forEach(n=>n.classList.toggle('active', n.dataset.node==='start'))">Try the other choice</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- SECTION: Listening & Watching --><!-- SECTION: Listening & Watching -->
+  <div class="tab-section" id="listening">
+    <div class="tab-header"><span class="tab-badge tb-listen">LISTENING &amp; WATCHING</span><h2 class="tab-title">Instructions, numbers &amp; dates</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">Instructions, numbers, and dates &mdash; small English that you use every single day. Slow, clear sources with one small task each.</p>
+
+    <div class="media-card">
+      <div class="media-head"><h3>Rachel's English</h3><span class="media-platform">YouTube</span></div>
+      <p><strong>Why this week:</strong> The clearest pronunciation teaching on YouTube &mdash; including the famous "TH" sound in <em>fourth, fifth, thirteenth</em>, this week's hardest sound, shown in slow motion.</p>
+      <div class="media-task"><strong>Your task:</strong> Find her video on the TH sound. Watch and repeat each example after her &mdash; tongue between your teeth! Then say your six dates from the challenge above, one more time, clearer.</div>
+      <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> ویدیوی صدای «TH» رو پیدا کن، هر مثال رو بعد از او تکرار کن (زبونت بین دندونات)، بعد ۶ تا تاریخ چالش بالا رو یه بار دیگه، واضح‌تر، بگو.</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>English with Lucy</h3><span class="media-platform">YouTube</span></div>
+      <p><strong>Why this week:</strong> Clear, slow lessons with words on screen &mdash; including lessons on ordinal numbers, dates, and giving instructions, exactly this week's toolkit.</p>
+      <div class="media-task"><strong>Your task:</strong> Find her lesson on dates and ordinal numbers. Watch once without subtitles, once with. Write the months in order. Then say the date of every family birthday you know &mdash; record it.</div>
+      <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> درسی درباره‌ی تاریخ و عدد ترتیبی پیدا کن؛ یه بار بدون زیرنویس و یه بار با زیرنویس ببین، ماه‌ها رو به ترتیب بنویس، بعد تاریخ تولد هر کدوم از اعضای خانواده‌ت رو بگو و ضبط کن.</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>Culips ESL Podcast</h3><span class="media-platform">Podcast &middot; culips.com</span></div>
+      <p><strong>Why this week:</strong> Slow, friendly conversation for learners &mdash; including caf&eacute; and coffee-culture episodes: ordering, small talk, and everyday instructions at a gentle speed.</p>
+      <div class="media-task"><strong>Your task:</strong> Pick a caf&eacute; or coffee episode. Note 3 new words &mdash; and one instruction or order you hear. Say it aloud twice: once slowly, once like a busy barista.</div>
+      <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> یه قسمت درباره‌ی کافه یا قهوه انتخاب کن، ۳ تا کلمه‌ی جدید و یه دستور یا سفارش که می‌شنوی رو یادداشت کن، بعد دو بار بلند بگو: یه بار آروم، یه بار مثل باریستای شلوغ.</div>
+    </div>
+  </div>
+
+<div class="tab-section" id="autonomy">
+    <div style="background:var(--white);border-left:4px solid var(--purple);padding:14px 20px;margin-bottom:24px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+  <strong style="color:var(--purple);">&#8599; Go further on your own.</strong>
+  The research cards below are optional but highly recommended. Learners who engage with English outside formal study sessions progress significantly faster. Choose at least two.
+</div>
+  <div class="tab-header autonomy">
+    <span class="tab-num">EXPLORE ON YOUR OWN</span>
+    <h2 class="tab-title">Independent learning &mdash; go further</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="research-card">
+    <span class="research-tag">&#127860; Recipe hunt</span>
+    <h3>Count the imperatives</h3>
+    <p>Find a simple recipe online in English. Count how many imperative verbs it uses (add, mix, pour, bake&hellip;), and write down your five favourites.</p>
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> یه دستور پخت ساده به انگلیسی پیدا کن، تعداد فعل‌های امری توش («add, mix, pour, bake»…) رو بشمار و ۵ تا از موردعلاقه‌هات رو بنویس.</div>
+  </div>
+
+  <div class="research-card">
+    <span class="research-tag">&#128197; Date practice</span>
+    <h3>Important dates</h3>
+    <p>Write down 5 important dates in your life (birthdays, anniversaries) using ordinal numbers and months.</p>
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> ۵ تا تاریخ مهم زندگیت (تولدها، سالگردها) رو با عدد ترتیبی و اسم ماه بنویس.</div>
+  </div>
+
+  <div class="research-card">
+    <span class="research-tag">&#127916; Watch</span>
+    <h3>Listening hunt</h3>
+    <p>Watch a short video of someone giving instructions in English (a recipe, a tutorial). Note down 5 imperative verbs you hear.</p>
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> یه ویدیوی کوتاه از یکی که به انگلیسی دستور می‌ده (دستور پخت، آموزش) ببین و ۵ تا فعل امری که می‌شنوی رو یادداشت کن.</div>
+  </div>
+
+  <div class="research-card">
+    <span class="research-tag">&#128483; Speaking challenge</span>
+    <h3>Give real instructions</h3>
+    <p>Give a friend or family member spoken instructions for something simple (making tea, a paper airplane) using imperatives, without writing it down first.</p>
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> بدون نوشتن قبلیش، به یه دوست یا عضو خانواده با فعل امری، شفاهی توضیح بده چطور یه کار ساده (درست‌کردن چای، هواپیمای کاغذی) رو انجام بده.</div>
+  </div>
+
+  <div class="research-card">
+    <span class="research-tag">&#9997; Punctuation check</span>
+    <h3>Proofread yourself</h3>
+    <p>Look back at something you wrote in English recently. Check every sentence for capital letters, full stops, and question marks &mdash; fix anything you missed.</p>
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> یه متنی که اخیراً به انگلیسی نوشتی رو دوباره بخون؛ هر جمله رو از نظر حرف بزرگ، نقطه و علامت سؤال چک کن و اشتباه‌ها رو درست کن.</div>
+  </div>
+
+  <div class="research-card">
+    <span class="research-tag">&#127874; Reflect</span>
+    <h3>Plan a celebration</h3>
+    <p>Write three sentences planning a small celebration for someone, mentioning a date with an ordinal number and one instruction.</p>
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> ۳ جمله برای برنامه‌ریزی یه جشن کوچیک برای یکی بنویس؛ یه تاریخ با عدد ترتیبی و یه دستور رو توش بیار.</div>
+  </div>
+</div>
+
+<div class="tab-section" id="summary">
+    <div style="background:var(--white);border-left:4px solid var(--plum-deep, #5B3A6B);padding:14px 20px;margin-bottom:24px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+  <strong style="color:var(--plum-deep, #5B3A6B);">&#8599; Bring it all together.</strong>
+  Everything covered this week in one reference page. Use the self-check honestly. If you cannot tick something, go back and re-read that study section.
+</div>
+  <div class="tab-header summary-hd">
+    <span class="tab-num">QUICK REFERENCE</span>
+    <h2 class="tab-title">Unit 5 at a glance</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="summary-grid">
+    <div class="sum-card">
+      <div class="sum-icon">&#128221;</div>
+      <h4>Imperatives</h4>
+      <p>base verb first; Don&rsquo;t + base verb (negative).</p>
+    </div>
+    <div class="sum-card">
+      <div class="sum-icon">&#128290;</div>
+      <h4>Ordinal Numbers</h4>
+      <p>-st, -nd, -rd, -th endings.</p>
+    </div>
+    <div class="sum-card">
+      <div class="sum-icon">&#10071;</div>
+      <h4>Punctuation</h4>
+      <p>capitals, full stops, commas, apostrophes.</p>
+    </div>
+    <div class="sum-card">
+      <div class="sum-icon">&#9749;</div>
+      <h4>Caf&eacute; Menu</h4>
+      <p>espresso, latte, croissant, muffin&hellip;</p>
+    </div>
+    <div class="sum-card">
+      <div class="sum-icon">&#128197;</div>
+      <h4>Months</h4>
+      <p>January through December.</p>
+    </div>
+    <div class="sum-card">
+      <div class="sum-icon">&#127874;</div>
+      <h4>Celebration Words</h4>
+      <p>a birthday, to celebrate, a shift.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Vocabulary you should now recognise</h3>
+    <div class="chip-row">
+      <span class="chip">espresso</span><span class="chip">latte</span><span class="chip">croissant</span>
+      <span class="chip">a barista</span><span class="chip">a shift</span><span class="chip">to celebrate</span>
+      <span class="chip">first</span><span class="chip">second</span><span class="chip">third</span>
+      <span class="chip">Don&rsquo;t forget</span>
+    </div>
+  </div>
+
+  <div class="self-check">
+    <h3>&#9989; Self-check</h3>
+    <p style="font-size:14px;color:var(--ink-soft);margin-bottom:14px;">Tick each item only when you feel genuinely confident. If you hesitate, go back and re-read.</p>
+    <div class="check-item"><input type="checkbox"> <span>I can form positive imperatives correctly, with no subject and no "-s".</span></div>
+    <div class="check-item"><input type="checkbox"> <span>I can form negative imperatives correctly, using "Don't" + base verb.</span></div>
+    <div class="check-item"><input type="checkbox"> <span>I can use the correct ordinal ending (-st/-nd/-rd/-th) for any number.</span></div>
+    <div class="check-item"><input type="checkbox"> <span>I can say and write a full date, both ways ("the 21st of July" / "July the 21st").</span></div>
+    <div class="check-item"><input type="checkbox"> <span>I have completed all six exercises and the Activate writing task.</span></div>
+  </div>
+
+  <div class="wrapup">
+    <h3>&#128197; Before you finish this unit</h3>
+    <ul>
+      <li>Complete all six exercises (especially the listening task in Exercise 6)</li>
+      <li>Write your instructions AND today's date in full (Activate)</li>
+      <li>Choose at least two Explore More tasks and do them genuinely</li>
+      <li>Review imperatives by noticing them in any English you read this week</li>
+      <li><strong>Congratulations &mdash; this completes the unit, and the whole course!</strong> Well done working through everything from Grade 2.</li>
+    </ul>
+  </div>
+</div>
+</div><!-- /wrap -->
+
+
+<!-- SECTION: Footer - Creator & Copyright -->
+<nav class="lesson-nav" aria-label="Lessons">
+  <a class="lesson-link" rel="prev" href="G2_W4_PreClass.html"><span>&larr; Previous unit</span><strong>Grade 2 · Unit 4</strong>Pablo's Housewarming: Food &amp; Ordering</a>
+  <a class="lesson-link lesson-home" href="../index.html"><span>&#8962; Home</span><strong>All grades</strong></a>
+  <a class="lesson-link lesson-next" rel="next" href="../Grade3/G3_W1_PreClass.html"><span>Next unit &rarr;</span><strong>Grade 3 · Unit 1</strong>Describing People: Who Is Tom?</a>
+</nav>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p class="footer-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</p>
+    <p class="footer-line">Designed and created for English learners by Bahar Esmaeelzadeh.</p>
+    <p class="footer-links">
+      <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+      <span class="footer-dot">&middot;</span>
+      <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn</a>
+    </p>
+    <p class="footer-note">If you found this helpful, feel free to get in touch.</p>
+  </div>
+</footer>
+
+<script>
+  // Progress bar is now driven by Companion pagination (see shared script block below)
+
+function tfCheck(btn,correct){
+  const card=btn.closest(".tf-card");
+  if(card.classList.contains("answered"))return;
+  card.classList.add("answered");
+  const chosen=btn.textContent.trim().charAt(0);
+  if(chosen===correct){btn.classList.add("correct-guess");}
+  else{btn.classList.add("wrong-guess");card.querySelectorAll(".tf-btn").forEach(s=>{if(s.textContent.trim().charAt(0)===correct)s.classList.add("correct-guess");});}
+}
+
+function checkExercise(num){
+  const block=document.getElementById("ex"+num+"block");
+  const inputs=block.querySelectorAll(".blank-input");
+  let correct=0;
+  inputs.forEach(input=>{
+    const prevTag=input.nextElementSibling;
+    if(prevTag&&prevTag.classList&&prevTag.classList.contains('answer-reveal'))prevTag.remove();
+    const answers=LessonCheck.split(input.dataset.answer);
+    const val=input.value.trim().toLowerCase();
+    const ok=LessonCheck.ok(input, answers);
+    input.style.borderColor=ok?"#1F3A2E":"#B14B34";
+    if(ok){correct++;}else{
+      const tag=document.createElement('span');
+      tag.className='answer-reveal';
+      tag.textContent='correct: '+LessonCheck.first(input.dataset.answer);
+      input.insertAdjacentElement('afterend',tag);
+    }
+  });
+  const fb=document.getElementById("feedback"+num);
+  fb.classList.add("show");
+  if(correct===inputs.length){fb.classList.add("good");fb.classList.remove("bad");fb.textContent="All "+inputs.length+" correct! Well done.";}
+  else{fb.classList.add("bad");fb.classList.remove("good");fb.textContent=correct+" of "+inputs.length+" correct. Check the red items.";}
+}
+
+function mcW3(btn,correct,fbId,rightMsg,wrongMsg){
+  const fb=document.getElementById(fbId);
+  let sib=fb.previousElementSibling;
+  const groupButtons=[];
+  while(sib&&sib.classList&&sib.classList.contains('mc-opt')){groupButtons.unshift(sib);sib=sib.previousElementSibling;}
+  groupButtons.forEach(o=>o.style.pointerEvents="none");
+  const chosen=btn.textContent.trim().charAt(0);
+  fb.classList.add("show");
+  if(chosen===correct){btn.classList.add("correct-flash");fb.classList.add("good");fb.classList.remove("bad");fb.textContent=rightMsg;}
+  else{btn.classList.add("wrong-flash");fb.classList.add("bad");fb.classList.remove("good");groupButtons.forEach(o=>{if(o.textContent.trim().charAt(0)===correct)o.classList.add("correct-flash");});fb.textContent=wrongMsg;}
+}
+
+let firstMatch=null,matchCount3=0;
+document.querySelectorAll("#matchGrid3 .match-item").forEach(item=>{
+  item.addEventListener("click",()=>{
+    if(item.classList.contains("matched"))return;
+    if(!firstMatch){firstMatch=item;item.classList.add("selected");return;}
+    if(firstMatch===item){firstMatch.classList.remove("selected");firstMatch=null;return;}
+    if(firstMatch.dataset.pair===item.dataset.pair){
+      firstMatch.classList.remove("selected");firstMatch.classList.add("matched");item.classList.add("matched");
+      matchCount3++;firstMatch=null;
+      if(matchCount3===5){const fb=document.getElementById("feedback3");fb.classList.add("show","good");fb.textContent="All 5 matched! Well done.";}
+    }else{
+      firstMatch.classList.add("wrong-flash");item.classList.add("wrong-flash");
+      setTimeout(()=>{firstMatch.classList.remove("selected","wrong-flash");item.classList.remove("wrong-flash");firstMatch=null;},700);
+    }
+  });
+});
+
+function updateWC(id,wcId){
+  const t=document.getElementById(id).value.trim();
+  const wc=t?t.split(/\s+/).length:0;
+  document.getElementById(wcId).textContent=wc+" word"+(wc!==1?"s":"");
+}
+
+/* Site frame (added): contents panel, back-to-top, table scroll hints */
+(function(){
+  var panel=document.getElementById('navPanel'),ov=document.getElementById('navOverlay'),
+      ham=document.getElementById('navHamburger'),closeB=document.getElementById('navClose'),
+      links=document.getElementById('navPanelLinks');
+  document.querySelectorAll('.toc a').forEach(function(a){
+    var n=document.createElement('a');
+    n.href=a.getAttribute('href');
+    n.textContent=a.textContent.replace(/^\s*\d+[a-z]?\.\s*/,'');
+    links.appendChild(n);
+  });
+  function openP(){panel.classList.add('open');ov.classList.add('open');ham.setAttribute('aria-expanded','true');panel.setAttribute('aria-hidden','false');}
+  function closeP(){panel.classList.remove('open');ov.classList.remove('open');ham.setAttribute('aria-expanded','false');panel.setAttribute('aria-hidden','true');}
+  ham.addEventListener('click',function(){panel.classList.contains('open')?closeP():openP();});
+  closeB.addEventListener('click',closeP);
+  ov.addEventListener('click',closeP);
+  links.addEventListener('click',function(e){if(e.target.tagName==='A')closeP();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeP();});
+  document.getElementById('navTopBtn').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  function hints(){document.querySelectorAll('.table-scroll').forEach(function(w){
+    if(w.scrollWidth>w.clientWidth+2){w.classList.add('has-overflow');}else{w.classList.remove('has-overflow');}
+  });}
+  window.addEventListener('resize',hints);window.addEventListener('load',hints);hints();
+  document.querySelectorAll('.table-scroll').forEach(function(w){
+    w.addEventListener('scroll',function(){if(w.scrollLeft>12)w.classList.remove('has-overflow');},{passive:true});
+  });
+})();
+
+</script>
+<!-- ══════════════════════════════════════════════════════
+     SHARED COMPANION SYSTEM — Mascot · Sound · Pagination · TTS
+     ══════════════════════════════════════════════════════ -->
+<div id="mascotWidget">
+  <div class="mascot-bubble" id="mascotBubble">
+    <button class="mb-close" onclick="Companion.hideBubble()" aria-label="Close">&times;</button>
+    <span class="mb-name">Bahar</span>
+    <span id="mascotText"></span>
+  </div>
+  <div class="mascot-avatar-wrap">
+    <button class="mascot-mute-btn" id="mascotMuteBtn" onclick="Companion.toggleMute()" aria-label="Mute sound effects" title="Mute sound effects">&#128266;</button>
+    <button class="mascot-avatar-btn" onclick="Companion.toggleBubble()" aria-label="Open guide, Bahar">
+      <img src="data:image/jpeg;base64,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" alt="Bahar, your self-study guide">
+    </button>
+  </div>
+</div>
+
+<script>
+const Companion = (function () {
+  const STORE_KEY = 'selfstudy_grade2_unit5';
+
+  // Some viewers (chat-app in-app previews, sandboxed iframes, private-browsing
+  // modes) block localStorage entirely — accessing it can throw synchronously.
+  // Everything below must survive that: fall back to an in-memory store so the
+  // page still works fully within a single viewing session, just without
+  // remembering progress across visits.
+  const memoryStore = {};
+  const safeStorage = {
+    get(key) {
+      try { return localStorage.getItem(key); }
+      catch (e) { return Object.prototype.hasOwnProperty.call(memoryStore, key) ? memoryStore[key] : null; }
+    },
+    set(key, value) {
+      try { localStorage.setItem(key, value); }
+      catch (e) { memoryStore[key] = value; }
+    }
+  };
+
+  let muted = safeStorage.get(STORE_KEY + '_muted') === '1';
+  let audioCtx = null;
+
+  function ctx() {
+    if (!audioCtx) {
+      try { audioCtx = new (window.AudioContext || window.webkitAudioContext)(); }
+      catch (e) { return null; }
+    }
+    return audioCtx;
+  }
+  // Mobile browsers (iOS Safari, Chrome Android) require the AudioContext to be
+  // created AND resumed inside a direct user-gesture handler, or it stays 'suspended'
+  // and no sound will ever play. Unlock it on the very first tap/click anywhere.
+  function unlockAudio() {
+    const ac = ctx();
+    if (ac && ac.state === 'suspended') { ac.resume().catch(() => {}); }
+  }
+  ['touchend', 'click'].forEach(evt => {
+    document.addEventListener(evt, unlockAudio, { once: true, passive: true });
+  });
+
+  function tone(freq, start, dur, type, gainVal) {
+    if (muted) return;
+    try {
+      const ac = ctx();
+      if (!ac) return;
+      if (ac.state === 'suspended') { ac.resume().catch(() => {}); }
+      const osc = ac.createOscillator();
+      const gain = ac.createGain();
+      osc.type = type || 'sine';
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0, ac.currentTime + start);
+      gain.gain.linearRampToValueAtTime(gainVal || 0.08, ac.currentTime + start + 0.01);
+      gain.gain.exponentialRampToValueAtTime(0.0001, ac.currentTime + start + dur);
+      osc.connect(gain); gain.connect(ac.destination);
+      osc.start(ac.currentTime + start);
+      osc.stop(ac.currentTime + start + dur + 0.02);
+    } catch (e) { /* audio unavailable, fail silently */ }
+  }
+  function playCorrect() { tone(523.25, 0, 0.12, 'sine', 0.09); tone(783.99, 0.1, 0.18, 'sine', 0.09); }
+  function playIncorrect() { tone(220, 0, 0.18, 'triangle', 0.07); }
+  function playSectionComplete() { tone(392, 0, 0.1, 'sine', 0.07); tone(523.25, 0.09, 0.1, 'sine', 0.07); tone(659.25, 0.18, 0.22, 'sine', 0.08); }
+  function playUnitComplete() {
+    [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => tone(f, i * 0.13, 0.28, 'sine', 0.09));
+  }
+
+  function toggleMute() {
+    muted = !muted;
+    safeStorage.set(STORE_KEY + '_muted', muted ? '1' : '0');
+    document.getElementById('mascotMuteBtn').textContent = muted ? '\u{1F507}' : '\u{1F50A}';
+    document.getElementById('mascotMuteBtn').title = muted ? 'Unmute sound effects' : 'Mute sound effects';
+  }
+
+  function say(text) {
+    const bubble = document.getElementById('mascotBubble');
+    document.getElementById('mascotText').textContent = text;
+    bubble.classList.add('show');
+    clearTimeout(say._t);
+    say._t = setTimeout(() => bubble.classList.remove('show'), 7000);
+  }
+  function hideBubble() { document.getElementById('mascotBubble').classList.remove('show'); }
+  function toggleBubble() {
+    const bubble = document.getElementById('mascotBubble');
+    bubble.classList.contains('show') ? hideBubble() : bubble.classList.add('show');
+  }
+
+  const TIPS = {
+    engage: "Read the training card and chat once for the gist, then again to notice the language. No need to understand every word yet.",
+    notice: "Before you check the answers below — take your best guess first. Noticing patterns yourself makes them stick.",
+    study1: "Common mistake: adding a subject or -s to an imperative. Slow down and check — does it start right with the verb?",
+    dates: "Try saying a few dates aloud as you read them — hearing the -st/-nd/-rd/-th endings helps them stick.",
+    vocab1: "New words stick best in pairs. As you read, try pairing each word with a moment from Pablo's first shift.",
+    exercises: "Take your time on these. Getting one wrong first and then fixing it teaches you more than getting it right by luck.",
+    activate: "Take your time writing this — it's meant to pull together everything from this week, not rush through it.",
+    speaking: "Recording yourself feels awkward at first — everyone thinks that. It's still the fastest way to hear your own patterns.",
+    listening: "Put one of these on in the background today, even for five minutes. Repeated exposure matters more than perfect focus.",
+    autonomy: "These tasks are yours to shape — pick the one that interests you most rather than working through them in order.",
+    summary: "You made it through the whole unit — and the whole course! Take thirty seconds to skim this summary before you close the page."
+  };
+  const CELEBRATE = [
+    "Nicely done — that section's complete.",
+    "Good work. On to the next part.",
+    "That's another one finished — keep the momentum going.",
+    "Solid progress. You're moving through this steadily."
+  ];
+
+  // ---------------- Pagination ----------------
+  let pages = [], current = 0;
+  function initPagination() {
+    pages = Array.from(document.querySelectorAll('.wrap > .tab-section'));
+    if (!pages.length) return;
+    const saved = parseInt(safeStorage.get(STORE_KEY + '_page') || '0', 10);
+    current = (saved >= 0 && saved < pages.length) ? saved : 0;
+
+    const bar = document.createElement('div');
+    bar.className = 'pager-bar';
+    bar.innerHTML = '<button class="pager-btn secondary" id="pagerBack">&larr; Back</button>' +
+      '<div class="pager-status"><strong id="pagerCount"></strong><span class="pager-section-name" id="pagerName"></span></div>' +
+      '<button class="pager-btn" id="pagerNext">Next &rarr;</button>';
+    const wrap = document.querySelector('.wrap');
+    wrap.appendChild(bar);
+
+    const rail = document.createElement('div');
+    rail.className = 'step-rail';
+    rail.id = 'stepRail';
+    const tocEl = wrap.querySelector('.toc');
+    if (tocEl && tocEl.nextSibling) wrap.insertBefore(rail, tocEl.nextSibling);
+    else wrap.insertBefore(rail, pages[0]);
+    pages.forEach((p, i) => {
+      const dot = document.createElement('div');
+      dot.className = 'step-dot';
+      dot.title = sectionLabel(p);
+      dot.addEventListener('click', () => goTo(i));
+      rail.appendChild(dot);
+    });
+
+    document.getElementById('pagerBack').addEventListener('click', () => goTo(current - 1));
+    document.getElementById('pagerNext').addEventListener('click', () => goTo(current + 1));
+
+    // Intercept internal TOC / nav-panel links so they page instead of scroll-jump
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const id = a.getAttribute('href').slice(1);
+        const idx = pages.findIndex(p => p.id === id);
+        if (idx >= 0) { e.preventDefault(); goTo(idx); }
+      });
+    });
+
+    render(true);
+  }
+  function sectionLabel(section) {
+    const h = section.querySelector('.tab-title');
+    return h ? h.textContent : section.id;
+  }
+  function goTo(idx) {
+    if (idx < 0 || idx >= pages.length || idx === current && document.querySelector('.page-active')) return;
+    const advancing = idx > current;
+    stopSpeak();
+    if (advancing && idx <= pages.length - 1 && idx > 0) playSectionComplete();
+    current = idx;
+    safeStorage.set(STORE_KEY + '_page', String(current));
+    render();
+    if (current === pages.length - 1) { setTimeout(() => { playUnitComplete(); say("You've reached the end of this unit. Well done — that's the whole thing covered."); }, 250); }
+  }
+  function render(initial) {
+    pages.forEach((p, i) => p.classList.toggle('page-active', i === current));
+    const fill = document.getElementById('progressFill');
+    if (fill) fill.style.width = (((current + 1) / pages.length) * 100) + '%';
+    document.getElementById('pagerCount').textContent = 'Step ' + (current + 1) + ' of ' + pages.length;
+    document.getElementById('pagerName').textContent = sectionLabel(pages[current]);
+    document.getElementById('pagerBack').disabled = current === 0;
+    document.getElementById('pagerNext').textContent = current === pages.length - 1 ? 'Finish ✓' : 'Next →';
+    document.getElementById('pagerNext').disabled = current === pages.length - 1;
+    document.querySelectorAll('.step-dot').forEach((d, i) => {
+      d.classList.toggle('active', i === current);
+      d.classList.toggle('done', i < current);
+    });
+    if (!initial) {
+      const railEl = document.getElementById('stepRail');
+      if (railEl) window.scrollTo({ top: Math.max(0, railEl.getBoundingClientRect().top + window.scrollY - 70), behavior: 'smooth' });
+    }
+    const tip = TIPS[pages[current].id];
+    if (tip) setTimeout(() => say(tip), initial ? 600 : 300);
+    else hideBubble();
+    if (typeof markScrollableTables === 'function') setTimeout(markScrollableTables, 50);
+  }
+
+  // ---------------- Text-to-speech ----------------
+  let speakRun = 0, speakQueue = [];
+  function stopSpeak() {
+    speakRun++;
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    document.querySelectorAll('.tts-btn.speaking').forEach(b => b.classList.remove('speaking'));
+  }
+  // Reads the text in short parts, because some browsers stop a long reading after about 15 seconds.
+  function speak(text, btn) {
+    if (!('speechSynthesis' in window)) { say("Your browser doesn't support read-aloud — try Chrome or Edge."); return; }
+    const synth = window.speechSynthesis;
+    const wasSpeaking = synth.speaking || synth.pending;
+    const sameButton = btn && btn.classList.contains('speaking');
+    stopSpeak();
+    if (sameButton) return;
+    const run = speakRun, parts = [];
+    (text.match(/(?:\b(?:Dr|Mr|Mrs|Ms|St)\.|[^.!?…])+[.!?…]*["'”’)]*\s*|[.!?…]+\s*/g) || [text]).map(s => s.trim()).filter(Boolean).forEach(s => {
+      const last = parts.length - 1;
+      if (last >= 0 && (parts[last] + ' ' + s).length < 160) parts[last] += ' ' + s; else parts.push(s);
+    });
+    const voices = synth.getVoices();
+    const voice = voices.find(v => /^en[-_]GB/i.test(v.lang)) || voices.find(v => /^en/i.test(v.lang));
+    speakQueue = parts.map((part, i) => {
+      const u = new SpeechSynthesisUtterance(part);
+      u.lang = voice ? voice.lang : 'en-GB'; if (voice) u.voice = voice; u.rate = 0.95;
+      u.onend = u.onerror = () => {
+        if (run !== speakRun) return;
+        if (i + 1 < speakQueue.length) synth.speak(speakQueue[i + 1]);
+        else if (btn) btn.classList.remove('speaking');
+      };
+      return u;
+    });
+    if (btn) btn.classList.add('speaking');
+    if (wasSpeaking) setTimeout(() => { if (run === speakRun) synth.speak(speakQueue[0]); }, 80);
+    else synth.speak(speakQueue[0]);
+  }
+
+
+  function boot() {
+    try {
+      const muteBtn = document.getElementById('mascotMuteBtn');
+      if (muteBtn) muteBtn.textContent = muted ? '\u{1F507}' : '\u{1F50A}';
+    } catch (e) { console.error('Companion mute-btn init failed:', e); }
+    try {
+      initPagination();
+    } catch (e) {
+      console.error('Companion pagination init failed:', e);
+      document.querySelectorAll('.wrap > .tab-section').forEach(s => s.classList.add('page-active'));
+    }
+    try {
+      // Wire up any "choose what happens next" branching scenario games.
+      // (Buttons only carry data-next attributes in the HTML; this is what
+      // actually makes them switch nodes when clicked/tapped.)
+      document.querySelectorAll('.branch-game').forEach(game => {
+        game.querySelectorAll('.branch-choice').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const next = btn.dataset.next;
+            if (!next) return;
+            game.querySelectorAll('.branch-node').forEach(n => n.classList.toggle('active', n.dataset.node === next));
+            playCorrect();
+          });
+        });
+      });
+    } catch (e) { console.error('Companion branch-game init failed:', e); }
+    try {
+      // Universal sound feedback: watches for any exercise-checker adding a
+      // "correct" or "incorrect" style class (feedback boxes, MC options, T/F
+      // buttons) and plays the matching sound automatically. This means sound
+      // works on every exercise, including ones with their own pre-existing
+      // check functions, without needing to edit each one individually.
+      const soundClasses = {
+        good: playCorrect, 'correct-flash': playCorrect, 'correct-guess': playCorrect,
+        bad: playIncorrect, 'wrong-flash': playIncorrect, 'wrong-guess': playIncorrect
+      };
+      const observer = new MutationObserver(mutations => {
+        for (const m of mutations) {
+          if (m.type !== 'attributes' || m.attributeName !== 'class') continue;
+          const el = m.target;
+          const oldClass = m.oldValue || '';
+          for (const cls of Object.keys(soundClasses)) {
+            const hasNow = el.classList.contains(cls);
+            const hadBefore = oldClass.split(/\s+/).includes(cls);
+            if (hasNow && !hadBefore) { soundClasses[cls](); break; }
+          }
+        }
+      });
+      observer.observe(document.body, { attributes: true, attributeFilter: ['class'], attributeOldValue: true, subtree: true });
+    } catch (e) { console.error('Companion sound observer init failed:', e); }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', boot);
+  } else {
+    boot();
+  }
+
+  return { toggleMute, say, hideBubble, toggleBubble, speak, playCorrect, playIncorrect, playSectionComplete, playUnitComplete, goTo: () => goTo, celebrate: () => CELEBRATE[Math.floor(Math.random() * CELEBRATE.length)] };
+})();
+</script>
+<script>
+function toggleAK(btn){var p=btn.nextElementSibling;if(p.hasAttribute('hidden')){p.removeAttribute('hidden');btn.setAttribute('aria-expanded','true');btn.textContent=btn.textContent.replace(/^Show/,'Hide');}else{p.setAttribute('hidden','');btn.setAttribute('aria-expanded','false');btn.textContent=btn.textContent.replace(/^Hide/,'Show');}}
+</script>
+</body>
+</html>
