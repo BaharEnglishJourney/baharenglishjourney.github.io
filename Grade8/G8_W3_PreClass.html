@@ -1,0 +1,2126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,700&amp;display=swap" rel="stylesheet">
+<title>Grade 8 · Unit 3 — The Road Not Taken</title>
+<style>
+  :root {
+    --forest:      #1B4332;
+    --forest-mid:  #2D6A4F;
+    --forest-light:#D8F3DC;
+    --forest-pale: #F0FAF2;
+    --amber:       #C2652A;
+    --amber-deep:  #9A4B1C;
+    --amber-light: #FAE8DC;
+    --gold:        #E9C46A;
+    --gold-deep:   #C9A74A;
+    --slate:       #3D405B;
+    --slate-soft:  #6B6F8A;
+    --sand:        #F5F0E8;
+    --sand-line:   #E2D9CC;
+    --white:       #FFFFFF;
+    --ink:         #1A1C14;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--sand); color: var(--ink); font-family:'Inter',Arial,sans-serif; font-size: 16.5px; line-height: 1.75; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px 80px; }
+  .progress-track { position: sticky; top: 0; height: 4px; background: var(--sand-line); z-index: 100; }
+  .progress-fill  { height: 100%; width: 0; background: var(--amber); transition: width 0.1s; }
+  .masthead { background: var(--forest); margin: 0 -24px; padding: 44px 24px 36px; position: relative; overflow: hidden; }
+  .masthead-inner { max-width: 872px; margin: 0 auto; position: relative; z-index: 1; }
+  .eyebrow { font-family:'Inter',Arial,sans-serif; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin: 0 0 12px; font-weight: bold; }
+  h1.title { font-family:'Playfair Display',Cambria,Georgia,serif; font-size: 36px; line-height: 1.15; color: var(--white); margin: 0 0 16px; max-width: 640px; }
+  .masthead-meta { display: flex; gap: 28px; flex-wrap: wrap; font-family:'Inter',Arial,sans-serif; font-size: 13px; color: #A8C5AE; margin-top: 14px; }
+  .masthead-meta span { color: var(--white); font-weight: bold; }
+  .toc { background: var(--white); border-radius: 10px; margin-top: -20px; padding: 22px 28px; box-shadow: 0 4px 20px rgba(27,67,50,0.13); position: relative; z-index: 2; }
+  .toc h2 { font-family:'Inter',Arial,sans-serif; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--slate-soft); margin: 0 0 12px; }
+  .toc ol { margin: 0; padding-left: 18px; columns: 2; column-gap: 32px; font-size: 14px; line-height: 1.6; list-style: none; }
+  .toc li { margin-bottom: 5px; }
+  .toc a { color: var(--forest-mid); text-decoration: none; font-weight: bold; font-family:'Inter',Arial,sans-serif; }
+  .toc a:hover { text-decoration: underline; }
+  .tab-section { margin-top: 48px; }
+  .tab-header { display: flex; align-items: center; gap: 14px; margin-bottom: 6px; flex-wrap: wrap; }
+  .tab-badge { font-family:'Inter',Arial,sans-serif; font-size: 11px; font-weight: bold; letter-spacing: 0.1em; text-transform: uppercase; background: var(--forest); color: var(--white); border-radius: 5px; padding: 5px 12px; white-space: nowrap; }
+  .tab-badge.context  { background: var(--slate); }
+  .tab-badge.study    { background: var(--amber-deep); }
+  .tab-badge.vocab    { background: var(--forest-mid); }
+  .tab-badge.practice { background: var(--slate); }
+  .tab-badge.activate { background: var(--gold-deep); color: var(--ink); }
+  .tab-badge.explore  { background: #5C3D8A; }
+  .tab-badge.reference{ background: var(--forest); }
+  h2.tab-title { font-family:'Playfair Display',Cambria,Georgia,serif; font-size: 23px; color: var(--ink); }
+  .tab-rule { border: none; border-top: 1.5px solid var(--sand-line); margin: 12px 0 22px; }
+  .card { background: var(--white); border-radius: 10px; padding: 22px 26px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(27,67,50,0.07); }
+  .card h3 { font-family:'Playfair Display',Cambria,serif; font-size: 18px; margin: 0 0 10px; color: var(--forest); }
+  .card p  { margin: 0 0 10px; }
+  .card p:last-child { margin-bottom: 0; }
+  .hook-box { background: var(--forest); color: var(--white); border-radius: 10px; padding: 28px 30px; margin-bottom: 20px; }
+  .hook-box h3 { font-family:'Playfair Display',Cambria,serif; font-size: 19px; color: var(--gold); margin: 0 0 12px; }
+  .hook-box p  { color: #A8C5AE; margin: 0 0 10px; }
+  .poll { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+  .poll-opt { border: 2px solid var(--gold); color: var(--gold); border-radius: 999px; padding: 8px 18px; font-size: 13px; font-weight: bold; cursor: pointer; background: transparent; font-family:'Inter',Arial,sans-serif; transition: all 0.15s; }
+  .poll-opt:hover, .poll-opt.selected { background: var(--gold); color: var(--forest); }
+  .poll-result { margin-top: 12px; font-size: 13.5px; color: #7FA88A; display: none; font-family:'Inter',Arial,sans-serif; }
+  .realia { background: var(--white); border-radius: 10px; overflow: hidden; border: 1px solid var(--sand-line); margin-bottom: 22px; box-shadow: 0 4px 16px rgba(27,67,50,0.09); }
+  .realia-header { background: var(--slate); color: var(--white); padding: 12px 22px; font-family:'Inter',Arial,sans-serif; font-size: 13px; font-weight: bold; letter-spacing: 0.05em; display: flex; align-items: center; gap: 10px; }
+  .realia-doctype { font-size: 10px; font-weight: bold; letter-spacing: 0.1em; text-transform: uppercase; background: var(--amber); color: var(--white); border-radius: 3px; padding: 3px 8px; }
+  .realia-body { padding: 24px 28px; }
+  .realia-body p { margin: 0 0 13px; }
+  .realia-body p:last-child { margin: 0; }
+  .realia-body .signoff { font-style: italic; color: var(--slate-soft); margin-top: 16px; border-top: 1px solid var(--sand-line); padding-top: 14px; font-size: 14px; font-family:'Inter',Arial,sans-serif; }
+  .hl-amber  { background: var(--amber-light); color: var(--amber-deep); padding: 1px 5px; border-radius: 3px; font-weight: bold; }
+  .hl-forest { background: var(--forest-light); color: var(--forest); padding: 1px 5px; border-radius: 3px; font-weight: bold; }
+  .hl-gold   { background: #FDF3D8; color: var(--gold-deep); padding: 1px 5px; border-radius: 3px; font-weight: bold; }
+  .notice-box { background: #FFF8E8; border: 2px dashed var(--gold-deep); border-radius: 10px; padding: 22px 26px; margin-bottom: 20px; }
+  .notice-box h3 { font-family:'Playfair Display',Cambria,serif; font-size: 18px; color: var(--gold-deep); margin: 0 0 14px; }
+  .notice-q { margin-bottom: 14px; padding-left: 30px; position: relative; font-size: 15.5px; }
+  .notice-q::before { content: '?'; position: absolute; left: 0; top: 0; width: 20px; height: 20px; border-radius: 50%; background: var(--gold-deep); color: var(--white); font-size: 13px; font-weight: bold; text-align: center; line-height: 20px; font-family:'Inter',Arial,sans-serif; }
+  .reveal-btn { display: inline-block; margin-top: 6px; background: none; border: 1px solid var(--gold-deep); color: var(--gold-deep); border-radius: 5px; padding: 3px 10px; font-size: 12px; cursor: pointer; font-family:'Inter',Arial,sans-serif; transition: all 0.15s; }
+  .reveal-btn:hover { background: var(--gold-deep); color: var(--white); }
+  .notice-reveal { margin-top: 8px; font-size: 14px; color: var(--slate); font-style: italic; border-left: 3px solid var(--gold-deep); padding-left: 10px; display: none; }
+  .grammar-box { background: var(--white); border-radius: 10px; padding: 26px 30px; margin-bottom: 24px; box-shadow: 0 2px 10px rgba(27,67,50,0.07); }
+  .grammar-box h3 { font-family:'Playfair Display',Cambria,serif; font-size: 21px; color: var(--amber-deep); margin: 0 0 6px; }
+  .grammar-sub { font-family:'Inter',Arial,sans-serif; font-size: 14px; color: var(--slate-soft); margin: 0 0 18px; font-style: italic; }
+  .example-row { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start; margin-bottom: 10px; padding: 10px 14px; background: var(--sand); border-radius: 8px; }
+  .example-row .mark { font-weight: bold; font-size: 18px; }
+  .example-row .mark.ok  { color: var(--forest-mid); }
+  .example-row .mark.bad { color: var(--amber-deep); }
+  .example-row .gloss { display: block; font-family:'Inter',Arial,sans-serif; font-size: 13px; color: var(--slate-soft); margin-top: 3px; }
+  .example-row .note  { display: block; font-family:'Inter',Arial,sans-serif; font-size: 12.5px; color: var(--amber-deep); margin-top: 3px; font-weight: bold; }
+  table.rule-table { width: 100%; border-collapse: collapse; margin: 16px 0 8px; font-size: 14.5px; font-family:'Inter',Arial,sans-serif; }
+  table.rule-table th { background: var(--forest); color: var(--white); padding: 9px 13px; text-align: left; font-size: 13px; }
+  table.rule-table td { padding: 9px 13px; border-bottom: 1px solid var(--sand-line); vertical-align: top; }
+  table.rule-table tr:nth-child(even) td { background: var(--forest-pale); }
+  .rule-pill { display: inline-block; background: var(--amber-light); color: var(--amber-deep); font-family:'Inter',Arial,sans-serif; font-weight: bold; font-size: 12.5px; border-radius: 5px; padding: 3px 10px; margin: 3px 5px 3px 0; }
+  .rule-pill.green { background: var(--forest-light); color: var(--forest); }
+  .wish-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 14px 0; }
+  .wish-card { background: var(--sand); border-radius: 8px; padding: 14px 18px; border: 1px solid var(--sand-line); }
+  .wish-card h4 { font-family:'Inter',Arial,sans-serif; font-size: 12px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.07em; color: var(--forest-mid); margin: 0 0 8px; }
+  .wish-card ul { padding-left: 16px; font-family:'Inter',Arial,sans-serif; font-size: 14px; margin: 0; }
+  .wish-card li { margin-bottom: 5px; }
+  .wish-card .ex { font-size: 13px; font-style: italic; color: var(--slate-soft); margin-top: 6px; border-top: 1px solid var(--sand-line); padding-top: 6px; }
+  .hedge-row { display: flex; gap: 12px; margin-bottom: 14px; align-items: flex-start; }
+  .hedge-pill { background: var(--forest); color: var(--white); border-radius: 6px; padding: 4px 12px; font-family:'Inter',Arial,sans-serif; font-weight: bold; font-size: 13px; white-space: nowrap; flex-shrink: 0; min-width: 130px; }
+  .hedge-def { font-family:'Inter',Arial,sans-serif; font-size: 13.5px; color: var(--slate); }
+  .hedge-ex  { font-family:'Inter',Arial,sans-serif; font-size: 13.5px; font-style: italic; color: var(--amber-deep); margin-top: 3px; }
+  .vocab-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 14px 0; }
+  .vocab-card { background: var(--white); border-radius: 8px; padding: 14px 16px; border: 1px solid var(--sand-line); }
+  .vocab-card .word { font-family:'Playfair Display',Cambria,serif; font-weight: bold; color: var(--forest); font-size: 16px; }
+  .vocab-card .pos  { font-family:'Inter',Arial,sans-serif; font-size: 11px; color: var(--slate-soft); text-transform: uppercase; margin-left: 6px; }
+  .vocab-card .pron { font-family:'Inter',Arial,sans-serif; font-size: 13px; color: var(--slate-soft); margin-top: 3px; }
+  .vocab-card .def  { font-size: 14px; margin-top: 5px; }
+  .vocab-card .ex   { font-family:'Inter',Arial,sans-serif; font-size: 13px; color: var(--slate-soft); margin-top: 5px; font-style: italic; }
+  .chip-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+  .chip { background: var(--sand); border: 1px solid var(--sand-line); border-radius: 999px; padding: 5px 14px; font-family:'Inter',Arial,sans-serif; font-size: 13.5px; color: var(--ink); }
+  .chip strong { color: var(--amber-deep); }
+  .word-family-table { width: 100%; border-collapse: collapse; font-family:'Inter',Arial,sans-serif; font-size: 14px; margin: 12px 0; }
+  .word-family-table th { background: var(--forest-mid); color: var(--white); padding: 8px 12px; text-align: left; font-size: 12.5px; }
+  .word-family-table td { padding: 8px 12px; border-bottom: 1px solid var(--sand-line); }
+  .word-family-table tr:nth-child(even) td { background: var(--forest-pale); }
+  .exercise { background: var(--white); border-radius: 10px; padding: 22px 26px; margin-bottom: 18px; box-shadow: 0 2px 10px rgba(27,67,50,0.07); }
+  .ex-label { display: inline-block; font-family:'Inter',Arial,sans-serif; font-size: 11px; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase; background: var(--forest); color: var(--white); border-radius: 4px; padding: 3px 10px; margin-bottom: 10px; }
+  .ex-label.vocab { background: var(--forest-mid); }
+  .exercise h4 { font-family:'Playfair Display',Cambria,serif; font-size: 17px; margin: 0 0 12px; color: var(--ink); }
+  .exercise .instr { font-family:'Inter',Arial,sans-serif; font-size: 13.5px; color: var(--slate-soft); margin-bottom: 14px; font-style: italic; }
+  .q-row { display: flex; align-items: baseline; gap: 10px; margin-bottom: 11px; flex-wrap: wrap; }
+  .q-num { font-family:'Inter',Arial,sans-serif; font-weight: bold; color: var(--amber-deep); min-width: 22px; }
+  .blank-input { border: none; border-bottom: 2px solid var(--gold-deep); background: var(--sand); font-family:'Playfair Display',Georgia,serif; font-size: 15px; padding: 3px 8px; width: 200px; color: var(--ink); }
+  .blank-input:focus { outline: none; border-color: var(--amber-deep); }
+  .wide-input { width: 100%; margin-top: 6px; }
+  .match-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }
+  .match-item { background: var(--sand); border-radius: 8px; padding: 10px 14px; font-family:'Inter',Arial,sans-serif; font-size: 14px; cursor: pointer; border: 2px solid transparent; transition: all 0.15s; }
+  .match-item.selected { border-color: var(--gold-deep); }
+  .match-item.matched  { border-color: var(--forest-mid); background: var(--forest-light); }
+  .match-item.wrong-flash { border-color: var(--amber-deep); background: var(--amber-light); }
+  .check-btn { background: var(--amber); color: var(--white); border: none; border-radius: 6px; padding: 9px 22px; font-family:'Inter',Arial,sans-serif; font-weight: bold; font-size: 14px; cursor: pointer; margin-top: 10px; transition: background 0.15s; }
+  .check-btn:hover { background: var(--amber-deep); }
+  .feedback { margin-top: 12px; font-family:'Inter',Arial,sans-serif; font-size: 14px; border-radius: 6px; padding: 10px 14px; display: none; }
+  .feedback.show { display: block; }
+  .feedback.good { background: var(--forest-light); color: var(--forest); }
+  .feedback.bad  { background: var(--amber-light); color: var(--amber-deep); }
+  textarea.response-box { width: 100%; min-height: 110px; border-radius: 8px; border: 2px solid var(--sand-line); padding: 12px 14px; font-family:'Playfair Display',Georgia,serif; font-size: 15px; resize: vertical; background: var(--white); color: var(--ink); line-height: 1.65; }
+  textarea.response-box:focus { outline: none; border-color: var(--forest-mid); }
+  .word-count { font-family:'Inter',Arial,sans-serif; font-size: 12px; color: var(--slate-soft); margin-top: 5px; text-align: right; }
+  .activate-box { background: var(--amber); border-radius: 10px; padding: 26px 30px; margin-bottom: 20px; }
+  .activate-box h3 { font-family:'Playfair Display',Cambria,serif; font-size: 19px; color: var(--white); margin: 0 0 12px; }
+  .activate-box p  { color: var(--white); margin: 0 0 10px; font-size: 15.5px; }
+  .explore-card { background: #F3EDF8; border: 1px solid #D5C0E8; border-radius: 10px; padding: 22px 26px; margin-bottom: 18px; }
+  .explore-card h3 { font-family:'Playfair Display',Cambria,serif; font-size: 17px; color: #5C3D8A; margin: 0 0 10px; }
+  .explore-tag { display: inline-block; font-family:'Inter',Arial,sans-serif; font-size: 11px; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase; background: #5C3D8A; color: var(--white); border-radius: 4px; padding: 3px 9px; margin-bottom: 10px; }
+  .explore-card ul { padding-left: 20px; margin: 10px 0 0; font-size: 15px; }
+  .explore-card li { margin-bottom: 7px; }
+  .answer-key { background: var(--white); border-radius: 10px; padding: 26px 30px; margin-top: 48px; border: 2px solid var(--forest-mid); box-shadow: 0 4px 16px rgba(27,67,50,0.10); }
+  .ak-title { font-family:'Playfair Display',Cambria,serif; font-size: 22px; color: var(--forest); margin: 0 0 6px; }
+  .ak-sub   { font-family:'Inter',Arial,sans-serif; font-size: 13.5px; color: var(--slate-soft); margin: 0 0 20px; font-style: italic; }
+  .ak-section { margin-bottom: 20px; }
+  .ak-section h4 { font-family:'Inter',Arial,sans-serif; font-size: 13px; font-weight: bold; letter-spacing: 0.07em; text-transform: uppercase; color: var(--forest-mid); margin: 0 0 10px; border-bottom: 1px solid var(--sand-line); padding-bottom: 6px; }
+  .ak-item { display: grid; grid-template-columns: 28px 1fr 1fr; gap: 8px; padding: 8px 4px; border-bottom: 1px solid var(--sand-line); font-size: 14px; }
+  .ak-item:last-child { border-bottom: none; }
+  .an { font-family:'Inter',Arial,sans-serif; font-weight: bold; color: var(--amber-deep); }
+  .av { font-weight: bold; color: var(--forest); }
+  .anote { font-family:'Inter',Arial,sans-serif; font-size: 13px; color: var(--slate-soft); font-style: italic; }
+  .ref-table-wrap { overflow-x: auto; }
+  table.ref-table { width: 100%; border-collapse: collapse; font-family:'Inter',Arial,sans-serif; font-size: 14px; }
+  table.ref-table th { background: var(--ink); color: var(--sand); padding: 10px 14px; text-align: left; font-size: 13px; }
+  table.ref-table td { padding: 10px 14px; border-bottom: 1px solid var(--sand-line); vertical-align: top; }
+  table.ref-table tr:nth-child(even) td { background: var(--sand); }
+  .wrapup { background: var(--slate); color: var(--white); border-radius: 10px; padding: 26px 30px; margin-top: 40px; }
+  .wrapup h3 { font-family:'Playfair Display',Cambria,serif; color: var(--gold); margin: 0 0 12px; font-size: 18px; }
+  .wrapup ul { padding-left: 20px; margin: 0; }
+  .wrapup li { margin-bottom: 7px; font-size: 15px; }
+  @media (max-width: 600px) { h1.title { font-size: 26px; } .vocab-grid, .wish-grid { grid-template-columns: 1fr; } .toc ol { columns: 1; } .ak-item { grid-template-columns: 28px 1fr; } .ak-item .anote { grid-column: 2; } }
+
+/* ============================================================
+   SITE FRAME (added): fixed top nav + progress bar, slide-out
+   contents panel with creator branding, sticky section headers,
+   responsive & overflow fixes, footer, speaking/listening cards
+   ============================================================ */
+:root{--navh:52px;}
+html{scroll-behavior:smooth;}
+body{overflow-x:hidden;padding-top:calc(var(--navh) + 4px);}
+[id]{scroll-margin-top:calc(var(--navh) + 20px);}
+img,svg,table{max-width:100%;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{overflow-wrap:break-word;word-break:break-word;}
+.masthead{margin-left:0;margin-right:0;}
+.debate-band{margin-left:0;margin-right:0;}
+
+/* Progress bar: fixed, always visible below the nav */
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;z-index:120;}
+
+/* Top navigation bar */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--forest);color:#FFFFFF;display:flex;align-items:center;gap:10px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);}
+.nav-btn{min-width:44px;min-height:44px;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;transition:background .15s;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.75;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+/* Slide-out contents panel */
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:135;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:var(--navh);left:0;right:0;bottom:auto;width:auto;background:#FFFFFF;z-index:140;max-height:0;overflow:hidden;transition:max-height .3s ease;display:flex;flex-direction:column;box-shadow:0 10px 28px rgba(0,0,0,.22);}
+.nav-panel.open{max-height:86vh;overflow-y:auto;-webkit-overflow-scrolling:touch;}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--slate-soft);border-bottom:1px solid var(--sand-line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{flex:1;overflow-y:auto;padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--sand);color:var(--amber);}
+/* Branding zone: visually separated from navigation */
+.nav-panel-brand{border-top:2px solid var(--sand-line);background:var(--sand);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--slate-soft);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--amber);text-decoration:none;font-weight:600;}
+.nav-panel-brand a:hover{text-decoration:underline;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:11.5px;color:var(--slate-soft);}
+
+/* Sticky section headers: current section title stays visible */
+.tab-header{position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--sand);padding:10px 0 8px;}
+
+/* Scrollable table wrapper with mobile hint */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;}
+.table-scroll table{max-width:none;}
+.table-scroll.has-overflow{background:linear-gradient(to left,rgba(0,0,0,.12),rgba(0,0,0,0) 26px) right center / 26px 100% no-repeat;}
+.table-scroll.has-overflow::before{content:'scroll \2192';display:block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--slate-soft);text-align:right;padding:0 6px 4px;}
+
+/* Speaking & Listening sections */
+.tb-speak{background:var(--forest-mid);color:#FFFFFF;}
+.tb-listen{background:var(--amber-deep);color:#FFFFFF;}
+.section-intro{font-family:'Inter',Arial,sans-serif;font-size:14.5px;color:var(--slate-soft);margin:0 0 18px;line-height:1.65;}
+.speak-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--forest-mid);}
+.speak-type{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--forest-mid);margin-bottom:8px;}
+.speak-card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0 0 10px;color:var(--ink);}
+.speak-card p{margin:0 0 10px;}
+.speak-card ul{margin:0 0 10px 20px;padding:0;}
+.speak-card li{margin-bottom:6px;}
+.speak-how{background:var(--sand);border-radius:8px;padding:12px 16px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:12px;}
+.media-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--amber-deep);}
+.media-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px;}
+.media-head h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0;color:var(--ink);}
+.media-platform{font-family:'Inter',Arial,sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--amber-deep);}
+.media-card p{margin:0 0 10px;}
+.media-task{border-left:3px solid var(--amber-deep);background:var(--sand);padding:10px 14px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:10px;border-radius:0 8px 8px 0;}
+.tip-box{border:2px dashed var(--forest-mid);border-radius:10px;padding:18px 22px;background:#FFFFFF;margin-top:6px;}
+.tip-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;margin:0 0 10px;color:var(--forest-mid);}
+.tip-box ul{margin:0 0 0 20px;padding:0;}
+.tip-box li{margin-bottom:6px;font-size:14.5px;}
+
+/* Footer */
+.site-footer{background:var(--forest);color:#FFFFFF;margin-top:56px;padding:34px 24px 40px;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;opacity:.88;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-links a:hover{border-bottom-color:#FFFFFF;}
+.footer-dot{opacity:.5;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.72;margin:0;}
+
+/* Mobile refinements (375px-safe) */
+@media(max-width:600px){
+  .wrap{padding-left:18px;padding-right:18px;}
+  .masthead{padding:34px 20px 28px;}
+  .grammar-box,.card{padding:20px 18px;}
+  .oped-body{padding:20px 18px;}
+  .speak-card,.media-card{padding:18px 16px;}
+  .check-btn,.reveal-btn,.rev-btn,.poll-opt{min-height:44px;}
+  .vs-table{grid-template-columns:1fr;}
+  .vs-divider{display:none;}
+  table.rule-table{font-size:13.5px;}
+  .nav-top{font-size:12px;}
+  .site-footer{padding:28px 18px 34px;}
+}
+
+@media(max-width:600px){.chk-btn,.mc-opt,.ak-toggle,.toc a{min-height:44px;}.mc-opt{display:flex;align-items:center;}}
+
+
+/* INLINE ANSWER PANELS */
+.ak-inline{margin-top:12px;}
+.ak-toggle{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:bold;color:var(--amber-deep);background:transparent;border:1.5px solid var(--amber-deep);border-radius:6px;padding:9px 16px;cursor:pointer;min-height:40px;}
+.ak-toggle:hover{background:var(--amber-deep);color:var(--white);}
+.ak-panel{margin-top:10px;background:var(--white);border:1.5px solid var(--amber-deep);border-radius:8px;padding:12px 16px;}
+.ak-panel .ak-item{font-size:14px;}
+
+
+/* ══════════════════════════════════════════════════════
+   SHARED COMPANION SYSTEM — Mascot, Sound, Pagination, TTS
+   Built once, applied identically across all self-study units.
+   ══════════════════════════════════════════════════════ */
+
+/* ---- Pagination ---- */
+.tab-section { display: none; }
+.tab-section.page-active { display: block; animation: pageIn .45s cubic-bezier(.22,.9,.32,1); }
+@keyframes pageIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+.pager-btn, .step-dot { transition: background .2s ease, transform .15s ease, opacity .2s ease; }
+.pager-btn:active { transform: scale(.96); }
+
+.pager-bar {
+  position: sticky; bottom: 0; left: 0; right: 0; z-index: 400;
+  background: var(--white, #FFFFFF); border-top: 1px solid var(--paper-line, #E2DCCF);
+  box-shadow: 0 -4px 18px rgba(15,28,51,0.10);
+  margin: 40px -24px 0; padding: 12px 24px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.pager-btn {
+  background: var(--navy, #0F1C33); color: var(--paper, #F5F2EC); border: none; border-radius: 8px;
+  padding: 10px 18px; font-weight: bold; font-size: 14px; cursor: pointer;
+  font-family: 'Inter', Calibri, sans-serif; white-space: nowrap;
+}
+.pager-btn.secondary { background: var(--paper, #F5F2EC); color: var(--ink, #1A1F2E); border: 1px solid var(--paper-line, #E2DCCF); }
+.pager-btn:disabled { opacity: 0.35; cursor: default; }
+.pager-btn:not(:disabled):hover { background: var(--gold-deep, #A87A20); }
+.pager-btn.secondary:not(:disabled):hover { background: var(--paper-line, #E2DCCF); color: var(--ink, #1A1F2E); }
+.pager-status { text-align: center; font-size: 13px; color: var(--ink-soft, #4A5268); flex: 1; }
+.pager-status strong { color: var(--ink, #1A1F2E); }
+.pager-status .pager-section-name { display: block; font-size: 15px; font-weight: 600; color: var(--navy-mid, #1E2E4A); font-family: 'Playfair Display', Georgia, serif; margin-top: 2px; }
+
+.step-rail { display: flex; gap: 4px; overflow-x: auto; padding: 10px 24px 0; margin: 0 -24px; scrollbar-width: thin; }
+.step-dot { flex: 1 0 14px; min-width: 14px; height: 6px; border-radius: 3px; background: var(--paper-line, #E2DCCF); cursor: pointer; transition: background .15s; }
+.step-dot.done { background: var(--sage, #2E5230); }
+.step-dot.active { background: var(--gold-deep, #A87A20); }
+
+@media (max-width: 600px) {
+  .pager-bar { margin: 28px -16px 0; padding: 10px 14px; flex-wrap: wrap; }
+  .pager-status { order: 3; flex-basis: 100%; }
+  .pager-btn { flex: 1; padding: 10px 10px; font-size: 13px; }
+}
+
+/* ---- Mascot widget ---- */
+#mascotWidget { position: fixed; right: 18px; bottom: max(18px, env(safe-area-inset-bottom) + 10px); z-index: 1600; display: flex; align-items: flex-end; gap: 10px; font-family: 'Inter', Calibri, sans-serif; touch-action: manipulation; }
+#mascotWidget.hide-mascot .mascot-avatar-btn { opacity: 0.35; }
+.mascot-bubble {
+  max-width: 260px; background: var(--white, #FFFFFF); border-radius: 14px 14px 4px 14px;
+  box-shadow: 0 8px 28px rgba(15,28,51,0.22); padding: 12px 15px; font-size: 13.5px;
+  color: var(--ink, #1A1F2E); line-height: 1.5; display: none; position: relative; margin-bottom: 4px;
+}
+.mascot-bubble.show { display: block; animation: bubbleIn .3s cubic-bezier(.22,.9,.32,1); }
+@keyframes bubbleIn { from { opacity: 0; transform: translateY(6px) scale(.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
+.mascot-bubble .mb-name { font-weight: 700; color: var(--gold-deep, #A87A20); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; display: block; margin-bottom: 4px; }
+.mascot-bubble .mb-close { position: absolute; top: 6px; right: 8px; border: none; background: none; color: var(--ink-soft, #4A5268); cursor: pointer; font-size: 13px; }
+.mascot-avatar-btn { width: 56px; height: 56px; border-radius: 50%; border: 3px solid var(--gold, #C8993A); overflow: hidden; cursor: pointer; padding: 0; background: var(--white, #FFFFFF); box-shadow: 0 6px 18px rgba(15,28,51,0.25); flex-shrink: 0; touch-action: manipulation; -webkit-tap-highlight-color: transparent; position: relative; z-index: 2; }
+.mascot-avatar-btn img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mascot-mute-btn { position: absolute; top: -8px; right: -8px; width: 26px; height: 26px; border-radius: 50%; background: var(--navy, #0F1C33); color: var(--paper, #F5F2EC); border: 2px solid var(--white, #FFFFFF); font-size: 11px; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0; touch-action: manipulation; -webkit-tap-highlight-color: transparent; z-index: 3; }
+.mascot-avatar-wrap { position: relative; }
+@media (max-width: 600px) {
+  #mascotWidget { right: 10px; bottom: calc(74px + env(safe-area-inset-bottom)); }
+  .mascot-bubble { max-width: 200px; font-size: 13px; }
+  .mascot-avatar-btn { width: 48px; height: 48px; }
+}
+
+/* ---- TTS buttons ---- */
+.tts-btn { display: inline-flex; align-items: center; gap: 5px; background: var(--teal-soft, #E4F3F3); color: var(--teal, #1A5C5C); border: 1px solid rgba(26,92,92,0.3); border-radius: 999px; padding: 4px 12px; font-size: 12.5px; font-weight: 600; cursor: pointer; font-family: 'Inter', Calibri, sans-serif; margin: 8px 0; }
+.tts-btn:hover { background: var(--teal, #1A5C5C); color: var(--white, #FFFFFF); }
+.tts-btn.speaking { background: var(--gold-deep, #A87A20); color: var(--white, #FFFFFF); border-color: var(--gold-deep, #A87A20); }
+
+
+
+/* ---- Enriched vocab card ---- */
+.vocab-card2 { background: var(--white, #FFFFFF); border-radius: 10px; padding: 16px 20px; margin-bottom: 12px; box-shadow: 0 2px 10px rgba(15,28,51,0.07); border-left: 4px solid var(--rose, #7A2A4A); }
+.vocab-card2 .vc-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 4px; }
+.vocab-card2 .vc-word { font-family: 'Playfair Display', Georgia, serif; font-size: 18px; color: var(--navy-mid, #1E2E4A); font-weight: 700; }
+.vocab-card2 .vc-pos { font-size: 11.5px; font-style: italic; color: var(--white, #FFFFFF); background: var(--rose, #7A2A4A); border-radius: 4px; padding: 1px 8px; }
+.vocab-card2 .vc-ipa { font-size: 13.5px; color: var(--ink-soft, #4A5268); font-family: 'Inter', monospace; }
+.vocab-card2 .vc-mean { font-size: 14.5px; margin: 6px 0; }
+.vocab-card2 .vc-fam { font-size: 12.5px; color: var(--teal, #1A5C5C); margin: 4px 0; }
+.vocab-card2 .vc-colloc { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.vocab-card2 .vc-colloc span { background: var(--rose-soft, #F5E8EE); color: var(--rose, #7A2A4A); border-radius: 999px; padding: 3px 10px; font-size: 12px; }
+
+/* ---- Memory match game ---- */
+.memory-wrap { margin: 16px 0; }
+.memory-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.memory-tile { aspect-ratio: 1.1; background: var(--navy, #0F1C33); color: var(--paper, #F5F2EC); border-radius: 10px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12.5px; line-height: 1.25; padding: 8px 6px; cursor: pointer; font-weight: 600; user-select: none; transition: transform .18s ease, background .18s ease; }
+.memory-tile:active { transform: scale(.94); }
+.memory-tile[data-state="hidden"] { font-size: 30px; }
+.memory-tile.flip, .memory-tile.matched { font-size: 12.5px; animation: tileFlip .3s ease; }
+@keyframes tileFlip { from { transform: rotateY(90deg); } to { transform: rotateY(0deg); } }
+.memory-tile.flip { background: var(--gold-light, #F0DCA0); color: var(--ink, #1A1F2E); }
+.memory-tile.matched { background: var(--sage-soft, #E8F0E8); color: var(--sage, #2E5230); cursor: default; }
+.memory-status { font-size: 13px; color: var(--ink-soft, #4A5268); margin-top: 8px; }
+@media (max-width: 600px) { .memory-grid { grid-template-columns: repeat(3, 1fr); } }
+
+/* ---- AVA icons ---- */
+.ava-icon { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 8px; background: var(--gold-light, #F0DCA0); color: var(--amber, #7A4A10); font-size: 15px; margin-right: 8px; vertical-align: middle; flex-shrink: 0; }
+
+/* ---- Mobile touch reliability ---- */
+.tf-btn, .mc-opt, .match-item, .memory-tile, .chip, .tts-btn, .pager-btn, .step-dot,
+.check-btn, .reveal-btn, .vp-toggle, .toc a, .nav-panel-list a {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(201,162,39,0.25);
+}
+.memory-tile { min-height: 44px; }
+
+/* ---- Wrong-answer inline correction tags (gap-fill exercises) ---- */
+.answer-reveal { display: inline-block; font-size: 12.5px; font-weight: 600; color: #9E3A5E; background: #F5E8EE; border-radius: 5px; padding: 2px 7px; margin-left: 5px; }
+
+
+
+/* ---- Branching "choose what happens next" scenario game ---- */
+.branch-game { background: var(--white, #FFFFFF); border-radius: 12px; padding: 20px 22px; box-shadow: 0 2px 12px rgba(15,28,51,0.08); margin: 18px 0; }
+.branch-node { display: none; }
+.branch-node.active { display: block; animation: pageIn .35s ease; }
+.branch-text { font-size: 15px; margin-bottom: 14px; line-height: 1.6; }
+.branch-choices { display: flex; flex-direction: column; gap: 8px; }
+.branch-choice { text-align: left; background: var(--paper, #F5F2EC); border: 2px solid var(--paper-line, #E2DCCF); border-radius: 8px; padding: 11px 14px; font-size: 14.5px; cursor: pointer; font-family: 'Inter', Calibri, sans-serif; touch-action: manipulation; }
+.branch-choice:hover, .branch-choice:active { border-color: var(--gold-deep, #A87A20); background: var(--gold-light, #F0DCA0); }
+.branch-outcome { font-size: 13.5px; color: var(--teal, #1A5C5C); margin-top: 4px; padding: 12px 14px; background: var(--teal-soft, #E4F3F3); border-radius: 8px; line-height: 1.5; }
+.branch-restart { margin-top: 14px; background: none; border: 1px solid var(--gold-deep, #A87A20); color: var(--gold-deep, #A87A20); border-radius: 6px; padding: 6px 14px; font-size: 13px; cursor: pointer; font-family: 'Inter', Calibri, sans-serif; }
+.branch-restart:hover { background: var(--gold-deep, #A87A20); color: var(--white, #FFFFFF); }
+
+/* ---- New in-page listening exercises (TTS + hidden transcript) ---- */
+.listen-ex-card { background: var(--white, #FFFFFF); border-radius: 10px; padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 2px 12px rgba(15,28,51,0.08); border-left: 4px solid var(--teal, #1A5C5C); }
+.listen-ex-meta { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--teal, #1A5C5C); font-weight: 700; margin-bottom: 4px; }
+.listen-ex-card h4 { margin: 0 0 10px; font-family: 'Playfair Display', Georgia, serif; }
+.listen-ex-task { margin: 12px 0; }
+.listen-ex-transcript-btn { background: none; border: 1px solid var(--ink-soft, #4A5268); color: var(--ink-soft, #4A5268); border-radius: 5px; padding: 5px 12px; font-size: 12px; cursor: pointer; margin-top: 10px; font-family: 'Inter', Calibri, sans-serif; touch-action: manipulation; }
+.listen-ex-transcript-btn:hover { background: var(--ink-soft, #4A5268); color: var(--white, #FFFFFF); }
+.listen-ex-transcript { display: none; margin-top: 10px; padding: 12px 16px; background: var(--paper, #F5F2EC); border-left: 3px solid var(--ink-soft, #4A5268); border-radius: 0 8px 8px 0; font-size: 13.5px; color: var(--ink-soft, #4A5268); line-height: 1.6; font-style: italic; }
+.listen-ex-transcript.open { display: block; }
+.listen-ex-card .mc-opt { margin-bottom: 6px; }
+
+
+/* ============================================================
+   SHARED LESSON DESIGN: the same in all 50 lessons.
+   --accent is the colour of this grade, as on the homepage.
+   ============================================================ */
+:root{--accent:#6B3FA0;--accent-soft:#F3EEF9;--navh:52px;--paper:#F7F3E8;--paper-line:#E3DCC8;--ink:#28344A;--ink-soft:#4A5775;--white:#FFFFFF;}
+body{margin:0;padding-top:calc(var(--navh) + 4px);overflow-x:hidden;background-color:var(--paper);background-image:repeating-linear-gradient(transparent,transparent 35px,var(--paper-line) 35px,var(--paper-line) 36px);color:var(--ink);font-family:'Inter',Calibri,Arial,sans-serif;}
+.wrap{max-width:920px;margin:0 auto;padding:0 24px 40px;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{word-break:normal;overflow-wrap:break-word;}
+
+/* Top bar and menu */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--accent);color:#FFFFFF;display:flex;align-items:center;justify-content:flex-start;gap:6px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);border:0;}
+.nav-btn{min-width:44px;min-height:44px;width:auto;height:auto;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;text-decoration:none;padding:0;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top,.nav-home{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;gap:5px;}
+.nav-home > span:first-child{font-size:20px;line-height:1;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;text-align:left;padding:0;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.85;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:125;display:block;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:var(--navh);left:0;right:0;bottom:auto;width:auto;background:#FFFFFF;z-index:140;max-height:0;overflow:hidden;visibility:hidden;transform:none;padding:0;margin:0;transition:max-height .3s ease,visibility .3s;display:flex;flex-direction:column;box-shadow:0 12px 30px rgba(0,0,0,.18);}
+.nav-panel.open{padding:0;max-height:86vh;overflow-y:auto;visibility:visible;-webkit-overflow-scrolling:touch;}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--paper-line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--accent-soft);color:var(--accent);}
+.nav-panel-brand{border-top:2px solid var(--paper-line);background:var(--paper);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--accent);text-decoration:none;font-weight:600;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--ink-soft);}
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;background:var(--paper-line);z-index:120;}
+.progress-fill{height:100%;width:0;background:#E8B84B;transition:width .2s ease;}
+
+/* Lesson header */
+.masthead{background:var(--accent);color:#FFFFFF;margin:0;padding:38px 24px 40px;position:relative;overflow:hidden;border:0;}
+.masthead::before{content:none;}
+.masthead::after{content:"";position:absolute;left:auto;bottom:auto;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:#FFFFFF;opacity:.10;}
+.masthead-inner{max-width:872px;margin:0 auto;padding:0;position:relative;z-index:1;}
+.masthead .eyebrow{font-family:'Playfair Display',Georgia,serif;font-size:14px;font-weight:400;letter-spacing:.12em;text-transform:uppercase;color:#FFE3A3;margin:0 0 10px;}
+.masthead h1.title{font-family:'Playfair Display',Georgia,serif;font-size:36px;font-weight:700;line-height:1.2;margin:0 0 14px;max-width:700px;color:#FFFFFF;}
+.masthead h1.title em{color:inherit;}
+.masthead-desc{font-family:'Inter',Calibri,Arial,sans-serif;font-size:16px;line-height:1.6;color:#FFFFFF;opacity:.94;margin:0 0 8px;max-width:760px;}
+.masthead-meta{display:flex;gap:8px 24px;flex-wrap:wrap;font-family:'Inter',Calibri,Arial,sans-serif;font-size:14px;color:rgba(255,255,255,.88);margin-top:16px;}
+.masthead-meta span{font-weight:700;color:#FFFFFF;}
+
+/* Contents list */
+.toc{background:#FFFFFF;border:0;border-radius:10px;margin:-18px 0 0;padding:20px 26px;box-shadow:0 4px 16px rgba(40,52,74,.12);position:relative;z-index:2;}
+.toc h2{font-family:'Playfair Display',Georgia,serif;font-size:16px;font-weight:700;margin:0 0 10px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.06em;}
+.toc ol{margin:0;padding-left:4px;columns:2;column-gap:30px;font-family:'Inter',Calibri,Arial,sans-serif;font-size:14px;list-style:none;counter-reset:none;}
+.toc li{margin-bottom:6px;break-inside:avoid;}
+.toc li::before{content:none;}
+.toc a{color:var(--accent);text-decoration:none;font-weight:700;border:0;}
+.toc a:hover{text-decoration:underline;}
+
+/* Section headings */
+.tab-section{margin-top:34px;}
+.tab-header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:4px;position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--paper);padding:10px 0 8px;border:0;}
+.wrap .tab-section .tab-header .tab-num,.wrap .tab-section .tab-header .tab-badge{font-family:'Playfair Display',Georgia,serif;font-size:14px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:#FFFFFF;background:var(--accent);border:0;border-radius:6px;padding:6px 14px;white-space:nowrap;}
+h2.tab-title{font-family:'Playfair Display',Georgia,serif;font-size:24px;font-weight:700;line-height:1.3;margin:0;color:var(--ink);}
+.tab-rule{border:none;border-top:2px solid var(--paper-line);margin:14px 0 22px;}
+.exercise .exercise-label,.exercise .ex-label,.exercise .ex-lbl,.exercise .ex-tag{display:inline-block;font-family:'Inter',Calibri,Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#FFFFFF;background:var(--accent);border-radius:5px;padding:3px 10px;margin-bottom:10px;}
+
+/* Buttons */
+.check-btn,.chk-btn{background:#E8B84B;color:#28344A;border:none;border-radius:6px;padding:10px 20px;font-family:'Inter',Calibri,sans-serif;font-weight:700;font-size:14px;cursor:pointer;margin-top:8px;}
+.check-btn:hover,.chk-btn:hover{background:#D9A63A;color:#28344A;}
+.pager-bar{z-index:100;}
+.pager-btn{background:var(--accent);color:#FFFFFF;}
+.pager-btn:not(:disabled):hover{background:var(--accent);opacity:.88;}
+.step-dot.active{background:#C99423;}
+.step-dot.done{background:var(--accent);}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #E8B84B;outline-offset:2px;}
+
+/* Quick explanation box */
+.quick-note{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:0 10px 10px 0;padding:16px 20px;margin:16px 0 18px;font-family:'Inter',Calibri,Arial,sans-serif;}
+.quick-note p{margin:0;font-size:15px;line-height:1.7;color:var(--ink);}
+.quick-note p.quick-note-title{font-weight:700;color:var(--accent);margin-bottom:6px;}
+
+/* Error clinic: no colour clue before the answer is opened */
+.exercise .error-row{border-color:#B9B2A0;}
+.exercise .error-row .error-icon{color:#8A8370;}
+.exercise .error-row.wrong:has(.error-explain.show){border-color:#B14B34;}
+.exercise .error-row.right:has(.error-explain.show){border-color:#1F3A2E;}
+
+/* Guide: stays above the Back and Next buttons */
+#mascotWidget{z-index:115;bottom:calc(92px + env(safe-area-inset-bottom));pointer-events:none;}
+#mascotWidget > *{pointer-events:auto;}
+
+/* Links to the other lessons */
+.lesson-nav{max-width:872px;margin:24px auto 0;padding:0 24px;display:grid;grid-template-columns:1fr auto 1fr;gap:14px;font-family:'Inter',Calibri,Arial,sans-serif;}
+.lesson-link{display:block;background:#FFFFFF;border:1px solid var(--paper-line);border-radius:10px;padding:14px 18px;color:var(--ink);text-decoration:none;font-size:13.5px;line-height:1.5;}
+.lesson-link:hover{border-color:var(--accent);}
+.lesson-link span{display:block;font-weight:700;color:var(--accent);}
+.lesson-link strong{display:block;font-size:14.5px;}
+.lesson-next{text-align:right;}
+.lesson-home{text-align:center;}
+.lesson-link.is-empty{visibility:hidden;}
+
+/* Footer */
+.site-footer{background:var(--accent);color:#FFFFFF;margin-top:40px;padding:34px 24px 40px;text-align:center;border:0;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.site-footer p{color:#FFFFFF;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.9;margin:0;}
+
+@media(max-width:600px){
+  .wrap{padding-left:18px;padding-right:18px;}
+  .masthead{padding:30px 20px 38px;}
+  .masthead h1.title{font-size:26px;}
+  .masthead-meta{flex-direction:column;}
+  .toc{padding:18px 18px;}
+  .toc ol{columns:1;}
+  .nav-home-text{display:none;}
+  .nav-bar{padding:0 6px;gap:2px;}
+  .nav-top{padding:0 6px;}
+  h2.tab-title{font-size:20px;}
+  .tab-header{gap:8px;}
+  .pager-bar{margin-left:-18px;margin-right:-18px;}
+  .step-rail{margin-left:0;margin-right:0;padding-left:0;padding-right:0;}
+  .match-grid{grid-template-columns:1fr 1fr;gap:8px;}
+  .match-item{padding:10px;font-size:13.5px;}
+  #mascotWidget{bottom:calc(124px + env(safe-area-inset-bottom));}
+  .lesson-nav{grid-template-columns:1fr;padding:0 18px;}
+  .lesson-link,.lesson-next{text-align:left;}
+  .lesson-link.is-empty{display:none;}
+}
+</style>
+</head>
+<body>
+<script>
+/* Shared answer checking: accepts curly or straight apostrophes, full or short forms,
+   British or American spelling, and ignores capitals and end punctuation. */
+var LessonCheck = (function () {
+  var needsHelp = false;
+  function norm(s, keepCommas) {
+    s = String(s == null ? '' : s).toLowerCase()
+      .replace(/[\u2018\u2019\u02BC\u00B4`]/g, "'").replace(/[\u201C\u201D"]/g, '')
+      .replace(/\u2026/g, '...').replace(/[\u2010-\u2015-]/g, ' ');
+    s = keepCommas ? s.replace(/[.!?;:]/g, ' ').replace(/\s*,\s*/g, ' , ') : s.replace(/[.,!?;:]/g, ' ');
+    s = s.replace(/\s+/g, ' ').trim();
+    if (!/n't (?:i|you|he|she|it|we|they)$/.test(s)) {
+      s = s.replace(/\bcan't\b/g, 'can not').replace(/\bcannot\b/g, 'can not')
+        .replace(/\bwon't\b/g, 'will not').replace(/n't\b/g, ' not');
+    }
+    s = s.replace(/(^|\w)'ve\b/g, '$1 have').replace(/(^|\w)'re\b/g, '$1 are')
+      .replace(/(^|\w)'ll\b/g, '$1 will').replace(/(^|\bi)'m\b/g, '$1 am')
+      .replace(/(^|\b(?:i|you|he|she|it|we|they))'d (?=like\b|rather\b|love\b)/g, '$1 would ')
+      .replace(/(^|\b(?:he|she|it|that|there|what|who|where|when|how))'s (?=got\b|been\b)/g, '$1 has ')
+      .replace(/\b(he|she|it|that|there|what|who|where|when|how)'s\b/g, '$1 is')
+      .replace(/^'s (?=going\b)/, 'is ');
+    return s.replace(/(\w)is(e|ed|es|ing|ation)\b/g, '$1iz$2').replace(/yse(d|s)?\b/g, 'yze$1').replace(/ysing\b/g, 'yzing')
+      .replace(/colour/g, 'color').replace(/(travel|cancel)l(ed|ing|er|ers)\b/g, '$1$2')
+      .replace(/\s+/g, ' ').trim();
+  }
+  function split(answer) {
+    return answer.indexOf('|') > -1 ? answer.split('|') : answer.split(/,(?=\S)/);
+  }
+  function ok(input, answers) {
+    var strict = input.hasAttribute('data-commas'), v = norm(input.value, strict);
+    return v !== '' && answers.some(function (a) { return norm(a, strict) === v; });
+  }
+  /* Answers with several accepted wordings. A short key phrase may sit inside a longer answer. */
+  function text(value, answers) {
+    var v = norm(value), found, longKey = false;
+    if (v === '') return false;
+    found = answers.split('|').some(function (a) {
+      if (/\u2026|\.\.\./.test(a)) {
+        var at = 0;
+        return a.split(/\u2026|\.\.\./).map(function (p) { return norm(p); }).every(function (p) {
+          var i = (' ' + v + ' ').indexOf(' ' + p + ' ', at); at = i + p.length; return i > -1;
+        });
+      }
+      a = norm(a);
+      if (a.split(' ').length > 5) longKey = true;
+      return a === v || (a.indexOf(' ') > 0 && (' ' + v + ' ').indexOf(' ' + a + ' ') > -1);
+    });
+    if (!found && longKey) needsHelp = true;
+    return found;
+  }
+  function first(answer) {
+    var a = split(answer)[0].trim();
+    if (a.split(' ').length > 4) {
+      a = a.charAt(0).toUpperCase() + a.slice(1);
+      a = a.replace(/\bi\b/g, 'I').replace(/\b(harrowfield festival|friday|december)\b/gi, function (m) {
+        return m.replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+      });
+    }
+    return a;
+  }
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest) return;
+    /* Matching games: ignore clicks while a wrong pair is still showing. */
+    var item = e.target.closest('.match-item');
+    if (item && item.parentElement.querySelector('.wrong-flash, .match-item.wrong')) { e.stopPropagation(); e.preventDefault(); }
+    if (e.target.closest('.check-btn, .chk-btn')) needsHelp = false;
+  }, true);
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('.check-btn, .chk-btn');
+    if (!btn || !needsHelp) return;
+    needsHelp = false;
+    var box = btn.closest('.exercise, .ex-block') || btn.parentElement, fb = box.querySelector('.feedback.bad, .fb.bad');
+    if (fb) fb.textContent += ' Your own wording may also be right, so compare it with the answer key.';
+  });
+  /* Keyboard use for the matching games, memory tiles and step dots. */
+  function keys() {
+    document.querySelectorAll('.match-item, .memory-tile, .step-dot').forEach(function (el) {
+      el.setAttribute('role', 'button'); el.tabIndex = 0;
+    });
+  }
+  window.addEventListener('load', keys);
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('.match-item, .memory-tile, .step-dot')) { e.preventDefault(); e.target.click(); }
+  });
+  return { split: split, ok: ok, text: text, first: first, norm: norm };
+})();
+</script>
+
+<!-- SECTION: Top Navigation Bar -->
+<header class="nav-bar" id="navBar">
+  <button class="nav-btn nav-hamburger" id="navHamburger" aria-label="Open contents menu" aria-expanded="false">&#9776;</button>
+  <div class="nav-brand">
+    <span class="nav-brand-week">Grade 8 · Unit 3</span>
+    <span class="nav-brand-title">The Road Not Taken</span>
+  </div>
+  <a class="nav-btn nav-home" href="../index.html" aria-label="Home: all grades"><span aria-hidden="true">&#8962;</span><span class="nav-home-text">Home</span></a>
+  <button class="nav-btn nav-top" id="navTopBtn" aria-label="Back to top">&#8593; Top</button>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+<aside class="nav-panel" id="navPanel" aria-hidden="true">
+  <div class="nav-panel-head"><span>On this page</span><button class="nav-btn nav-close" id="navClose" aria-label="Close menu">&#10005;</button></div>
+  <nav class="nav-panel-links" id="navPanelLinks"></nav>
+  <!-- Creator & branding section of the menu -->
+  <div class="nav-panel-brand">
+    <div class="brand-name">Bahar Esmaeelzadeh</div>
+    <div class="brand-line">Designed and created for English learners by Bahar Esmaeelzadeh.</div>
+    <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+    <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn &mdash; Bahar Esmaeelzadeh</a>
+    <div class="brand-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</div>
+  </div>
+</aside>
+
+<div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+
+<!-- SECTION: Masthead / Header -->
+<div class="masthead">
+  <div class="masthead-inner">
+    <p class="eyebrow">Grade 8 &middot; Unit 3 &middot; B2+</p>
+    <h1 class="title">The Road Not Taken — Wishes, Regrets &amp; What Might Have Been</h1>
+    <div class="masthead-meta">
+      <div>Level: <span>B2+</span></div>
+      <div>Grammar: <span>Third Conditional &middot; Wish &amp; Hope &middot; Hedging Language</span></div>
+      <div>Theme: <span>Wishes &amp; Regrets</span></div>
+      <div>Study time: <span>65&ndash;75 min</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <!-- SECTION: Table of Contents -->
+  <div class="toc">
+  <h2>&#128218; On this page</h2>
+  <ol>
+    <li><a href="#engage">1. Engage</a></li>
+    <li><a href="#ctx1">2. Context: the letter</a></li>
+    <li><a href="#nd1">3. Notice &amp; discover (3rd cond.)</a></li>
+    <li><a href="#s1">4. Study: Third Conditional</a></li>
+    <li><a href="#p1">5. Practice: Third Conditional</a></li>
+    <li><a href="#ctx2">6. Context: the journal</a></li>
+    <li><a href="#nd2">7. Notice &amp; discover (wish/hope)</a></li>
+    <li><a href="#s2">8. Study: Wish &amp; Hope</a></li>
+    <li><a href="#s3">9. Study: Hedging Language</a></li>
+    <li><a href="#p2">10. Practice: wish, hope &amp; hedging</a></li>
+    <li><a href="#vocab">11. Vocabulary: hopes &amp; regrets</a></li>
+    <li><a href="#vp">12. Practice: vocabulary</a></li>
+    <li><a href="#together">13. Putting it together</a></li>
+    <li><a href="#speaking">14. Speaking practice</a></li>
+    <li><a href="#listening">15. Listening &amp; watching</a></li>
+    <li><a href="#explore">16. Explore on your own</a></li>
+    <li><a href="#ref">17. Quick reference</a></li>
+  </ol>
+</div>
+
+  <!-- SECTION: What would you change — if you could? -->
+  <div class="tab-section" id="engage">
+    <div class="tab-header"><span class="tab-badge">ENGAGE</span><h2 class="tab-title">What would you change — if you could?</h2></div>
+    <hr class="tab-rule">
+    <div class="hook-box">
+      <h3>Before we start &mdash; a question about regret</h3>
+      <p>Robert Frost's 1916 poem describes a traveller at a fork in a forest path. He chooses one road without knowing where the other leads — and imagines how he might feel about that choice much later.</p>
+      <p>This week's grammar is the grammar of that moment. Third conditionals, <em>wish</em>, and hedging language are tools for talking about things that didn't happen and what might have been.</p>
+      <p><strong>Which of these would you most want to revisit if you could?</strong></p>
+      <div class="poll" id="pollBox">
+        <button class="poll-opt" data-opt="a">A career decision you made — or didn't make</button>
+        <button class="poll-opt" data-opt="b">A relationship you let go of</button>
+        <button class="poll-opt" data-opt="c">Something you said that hurt someone</button>
+        <button class="poll-opt" data-opt="d">A chance you didn't take</button>
+      </div>
+      <p class="poll-result" id="pollResult"></p>
+    </div>
+    <div class="card">
+      <h3>What you're going to read</h3>
+      <p>You'll read a letter from a man named Elias writing to his estranged brother Marco, and a journal entry Marco wrote the same night he received it. Both are loaded with third conditionals, wish structures, and hedging phrases. Read for meaning and emotion first — grammar labels come after.</p>
+    </div>
+
+  </div>
+
+  <!-- SECTION: Read first: Elias's letter -->
+  <div class="tab-section" id="ctx1">
+    <div class="tab-header"><span class="tab-badge context">CONTEXT</span><h2 class="tab-title">Read first: Elias's letter</h2></div>
+    <hr class="tab-rule">
+    <div class="card">
+      <p>Elias hasn't spoken to his brother Marco in four years. He writes after their father's funeral. <strong>Before thinking about grammar: what does Elias most regret? What is he hoping for now?</strong></p>
+      <p style="font-size:14px; color:var(--slate-soft);"><span class="hl-amber">Amber</span> = Third Conditional. <span class="hl-forest">Forest green</span> = Wish &amp; Hope. <span class="hl-gold">Gold</span> = Hedging language.</p>
+    </div>
+    <div class="realia">
+      <div class="realia-header"><span class="realia-doctype">Personal Letter</span><span style="font-family:'Playfair Display',Georgia,serif;font-size:17px;color:#fff;">Elias to Marco — 14 March</span></div>
+      <div class="realia-body">
+        <p>Dear Marco,</p>
+        <p>I know you didn't expect to hear from me. <span class="hl-gold">It seems</span> like there's never a right time for this letter — but <span class="hl-gold">apparently</span> it took losing Dad to make me write it.</p>
+        <p><span class="hl-gold">It appears</span> we both handled the last four years badly. I've been thinking about it for months. <span class="hl-amber">If I had called you after the argument, things would have been different.</span> I know that now. <span class="hl-amber">If we hadn't let so much time pass, we might have seen Dad together before the end.</span> That is the one I can't let go of.</p>
+        <p><span class="hl-forest">I wish I had picked up the phone years ago.</span> I've replayed that night in my head so many times. <span class="hl-amber">If I hadn't said what I said, you wouldn't have walked out.</span> And <span class="hl-amber">if you hadn't walked out, none of this would have happened</span> — but <span class="hl-gold">presumably</span> neither of us was ready to hear what the other needed to say.</p>
+        <p><span class="hl-forest">I hope we can try again.</span> Not to pretend it didn't happen — but to find a way through it. <span class="hl-forest">I wish things were different between us right now</span>, and <span class="hl-gold">it seems to me</span> that we've both been waiting for the other person to move first.</p>
+        <p>So I'm moving first. <span class="hl-gold">Apparently</span> that's what it takes.</p>
+        <p class="signoff">Your brother,<br>Elias</p>
+      </div>
+      <div style="padding:0 20px 16px;">
+        <button class="tts-btn" onclick="Companion.speak(&quot;Dear Marco. I know you didn't expect to hear from me. It seems like there's never a right time for this letter, but apparently it took losing Dad to make me write it. It appears we both handled the last four years badly. I've been thinking about it for months. If I had called you after the argument, things would have been different. I know that now. If we hadn't let so much time pass, we might have seen Dad together before the end. That is the one I can't let go of. I wish I had picked up the phone years ago. I wish things were different between us right now, and it seems to me that we've both been waiting for the other person to move first.&quot;, this)">&#128266; Listen to the letter</button>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Meaning check — no grammar terms yet</h3>
+      <p>1. What specific event does Elias say he wishes he could change?</p>
+      <p>2. What does Elias say both brothers have been waiting for?</p>
+      <p>3. The word "presumably" softens a statement. What does it add — more certainty or less? Why might Elias use it here?</p>
+    </div>
+  </div>
+
+  <!-- SECTION: Look at the amber phrases — find the pattern -->
+  <div class="tab-section" id="nd1">
+    <div class="tab-header"><span class="tab-badge study">NOTICE &amp; DISCOVER</span><h2 class="tab-title">Look at the amber phrases — find the pattern</h2></div>
+    <hr class="tab-rule">
+    <div class="notice-box">
+      <h3>Detective work: the grammar of "what might have been"</h3>
+      <div class="notice-q">Did Elias call Marco? What time period does <em>"If I had called you, things would have been different"</em> describe?
+        <button class="reveal-btn" onclick="this.nextElementSibling.style.display='block'">Reveal a hint</button>
+        <p class="notice-reveal">No — he didn't call. The sentence describes a past event that <em>didn't happen</em> and imagines the outcome if it had. Both the condition and the result are imaginary past events.</p>
+      </div>
+      <div class="notice-q">Look at all four amber sentences. Can you find two parts in each — the "if" part and the "result"? What verb forms appear in each?
+        <button class="reveal-btn" onclick="this.nextElementSibling.style.display='block'">Reveal a hint</button>
+        <p class="notice-reveal">IF part: always <em>had + past participle</em> (past perfect). RESULT part: always <em>would/might/could + have + past participle</em>. This formula is fixed — every third conditional follows it.</p>
+      </div>
+      <div class="notice-q">Compare: <em>"If it rained, I'd stay home"</em> (2nd conditional) with <em>"If I had called you, things would have been different"</em> (3rd conditional). What is different about the time and the reality?
+        <button class="reveal-btn" onclick="this.nextElementSibling.style.display='block'">Reveal a hint</button>
+        <p class="notice-reveal">2nd = imaginary present/future (might happen). 3rd = imaginary PAST that definitely did NOT happen. The past is fixed — that's what makes the third conditional feel heavy with regret or relief.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION: Third Conditional — the complete rule -->
+  <div class="tab-section" id="s1">
+    <div class="tab-header"><span class="tab-badge study">STUDY</span><h2 class="tab-title">Third Conditional — the complete rule</h2></div>
+    <hr class="tab-rule">
+    <div class="grammar-box">
+      <h3>1. Third Conditional</h3>
+      <p class="grammar-sub">Imaginary past situations — things that didn't happen — and their imaginary results.</p>
+      <div class="table-scroll"><table class="rule-table">
+        <tr><th>Part</th><th>Structure</th><th>From the letter</th></tr>
+        <tr><td><strong>If-clause</strong></td><td>if + subject + <em>had + past participle</em></td><td><em>"If I had called you…"</em></td></tr>
+        <tr><td><strong>Result clause</strong></td><td>subject + <em>would have + past participle</em></td><td><em>"…things would have been different."</em></td></tr>
+        <tr><td><strong>Negative condition</strong></td><td>if + hadn't + past participle</td><td><em>"If we hadn't let so much time pass…"</em></td></tr>
+        <tr><td><strong>Softer result</strong></td><td>might / could have instead of would have</td><td><em>"We might have seen Dad together."</em></td></tr>
+      </table></div>
+
+      <div class="quick-note">
+      <p class="quick-note-title">&#128161; Quick explanation: three uses, one form</p>
+      <p>The Third Conditional always has the same grammar &mdash; 'if' plus had plus past participle, then 'would have' plus past participle &mdash; but the FEELING behind it changes completely depending on context. 'If I hadn't said what I said, you wouldn't have walked out' is regret. 'If I hadn't left when I did, I would have missed the whole thing' is relief. 'If you had listened to me, this wouldn't have happened' is blame. Same form, three completely different emotional colours &mdash; that's what makes this structure so useful in real conversation.</p>
+    </div>
+
+      <p style="margin-top:16px;"><strong>Three uses — same form, different emotional colour:</strong></p>
+      <div class="example-row"><span class="mark ok">1</span><span class="txt"><strong>Regret:</strong> something happened (or didn't) and you wish it had been different.<br><em class="hl-amber">"If I hadn't said what I said, you wouldn't have walked out."</em><span class="gloss">Elias said something → regrets it → third conditional expresses that regret.</span></span></div>
+      <div class="example-row"><span class="mark ok">2</span><span class="txt"><strong>Relief:</strong> something bad didn't happen and you're glad it didn't.<br><em>"If I hadn't left when I did, I would have missed the whole thing."</em><span class="gloss">Same structure — the speaker is relieved, not regretful.</span></span></div>
+      <div class="example-row"><span class="mark ok">3</span><span class="txt"><strong>Blame or criticism:</strong> implies someone else made the wrong choice.<br><em>"If you had listened to me, this wouldn't have happened."</em><span class="gloss">Same form — the implication shifts responsibility to the other person.</span></span></div>
+      <p style="margin-top:16px;"><strong>⚠ The two most common errors:</strong></p>
+      <div class="example-row"><span class="mark bad">✗</span><span class="txt"><em>If I would have called you, things would have been different.</em><span class="note">WRONG — "would have" cannot go in the if-clause. Only "had + past participle."</span></span></div>
+      <div class="example-row"><span class="mark bad">✗</span><span class="txt"><em>If I had called you, things were different.</em><span class="note">WRONG — result clause needs "would have been different," not simple past.</span></span></div>
+      <div class="example-row"><span class="mark ok">✓</span><span class="txt"><em class="hl-amber">If we hadn't let so much time pass, we might have seen Dad together.</em><span class="gloss">Correct — "might have" is a valid softer alternative to "would have."</span></span></div>
+      <p style="margin-top:14px;"><span class="rule-pill">if + had/hadn't + PP</span> → <span class="rule-pill green">would / might / could + have + PP</span></p>
+      <p style="font-size:14px;color:var(--slate-soft);margin-top:8px;">Clause order can swap: "Things would have been different if I had called." — no comma when the if-clause comes second.</p>
+    </div>
+  </div>
+
+  <!-- SECTION: Try it: Third Conditional -->
+  <div class="tab-section" id="p1">
+    <div class="tab-header"><span class="tab-badge practice">PRACTICE</span><h2 class="tab-title">Try it: Third Conditional</h2></div>
+    <hr class="tab-rule">
+    <div class="exercise">
+      <span class="ex-label">Exercise 1 &middot; Controlled</span>
+      <h4>Complete each Third Conditional. Use the correct form of the verbs in brackets.</h4>
+      <p class="instr">If-clause: had + PP. Result: would/might/could + have + PP.</p>
+      <div class="q-row">
+        <span class="q-num">1.</span>
+        <span class="q-text">If Elias <span style="font-style:italic">(call)</span> earlier, Marco <span style="font-style:italic">(not/feel)</span> so abandoned.</span>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin: 0 0 12px 32px;">
+        <input aria-label="Answer 1" type="text" class="blank-input" id="e1a" data-answer="had called" placeholder="call →">
+        <input aria-label="Answer 2" type="text" class="blank-input" id="e1b" data-answer="wouldn't have felt|would not have felt|might not have felt" placeholder="not/feel →">
+      </div>
+      <div class="q-row">
+        <span class="q-num">2.</span>
+        <span class="q-text">They <span style="font-style:italic">(see)</span> their father before the end if they <span style="font-style:italic">(reconcile)</span> sooner.</span>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin: 0 0 12px 32px;">
+        <input aria-label="Answer 3" type="text" class="blank-input" id="e1c" data-answer="might have seen|could have seen|would have seen" placeholder="see →">
+        <input aria-label="Answer 4" type="text" class="blank-input" id="e1d" data-answer="had reconciled" placeholder="reconcile →">
+      </div>
+      <div class="q-row">
+        <span class="q-num">3.</span>
+        <span class="q-text">If Marco <span style="font-style:italic">(not/walk out)</span> that night, Elias <span style="font-style:italic">(have)</span> a chance to explain.</span>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin: 0 0 12px 32px;">
+        <input aria-label="Answer 5" type="text" class="blank-input" id="e1e" data-answer="hadn't walked out|had not walked out" placeholder="not/walk out →">
+        <input aria-label="Answer 6" type="text" class="blank-input" id="e1f" data-answer="would have had|might have had|could have had" placeholder="have →">
+      </div>
+      <div class="q-row">
+        <span class="q-num">4.</span>
+        <span class="q-text">Marco <span style="font-style:italic">(reply)</span> sooner if he <span style="font-style:italic">(know)</span> how ill their father was.</span>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin: 0 0 12px 32px;">
+        <input aria-label="Answer 7" type="text" class="blank-input" id="e1g" data-answer="would have replied|might have replied|could have replied" placeholder="reply →">
+        <input aria-label="Answer 8" type="text" class="blank-input" id="e1h" data-answer="had known" placeholder="know →">
+      </div>
+      <button class="check-btn" onclick="checkEx1()">Check my answers</button>
+      <div class="feedback" id="fb-ex1"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">had called / wouldn't have felt</span><span class="anote">"Might not have felt" also correct — softer, implies less certainty.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">might have seen / had reconciled</span><span class="anote">"Would have seen" also correct. Note inverted order: result first, if-clause second.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">hadn't walked out / would have had</span><span class="anote">Negative condition → hadn't. "Might have had" also correct.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">would have replied / had known</span><span class="anote">Result first, if-clause second — no comma when if-clause comes last.</span></div>
+    
+        </div>
+      </div>
+    </div>
+
+    <div class="exercise">
+      <span class="ex-label">Exercise 2 &middot; Error correction</span>
+      <h4>Each sentence has one error. Write the correct version.</h4>
+      <p class="instr">Errors are structural — wrong tense in the wrong clause, or wrong word form.</p>
+      <div class="q-row"><span class="q-num">1.</span><span class="q-text">If Elias would have written sooner, Marco might have come to the funeral.</span></div>
+      <input aria-label="Answer 9" type="text" class="blank-input wide-input" id="e2a" data-answer="if elias had written sooner, marco might have come to the funeral|if elias had written sooner marco might have come to the funeral" placeholder="Correct version...">
+      <div class="q-row" style="margin-top:10px;"><span class="q-num">2.</span><span class="q-text">Things were different if we had talked it through at the time.</span></div>
+      <input aria-label="Answer 10" type="text" class="blank-input wide-input" id="e2b" data-answer="things would have been different if we had talked it through at the time" placeholder="Correct version...">
+      <div class="q-row" style="margin-top:10px;"><span class="q-num">3.</span><span class="q-text">If I hadn't said what I said, you had not walked out.</span></div>
+      <input aria-label="Answer 11" type="text" class="blank-input wide-input" id="e2c" data-answer="if i hadn't said what i said, you wouldn't have walked out|if i hadn't said what i said you wouldn't have walked out" placeholder="Correct version...">
+      <button class="check-btn" onclick="checkEx2()">Check my answers</button>
+      <div class="feedback" id="fb-ex2"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">If Elias had written sooner, Marco might have come.</span><span class="anote">"Would have written" in the if-clause is the error — must be "had written."</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">Things would have been different if we had talked it through.</span><span class="anote">"Were different" → must be "would have been different" in the result.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">If I hadn't said what I said, you wouldn't have walked out.</span><span class="anote">"Had not walked out" is wrong in the result clause — must be "wouldn't have."</span></div>
+    
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION: Read next: Marco's journal -->
+  <div class="tab-section" id="ctx2">
+    <div class="tab-header"><span class="tab-badge context">CONTEXT</span><h2 class="tab-title">Read next: Marco's journal</h2></div>
+    <hr class="tab-rule">
+    <div class="card">
+      <p>The same night he receives the letter, Marco writes in his journal. <strong>What does Marco wish were different? What does he hope for?</strong></p>
+      <p style="font-size:14px;color:var(--slate-soft);"><span class="hl-forest">Forest green</span> = Wish &amp; Hope. <span class="hl-gold">Gold</span> = Hedging language.</p>
+    </div>
+    <div class="realia">
+      <div class="realia-header"><span class="realia-doctype">Journal</span><span style="font-family:'Playfair Display',Georgia,serif;font-size:17px;color:#fff;">Marco's journal — 14 March, late evening</span></div>
+      <div class="realia-body">
+        <p>I re-read the letter three times. <span class="hl-gold">It seems</span> genuine — or <span class="hl-gold">apparently</span> that's what I want to believe.</p>
+        <p><span class="hl-forest">I wish I had handled things differently.</span> That night, that argument — <span class="hl-forest">I wish I hadn't walked out.</span> I've told myself for four years that I was right to. But sitting here reading Elias's words, <span class="hl-gold">it appears</span> I've been telling myself a very comfortable story.</p>
+        <p><span class="hl-forest">I wish things were simpler.</span> I wish we were the kind of family that talked about things before they exploded. But we're not, and <span class="hl-gold">presumably</span> we never were.</p>
+        <p><span class="hl-forest">I hope he means it.</span> <span class="hl-forest">I hope we can actually repair this</span> — not just exchange polite letters for the next ten years. <span class="hl-gold">It seems to me</span> that both of us have been grieving this relationship almost as much as we've been grieving Dad.</p>
+        <p><span class="hl-forest">I wish I could say yes immediately.</span> But I need time. <span class="hl-gold">Apparently</span> even the first step is hard.</p>
+        <p class="signoff">— M.</p>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Meaning check</h3>
+      <p>1. What "comfortable story" has Marco been telling himself?</p>
+      <p>2. What is the difference between Marco's <em>wishes</em> and his <em>hopes</em> — which are about the past, which about the present, which about the future?</p>
+      <p>3. Find a hedging phrase Marco uses when he isn't certain about something. What does it add?</p>
+    </div>
+  </div>
+
+  <!-- SECTION: Look at the green and gold phrases — two sets of rules -->
+  <div class="tab-section" id="nd2">
+    <div class="tab-header"><span class="tab-badge study">NOTICE &amp; DISCOVER</span><h2 class="tab-title">Look at the green and gold phrases — two sets of rules</h2></div>
+    <hr class="tab-rule">
+    <div class="notice-box">
+      <h3>Detective work: wish vs. hope, and hedging</h3>
+      <div class="notice-q">Look at <em>"I wish I had handled things differently"</em> and <em>"I wish things were simpler."</em> Which is about the past? Which about the present? What verb forms follow <em>wish</em> in each?
+        <button class="reveal-btn" onclick="this.nextElementSibling.style.display='block'">Reveal a hint</button>
+        <p class="notice-reveal">"Wish I had handled" = past regret → wish + past perfect. "Wish things were simpler" = present impossible wish → wish + past simple. Wish always uses a tense one step back from reality.</p>
+      </div>
+      <div class="notice-q">Compare <em>"I wish I could say yes"</em> and <em>"I hope we can actually repair this."</em> Can both things happen? What's the key difference between <em>wish</em> and <em>hope</em>?
+        <button class="reveal-btn" onclick="this.nextElementSibling.style.display='block'">Reveal a hint</button>
+        <p class="notice-reveal">Wish = the speaker believes it's impossible or contrary-to-fact right now. Hope = the speaker thinks it could actually happen. Marco CAN'T say yes immediately (impossible) → wish + could. But repairing the relationship IS possible → hope + can.</p>
+      </div>
+      <div class="notice-q">Look at the gold phrases: <em>it seems, apparently, it appears, presumably, it seems to me.</em> What do they all signal about certainty? Why use them in a private journal?
+        <button class="reveal-btn" onclick="this.nextElementSibling.style.display='block'">Reveal a hint</button>
+        <p class="notice-reveal">All signal that the speaker is NOT fully certain — they soften a claim, making it provisional rather than absolute. Marco uses them because he's processing things he genuinely isn't sure about. In formal contexts, hedging also protects against being held to absolute statements.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION: Wish & Hope — the complete system -->
+  <div class="tab-section" id="s2">
+    <div class="tab-header"><span class="tab-badge study">STUDY</span><h2 class="tab-title">Wish &amp; Hope — the complete system</h2></div>
+    <hr class="tab-rule">
+    <div class="grammar-box">
+      <h3>2. Wish &amp; Hope</h3>
+      <p class="grammar-sub">Key rule: <em>wish</em> = impossible or contrary-to-fact. <em>Hope</em> = possible, speaker believes it can happen.</p>
+      <div class="wish-grid">
+        <div class="wish-card">
+          <h4>Wish + past simple → present impossible</h4>
+          <ul><li>The situation is NOT true now</li><li>Speaker wants it to be different</li></ul>
+          <p class="ex">"I wish things <em>were</em> simpler." (They aren't.)<br>"I wish we <em>lived</em> closer." (We don't.)<br>"She wishes he <em>understood</em>." (He doesn't.)</p>
+        </div>
+        <div class="wish-card">
+          <h4>Wish + past perfect → past regret</h4>
+          <ul><li>The action didn't happen in the past</li><li>Speaker regrets it</li></ul>
+          <p class="ex">"I wish I <em>had called</em>." (I didn't.)<br>"I wish he <em>hadn't left</em>." (He did.)<br>"She wishes she <em>had said</em> something." (She didn't.)</p>
+        </div>
+        <div class="wish-card">
+          <h4>Wish + could → impossible ability</h4>
+          <ul><li>The speaker is unable to do something</li><li>They want to be able to</li></ul>
+          <p class="ex">"I wish I <em>could</em> say yes." (I can't.)<br>"He wishes he <em>could</em> turn back time." (Impossible.)<br>"She wishes she <em>could</em> explain." (She can't.)</p>
+        </div>
+        <div class="wish-card">
+          <h4>Hope + present/future → genuinely possible</h4>
+          <ul><li>Speaker believes it can happen</li><li>They want it to</li></ul>
+          <p class="ex">"I <em>hope</em> we can repair this." (Possible.)<br>"I <em>hope</em> he means it." (Plausible.)<br>"She <em>hopes</em> they will talk." (Could happen.)</p>
+        </div>
+      </div>
+      <p style="margin-top:16px;"><strong>⚠ Common errors:</strong></p>
+      <div class="example-row"><span class="mark bad">✗</span><span class="txt"><em>I wish things are simpler.</em><span class="note">WRONG — wish does not take present simple. Use past simple: "I wish things were simpler."</span></span></div>
+      <div class="example-row"><span class="mark bad">✗</span><span class="txt"><em>I wish I would have called.</em><span class="note">WRONG — "would have" cannot follow wish for past regret. Use past perfect: "I wish I had called."</span></span></div>
+      <div class="example-row"><span class="mark ok">✓</span><span class="txt"><em class="hl-forest">I wish I hadn't walked out.</em><span class="gloss">Correct past regret — wish + past perfect (hadn't + past participle).</span></span></div>
+      <p style="margin-top:14px;font-size:14px;color:var(--slate-soft);">⚠ Note on <em>were</em>: "I wish I <em>were</em> there" (subjunctive) is preferred in formal writing. "I wish I <em>was</em>" is widely accepted in speech. Both are understood.</p>
+    </div>
+  </div>
+
+  <!-- SECTION: Hedging Language — a key B2+ feature -->
+  <div class="tab-section" id="s3">
+    <div class="tab-header"><span class="tab-badge study">STUDY</span><h2 class="tab-title">Hedging Language — a key B2+ feature</h2></div>
+    <hr class="tab-rule">
+    <div class="grammar-box">
+      <h3>3. Hedging Language</h3>
+      <p class="grammar-sub">Corpus data shows that B2+ speakers who sound too certain are often perceived as less sophisticated — or even blunt. Hedging signals intellectual honesty, caution, and social awareness. It appears in academic writing, journalism, professional emails, and everyday speech.</p>
+
+      <div class="hedge-row">
+        <span class="hedge-pill">it seems (that)</span>
+        <div><div class="hedge-def">Introduces an observation that appears to be true, but isn't stated as absolute fact. Very common in speech and writing.</div><div class="hedge-ex">"It seems like there's never a right time." / "It seems genuine."</div></div>
+      </div>
+      <div class="hedge-row">
+        <span class="hedge-pill">it appears (that)</span>
+        <div><div class="hedge-def">Slightly more formal than "it seems." Suggests the conclusion is based on evidence rather than feeling.</div><div class="hedge-ex">"It appears we both handled the last four years badly."</div></div>
+      </div>
+      <div class="hedge-row">
+        <span class="hedge-pill">apparently</span>
+        <div><div class="hedge-def">Introduces something that seems true from what you've observed or been told — without fully vouching for it. Can suggest mild irony or surprise.</div><div class="hedge-ex">"Apparently that's what it takes." / "Apparently I've been lying to myself."</div></div>
+      </div>
+      <div class="hedge-row">
+        <span class="hedge-pill">presumably</span>
+        <div><div class="hedge-def">States the most logical assumption without claiming certainty. Slightly formal; used in both speech and writing.</div><div class="hedge-ex">"Presumably neither of us was ready." / "Presumably he'll reply eventually."</div></div>
+      </div>
+      <div class="hedge-row">
+        <span class="hedge-pill">it seems to me</span>
+        <div><div class="hedge-def">Adds a personal perspective — makes clear this is one person's view, not an objective fact. Softer than "I think" in formal contexts.</div><div class="hedge-ex">"It seems to me that both of us have been grieving this relationship."</div></div>
+      </div>
+
+      <p style="margin-top:18px;"><strong>Position in the sentence:</strong></p>
+      <div class="table-scroll"><table class="rule-table">
+        <tr><th>Hedge</th><th>Sentence-initial</th><th>Mid-sentence</th></tr>
+        <tr><td>it seems / it appears</td><td>"It seems we were both wrong."</td><td>Less common mid-sentence</td></tr>
+        <tr><td>apparently</td><td>"Apparently he never read the letter."</td><td>"He apparently never read it."</td></tr>
+        <tr><td>presumably</td><td>"Presumably she knew already."</td><td>"She presumably knew already."</td></tr>
+        <tr><td>it seems to me</td><td>"It seems to me that we've both changed."</td><td>Always sentence-initial</td></tr>
+      </table></div>
+
+      <p style="margin-top:14px;"><strong>Why this matters — compare:</strong></p>
+      <div class="example-row"><span class="mark bad">✗</span><span class="txt"><em>You were wrong and you know it.</em><span class="note">Aggressive and certain — leaves no room for dialogue. Sounds blunt, possibly rude.</span></span></div>
+      <div class="example-row"><span class="mark ok">✓</span><span class="txt"><em class="hl-gold">It seems to me that we may both have handled this badly.</em><span class="gloss">Softer, more honest, more open to dialogue. Note: "may have" adds a further layer of hedging.</span></span></div>
+    </div>
+  </div>
+
+  <!-- SECTION: Try it: Wish, Hope & Hedging -->
+  <div class="tab-section" id="p2">
+    <div class="tab-header"><span class="tab-badge practice">PRACTICE</span><h2 class="tab-title">Try it: Wish, Hope &amp; Hedging</h2></div>
+    <hr class="tab-rule">
+    <div class="exercise">
+      <span class="ex-label">Exercise 3 &middot; Wish or Hope?</span>
+      <h4>Complete each sentence with the correct form of wish or hope.</h4>
+      <p class="instr">Wish = impossible/contrary-to-fact. Hope = possible and wanted. Think: can this actually happen?</p>
+      <div class="q-row"><span class="q-num">1.</span><span class="q-text">Marco _____ (things / be) less complicated. (They are complicated now.)</span>
+        <input aria-label="Answer 12" type="text" class="blank-input" id="e3a" data-answer="wishes things were" placeholder="wish/hope + form..."></div>
+      <div class="q-row"><span class="q-num">2.</span><span class="q-text">Elias _____ (Marco / reply) to the letter. (It's possible — he might.)</span>
+        <input aria-label="Answer 13" type="text" class="blank-input" id="e3b" data-answer="hopes marco will reply|hopes marco replies|hopes that marco will reply" placeholder="wish/hope + form..."></div>
+      <div class="q-row"><span class="q-num">3.</span><span class="q-text">I _____ (not/say) those things that night. (I did say them.)</span>
+        <input aria-label="Answer 14" type="text" class="blank-input" id="e3c" data-answer="wish i hadn't said|wish i had not said" placeholder="wish/hope + form..."></div>
+      <div class="q-row"><span class="q-num">4.</span><span class="q-text">She _____ (be able to attend) the funeral. (She couldn't — impossible past.)</span>
+        <input aria-label="Answer 15" type="text" class="blank-input" id="e3d" data-answer="wishes she had been able to attend|wishes she could have attended|wished she had been able to attend" placeholder="wish/hope + form..."></div>
+      <div class="q-row"><span class="q-num">5.</span><span class="q-text">We _____ (reconcile) before it's too late. (Still possible.)</span>
+        <input aria-label="Answer 16" type="text" class="blank-input" id="e3e" data-answer="hope we can reconcile|hope we will reconcile|hope to reconcile" placeholder="wish/hope + form..."></div>
+      <button class="check-btn" onclick="checkEx3()">Check my answers</button>
+      <div class="feedback" id="fb-ex3"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">wishes things were</span><span class="anote">Present impossible → wish + past simple. "Were" = subjunctive; "was" accepted in speech.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">hopes Marco will reply</span><span class="anote">Possible future → hope + will/can. "Hopes Marco replies" also natural.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">wish I hadn't said</span><span class="anote">Past regret → wish + past perfect.</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">wishes she had been able to attend</span><span class="anote">Past impossibility → wish + past perfect. "Could have attended" also correct.</span></div>
+      <div class="ak-item"><span class="an">5.</span><span class="av">hope we can reconcile</span><span class="anote">Genuinely possible → hope + can/will.</span></div>
+    
+        </div>
+      </div>
+    </div>
+
+    <div class="exercise">
+      <span class="ex-label">Exercise 4 &middot; Hedging rewrite</span>
+      <h4>Rewrite each sentence using the hedging expression given. Keep the meaning, but make it less direct.</h4>
+      <div class="q-row"><span class="q-num">1.</span><span class="q-text">"Both brothers are equally to blame." → use <em>it seems</em></span></div>
+      <input aria-label="Answer 17" type="text" class="blank-input wide-input" id="e4a" data-answer="it seems that both brothers are equally to blame|it seems both brothers are equally to blame|it seems (that) both brothers are equally to blame" placeholder="It seems...">
+      <div class="q-row" style="margin-top:10px;"><span class="q-num">2.</span><span class="q-text">"Marco was not ready to forgive." → use <em>apparently</em></span></div>
+      <input aria-label="Answer 18" type="text" class="blank-input wide-input" id="e4b" data-answer="apparently marco was not ready to forgive|apparently, marco was not ready to forgive" placeholder="Apparently...">
+      <div class="q-row" style="margin-top:10px;"><span class="q-num">3.</span><span class="q-text">"Neither of them wanted to speak first." → use <em>presumably</em></span></div>
+      <input aria-label="Answer 19" type="text" class="blank-input wide-input" id="e4c" data-answer="presumably neither of them wanted to speak first|presumably, neither of them wanted to speak first" placeholder="Presumably...">
+      <div class="q-row" style="margin-top:10px;"><span class="q-num">4.</span><span class="q-text">"They have both been suffering." → use <em>it appears</em></span></div>
+      <input aria-label="Answer 20" type="text" class="blank-input wide-input" id="e4d" data-answer="it appears they have both been suffering|it appears that they have both been suffering" placeholder="It appears...">
+      <button class="check-btn" onclick="checkEx4()">Check my answers</button>
+      <div class="feedback" id="fb-ex4"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">It seems (that) both brothers are equally to blame.</span><span class="anote">"That" is optional after "it seems."</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">Apparently, Marco was not ready to forgive.</span><span class="anote">Comma after "apparently" at sentence start is recommended but optional.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">Presumably, neither of them wanted to speak first.</span><span class="anote">Mid-sentence position also acceptable: "Neither of them presumably wanted…"</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">It appears (that) they have both been suffering.</span><span class="anote">"It appears" = slightly more formal and evidence-based than "it seems."</span></div>
+    
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION: Hopes & Regrets — the full word set -->
+  <div class="tab-section" id="vocab">
+    <div class="tab-header"><span class="tab-badge vocab">VOCABULARY</span><h2 class="tab-title">Hopes &amp; Regrets — the full word set</h2></div>
+    <hr class="tab-rule">
+    <div class="grammar-box">
+      <h3>Core vocabulary from the texts</h3>
+      <div class="vocab-grid">
+        <div class="vocab-card"><span class="word">to regret</span><span class="pos">v / n</span><div class="pron">/rɪˈɡret/</div><div class="def">to feel sadness about something that happened or didn't happen in the past</div><div class="ex">"Elias regrets not calling earlier. He has many regrets about the lost years."</div></div>
+        <div class="vocab-card"><span class="word">estranged</span><span class="pos">adj</span><div class="pron">/ɪˈstreɪndʒd/</div><div class="def">no longer in contact with a family member or close person after a disagreement</div><div class="ex">"They had been estranged for four years before the funeral."</div></div>
+        <div class="vocab-card"><span class="word">to reconcile</span><span class="pos">verb</span><div class="pron">/ˈrekənsaɪl/</div><div class="def">to restore a broken relationship; to make peace after conflict</div><div class="ex">"I hope we can reconcile before it's too late."</div></div>
+        <div class="vocab-card"><span class="word">to grieve</span><span class="pos">verb</span><div class="pron">/ɡriːv/</div><div class="def">to feel deep sorrow, especially after a loss of a person, relationship, or opportunity</div><div class="ex">"Both brothers had been grieving the relationship as much as their father."</div></div>
+        <div class="vocab-card"><span class="word">to let go (of)</span><span class="pos">phrasal v</span><div class="pron">/let ɡəʊ/</div><div class="def">to stop holding onto a negative feeling, grudge, or past event; to accept and move on</div><div class="ex">"That is the one I can't let go of," Elias wrote.</div></div>
+        <div class="vocab-card"><span class="word">to make amends</span><span class="pos">idiom</span><div class="pron">/meɪk əˈmendz/</div><div class="def">to do something to repair the harm you've caused by a past mistake</div><div class="ex">"He hoped the letter was his first step towards making amends."</div></div>
+        <div class="vocab-card"><span class="word">hindsight</span><span class="pos">noun</span><div class="pron">/ˈhaɪndsaɪt/</div><div class="def">understanding of a situation only after it has happened; looking back with new information</div><div class="ex">"In hindsight, I should have written years ago." — fixed collocation: <em>in hindsight</em></div></div>
+        <div class="vocab-card"><span class="word">a missed opportunity</span><span class="pos">noun phrase</span><div class="pron">/mɪst ˌɒpəˈtjuːnɪti/</div><div class="def">a chance that was available but not taken</div><div class="ex">"Not seeing their father together was the missed opportunity Elias couldn't forgive himself for."</div></div>
+      </div>
+    </div>
+
+    <div class="grammar-box">
+      <h3>Extended vocabulary: emotional complexity</h3>
+      <div class="vocab-grid">
+        <div class="vocab-card"><span class="word">ambivalent</span><span class="pos">adj</span><div class="pron">/æmˈbɪvələnt/</div><div class="def">having mixed or contradictory feelings; unable to decide how you feel</div><div class="ex">"Marco felt ambivalent about the letter — relieved and resentful at the same time."</div></div>
+        <div class="vocab-card"><span class="word">resentment</span><span class="pos">noun</span><div class="pron">/rɪˈzentmənt/</div><div class="def">a feeling of bitterness about being treated unfairly or hurt in the past</div><div class="ex">"Years of resentment had built up on both sides."</div></div>
+        <div class="vocab-card"><span class="word">closure</span><span class="pos">noun</span><div class="pron">/ˈkləʊʒə/</div><div class="def">a sense of resolution or acceptance that allows you to move on from a difficult situation</div><div class="ex">"She hoped the conversation would bring some closure."</div></div>
+        <div class="vocab-card"><span class="word">to dwell on</span><span class="pos">phrasal v</span><div class="pron">/dwel ɒn/</div><div class="def">to think or talk about something painful for too long</div><div class="ex">"There's no point dwelling on what might have been."</div></div>
+        <div class="vocab-card"><span class="word">to come to terms with</span><span class="pos">idiom</span><div class="pron">/kʌm tə tɜːmz/</div><div class="def">to gradually accept a difficult situation or loss</div><div class="ex">"It took years to come to terms with how the relationship had ended."</div></div>
+        <div class="vocab-card"><span class="word">what might have been</span><span class="pos">fixed expr.</span><div class="pron">/wɒt maɪt həv biːn/</div><div class="def">the imagined alternative life or outcome that could have happened differently</div><div class="ex">"He spent too long thinking about what might have been."</div></div>
+        <div class="vocab-card"><span class="word">to brood (over)</span><span class="pos">verb</span><div class="pron">/bruːd/</div><div class="def">to think about something worrying or upsetting for a long time without resolving it</div><div class="ex">"He had been brooding over the argument for months."</div></div>
+        <div class="vocab-card"><span class="word">to harbour (a feeling)</span><span class="pos">verb</span><div class="pron">/ˈhɑːbə/</div><div class="def">to secretly hold onto a feeling — usually negative — over a long period</div><div class="ex">"She had harboured resentment for years without admitting it."</div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Word family: REGRET</h3>
+      <div class="table-scroll"><table class="word-family-table">
+        <tr><th>Verb</th><th>Noun</th><th>Adjective</th><th>In context</th></tr>
+        <tr><td>regret</td><td>regret / regrets</td><td>regretful, regrettable</td><td><em>"She regrets it. It was a regrettable decision. He felt regretful."</em></td></tr>
+        <tr><td>grieve</td><td>grief / grievance</td><td>grief-stricken, grieving</td><td><em>"He is still grieving. The grief was overwhelming. She had grievances too."</em></td></tr>
+        <tr><td>reconcile</td><td>reconciliation</td><td>reconciled</td><td><em>"They reconciled. The reconciliation was difficult. They are now reconciled."</em></td></tr>
+        <tr><td>resent</td><td>resentment</td><td>resentful</td><td><em>"She resented the silence. The resentment grew. He felt resentful."</em></td></tr>
+        <tr><td>hope</td><td>hope / hopelessness</td><td>hopeful, hopeless</td><td><em>"She hopes they'll repair things. There is some hope. He feels hopeless."</em></td></tr>
+      </table></div>
+    </div>
+
+    <div class="card">
+      <h3>Collocations and idioms of regret &amp; hope</h3>
+      <div class="chip-row">
+        <span class="chip"><strong>express</strong> regret / hope / concern</span>
+        <span class="chip"><strong>harbour</strong> resentment / a grudge / hope</span>
+        <span class="chip"><strong>seek</strong> closure / reconciliation / forgiveness</span>
+        <span class="chip"><strong>come to terms with</strong> a loss / the past</span>
+        <span class="chip"><strong>let go of</strong> resentment / the past / anger</span>
+        <span class="chip"><strong>make</strong> amends / peace / a fresh start</span>
+        <span class="chip"><strong>in</strong> hindsight</span>
+        <span class="chip"><strong>no</strong> regrets</span>
+        <span class="chip"><strong>hold onto</strong> a grudge / resentment</span>
+        <span class="chip"><strong>reach</strong> a resolution / an understanding</span>
+      </div>
+      <br>
+      <p style="font-weight:bold; font-family:'Inter',Arial,sans-serif; font-size:14px; color:var(--forest); margin-bottom:10px;">Idioms:</p>
+      <div class="vocab-grid">
+        <div class="vocab-card"><span class="word">to burn bridges</span><div class="def">to permanently damage a relationship so it can't be recovered</div><div class="ex">"If I hadn't burned those bridges, things might have been different."</div></div>
+        <div class="vocab-card"><span class="word">to bury the hatchet</span><div class="def">to end a conflict and make peace after a long dispute</div><div class="ex">"After years of silence, Elias finally tried to bury the hatchet."</div></div>
+        <div class="vocab-card"><span class="word">better late than never</span><div class="def">it's better to do something late than not at all</div><div class="ex">"Better late than never — he finally wrote the letter."</div></div>
+        <div class="vocab-card"><span class="word">to turn over a new leaf</span><div class="def">to make a fresh start; to change your behaviour for the better</div><div class="ex">"She hoped they could turn over a new leaf together."</div></div>
+        <div class="vocab-card"><span class="word">water under the bridge</span><div class="def">past events that should be accepted and moved on from</div><div class="ex">"It's water under the bridge — what matters now is the future."</div></div>
+        <div class="vocab-card"><span class="word">to take something to heart</span><div class="def">to be deeply and personally affected by something said or done</div><div class="ex">"Marco took Elias's words to heart more than he expected."</div></div>
+        <div class="vocab-card"><span class="word">to have no regrets</span><div class="def">to feel at peace with all your past choices, even difficult ones</div><div class="ex">"She said she had no regrets — but her eyes suggested otherwise."</div></div>
+        <div class="vocab-card"><span class="word">a leopard can't change its spots</span><div class="def">people cannot fundamentally change their nature (used to express skepticism)</div><div class="ex">"She hoped he had changed, but her mother said a leopard can't change its spots."</div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Quick game &mdash; match the word to its meaning</h3>
+      <p style="font-size:13.5px;color:var(--slate-soft);margin:0 0 10px;">Click two tiles to reveal them. Find all 6 pairs from this week's core vocabulary.</p>
+      <div class="memory-grid" id="memGridG8W3"></div>
+      <div class="memory-status" id="memStatusG8W3">0 of 6 pairs found</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const pairs = [
+        ['estranged', 'no longer in contact after a disagreement'],
+        ['to reconcile', 'to restore a broken relationship'],
+        ['hindsight', 'understanding a situation only after it happened'],
+        ['closure', 'a sense of resolution that lets you move on'],
+        ['to dwell on', 'to think about something painful for too long'],
+        ['to make amends', 'to repair the harm caused by a past mistake']
+      ];
+      let tiles = [];
+      pairs.forEach((p, i) => { tiles.push({ text: p[0], pair: i }); tiles.push({ text: p[1], pair: i }); });
+      tiles.sort(() => Math.random() - 0.5);
+      const grid = document.getElementById('memGridG8W3');
+      if (!grid) return;
+      tiles.forEach(t => {
+        const el = document.createElement('div');
+        el.className = 'memory-tile'; el.dataset.pair = t.pair; el.dataset.state = 'hidden'; el.textContent = '?';
+        el.addEventListener('click', () => flip(el, t.text));
+        grid.appendChild(el);
+      });
+      let open = [], found = 0, lock = false;
+      function flip(el, text) {
+        if (lock || el.dataset.state !== 'hidden') return;
+        el.textContent = text; el.classList.add('flip'); el.dataset.state = 'flip';
+        open.push(el);
+        if (open.length === 2) {
+          lock = true;
+          if (open[0].dataset.pair === open[1].dataset.pair) {
+            open.forEach(o => { o.classList.remove('flip'); o.classList.add('matched'); o.dataset.state = 'matched'; });
+            found++;
+            document.getElementById('memStatusG8W3').textContent = found + ' of 6 pairs found' + (found === 6 ? ' — all matched! Well done.' : '.');
+            if (typeof Companion !== 'undefined') Companion.playCorrect();
+            open = []; lock = false;
+          } else {
+            if (typeof Companion !== 'undefined') Companion.playIncorrect();
+            setTimeout(() => { open.forEach(o => { o.textContent = '?'; o.classList.remove('flip'); o.dataset.state = 'hidden'; }); open = []; lock = false; }, 700);
+          }
+        }
+      }
+    })();
+  </script>
+
+  <!-- SECTION: Try it: vocabulary -->
+  <div class="tab-section" id="vp">
+    <div class="tab-header"><span class="tab-badge vocab">PRACTICE</span><h2 class="tab-title">Try it: vocabulary</h2></div>
+    <hr class="tab-rule">
+    <div class="exercise">
+      <span class="ex-label vocab">Exercise 5 &middot; Meaning match</span>
+      <h4>Match each word to its definition by clicking left then right.</h4>
+      <div class="match-grid" id="matchGrid">
+        <div class="match-item" data-pair="1">estranged</div>
+        <div class="match-item" data-pair="3">resolution of painful feelings about the past</div>
+        <div class="match-item" data-pair="2">to brood over</div>
+        <div class="match-item" data-pair="4">quietly holding a negative feeling over time</div>
+        <div class="match-item" data-pair="3">closure</div>
+        <div class="match-item" data-pair="1">no longer in contact after a falling-out</div>
+        <div class="match-item" data-pair="4">to harbour</div>
+        <div class="match-item" data-pair="2">to dwell on something negative without resolving it</div>
+      </div>
+      <div class="feedback" id="fb-match"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">estranged → no longer in contact after a falling-out</span><span class="anote">Specifically implies a previously close relationship that has broken.</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">to brood over → dwell on something negative without resolving it</span><span class="anote">Implies slow, internal preoccupation. Stronger and more negative than "think about."</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">closure → resolution of painful feelings about the past</span><span class="anote">"Closure" is widely used but sometimes criticised as vague — psychologists prefer "acceptance."</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">to harbour → quietly holding a negative feeling over time</span><span class="anote">Collocates with resentment, a grudge, doubt, suspicion — always something hidden and long-held.</span></div>
+    
+        </div>
+      </div>
+    </div>
+    <div class="exercise">
+      <span class="ex-label vocab">Exercise 6 &middot; Gap-fill</span>
+      <h4>Use the correct word or phrase from the box.</h4>
+      <p class="instr"><em>reconcile &nbsp;·&nbsp; in hindsight &nbsp;·&nbsp; ambivalent &nbsp;·&nbsp; make amends &nbsp;·&nbsp; bury the hatchet &nbsp;·&nbsp; water under the bridge</em></p>
+      <div class="q-row"><span class="q-num">1.</span><span class="q-text">____________, I should never have left things unresolved for so long.</span>
+        <input aria-label="Answer 21" type="text" class="blank-input" id="e6a" data-answer="in hindsight" placeholder="your answer"></div>
+      <div class="q-row"><span class="q-num">2.</span><span class="q-text">Marco felt ____________ about the letter — hopeful but also wary.</span>
+        <input aria-label="Answer 22" type="text" class="blank-input" id="e6b" data-answer="ambivalent" placeholder="your answer"></div>
+      <div class="q-row"><span class="q-num">3.</span><span class="q-text">Elias knew he needed to ____________ for the pain he'd caused.</span>
+        <input aria-label="Answer 23" type="text" class="blank-input" id="e6c" data-answer="make amends" placeholder="your answer"></div>
+      <div class="q-row"><span class="q-num">4.</span><span class="q-text">They decided the past was ____________ — what mattered now was the future.</span>
+        <input aria-label="Answer 24" type="text" class="blank-input" id="e6d" data-answer="water under the bridge" placeholder="your answer"></div>
+      <div class="q-row"><span class="q-num">5.</span><span class="q-text">After years of silence, both brothers finally decided to ____________ and start fresh.</span>
+        <input aria-label="Answer 25" type="text" class="blank-input" id="e6e" data-answer="bury the hatchet" placeholder="your answer"></div>
+      <div class="q-row"><span class="q-num">6.</span><span class="q-text">It took months, but they finally managed to ____________ and speak without bitterness.</span>
+        <input aria-label="Answer 26" type="text" class="blank-input" id="e6f" data-answer="reconcile" placeholder="your answer"></div>
+      <button class="check-btn" onclick="checkEx6()">Check my answers</button>
+      <div class="feedback" id="fb-ex6"></div>
+      <div class="ak-inline">
+        <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+        <div class="ak-panel" hidden>
+      <div class="ak-item"><span class="an">1.</span><span class="av">In hindsight</span><span class="anote">Fixed collocation: "in hindsight" — also "with the benefit of hindsight."</span></div>
+      <div class="ak-item"><span class="an">2.</span><span class="av">ambivalent</span><span class="anote">Genuinely two conflicting feelings simultaneously — not just uncertain.</span></div>
+      <div class="ak-item"><span class="an">3.</span><span class="av">make amends</span><span class="anote">Always plural: "make amends" — never "make amend." Often followed by "for."</span></div>
+      <div class="ak-item"><span class="an">4.</span><span class="av">water under the bridge</span><span class="anote">Implies acceptance, not necessarily forgiveness.</span></div>
+      <div class="ak-item"><span class="an">5.</span><span class="av">bury the hatchet</span><span class="anote">From Native American tradition of literally burying a weapon as a peace gesture.</span></div>
+      <div class="ak-item"><span class="an">6.</span><span class="av">reconcile</span><span class="anote">Intransitive: "they reconciled." Transitive: "they reconciled their differences." Both correct.</span></div>
+    
+        </div>
+      </div>
+    </div>
+
+    <div class="exercise">
+      <span class="ex-label vocab">Exercise 7 &middot; Listening practice</span>
+      <p style="font-size:14px;color:var(--slate-soft);margin-bottom:14px;">Warm up with three quick listening checks, then try the complete listening task below. No audio file needed &mdash; press play to hear your browser read the passage aloud.</p>
+
+      <h5 style="margin:6px 0 4px;font-size:14px;color:var(--slate-soft);">Quick checks</h5>
+
+      <div class="listen-ex-card">
+        <div class="listen-ex-meta">Listening &mdash; Grammar</div>
+        <h4>Catch the Third Conditional</h4>
+        <button class="tts-btn" onclick="Companion.speak(&quot;If I had called you after the argument, things would have been different. If we hadn't let so much time pass, we might have seen Dad together.&quot;, this)">&#128266; Play</button>
+        <div class="listen-ex-task">
+          <div class="q-row"><span>1. &ldquo;If I <input aria-label="Answer 27" class="blank-input" data-answer="had called" style="width:130px;" placeholder="______________"> you after the argument, things would have been different.&rdquo;</span></div>
+          <div class="q-row"><span>2. &ldquo;If we hadn't let so much time pass, we <input aria-label="Answer 28" class="blank-input" data-answer="might have seen" style="width:170px;" placeholder="_________________"> Dad together.&rdquo;</span></div>
+          <button class="check-btn" onclick="checkListenGap('lw3a')">Check</button>
+          <div class="feedback" id="feedback-lw3a"></div>
+        </div>
+        <button class="listen-ex-transcript-btn" onclick="this.nextElementSibling.classList.toggle('open')">Show transcript</button>
+        <div class="listen-ex-transcript">&ldquo;If I had called you after the argument, things would have been different. If we hadn't let so much time pass, we might have seen Dad together.&rdquo;</div>
+      </div>
+
+      <div class="listen-ex-card">
+        <div class="listen-ex-meta">Listening &mdash; Vocabulary</div>
+        <h4>Which word do you hear?</h4>
+        <button class="tts-btn" onclick="Companion.speak(&quot;The brothers had been estranged for four years. In hindsight, Elias realised he should have reached out sooner, but he hoped they could still reconcile.&quot;, this)">&#128266; Play</button>
+        <div class="listen-ex-task">
+          <p style="margin-bottom:8px;">Which word means &ldquo;no longer in contact with a family member after a disagreement&rdquo;, as used in the recording?</p>
+          <label class="mc-opt"><input type="radio" name="lw3b" value="correct" onclick="checkListenMC(this,'correct','lw3b')"> estranged</label>
+          <label class="mc-opt"><input type="radio" name="lw3b" value="wrong1" onclick="checkListenMC(this,'correct','lw3b')"> hindsight</label>
+          <label class="mc-opt"><input type="radio" name="lw3b" value="wrong2" onclick="checkListenMC(this,'correct','lw3b')"> reconcile</label>
+          <div class="feedback"></div>
+        </div>
+        <button class="listen-ex-transcript-btn" onclick="this.nextElementSibling.classList.toggle('open')">Show transcript</button>
+        <div class="listen-ex-transcript">&ldquo;The brothers had been estranged for four years. In hindsight, Elias realised he should have reached out sooner, but he hoped they could still reconcile.&rdquo;</div>
+      </div>
+
+      <div class="listen-ex-card">
+        <div class="listen-ex-meta">Listening &mdash; Comprehension</div>
+        <h4>Marco's reply</h4>
+        <button class="tts-btn" onclick="Companion.speak(&quot;Marco read the letter three times before replying. He admitted he had also harboured resentment for years, and that he had often wondered what might have been if either of them had reached out sooner. He wasn't ready to see Elias in person yet, but he agreed that continuing to write to each other felt like a reasonable first step.&quot;, this)">&#128266; Play</button>
+        <div class="listen-ex-task">
+          <p style="margin-bottom:8px;">1. How many times did Marco read the letter?</p>
+          <label class="mc-opt"><input type="radio" name="lw3c1" value="wrong1" onclick="checkListenMC(this,'correct','lw3c1')"> Once</label>
+          <label class="mc-opt"><input type="radio" name="lw3c1" value="correct" onclick="checkListenMC(this,'correct','lw3c1')"> Three times</label>
+          <label class="mc-opt"><input type="radio" name="lw3c1" value="wrong2" onclick="checkListenMC(this,'correct','lw3c1')"> He never read it</label>
+          <div class="feedback"></div>
+          <p style="margin:14px 0 8px;">2. What did Marco agree to do as a first step?</p>
+          <label class="mc-opt"><input type="radio" name="lw3c2" value="wrong1" onclick="checkListenMC(this,'correct','lw3c2')"> Meet Elias in person immediately</label>
+          <label class="mc-opt"><input type="radio" name="lw3c2" value="correct" onclick="checkListenMC(this,'correct','lw3c2')"> Continue writing to each other</label>
+          <label class="mc-opt"><input type="radio" name="lw3c2" value="wrong2" onclick="checkListenMC(this,'correct','lw3c2')"> Cut off contact entirely</label>
+          <div class="feedback"></div>
+        </div>
+        <button class="listen-ex-transcript-btn" onclick="this.nextElementSibling.classList.toggle('open')">Show transcript</button>
+        <div class="listen-ex-transcript">&ldquo;Marco read the letter three times before replying. He admitted he had also harboured resentment for years, and that he had often wondered what might have been if either of them had reached out sooner. He wasn't ready to see Elias in person yet, but he agreed that continuing to write to each other felt like a reasonable first step.&rdquo;</div>
+      </div>
+
+      <h5 style="margin:22px 0 4px;font-size:14px;color:var(--slate-soft);">Complete listening task</h5>
+      <h4>A conversation with a mutual friend</h4>
+      <p style="font-size:14px;color:var(--slate-soft);margin-bottom:14px;">Press play and listen once, without reading anything below. Answer all four questions using only what you hear, then reveal the transcript to check yourself.</p>
+      <button class="tts-btn" onclick="Companion.speak(&quot;A mutual friend of both brothers, Sofia, called Marco to check in. She said that if she had known things had gotten so bad between him and Elias, she would have said something years ago. Marco admitted he wished he had told her sooner, instead of letting her find out secondhand. Sofia said she wasn't taking sides, but she hoped that in a year's time, the two brothers would look back on this as the moment things started to get better.&quot;, this)">&#128266; Play the passage</button>
+
+      <div class="listen-ex-task" style="margin-top:14px;">
+        <p><strong>1. Gist</strong> &mdash; What is this passage mainly about?</p>
+        <label class="mc-opt"><input type="radio" name="lw3g" value="wrong1" onclick="checkListenMC(this,'correct','lw3g')"> Sofia taking Elias's side in the conflict</label>
+        <label class="mc-opt"><input type="radio" name="lw3g" value="correct" onclick="checkListenMC(this,'correct','lw3g')"> A mutual friend checking in with Marco and offering support</label>
+        <label class="mc-opt"><input type="radio" name="lw3g" value="wrong2" onclick="checkListenMC(this,'correct','lw3g')"> Sofia ending her friendship with both brothers</label>
+        <div class="feedback"></div>
+
+        <p style="margin-top:18px;"><strong>2. Detail</strong> &mdash; fill in the exact words you hear.</p>
+        <div class="q-row"><span>&ldquo;If she had known things had gotten so bad, she <input aria-label="Answer 29" class="blank-input" data-answer="would have said" style="width:170px;" placeholder="_________________"> something years ago.&rdquo;</span></div>
+        <button class="check-btn" onclick="checkListenGap('lw3detail')">Check</button>
+        <div class="feedback" id="feedback-lw3detail"></div>
+
+        <p style="margin-top:18px;"><strong>3. Comprehension</strong> &mdash; What does Marco wish he had done?</p>
+        <label class="mc-opt"><input type="radio" name="lw3c" value="wrong1" onclick="checkListenMC(this,'correct','lw3c')"> Never told Sofia at all</label>
+        <label class="mc-opt"><input type="radio" name="lw3c" value="correct" onclick="checkListenMC(this,'correct','lw3c')"> Told Sofia sooner, instead of her finding out secondhand</label>
+        <label class="mc-opt"><input type="radio" name="lw3c" value="wrong2" onclick="checkListenMC(this,'correct','lw3c')"> Asked Sofia to take his side</label>
+        <div class="feedback"></div>
+
+        <p style="margin-top:18px;"><strong>4. Critical thinking</strong> &mdash; Why might it matter to Marco that Sofia says she "isn't taking sides"? Write 2&ndash;3 sentences.</p>
+        <textarea aria-label="Your answer" style="width:100%;min-height:80px;padding:10px 12px;border-radius:8px;border:1px solid var(--paper-line, #E2DCCF);font-family:'Inter',Arial,sans-serif;font-size:14.5px;" placeholder="Type your answer here..."></textarea>
+        <button class="reveal-btn" style="margin-top:8px;" onclick="this.nextElementSibling.classList.toggle('open')">Show a model answer</button>
+        <div class="listen-ex-transcript">In a long, painful family conflict, people often worry that mutual friends will judge them or side with the other person. By explicitly saying she isn't taking sides, Sofia makes it safer for Marco to be honest with her about his feelings, without fear that anything he says will be reported back or used against him.</div>
+      </div>
+
+      <button class="listen-ex-transcript-btn" style="margin-top:16px;" onclick="this.nextElementSibling.classList.toggle('open')">Show full transcript</button>
+      <div class="listen-ex-transcript">&ldquo;A mutual friend of both brothers, Sofia, called Marco to check in. She said that if she had known things had gotten so bad between him and Elias, she would have said something years ago. Marco admitted he wished he had told her sooner, instead of letting her find out secondhand. Sofia said she wasn't taking sides, but she hoped that in a year's time, the two brothers would look back on this as the moment things started to get better.&rdquo;</div>
+    </div>
+  </div>
+
+<div class="tab-section" id="together">
+    <div class="tab-header"><span class="tab-badge activate">PUTTING IT TOGETHER</span><h2 class="tab-title">Combine everything from this week</h2></div>
+    <hr class="tab-rule">
+    <div class="activate-box">
+      <h3>Mini-task: Marco writes back</h3>
+      <p>Two weeks after receiving Elias's letter, Marco writes his reply. Write the reply (90–110 words) in Marco's voice.</p>
+      <p>Your reply must include:<br>
+        ✓ At least <strong>two Third Conditional</strong> sentences (regret or counterfactual)<br>
+        ✓ At least <strong>one <em>wish</em></strong> sentence and <strong>one <em>hope</em></strong> sentence<br>
+        ✓ At least <strong>two hedging expressions</strong> (it seems / apparently / presumably / it appears…)<br>
+        ✓ At least <strong>three vocabulary items</strong> from this week's word set</p>
+      <p style="font-size:14px;margin-top:8px;color:rgba(255,255,255,0.85);"><em>Starter: "Dear Elias, It seems it takes longer than I thought to find the right words. If I had replied immediately, I might have said something I didn't mean…"</em></p>
+      <textarea aria-label="Your answer" class="response-box" id="togetherBox" placeholder="Write Marco's reply here..."></textarea>
+      <div class="word-count" id="togetherCount">0 words</div>
+    </div>
+    <div class="card">
+      <h3>Read it aloud to yourself</h3>
+      <p>Read your letter aloud once, as if you were the person receiving it. Does it feel emotionally real? Are the grammar structures used naturally, or do they feel forced? Revise anything that sounds stiff.</p>
+    </div>
+  </div>
+
+  <script>
+    function checkListenGap(id) {
+      const fb = document.getElementById('feedback-' + id);
+      const container = fb.closest('.listen-ex-task');
+      const inputs = container.querySelectorAll('.blank-input');
+      let correct = 0;
+      inputs.forEach(input => {
+        const prevTag = input.nextElementSibling;
+        if (prevTag && prevTag.classList && prevTag.classList.contains('answer-reveal')) prevTag.remove();
+        const answers = LessonCheck.split(input.dataset.answer);
+        const val = input.value.trim().toLowerCase();
+        if (LessonCheck.ok(input, answers)) {
+          correct++;
+          input.style.borderColor = '#1A7A83';
+        } else {
+          input.style.borderColor = '#C0563D';
+          const tag = document.createElement('span');
+          tag.className = 'answer-reveal';
+          tag.textContent = 'correct: ' + LessonCheck.first(input.dataset.answer);
+          input.insertAdjacentElement('afterend', tag);
+        }
+      });
+      fb.classList.add('show');
+      if (correct === inputs.length) {
+        fb.classList.add('good'); fb.classList.remove('bad');
+        fb.textContent = 'All correct! Well done.';
+      } else {
+        fb.classList.add('bad'); fb.classList.remove('good');
+        fb.textContent = correct + ' of ' + inputs.length + ' correct. The correct answer is shown next to each one you missed.';
+      }
+    }
+
+    function checkListenMC(radio, correctValue, groupName) {
+      const allRadios = document.querySelectorAll('input[name="' + groupName + '"]');
+      allRadios.forEach(r => r.closest('.mc-opt').classList.remove('correct-flash', 'wrong-flash'));
+      const lastLabel = allRadios[allRadios.length - 1].closest('.mc-opt');
+      const feedback = lastLabel.nextElementSibling;
+      feedback.classList.add('show');
+      if (radio.value === correctValue) {
+        radio.closest('.mc-opt').classList.add('correct-flash');
+        feedback.classList.add('good'); feedback.classList.remove('bad');
+        feedback.textContent = 'Correct!';
+      } else {
+        radio.closest('.mc-opt').classList.add('wrong-flash');
+        feedback.classList.add('bad'); feedback.classList.remove('good');
+        feedback.textContent = 'Not quite — play it again and check the transcript below if needed.';
+      }
+    }
+  </script>
+
+  <!-- 13 PUTTING IT TOGETHER -->
+
+  <!-- SECTION: Speaking Practice -->
+  <div class="tab-section" id="speaking">
+    <div class="tab-header"><span class="tab-badge tb-speak">SPEAKING PRACTICE</span><h2 class="tab-title">Regret, hope &mdash; spoken</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">Elias's letter says out loud what most people only think: what would have happened if things had gone differently. Saying it &mdash; fluently, with the grammar intact &mdash; is this week's spoken challenge. Voice memo app ready.</p>
+
+    <div class="speak-card">
+      <span class="speak-type">Timed monologue</span>
+      <h3>The fork in the road</h3>
+      <p>Set a timer for <strong>2 minutes</strong>. Speak without stopping about <em>a decision in your life that could have gone the other way</em> &mdash; a course, a move, a job, a conversation you did or didn't have. What would have happened if you had chosen differently? Nothing too painful &mdash; pick something you can talk about comfortably.</p>
+      <p>Aim for at least three full Third Conditionals: <em>"If I had taken that job, I would have moved to&hellip;"</em></p>
+      <div class="speak-how"><strong>How:</strong> Record it; don't stop to self-correct. <strong>When you listen back, check the machinery:</strong> <em>if + had + past participle</em> in one clause, <em>would have + past participle</em> in the other. The most common B2 slip is <em>"if I would have"</em> &mdash; hunt for it.</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Opinion card</span>
+      <h3>Agree or disagree?</h3>
+      <p><em>"Regret is a useful emotion &mdash; people who say they have no regrets simply haven't learned anything."</em></p>
+      <p>Speak for <strong>90 seconds</strong>. Use at least three items from this week's vocabulary (<em>hindsight, closure, to dwell on, to come to terms with, a missed opportunity&hellip;</em>) and soften at least two claims with hedging language from the Study section (<em>it seems to me, perhaps, I tend to think</em>).</p>
+      <div class="speak-how"><strong>How:</strong> One take, recorded. <strong>When you listen back, check the hedges:</strong> a B2 speaker who states everything as absolute fact sounds less convincing, not more. Did you leave room for the other side?</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Shadowing drill</span>
+      <h3>Reading Elias aloud</h3>
+      <p>Go back to Elias's letter in the Context section and take four sentences that carry the most feeling &mdash; including at least one Third Conditional and one <em>I wish</em> sentence. Read them aloud <strong>three times</strong>:</p>
+      <ul>
+        <li>Once slowly, every word deliberate;</li>
+        <li>once at normal reading-aloud pace;</li>
+        <li>once as if you were Elias &mdash; quiet, but sure of every word.</li>
+      </ul>
+      <div class="speak-how"><strong>How:</strong> Record the third read. <strong>When you listen back, check:</strong> in natural speech, <em>would have</em> compresses to <em>would've</em> and <em>had</em> to <em>'d</em>. If you can hear every full syllable, do a fourth read &mdash; softer and faster.</div>
+    </div>
+
+    <div class="tip-box">
+      <h3>Technique: heavy grammar, light delivery</h3>
+      <ul>
+        <li>The Third Conditional is long. Native speakers survive it by compressing: <em>"If I'd known, I would've called."</em> Practise the compressed version until it's one smooth shape, not six words.</li>
+        <li><em>Wish</em> + past for the present, <em>wish</em> + past perfect for the past. Before you speak, decide which one your regret is &mdash; the tense follows automatically.</li>
+        <li>Pausing before <em>if</em>-clauses is natural; pausing inside them isn't. Keep each clause in one breath.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Interactive scenario &mdash; choose what happens next</h3>
+      <p style="font-size:13.5px;color:var(--slate-soft);margin-bottom:10px;">No recording needed for this one &mdash; just read, choose, and see where each response leads.</p>
+      <div class="branch-game" id="branchG8W3">
+        <div class="branch-node active" data-node="start">
+          <p class="branch-text">Marco calls you back after reading Elias's letter. He says, &ldquo;I don't know if I'm ready to see him.&rdquo; How do you respond?</p>
+          <div class="branch-choices">
+            <button class="branch-choice" data-next="strong">&ldquo;That's completely fair. If he hadn't waited four years, maybe this would feel easier &mdash; take whatever time you need.&rdquo;</button>
+            <button class="branch-choice" data-next="weak">&ldquo;You have to see him, he's your brother.&rdquo;</button>
+          </div>
+        </div>
+        <div class="branch-node" data-node="strong">
+          <p class="branch-text">Marco is quiet for a moment, then says, &ldquo;Thanks for not pushing. I think I might text him this week.&rdquo;</p>
+          <div class="branch-outcome"><strong>Well handled.</strong> Acknowledging his feelings first, then using a third-conditional aside ("if he hadn't waited...") to gently name the real issue without pressuring him, gives Marco room to reach his own decision &mdash; which is exactly what happens.</div>
+          <button class="branch-restart" onclick="document.querySelectorAll('#branchG8W3 .branch-node').forEach(n=>n.classList.toggle('active', n.dataset.node==='start'))">Try the other choice</button>
+        </div>
+        <div class="branch-node" data-node="weak">
+          <p class="branch-text">Marco goes quiet, then says, &ldquo;Yeah, I know,&rdquo; in a flat voice. He doesn't bring it up again for weeks.</p>
+          <div class="branch-outcome"><strong>Missed opportunity.</strong> Telling someone what they "have to" do about a painful, complicated relationship usually shuts the conversation down rather than opening it &mdash; even when the advice is well-intentioned, it doesn't leave room for Marco's own hesitation.</div>
+          <button class="branch-restart" onclick="document.querySelectorAll('#branchG8W3 .branch-node').forEach(n=>n.classList.toggle('active', n.dataset.node==='start'))">Try the other choice</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION: Combine everything from this week -->
+  
+
+  <!-- 14 EXPLORE -->
+
+  <!-- SECTION: Listening & Watching -->
+  <div class="tab-section" id="listening">
+    <div class="tab-header"><span class="tab-badge tb-listen">LISTENING &amp; WATCHING</span><h2 class="tab-title">Regret, choices &amp; what might have been</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">Psychologists, teachers, and podcast hosts talk about regret constantly &mdash; and when they do, the Third Conditional and <em>wish</em> are everywhere. These B2-friendly sources come with specific tasks.</p>
+
+    <div class="media-card">
+      <div class="media-head"><h3>TED-Ed</h3><span class="media-platform">YouTube &middot; ed.ted.com</span></div>
+      <p><strong>Why this week:</strong> Animated explainers on decision-making, memory, and the psychology of choice &mdash; why we replay the past, and why hindsight feels so clear. Clear narration over animation keeps dense ideas at B2 reach.</p>
+      <div class="media-task"><strong>Your task:</strong> Watch one episode on decision-making or memory, once without subtitles, then with. Note 3 new words. Then record a 60-second summary using at least one Third Conditional: <em>"If the people in the study had known&hellip;"</em></div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>Thinking in English</h3><span class="media-platform">Podcast &middot; Tom Wilkinson</span></div>
+      <p><strong>Why this week:</strong> Slow-but-natural discussions of big questions &mdash; happiness, choices, how we live &mdash; made for learners at exactly B1&ndash;C1. The host thinks out loud, hedging as he goes (<em>it seems, perhaps, arguably</em>): a live demonstration of this week's hedging language.</p>
+      <div class="media-task"><strong>Your task:</strong> Pick an episode on happiness, decisions, or regret. Write down every hedging phrase you hear in ten minutes of listening. Then re-record your Opinion Card answer from the Speaking section, borrowing two of those hedges.</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>All Ears English</h3><span class="media-platform">Podcast &middot; allearsenglish.com</span></div>
+      <p><strong>Why this week:</strong> Natural conversation between two hosts about real life &mdash; including episodes on apologising, reconnecting with people, and difficult conversations. Exactly the language Elias needed for his letter, at conversational speed.</p>
+      <div class="media-task"><strong>Your task:</strong> Find an episode about apologising or difficult conversations. Note one expression for making amends that you'd like to keep. Shadow the hosts for 30 seconds, copying their intonation &mdash; apology language lives or dies on tone.</div>
+    </div>
+  </div>
+
+  <!-- SECTION: Go further -->
+  <div class="tab-section" id="explore">
+    <div class="tab-header"><span class="tab-badge explore">EXPLORE ON YOUR OWN</span><h2 class="tab-title">Go further</h2></div>
+    <hr class="tab-rule">
+    <div class="explore-card">
+      <span class="explore-tag">Grammar extension</span>
+      <h3>Mixed conditionals — the next step</h3>
+      <p>A mixed conditional combines a 3rd conditional if-clause (past) with a 2nd conditional result (present): <em>"If I had taken that job, I would be living in Berlin now."</em></p>
+      <ul>
+        <li>Write two mixed conditionals about your own life — one expressing regret about a past choice affecting your present, one expressing relief.</li>
+        <li>Save both sentences in your notes — mixed conditionals are a powerful tool for personal storytelling.</li>
+      </ul>
+    </div>
+    <div class="explore-card">
+      <span class="explore-tag">Literature connection</span>
+      <h3>Read Robert Frost's "The Road Not Taken"</h3>
+      <p>Search for the poem online — it's out of copyright and freely available. Read it for feeling, then for language.</p>
+      <ul>
+        <li>Does the poem actually use a third conditional? Why or why not?</li>
+        <li>What does the word "sigh" in the final stanza suggest about regret vs. contentment?</li>
+        <li>The poem is often misread. Search for "The Road Not Taken misinterpretation" and add what you find to your notes.</li>
+      </ul>
+    </div>
+    <div class="explore-card">
+      <span class="explore-tag">Hedging in the wild</span>
+      <h3>Find hedging in a news article</h3>
+      <p>Pick any English-language news article and find all hedging language — not just the four from this week, but also: <em>alleged, reportedly, it is understood that, sources suggest, may have, is thought to…</em></p>
+      <ul>
+        <li>List 5 hedging expressions and explain why the journalist used them (legal caution? Uncertainty? Fairness?)</li>
+        <li>Which sound natural in speech and which would sound strange in casual conversation?</li>
+      </ul>
+    </div>
+    <div class="explore-card">
+      <span class="explore-tag">Autonomy task</span>
+      <h3>Write down your open question</h3>
+      <p>After doing the exercises, write one genuine question about this week's material — about the difference between wish and hope, when to use "would have" vs. "might have," or when hedging can sound evasive. Try to answer it yourself using a grammar reference, then note what you found.</p>
+    </div>
+  </div>
+
+  <!-- SECTION: Everything on one page -->
+  <div class="tab-section" id="ref">
+    <div class="tab-header"><span class="tab-badge reference">QUICK REFERENCE</span><h2 class="tab-title">Everything on one page</h2></div>
+    <hr class="tab-rule">
+    <div class="ref-table-wrap">
+      <div class="table-scroll"><table class="ref-table">
+        <tr><th>Item</th><th>Form</th><th>Use when…</th><th>From this week</th></tr>
+        <tr><td><strong>Third Conditional</strong></td><td>If + had/hadn't + PP → would/might/could + have + PP</td><td>Imaginary PAST — something that didn't happen and its imaginary result</td><td><em>"If I had called, things would have been different."</em></td></tr>
+        <tr><td><strong>Wish + past simple</strong></td><td>wish + subject + past simple</td><td>Present impossible — the situation isn't true and won't easily change</td><td><em>"I wish things were simpler."</em></td></tr>
+        <tr><td><strong>Wish + past perfect</strong></td><td>wish + subject + had/hadn't + PP</td><td>Past regret — something happened (or didn't) and the speaker wishes it were otherwise</td><td><em>"I wish I hadn't walked out."</em></td></tr>
+        <tr><td><strong>Wish + could</strong></td><td>wish + subject + could + verb</td><td>Impossible ability — the speaker is unable and wishes they could</td><td><em>"I wish I could say yes."</em></td></tr>
+        <tr><td><strong>Hope</strong></td><td>hope + subject + can/will + verb</td><td>Possible desired outcome — the speaker thinks it can actually happen</td><td><em>"I hope we can repair this."</em></td></tr>
+        <tr><td><strong>it seems (that)</strong></td><td>sentence-initial or main clause</td><td>Hedging an observation — appears true but speaker isn't certain</td><td><em>"It seems like there's never a right time."</em></td></tr>
+        <tr><td><strong>apparently</strong></td><td>adverb — sentence-initial or mid-sentence</td><td>Something seems true from evidence/hearsay; mild irony possible</td><td><em>"Apparently that's what it takes."</em></td></tr>
+        <tr><td><strong>presumably</strong></td><td>adverb — sentence-initial or mid-sentence</td><td>Most logical assumption; slightly formal</td><td><em>"Presumably neither of us was ready."</em></td></tr>
+        <tr><td><strong>it appears (that)</strong></td><td>sentence-initial; formal</td><td>Conclusion based on evidence; academic and journalistic contexts</td><td><em>"It appears we both handled this badly."</em></td></tr>
+      </table></div>
+    </div>
+    <div class="card" style="margin-top:18px;">
+      <h3>Key vocabulary review</h3>
+      <div class="chip-row">
+        <span class="chip">regret</span><span class="chip">estranged</span><span class="chip">reconcile</span>
+        <span class="chip">grieve / grief</span><span class="chip">let go of</span><span class="chip">make amends</span>
+        <span class="chip">hindsight</span><span class="chip">missed opportunity</span><span class="chip">ambivalent</span>
+        <span class="chip">resentment</span><span class="chip">closure</span><span class="chip">dwell on</span>
+        <span class="chip">come to terms with</span><span class="chip">what might have been</span>
+        <span class="chip">brood over</span><span class="chip">harbour a feeling</span>
+        <span class="chip">burn bridges</span><span class="chip">bury the hatchet</span>
+        <span class="chip">better late than never</span><span class="chip">water under the bridge</span>
+        <span class="chip">turn over a new leaf</span><span class="chip">take to heart</span>
+      </div>
+    </div>
+  
+    <div class="wrapup">
+    <h3>Before moving on, make sure you can…</h3>
+    <ul>
+      <li>Build a Third Conditional sentence expressing regret and one expressing relief — and explain the emotional difference</li>
+      <li>Identify the error in "If she would have known, she would have come" and correct it</li>
+      <li>Use wish + past simple (present), wish + past perfect (past regret), and wish + could (ability) in three separate sentences</li>
+      <li>Explain in one sentence what hedging does and why it matters at B2+</li>
+      <li>Use apparently, presumably, it seems, and it appears correctly in four different sentences</li>
+      <li>Define: estranged, ambivalent, closure, resentment, in hindsight, make amends, harbour a feeling</li>
+      <li>Have Marco's reply (Putting It Together) finished and saved</li>
+    </ul>
+  </div>
+  </div>
+
+  
+
+</div>
+
+
+<!-- SECTION: Footer - Creator & Copyright -->
+<nav class="lesson-nav" aria-label="Lessons">
+  <a class="lesson-link" rel="prev" href="G8_W2_PreClass.html"><span>&larr; Previous unit</span><strong>Grade 8 · Unit 2</strong>Before It All Went Wrong</a>
+  <a class="lesson-link lesson-home" href="../index.html"><span>&#8962; Home</span><strong>All grades</strong></a>
+  <a class="lesson-link lesson-next" rel="next" href="G8_W4_PreClass.html"><span>Next unit &rarr;</span><strong>Grade 8 · Unit 4</strong>Night Road</a>
+</nav>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p class="footer-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</p>
+    <p class="footer-line">Designed and created for English learners by Bahar Esmaeelzadeh.</p>
+    <p class="footer-links">
+      <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+      <span class="footer-dot">&middot;</span>
+      <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn</a>
+    </p>
+    <p class="footer-note">If you found this helpful, feel free to get in touch.</p>
+  </div>
+</footer>
+
+<script>
+  // Progress bar is now driven by Companion pagination (see shared script block below)
+  let pollDone = false;
+  document.querySelectorAll('.poll-opt').forEach(btn => {
+    btn.addEventListener('click', () => {
+      if (pollDone) return; pollDone = true;
+      document.querySelectorAll('.poll-opt').forEach(b => b.classList.remove('selected'));
+      btn.classList.add('selected');
+      document.getElementById('pollResult').style.display = 'block';
+      document.getElementById('pollResult').textContent = "Think through your reasoning for a moment before moving on.";
+    });
+  });
+
+  function flexMatch(val, answers) { return LessonCheck.text(val, answers); }
+
+  function checkEx1() {
+    const fields = [
+      {id:'e1a', ans:'had called'},
+      {id:'e1b', ans:"wouldn't have felt|would not have felt|might not have felt|could not have felt"},
+      {id:'e1c', ans:'might have seen|could have seen|would have seen'},
+      {id:'e1d', ans:'had reconciled'},
+      {id:'e1e', ans:"hadn't walked out|had not walked out"},
+      {id:'e1f', ans:'would have had|might have had|could have had'},
+      {id:'e1g', ans:'would have replied|might have replied|could have replied'},
+      {id:'e1h', ans:'had known'},
+    ];
+    let ok = 0;
+    fields.forEach(({id,ans}) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      if (flexMatch(el.value, ans)) { ok++; el.style.borderColor = '#2D6A4F'; }
+      else { el.style.borderColor = '#C2652A'; }
+    });
+    const fb = document.getElementById('fb-ex1');
+    fb.classList.add('show');
+    if (ok === fields.length) { fb.classList.remove('bad'); fb.classList.add('good'); fb.textContent = 'All 8 correct! Excellent.'; }
+    else { fb.classList.remove('good'); fb.classList.add('bad'); fb.textContent = ok + ' of 8 correct — check red borders.'; }
+  }
+
+  function checkEx2() {
+    const fields = [
+      {id:'e2a', ans:'if elias had written sooner, marco might have come to the funeral|if elias had written sooner marco might have come to the funeral'},
+      {id:'e2b', ans:'things would have been different if we had talked it through at the time|things would have been different if we had talked it through'},
+      {id:'e2c', ans:"if i hadn't said what i said, you wouldn't have walked out|if i hadn't said what i said you wouldn't have walked out"},
+    ];
+    let ok = 0;
+    fields.forEach(({id,ans}) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      if (flexMatch(el.value, ans)) { ok++; el.style.borderColor = '#2D6A4F'; }
+      else { el.style.borderColor = '#C2652A'; }
+    });
+    const fb = document.getElementById('fb-ex2');
+    fb.classList.add('show');
+    if (ok === 3) { fb.classList.remove('bad'); fb.classList.add('good'); fb.textContent = 'All 3 correct!'; }
+    else { fb.classList.remove('good'); fb.classList.add('bad'); fb.textContent = ok + ' of 3 correct.'; }
+  }
+
+  function checkEx3() {
+    const fields = [
+      {id:'e3a', ans:'wishes things were'},
+      {id:'e3b', ans:'hopes marco will reply|hopes marco replies|hopes that marco will reply'},
+      {id:'e3c', ans:"wish i hadn't said|wish i had not said"},
+      {id:'e3d', ans:'wishes she had been able to attend|wishes she could have attended|wished she had been able to attend'},
+      {id:'e3e', ans:'hope we can reconcile|hope we will reconcile|hope to reconcile'},
+    ];
+    let ok = 0;
+    fields.forEach(({id,ans}) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      if (flexMatch(el.value, ans)) { ok++; el.style.borderColor = '#2D6A4F'; }
+      else { el.style.borderColor = '#C2652A'; }
+    });
+    const fb = document.getElementById('fb-ex3');
+    fb.classList.add('show');
+    if (ok === 5) { fb.classList.remove('bad'); fb.classList.add('good'); fb.textContent = 'All 5 correct!'; }
+    else { fb.classList.remove('good'); fb.classList.add('bad'); fb.textContent = ok + ' of 5 correct.'; }
+  }
+
+  function checkEx4() {
+    const fields = [
+      {id:'e4a', ans:'it seems that both brothers are equally to blame|it seems both brothers are equally to blame'},
+      {id:'e4b', ans:'apparently marco was not ready to forgive|apparently, marco was not ready to forgive'},
+      {id:'e4c', ans:'presumably neither of them wanted to speak first|presumably, neither of them wanted to speak first'},
+      {id:'e4d', ans:'it appears they have both been suffering|it appears that they have both been suffering'},
+    ];
+    let ok = 0;
+    fields.forEach(({id,ans}) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      if (flexMatch(el.value, ans)) { ok++; el.style.borderColor = '#2D6A4F'; }
+      else { el.style.borderColor = '#C2652A'; }
+    });
+    const fb = document.getElementById('fb-ex4');
+    fb.classList.add('show');
+    if (ok === 4) { fb.classList.remove('bad'); fb.classList.add('good'); fb.textContent = 'All 4 correct!'; }
+    else { fb.classList.remove('good'); fb.classList.add('bad'); fb.textContent = ok + ' of 4 correct.'; }
+  }
+
+  function checkEx6() {
+    const fields = [
+      {id:'e6a', ans:'in hindsight'},{id:'e6b', ans:'ambivalent'},{id:'e6c', ans:'make amends'},
+      {id:'e6d', ans:'water under the bridge'},{id:'e6e', ans:'bury the hatchet'},{id:'e6f', ans:'reconcile'},
+    ];
+    let ok = 0;
+    fields.forEach(({id,ans}) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      if (flexMatch(el.value, ans)) { ok++; el.style.borderColor = '#2D6A4F'; }
+      else { el.style.borderColor = '#C2652A'; }
+    });
+    const fb = document.getElementById('fb-ex6');
+    fb.classList.add('show');
+    if (ok === 6) { fb.classList.remove('bad'); fb.classList.add('good'); fb.textContent = 'All 6 correct!'; }
+    else { fb.classList.remove('good'); fb.classList.add('bad'); fb.textContent = ok + ' of 6 correct.'; }
+  }
+
+  let firstSel = null, matchCount = 0;
+  document.querySelectorAll('.match-item').forEach(item => {
+    item.addEventListener('click', () => {
+      if (item.classList.contains('matched')) return;
+      if (!firstSel) { firstSel = item; item.classList.add('selected'); }
+      else if (firstSel === item) { firstSel.classList.remove('selected'); firstSel = null; }
+      else if (firstSel.dataset.pair === item.dataset.pair) {
+        [firstSel, item].forEach(el => { el.classList.remove('selected'); el.classList.add('matched'); });
+        matchCount++;
+        firstSel = null;
+        const fb = document.getElementById('fb-match');
+        fb.classList.add('show'); fb.classList.remove('bad'); fb.classList.add('good');
+        fb.textContent = matchCount === 4 ? 'All 4 matched!' : matchCount + ' of 4 — keep going!';
+      } else {
+        item.classList.add('wrong-flash');
+        setTimeout(() => { firstSel.classList.remove('selected'); item.classList.remove('wrong-flash'); firstSel = null; }, 500);
+      }
+    });
+  });
+
+  const box = document.getElementById('togetherBox');
+  const cnt = document.getElementById('togetherCount');
+  if (box && cnt) box.addEventListener('input', () => {
+    const w = box.value.trim().split(/\s+/).filter(x => x.length > 0);
+    cnt.textContent = (box.value.trim() === '' ? 0 : w.length) + ' words';
+  });
+
+/* Site frame (added): contents panel, back-to-top, table scroll hints */
+(function(){
+  var panel=document.getElementById('navPanel'),ov=document.getElementById('navOverlay'),
+      ham=document.getElementById('navHamburger'),closeB=document.getElementById('navClose'),
+      links=document.getElementById('navPanelLinks');
+  document.querySelectorAll('.toc a').forEach(function(a){
+    var n=document.createElement('a');
+    n.href=a.getAttribute('href');
+    n.textContent=a.textContent.replace(/^\s*\d+[a-z]?\.\s*/,'');
+    links.appendChild(n);
+  });
+  function openP(){panel.classList.add('open');ov.classList.add('open');ham.setAttribute('aria-expanded','true');panel.setAttribute('aria-hidden','false');}
+  function closeP(){panel.classList.remove('open');ov.classList.remove('open');ham.setAttribute('aria-expanded','false');panel.setAttribute('aria-hidden','true');}
+  ham.addEventListener('click',function(){panel.classList.contains('open')?closeP():openP();});
+  closeB.addEventListener('click',closeP);
+  ov.addEventListener('click',closeP);
+  links.addEventListener('click',function(e){if(e.target.tagName==='A')closeP();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeP();});
+  document.getElementById('navTopBtn').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  function hints(){document.querySelectorAll('.table-scroll').forEach(function(w){
+    if(w.scrollWidth>w.clientWidth+2){w.classList.add('has-overflow');}else{w.classList.remove('has-overflow');}
+  });}
+  window.addEventListener('resize',hints);window.addEventListener('load',hints);hints();
+  document.querySelectorAll('.table-scroll').forEach(function(w){
+    w.addEventListener('scroll',function(){if(w.scrollLeft>12)w.classList.remove('has-overflow');},{passive:true});
+  });
+})();
+
+
+function toggleAK(btn){var p=btn.nextElementSibling;if(p.hasAttribute('hidden')){p.removeAttribute('hidden');btn.setAttribute('aria-expanded','true');btn.textContent=btn.textContent.replace(/^Show/,'Hide');}else{p.setAttribute('hidden','');btn.setAttribute('aria-expanded','false');btn.textContent=btn.textContent.replace(/^Hide/,'Show');}}
+</script>
+<!-- ══════════════════════════════════════════════════════
+     SHARED COMPANION SYSTEM — Mascot · Sound · Pagination · TTS
+     ══════════════════════════════════════════════════════ -->
+<div id="mascotWidget">
+  <div class="mascot-bubble" id="mascotBubble">
+    <button class="mb-close" onclick="Companion.hideBubble()" aria-label="Close">&times;</button>
+    <span class="mb-name">Bahar</span>
+    <span id="mascotText"></span>
+  </div>
+  <div class="mascot-avatar-wrap">
+    <button class="mascot-mute-btn" id="mascotMuteBtn" onclick="Companion.toggleMute()" aria-label="Mute sound effects" title="Mute sound effects">&#128266;</button>
+    <button class="mascot-avatar-btn" onclick="Companion.toggleBubble()" aria-label="Open guide, Bahar">
+      <img src="data:image/jpeg;base64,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" alt="Bahar, your self-study guide">
+    </button>
+  </div>
+</div>
+
+<script>
+const Companion = (function () {
+  const STORE_KEY = 'selfstudy_grade8_unit3';
+
+  // Some viewers (chat-app in-app previews, sandboxed iframes, private-browsing
+  // modes) block localStorage entirely — accessing it can throw synchronously.
+  // Everything below must survive that: fall back to an in-memory store so the
+  // page still works fully within a single viewing session, just without
+  // remembering progress across visits.
+  const memoryStore = {};
+  const safeStorage = {
+    get(key) {
+      try { return localStorage.getItem(key); }
+      catch (e) { return Object.prototype.hasOwnProperty.call(memoryStore, key) ? memoryStore[key] : null; }
+    },
+    set(key, value) {
+      try { localStorage.setItem(key, value); }
+      catch (e) { memoryStore[key] = value; }
+    }
+  };
+
+  let muted = safeStorage.get(STORE_KEY + '_muted') === '1';
+  let audioCtx = null;
+
+  function ctx() {
+    if (!audioCtx) {
+      try { audioCtx = new (window.AudioContext || window.webkitAudioContext)(); }
+      catch (e) { return null; }
+    }
+    return audioCtx;
+  }
+  // Mobile browsers (iOS Safari, Chrome Android) require the AudioContext to be
+  // created AND resumed inside a direct user-gesture handler, or it stays 'suspended'
+  // and no sound will ever play. Unlock it on the very first tap/click anywhere.
+  function unlockAudio() {
+    const ac = ctx();
+    if (ac && ac.state === 'suspended') { ac.resume().catch(() => {}); }
+  }
+  ['touchend', 'click'].forEach(evt => {
+    document.addEventListener(evt, unlockAudio, { once: true, passive: true });
+  });
+
+  function tone(freq, start, dur, type, gainVal) {
+    if (muted) return;
+    try {
+      const ac = ctx();
+      if (!ac) return;
+      if (ac.state === 'suspended') { ac.resume().catch(() => {}); }
+      const osc = ac.createOscillator();
+      const gain = ac.createGain();
+      osc.type = type || 'sine';
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0, ac.currentTime + start);
+      gain.gain.linearRampToValueAtTime(gainVal || 0.08, ac.currentTime + start + 0.01);
+      gain.gain.exponentialRampToValueAtTime(0.0001, ac.currentTime + start + dur);
+      osc.connect(gain); gain.connect(ac.destination);
+      osc.start(ac.currentTime + start);
+      osc.stop(ac.currentTime + start + dur + 0.02);
+    } catch (e) { /* audio unavailable, fail silently */ }
+  }
+  function playCorrect() { tone(523.25, 0, 0.12, 'sine', 0.09); tone(783.99, 0.1, 0.18, 'sine', 0.09); }
+  function playIncorrect() { tone(220, 0, 0.18, 'triangle', 0.07); }
+  function playSectionComplete() { tone(392, 0, 0.1, 'sine', 0.07); tone(523.25, 0.09, 0.1, 'sine', 0.07); tone(659.25, 0.18, 0.22, 'sine', 0.08); }
+  function playUnitComplete() {
+    [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => tone(f, i * 0.13, 0.28, 'sine', 0.09));
+  }
+
+  function toggleMute() {
+    muted = !muted;
+    safeStorage.set(STORE_KEY + '_muted', muted ? '1' : '0');
+    document.getElementById('mascotMuteBtn').textContent = muted ? '\u{1F507}' : '\u{1F50A}';
+    document.getElementById('mascotMuteBtn').title = muted ? 'Unmute sound effects' : 'Mute sound effects';
+  }
+
+  function say(text) {
+    const bubble = document.getElementById('mascotBubble');
+    document.getElementById('mascotText').textContent = text;
+    bubble.classList.add('show');
+    clearTimeout(say._t);
+    say._t = setTimeout(() => bubble.classList.remove('show'), 7000);
+  }
+  function hideBubble() { document.getElementById('mascotBubble').classList.remove('show'); }
+  function toggleBubble() {
+    const bubble = document.getElementById('mascotBubble');
+    bubble.classList.contains('show') ? hideBubble() : bubble.classList.add('show');
+  }
+
+  const TIPS = {
+    engage: "Read the opening scene once for the gist, then again to notice the language. No need to understand every word yet.",
+    ctx1: "Read Elias's letter once for meaning and emotion first — the grammar labels will make more sense once you know the story.",
+    nd1: "Before you check the answers below — take your best guess first. Noticing patterns yourself makes them stick.",
+    s1: "Tip: read the example sentences out loud once. Third Conditional often *sounds* different before you can explain why.",
+    p1: "Take your time on these. Getting one wrong first and then fixing it teaches you more than getting it right by luck.",
+    ctx2: "Look back at Marco's journal entry and notice how wish and hope carry different emotional weight.",
+    nd2: "See if you can spot the pattern yourself first, before reading the explanation below.",
+    s2: "Common mixup: wish + past simple = present regret, wish + past perfect = past regret. Decide which one you mean first.",
+    s3: "Hedging words (apparently, presumably, it seems) soften a claim — notice how much weaker the sentence feels without them.",
+    p2: "Freer practice means there's no single right answer — focus on whether your sentence makes logical sense.",
+    vocab: "New words stick best in pairs. As you read, try pairing each word with a moment from Elias and Marco's story.",
+    vp: "Play the audio in the listening cards even if you think you know the word — hearing it helps it stick.",
+    speaking: "Recording yourself feels awkward at first — everyone thinks that. It's still the fastest way to hear your own patterns.",
+    together: "Take your time writing this — it's meant to pull together everything from this week, not rush through it.",
+    listening: "Put one of these on in the background today, even for five minutes. Repeated exposure matters more than perfect focus.",
+    explore: "These tasks are yours to shape — pick the one that interests you most rather than working through them in order.",
+    ref: "You made it through the whole unit. Take thirty seconds to skim this summary before you close the page."
+  };
+  const CELEBRATE = [
+    "Nicely done — that section's complete.",
+    "Good work. On to the next part.",
+    "That's another one finished — keep the momentum going.",
+    "Solid progress. You're moving through this steadily."
+  ];
+
+  // ---------------- Pagination ----------------
+  let pages = [], current = 0;
+  function initPagination() {
+    pages = Array.from(document.querySelectorAll('.wrap > .tab-section'));
+    if (!pages.length) return;
+    const saved = parseInt(safeStorage.get(STORE_KEY + '_page') || '0', 10);
+    current = (saved >= 0 && saved < pages.length) ? saved : 0;
+
+    const bar = document.createElement('div');
+    bar.className = 'pager-bar';
+    bar.innerHTML = '<button class="pager-btn secondary" id="pagerBack">&larr; Back</button>' +
+      '<div class="pager-status"><strong id="pagerCount"></strong><span class="pager-section-name" id="pagerName"></span></div>' +
+      '<button class="pager-btn" id="pagerNext">Next &rarr;</button>';
+    const wrap = document.querySelector('.wrap');
+    wrap.appendChild(bar);
+
+    const rail = document.createElement('div');
+    rail.className = 'step-rail';
+    rail.id = 'stepRail';
+    const tocEl = wrap.querySelector('.toc');
+    if (tocEl && tocEl.nextSibling) wrap.insertBefore(rail, tocEl.nextSibling);
+    else wrap.insertBefore(rail, pages[0]);
+    pages.forEach((p, i) => {
+      const dot = document.createElement('div');
+      dot.className = 'step-dot';
+      dot.title = sectionLabel(p);
+      dot.addEventListener('click', () => goTo(i));
+      rail.appendChild(dot);
+    });
+
+    document.getElementById('pagerBack').addEventListener('click', () => goTo(current - 1));
+    document.getElementById('pagerNext').addEventListener('click', () => goTo(current + 1));
+
+    // Intercept internal TOC / nav-panel links so they page instead of scroll-jump
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const id = a.getAttribute('href').slice(1);
+        const idx = pages.findIndex(p => p.id === id);
+        if (idx >= 0) { e.preventDefault(); goTo(idx); }
+      });
+    });
+
+    render(true);
+  }
+  function sectionLabel(section) {
+    const h = section.querySelector('.tab-title');
+    return h ? h.textContent : section.id;
+  }
+  function goTo(idx) {
+    if (idx < 0 || idx >= pages.length || idx === current && document.querySelector('.page-active')) return;
+    const advancing = idx > current;
+    stopSpeak();
+    if (advancing && idx <= pages.length - 1 && idx > 0) playSectionComplete();
+    current = idx;
+    safeStorage.set(STORE_KEY + '_page', String(current));
+    render();
+    if (current === pages.length - 1) { setTimeout(() => { playUnitComplete(); say("You've reached the end of this unit. Well done — that's the whole thing covered."); }, 250); }
+  }
+  function render(initial) {
+    pages.forEach((p, i) => p.classList.toggle('page-active', i === current));
+    const fill = document.getElementById('progressFill');
+    if (fill) fill.style.width = (((current + 1) / pages.length) * 100) + '%';
+    document.getElementById('pagerCount').textContent = 'Step ' + (current + 1) + ' of ' + pages.length;
+    document.getElementById('pagerName').textContent = sectionLabel(pages[current]);
+    document.getElementById('pagerBack').disabled = current === 0;
+    document.getElementById('pagerNext').textContent = current === pages.length - 1 ? 'Finish \u2713' : 'Next \u2192';
+    document.getElementById('pagerNext').disabled = current === pages.length - 1;
+    document.querySelectorAll('.step-dot').forEach((d, i) => {
+      d.classList.toggle('active', i === current);
+      d.classList.toggle('done', i < current);
+    });
+    if (!initial) {
+      const railEl = document.getElementById('stepRail');
+      if (railEl) window.scrollTo({ top: Math.max(0, railEl.getBoundingClientRect().top + window.scrollY - 70), behavior: 'smooth' });
+    }
+    const tip = TIPS[pages[current].id];
+    if (tip) setTimeout(() => say(tip), initial ? 600 : 300);
+    else hideBubble();
+    if (typeof markScrollableTables === 'function') setTimeout(markScrollableTables, 50);
+  }
+
+  // ---------------- Text-to-speech ----------------
+  let speakRun = 0, speakQueue = [];
+  function stopSpeak() {
+    speakRun++;
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    document.querySelectorAll('.tts-btn.speaking').forEach(b => b.classList.remove('speaking'));
+  }
+  // Reads the text in short parts, because some browsers stop a long reading after about 15 seconds.
+  function speak(text, btn) {
+    if (!('speechSynthesis' in window)) { say("Your browser doesn't support read-aloud — try Chrome or Edge."); return; }
+    const synth = window.speechSynthesis;
+    const wasSpeaking = synth.speaking || synth.pending;
+    const sameButton = btn && btn.classList.contains('speaking');
+    stopSpeak();
+    if (sameButton) return;
+    const run = speakRun, parts = [];
+    (text.match(/(?:\b(?:Dr|Mr|Mrs|Ms|St)\.|[^.!?…])+[.!?…]*["'”’)]*\s*|[.!?…]+\s*/g) || [text]).map(s => s.trim()).filter(Boolean).forEach(s => {
+      const last = parts.length - 1;
+      if (last >= 0 && (parts[last] + ' ' + s).length < 160) parts[last] += ' ' + s; else parts.push(s);
+    });
+    const voices = synth.getVoices();
+    const voice = voices.find(v => /^en[-_]GB/i.test(v.lang)) || voices.find(v => /^en/i.test(v.lang));
+    speakQueue = parts.map((part, i) => {
+      const u = new SpeechSynthesisUtterance(part);
+      u.lang = voice ? voice.lang : 'en-GB'; if (voice) u.voice = voice; u.rate = 0.95;
+      u.onend = u.onerror = () => {
+        if (run !== speakRun) return;
+        if (i + 1 < speakQueue.length) synth.speak(speakQueue[i + 1]);
+        else if (btn) btn.classList.remove('speaking');
+      };
+      return u;
+    });
+    if (btn) btn.classList.add('speaking');
+    if (wasSpeaking) setTimeout(() => { if (run === speakRun) synth.speak(speakQueue[0]); }, 80);
+    else synth.speak(speakQueue[0]);
+  }
+
+
+  function boot() {
+    try {
+      const muteBtn = document.getElementById('mascotMuteBtn');
+      if (muteBtn) muteBtn.textContent = muted ? '\u{1F507}' : '\u{1F50A}';
+    } catch (e) { console.error('Companion mute-btn init failed:', e); }
+    try {
+      initPagination();
+    } catch (e) {
+      console.error('Companion pagination init failed:', e);
+      document.querySelectorAll('.wrap > .tab-section').forEach(s => s.classList.add('page-active'));
+    }
+    try {
+      // Wire up any "choose what happens next" branching scenario games.
+      // (Buttons only carry data-next attributes in the HTML; this is what
+      // actually makes them switch nodes when clicked/tapped.)
+      document.querySelectorAll('.branch-game').forEach(game => {
+        game.querySelectorAll('.branch-choice').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const next = btn.dataset.next;
+            if (!next) return;
+            game.querySelectorAll('.branch-node').forEach(n => n.classList.toggle('active', n.dataset.node === next));
+            playCorrect();
+          });
+        });
+      });
+    } catch (e) { console.error('Companion branch-game init failed:', e); }
+    try {
+      // Universal sound feedback: watches for any exercise-checker adding a
+      // "correct" or "incorrect" style class (feedback boxes, MC options, T/F
+      // buttons) and plays the matching sound automatically. This means sound
+      // works on every exercise, including ones with their own pre-existing
+      // check functions, without needing to edit each one individually.
+      const soundClasses = {
+        good: playCorrect, 'correct-flash': playCorrect, 'correct-guess': playCorrect,
+        bad: playIncorrect, 'wrong-flash': playIncorrect, 'wrong-guess': playIncorrect
+      };
+      const observer = new MutationObserver(mutations => {
+        for (const m of mutations) {
+          if (m.type !== 'attributes' || m.attributeName !== 'class') continue;
+          const el = m.target;
+          const oldClass = m.oldValue || '';
+          for (const cls of Object.keys(soundClasses)) {
+            const hasNow = el.classList.contains(cls);
+            const hadBefore = oldClass.split(/\s+/).includes(cls);
+            if (hasNow && !hadBefore) { soundClasses[cls](); break; }
+          }
+        }
+      });
+      observer.observe(document.body, { attributes: true, attributeFilter: ['class'], attributeOldValue: true, subtree: true });
+    } catch (e) { console.error('Companion sound observer init failed:', e); }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', boot);
+  } else {
+    boot();
+  }
+
+  return { toggleMute, say, hideBubble, toggleBubble, speak, playCorrect, playIncorrect, playSectionComplete, playUnitComplete, goTo: () => goTo, celebrate: () => CELEBRATE[Math.floor(Math.random() * CELEBRATE.length)] };
+})();
+</script>
+</body>
+</html>
