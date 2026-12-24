@@ -1,0 +1,2245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,700&amp;family=Vazirmatn:wght@400;700&amp;display=swap" rel="stylesheet">
+<title>Grade 3 · Unit 4 — Planning a Trip: Was/Were &amp; Going To</title>
+<style>
+  :root {
+    --ink:#28344A; --ink-soft:#4A5775; --paper:#F7F3E8; --paper-line:#E3DCC8;
+    --chalk-green:#1F3A2E; --chalk-green-light:#2E5240;
+    --chalk-yellow:#E8B84B; --chalk-yellow-deep:#C99423;
+    --coral:#D8694F; --coral-deep:#B14B34;
+    --blue:#3D6E8C; --blue-deep:#285067;
+    --purple:#6B4C8A; --purple-light:#F2EBF7;
+    --teal:#1A6B6B; --teal-light:#E4F3F3;
+    --orange:#C0622A; --orange-light:#FCEEE5;
+    --white:#FFFFFF;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--paper);background-image:repeating-linear-gradient(transparent,transparent 35px,var(--paper-line) 35px,var(--paper-line) 36px);color:var(--ink);font-family:'Inter',Calibri,Arial,sans-serif;font-size:17px;line-height:1.65;}
+  .wrap{max-width:920px;margin:0 auto;padding:0 24px 80px;}
+
+  /* PROGRESS */
+  .progress-track{position:sticky;top:0;height:5px;background:var(--paper-line);z-index:50;}
+  .progress-fill{height:100%;width:0%;background:var(--blue);transition:width 0.1s ease;}
+
+  /* MASTHEAD */
+  .masthead{background:var(--gold-dark, #8A6D1F);color:var(--paper);margin:0 -24px 0;padding:38px 24px 30px;position:relative;overflow:hidden;}
+  .masthead::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:var(--gold,#C9A227);opacity:0.4;}
+  .masthead::before{content:"Planning the Weekend";position:absolute;right:20px;bottom:-10px;font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:72px;font-weight:bold;color:rgba(255,255,255,0.04);white-space:nowrap;pointer-events:none;}
+  .masthead-inner{max-width:872px;margin:0 auto;position:relative;z-index:1;}
+  .eyebrow{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:14px;letter-spacing:0.12em;text-transform:uppercase;color:var(--chalk-yellow);margin:0 0 10px;}
+  h1.title{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:36px;line-height:1.2;margin:0 0 14px;max-width:640px;}
+  .masthead-meta{display:flex;gap:24px;flex-wrap:wrap;font-size:14px;color:#C8D8E8;margin-top:16px;}
+  .masthead-meta span{font-weight:bold;color:var(--paper);}
+
+  /* TOC */
+  .toc{background:var(--white);border-radius:10px;margin-top:-18px;padding:20px 26px;box-shadow:0 4px 16px rgba(40,52,74,0.12);position:relative;z-index:2;}
+  .toc h2{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:16px;margin:0 0 10px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:0.06em;}
+  .toc ol{margin:0;padding-left:20px;columns:2;column-gap:30px;font-size:14px;list-style:none;}
+  .toc li{margin-bottom:6px;}
+  .toc a{color:var(--blue-deep);text-decoration:none;font-weight:bold;}
+  .toc a:hover{text-decoration:underline;}
+
+  /* TAB SECTIONS */
+  .tab-section{margin-top:46px;}
+  .tab-header{display:flex;align-items:center;gap:14px;margin-bottom:4px;flex-wrap:wrap;}
+  .tab-num{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:14px;font-weight:bold;color:var(--white);background:var(--chalk-green);border-radius:6px;padding:6px 14px;white-space:nowrap;}
+  .tab-header.study .tab-num{background:var(--blue-deep);}
+  .tab-header.vocab .tab-num{background:var(--coral-deep);}
+  .tab-header.exercise .tab-num{background:var(--chalk-yellow-deep);color:var(--ink);}
+  .tab-header.autonomy .tab-num{background:var(--purple);}
+  .tab-header.activate .tab-num{background:var(--chalk-green);}
+  .tab-header.summary-hd .tab-num{background:var(--blue);}
+  h2.tab-title{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:24px;margin:0;color:var(--ink);}
+  .tab-rule{border:none;border-top:2px solid var(--paper-line);margin:14px 0 22px;}
+
+  /* CARDS */
+  .card{background:var(--white);border-radius:10px;padding:22px 26px;margin-bottom:20px;box-shadow:0 2px 10px rgba(40,52,74,0.08);}
+  .card h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:19px;margin:0 0 10px;color:var(--blue-deep);}
+  .card p{margin:0 0 10px;}.card p:last-child{margin-bottom:0;}
+
+  /* HOOK BOX */
+  .hook-box{background:var(--blue-deep);color:var(--paper);border-radius:10px;padding:26px 28px;margin-bottom:20px;}
+  .hook-box h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;margin:0 0 12px;color:var(--chalk-yellow);font-size:19px;}
+  .hook-box p{margin:0 0 10px;color:#C8D8E8;font-size:16px;}
+
+  /* T/F */
+  .tf-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px;}
+  .tf-card{background:var(--blue-deep);border-radius:8px;padding:16px 18px;}
+  .tf-statement{margin:0 0 12px;font-size:14.5px;color:var(--paper);}
+  .tf-buttons{display:flex;gap:10px;}
+  .tf-btn{flex:1;border:2px solid var(--chalk-yellow);color:var(--chalk-yellow);background:transparent;border-radius:6px;padding:7px 0;font-size:13px;font-weight:bold;cursor:pointer;transition:all 0.15s ease;font-family:'Inter',Calibri,sans-serif;}
+  .tf-btn:hover{background:var(--chalk-yellow);color:var(--blue-deep);}
+  .tf-btn.correct-guess{background:#2E5240;border-color:#2E5240;color:var(--white);}
+  .tf-btn.wrong-guess{background:var(--coral-deep);border-color:var(--coral-deep);color:var(--white);}
+  .tf-card.answered .tf-btn{cursor:default;pointer-events:none;}
+  .tf-reveal{display:none;margin:10px 0 0;font-size:13px;color:#C8D8E8;font-style:italic;border-left:3px solid var(--chalk-yellow);padding-left:10px;}
+  .tf-card.answered .tf-reveal{display:block;}
+
+  /* REALIA */
+  .realia{background:var(--white);border-radius:10px;padding:0;margin-bottom:20px;box-shadow:0 4px 16px rgba(40,52,74,0.12);overflow:hidden;border:1px solid var(--paper-line);}
+  .realia-header{background:var(--blue-deep);color:var(--white);padding:14px 26px;display:flex;align-items:center;gap:12px;}
+  .realia-header.green-hd{background:var(--chalk-green);}
+  .realia-header.coral-hd{background:var(--coral-deep);}
+  .realia-header.teal-hd{background:var(--teal);}
+  .realia-header.orange-hd{background:var(--orange);}
+  .realia-header .doctype{font-size:11px;font-weight:bold;letter-spacing:0.08em;text-transform:uppercase;background:rgba(255,255,255,0.2);border-radius:4px;padding:3px 9px;}
+  .realia-header .docname{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:17px;}
+  .realia-body{padding:22px 28px;font-size:15.5px;line-height:1.75;}
+  .realia-body p{margin:0 0 12px;}.realia-body p:last-child{margin-bottom:0;}
+
+  /* CHAT */
+  .chat-thread{padding:0;}
+  .chat-msg{padding:12px 24px;display:flex;gap:12px;border-bottom:1px solid var(--paper-line);align-items:flex-start;}
+  .chat-msg:last-child{border-bottom:none;}
+  .chat-avatar{width:36px;height:36px;border-radius:50%;background:var(--chalk-yellow);color:var(--ink);display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:13px;flex-shrink:0;margin-top:2px;}
+  .chat-msg.b .chat-avatar{background:var(--blue-deep);color:var(--white);}
+  .chat-msg.c .chat-avatar{background:var(--coral-deep);color:var(--white);}
+  .chat-msg.d .chat-avatar{background:var(--purple);color:var(--white);}
+  .chat-msg.e .chat-avatar{background:var(--teal);color:var(--white);}
+  .chat-name{font-weight:bold;font-size:13.5px;color:var(--ink);}
+  .chat-time{font-size:11px;color:var(--ink-soft);margin-left:6px;}
+  .chat-text{margin-top:3px;font-size:15.5px;line-height:1.6;}
+  .hl1{background:#DDEEF7;color:var(--blue-deep);padding:1px 5px;border-radius:3px;font-weight:bold;}
+  .hl2{background:#FBEDE9;color:var(--coral-deep);padding:1px 5px;border-radius:3px;font-weight:bold;}
+  .hl3{background:#FDF4E0;color:var(--chalk-yellow-deep);padding:1px 5px;border-radius:3px;font-weight:bold;}
+  .hl4{background:#F2EBF7;color:var(--purple);padding:1px 5px;border-radius:3px;font-weight:bold;}
+
+  /* NOTICE */
+  .notice-box{background:#FFF8E8;border:2px dashed var(--chalk-yellow-deep);border-radius:10px;padding:20px 26px;margin-bottom:20px;}
+  .notice-box h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:18px;margin:0 0 12px;color:var(--chalk-yellow-deep);}
+  .notice-q{margin-bottom:14px;padding-left:30px;position:relative;}
+  .notice-q::before{content:"?";position:absolute;left:0;top:-2px;width:20px;height:20px;border-radius:50%;background:var(--chalk-yellow-deep);color:var(--white);font-size:13px;font-weight:bold;text-align:center;line-height:20px;}
+  .notice-reveal{margin-top:6px;font-size:14px;color:var(--ink-soft);font-style:italic;border-left:3px solid var(--chalk-yellow-deep);padding-left:10px;display:none;}
+  .notice-reveal.show{display:block;}
+  .reveal-btn{background:none;border:1px solid var(--chalk-yellow-deep);color:var(--chalk-yellow-deep);border-radius:5px;padding:3px 10px;font-size:12px;cursor:pointer;margin-top:4px;font-family:'Inter',Calibri,sans-serif;}
+  .reveal-btn:hover{background:var(--chalk-yellow-deep);color:var(--white);}
+
+  /* GRAMMAR BOX */
+  .grammar-box{background:var(--white);border-radius:10px;padding:24px 28px;margin-bottom:22px;box-shadow:0 2px 10px rgba(40,52,74,0.08);}
+  .grammar-box h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:21px;margin:0 0 6px;color:var(--blue-deep);}
+  .grammar-sub{font-size:14px;color:var(--ink-soft);margin:0 0 18px;font-style:italic;}
+
+  /* FORMULA BOX */
+  .formula-box{background:var(--blue-deep);color:var(--paper);border-radius:8px;padding:18px 22px;margin:16px 0;font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:16px;}
+  .formula-box .f-label{font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--chalk-yellow);margin-bottom:8px;font-family:'Inter',Calibri,sans-serif;font-weight:bold;}
+  .formula-box .f-line{margin-bottom:6px;}
+  .formula-box .f-slot{color:var(--chalk-yellow);font-weight:bold;}
+  .formula-box .f-ex{font-size:14px;color:#C8D8E8;font-style:italic;margin-top:10px;font-family:'Inter',Calibri,sans-serif;}
+
+  /* EXAMPLE ROWS */
+  .example-row{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:start;margin-bottom:10px;padding:10px 14px;background:var(--paper);border-radius:8px;}
+  .example-row .mark{font-weight:bold;color:var(--blue-deep);font-size:17px;}
+  .example-row .txt strong{color:var(--chalk-green);}
+  .example-row .gloss{display:block;font-size:13px;color:var(--ink-soft);margin-top:3px;}
+
+  /* RULE PILLS */
+  .rule-pill{display:inline-block;background:var(--chalk-yellow);color:var(--ink);font-weight:bold;font-size:13px;border-radius:6px;padding:4px 10px;margin:3px 5px 3px 0;}
+  .rule-pill.blue{background:var(--blue-deep);color:var(--white);}
+  .rule-pill.coral{background:var(--coral-deep);color:var(--white);}
+  .rule-pill.green{background:var(--chalk-green);color:var(--paper);}
+  .rule-pill.teal{background:var(--teal);color:var(--white);}
+  .rule-pill.purple{background:var(--purple);color:var(--white);}
+  .rule-pill.orange{background:var(--orange);color:var(--white);}
+
+  /* TABLES */
+  table.conj-table{width:100%;border-collapse:collapse;margin:14px 0 6px;font-size:15px;}
+  table.conj-table th{background:var(--blue-deep);color:var(--paper);padding:9px 12px;text-align:left;font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:14px;}
+  table.conj-table td{padding:9px 12px;border-bottom:1px solid var(--paper-line);}
+  table.conj-table tr:nth-child(even) td{background:var(--paper);}
+  .ref-table-wrap{overflow-x:auto;margin:14px 0;}
+  table.ref-table{width:100%;border-collapse:collapse;font-size:14.5px;}
+  table.ref-table th{background:var(--ink);color:var(--paper);padding:10px 14px;text-align:left;font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:13.5px;}
+  table.ref-table td{padding:10px 14px;border-bottom:1px solid var(--paper-line);vertical-align:top;background:var(--white);}
+  table.ref-table tr:nth-child(even) td{background:var(--paper);}
+  table.ref-table .ok{color:var(--chalk-green);font-weight:bold;}
+  table.ref-table .bad{color:var(--coral-deep);font-weight:bold;}
+
+  /* CALLOUT */
+  .callout{border-radius:8px;padding:14px 18px;margin:14px 0;font-size:15px;border-left:4px solid;}
+  .callout.yellow{background:#FDF4E0;border-color:var(--chalk-yellow-deep);}
+  .callout.blue{background:#DDEEF7;border-color:var(--blue-deep);}
+  .callout.coral{background:#FBEDE9;border-color:var(--coral-deep);}
+  .callout.green{background:#E3F0E5;border-color:var(--chalk-green);}
+  .callout.teal{background:var(--teal-light);border-color:var(--teal);}
+  .callout.purple{background:var(--purple-light);border-color:var(--purple);}
+  .callout.orange{background:var(--orange-light);border-color:var(--orange);}
+  .callout strong{display:block;margin-bottom:4px;font-size:14px;}
+
+  /* VOCAB */
+  .vocab-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:14px 0;}
+  .vocab-card{background:var(--paper);border-radius:8px;padding:14px 16px;border:1px solid var(--paper-line);}
+  .vocab-card .word{font-weight:bold;color:var(--blue-deep);font-size:16px;}
+  .vocab-card .pron{font-family:"Courier New",monospace;font-size:12px;background:var(--ink);color:var(--paper);border-radius:3px;padding:1px 7px;margin-left:6px;}
+  .vocab-card .pos{font-size:11px;color:var(--ink-soft);text-transform:uppercase;margin-left:6px;}
+  .vocab-card .def{font-size:14px;margin-top:5px;color:var(--ink);}
+  .vocab-card .ex{font-size:13px;color:var(--ink-soft);margin-top:5px;font-style:italic;border-left:2px solid var(--chalk-yellow-deep);padding-left:8px;}
+  .vocab-card .collocations{font-size:12px;color:var(--blue-deep);margin-top:5px;}
+
+  /* DISCOURSE MARKER CARDS */
+  .dm-card{background:var(--white);border-radius:10px;padding:18px 22px;margin-bottom:16px;border-left:5px solid var(--blue);box-shadow:0 2px 10px rgba(40,52,74,0.08);}
+  .dm-card h4{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:18px;margin:0 0 4px;color:var(--blue-deep);}
+  .dm-card .dm-func{font-size:13px;color:var(--ink-soft);margin-bottom:10px;font-style:italic;}
+  .dm-example{background:var(--paper);border-radius:6px;padding:8px 14px;margin:6px 0;font-size:14px;font-style:italic;color:var(--ink);}
+  .dm-warning{font-size:13px;color:var(--coral-deep);margin-top:8px;padding:8px 12px;background:#FBEDE9;border-radius:5px;}
+
+  /* EXERCISES */
+  .exercise{background:var(--white);border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(40,52,74,0.08);}
+  .exercise-label{display:inline-block;font-size:12px;font-weight:bold;letter-spacing:0.06em;text-transform:uppercase;color:var(--white);background:var(--blue-deep);border-radius:5px;padding:3px 10px;margin-bottom:10px;}
+  .exercise h4{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:17px;margin:0 0 6px;color:var(--ink);}
+  .exercise .instr{font-size:14px;color:var(--ink-soft);margin-bottom:14px;font-style:italic;}
+  .q-row{display:flex;align-items:baseline;gap:10px;margin-bottom:12px;flex-wrap:wrap;}
+  .q-num{font-weight:bold;color:var(--blue-deep);min-width:22px;}
+  .q-text{flex:1;min-width:220px;}
+  .blank-input{border:none;border-bottom:2px solid var(--chalk-yellow-deep);background:var(--paper);font-family:'Inter',Calibri,sans-serif;font-size:15px;padding:4px 8px;width:180px;color:var(--ink);}
+  .blank-input:focus{outline:none;border-color:var(--blue-deep);}
+  .check-btn{background:var(--chalk-yellow);color:var(--ink);border:none;border-radius:6px;padding:9px 20px;font-weight:bold;font-size:14px;cursor:pointer;margin-top:8px;font-family:'Inter',Calibri,sans-serif;}
+  .check-btn:hover{background:var(--chalk-yellow-deep);}
+  .feedback{margin-top:12px;font-size:14px;border-radius:6px;padding:10px 14px;display:none;}
+  .feedback.show{display:block;}
+  .feedback.good{background:#E3F0E5;color:var(--chalk-green);}
+  .feedback.bad{background:#F8E4DE;color:var(--coral-deep);}
+  .mc-opt{display:block;background:var(--paper);border:2px solid var(--paper-line);border-radius:8px;padding:10px 14px;margin-bottom:8px;cursor:pointer;font-size:15px;transition:border-color 0.15s ease;width:100%;text-align:left;font-family:'Inter',Calibri,sans-serif;}
+  .mc-opt:hover{border-color:var(--blue-deep);}
+  .mc-opt.correct-flash{border-color:var(--chalk-green);background:#E3F0E5;}
+  .mc-opt.wrong-flash{border-color:var(--coral-deep);background:#F8E4DE;}
+  .match-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0;}
+  .match-item{background:var(--paper);border-radius:8px;padding:10px 14px;font-size:14.5px;cursor:pointer;border:2px solid transparent;transition:all 0.15s ease;user-select:none;}
+  .match-item:hover{border-color:var(--chalk-yellow-deep);}
+  .match-item.selected{border-color:var(--blue-deep);background:#DDEEF7;}
+  .match-item.matched{border-color:var(--chalk-green);background:#E3F0E5;pointer-events:none;}
+  .match-item.wrong-flash{border-color:var(--coral-deep);background:#F8E4DE;}
+
+  /* ACTIVATE */
+  .activate-box{background:var(--chalk-yellow);border-radius:10px;padding:26px 28px;margin-bottom:20px;}
+  .activate-box h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;margin:0 0 12px;color:var(--ink);font-size:19px;}
+  .activate-box p{color:var(--ink);margin:0 0 10px;}
+  textarea.response-box{width:100%;min-height:110px;border-radius:8px;border:2px solid var(--chalk-yellow-deep);padding:12px 14px;font-family:'Inter',Calibri,sans-serif;font-size:15px;resize:vertical;background:var(--white);color:var(--ink);}
+  textarea.response-box:focus{outline:none;border-color:var(--blue-deep);}
+  .word-count{font-size:12px;color:var(--ink-soft);margin-top:6px;text-align:right;}
+
+  /* RESEARCH */
+  .research-card{background:var(--purple-light);border-radius:10px;padding:22px 26px;margin-bottom:18px;border:1px solid #DCC8EA;}
+  .research-card h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:18px;margin:0 0 10px;color:var(--purple);}
+  .research-card p{margin:0 0 8px;font-size:15px;}
+  .research-card ul{margin:8px 0;padding-left:22px;}
+  .research-card li{margin-bottom:6px;font-size:15px;}
+  .research-tag{display:inline-block;font-size:11px;font-weight:bold;letter-spacing:0.05em;text-transform:uppercase;background:var(--purple);color:var(--white);border-radius:4px;padding:3px 9px;margin-bottom:10px;}
+
+  /* WRAPUP */
+  .wrapup{background:var(--ink);color:var(--paper);border-radius:10px;padding:24px 28px;margin-top:40px;}
+  .wrapup h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;color:var(--chalk-yellow);margin:0 0 10px;font-size:18px;}
+  .wrapup ul{margin:0;padding-left:20px;}
+  .wrapup li{margin-bottom:7px;font-size:15px;}
+
+  /* COMPARE COLS */
+  .compare-cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0;}
+  .compare-col{padding:16px 18px;border-radius:8px;}
+  .compare-col.col-a{background:#DDEEF7;border:1px solid #A8C8E0;}
+  .compare-col.col-b{background:#FBEDE9;border:1px solid #F0CABA;}
+  .compare-col.col-c{background:#FDF4E0;border:1px solid #E8D08A;}
+  .compare-col h4{margin:0 0 10px;font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:15px;}
+  .compare-col.col-a h4{color:var(--blue-deep);}
+  .compare-col.col-b h4{color:var(--coral-deep);}
+  .compare-col.col-c h4{color:var(--chalk-yellow-deep);}
+  .compare-col ul{margin:0;padding-left:18px;font-size:14.5px;}
+  .compare-col li{margin-bottom:7px;line-height:1.5;}
+
+  /* ERROR CLINIC */
+  .error-row{display:grid;grid-template-columns:24px 1fr;gap:10px;padding:10px 14px;margin-bottom:8px;background:var(--paper);border-radius:8px;border-left:3px solid;}
+  .error-row.wrong{border-color:var(--coral-deep);}
+  .error-row.right{border-color:var(--chalk-green);}
+  .error-icon{font-weight:bold;font-size:16px;}
+  .error-row.wrong .error-icon{color:var(--coral-deep);}
+  .error-row.right .error-icon{color:var(--chalk-green);}
+  .error-explain{font-size:13px;color:var(--ink-soft);margin-top:3px;font-style:italic;display:none;}
+  .error-explain.show{display:block;}
+
+  /* SUMMARY */
+  .summary-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:18px 0;}
+  .sum-card{background:var(--white);border-radius:10px;padding:18px 16px;box-shadow:0 2px 10px rgba(40,52,74,0.08);text-align:center;}
+  .sum-card .sum-icon{font-size:32px;margin-bottom:8px;}
+  .sum-card h4{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:15px;margin:0 0 6px;color:var(--blue-deep);}
+  .sum-card p{font-size:13px;color:var(--ink-soft);margin:0;line-height:1.5;}
+
+  /* SELF CHECK */
+  .self-check{background:#DDEEF7;border-radius:10px;padding:20px 24px;margin:20px 0;}
+  .self-check h3{font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;color:var(--blue-deep);margin:0 0 12px;}
+  .check-item{display:flex;align-items:flex-start;gap:10px;margin-bottom:10px;font-size:15px;}
+  .check-item input[type=checkbox]{width:18px;height:18px;margin-top:2px;flex-shrink:0;accent-color:var(--blue-deep);}
+
+  /* SVG WRAP */
+  .svg-wrap{margin:18px 0;text-align:center;}
+  .svg-wrap svg{max-width:100%;border-radius:10px;}
+
+  /* HOTEL DOC */
+  .hotel-doc{background:var(--white);border:2px solid var(--blue);border-radius:10px;padding:0;margin-bottom:20px;overflow:hidden;}
+  .hotel-doc-header{background:var(--blue-deep);color:var(--white);padding:14px 24px;font-family:'Playfair Display',"Bookman Old Style",Georgia,serif;font-size:16px;}
+  .hotel-doc-body{padding:20px 24px;font-size:15px;line-height:1.75;}
+  .hotel-row{display:flex;gap:16px;margin-bottom:8px;flex-wrap:wrap;}
+  .hotel-label{font-size:11px;font-weight:bold;text-transform:uppercase;letter-spacing:0.05em;color:var(--ink-soft);margin-bottom:2px;}
+  .hotel-val{font-size:15px;color:var(--ink);font-weight:bold;}
+
+  @media(max-width:600px){
+    h1.title{font-size:26px;}
+    .card,.grammar-box,.exercise,.hook-box,.activate-box,.research-card{padding:16px 18px;}
+    .vocab-grid,.match-grid,.compare-cols,.tf-grid,.summary-grid{grid-template-columns:1fr;}
+    .toc ol{columns:1;}
+  }
+
+/* ============================================================
+   SITE FRAME (added): fixed top nav + progress bar, slide-out
+   contents panel with creator branding, sticky section headers,
+   responsive & overflow fixes, footer, speaking/listening cards
+   ============================================================ */
+:root{--navh:52px;}
+html{scroll-behavior:smooth;}
+body{overflow-x:hidden;padding-top:calc(var(--navh) + 4px);}
+[id]{scroll-margin-top:calc(var(--navh) + 20px);}
+img,svg,table{max-width:100%;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{overflow-wrap:break-word;word-break:break-word;}
+.masthead{margin-left:0;margin-right:0;}
+.debate-band{margin-left:0;margin-right:0;}
+
+/* Progress bar: fixed, always visible below the nav */
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;z-index:120;}
+
+/* Top navigation bar */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--blue-deep);color:#FFFFFF;display:flex;align-items:center;gap:10px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);}
+.nav-btn{min-width:44px;min-height:44px;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;transition:background .15s;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.75;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+/* Slide-out contents panel */
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:135;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:var(--navh);left:0;right:0;bottom:auto;width:auto;background:#FFFFFF;z-index:140;max-height:0;overflow:hidden;transition:max-height .3s ease;display:flex;flex-direction:column;box-shadow:0 10px 28px rgba(0,0,0,.22);}
+.nav-panel.open{max-height:86vh;overflow-y:auto;-webkit-overflow-scrolling:touch;}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--paper-line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{flex:1;overflow-y:auto;padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--paper);color:var(--orange);}
+/* Branding zone: visually separated from navigation */
+.nav-panel-brand{border-top:2px solid var(--paper-line);background:var(--paper);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--orange);text-decoration:none;font-weight:600;}
+.nav-panel-brand a:hover{text-decoration:underline;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--ink-soft);}
+
+/* Sticky section headers: current section title stays visible */
+.tab-header{position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--paper);padding:10px 0 8px;}
+
+/* Scrollable table wrapper with mobile hint */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;}
+.table-scroll table{max-width:none;}
+.table-scroll.has-overflow{background:linear-gradient(to left,rgba(0,0,0,.12),rgba(0,0,0,0) 26px) right center / 26px 100% no-repeat;}
+.table-scroll.has-overflow::before{content:'scroll \2192';display:block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--ink-soft);text-align:right;padding:0 6px 4px;}
+
+/* Speaking & Listening sections */
+.tb-speak{background:var(--blue-deep);color:#FFFFFF;}
+.tb-listen{background:var(--orange);color:#FFFFFF;}
+.section-intro{font-family:'Inter',Arial,sans-serif;font-size:14.5px;color:var(--ink-soft);margin:0 0 18px;line-height:1.65;}
+.speak-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--blue-deep);}
+.speak-type{display:inline-block;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-deep);margin-bottom:8px;}
+.speak-card h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0 0 10px;color:var(--ink);}
+.speak-card p{margin:0 0 10px;}
+.speak-card ul{margin:0 0 10px 20px;padding:0;}
+.speak-card li{margin-bottom:6px;}
+.speak-how{background:var(--paper);border-radius:8px;padding:12px 16px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:12px;}
+.media-card{background:#FFFFFF;border-radius:10px;padding:22px 26px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.07);border-left:4px solid var(--orange);}
+.media-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px;}
+.media-head h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:18px;margin:0;color:var(--ink);}
+.media-platform{font-family:'Inter',Arial,sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--orange);}
+.media-card p{margin:0 0 10px;}
+.media-task{border-left:3px solid var(--orange);background:var(--paper);padding:10px 14px;font-family:'Inter',Arial,sans-serif;font-size:13.5px;line-height:1.65;margin-top:10px;border-radius:0 8px 8px 0;}
+.tip-box{border:2px dashed var(--blue-deep);border-radius:10px;padding:18px 22px;background:#FFFFFF;margin-top:6px;}
+.tip-box h3{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;margin:0 0 10px;color:var(--blue-deep);}
+.tip-box ul{margin:0 0 0 20px;padding:0;}
+.tip-box li{margin-bottom:6px;font-size:14.5px;}
+
+/* Footer */
+.site-footer{background:var(--blue-deep);color:#FFFFFF;margin-top:56px;padding:34px 24px 40px;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;opacity:.88;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-links a:hover{border-bottom-color:#FFFFFF;}
+.footer-dot{opacity:.5;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.72;margin:0;}
+
+/* Mobile refinements (375px-safe) */
+@media(max-width:600px){
+  .wrap{padding-left:18px;padding-right:18px;}
+  .masthead{padding:34px 20px 28px;}
+  .grammar-box,.card{padding:20px 18px;}
+  .oped-body{padding:20px 18px;}
+  .speak-card,.media-card{padding:18px 16px;}
+  .check-btn,.reveal-btn,.rev-btn,.poll-opt{min-height:44px;}
+  .vs-table{grid-template-columns:1fr;}
+  .vs-divider{display:none;}
+  table.rule-table{font-size:13.5px;}
+  .nav-top{font-size:12px;}
+  .site-footer{padding:28px 18px 34px;}
+}
+
+.answer-reveal { display: inline-block; margin-left: 8px; font-size: 12.5px; font-style: italic; color: var(--coral-deep, #B14B34); }
+
+
+/* ══════════════════════════════════════════════════════
+   SHARED COMPANION SYSTEM — Mascot, Sound, Pagination, TTS
+   Built once, applied identically across all self-study units.
+   ══════════════════════════════════════════════════════ */
+
+/* ---- Pagination ---- */
+.tab-section { display: none; }
+.tab-section.page-active { display: block; animation: pageIn .45s cubic-bezier(.22,.9,.32,1); }
+@keyframes pageIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+.pager-btn, .step-dot { transition: background .2s ease, transform .15s ease, opacity .2s ease; }
+.pager-btn:active { transform: scale(.96); }
+
+.pager-bar {
+  position: sticky; bottom: 0; left: 0; right: 0; z-index: 400;
+  background: var(--white, #FFFFFF); border-top: 1px solid var(--paper-line, #E2DCCF);
+  box-shadow: 0 -4px 18px rgba(15,28,51,0.10);
+  margin: 40px -24px 0; padding: 12px 24px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.pager-btn {
+  background: var(--navy, #0F1C33); color: var(--paper, #F5F2EC); border: none; border-radius: 8px;
+  padding: 10px 18px; font-weight: bold; font-size: 14px; cursor: pointer;
+  font-family: 'Inter', Calibri, sans-serif; white-space: nowrap;
+}
+.pager-btn.secondary { background: var(--paper, #F5F2EC); color: var(--ink, #1A1F2E); border: 1px solid var(--paper-line, #E2DCCF); }
+.pager-btn:disabled { opacity: 0.35; cursor: default; }
+.pager-btn:not(:disabled):hover { background: var(--gold-deep, #A87A20); }
+.pager-btn.secondary:not(:disabled):hover { background: var(--paper-line, #E2DCCF); color: var(--ink, #1A1F2E); }
+.pager-status { text-align: center; font-size: 13px; color: var(--ink-soft, #4A5268); flex: 1; }
+.pager-status strong { color: var(--ink, #1A1F2E); }
+.pager-status .pager-section-name { display: block; font-size: 15px; font-weight: 600; color: var(--navy-mid, #1E2E4A); font-family: 'Playfair Display', Georgia, serif; margin-top: 2px; }
+
+.step-rail { display: flex; gap: 4px; overflow-x: auto; padding: 10px 24px 0; margin: 0 -24px; scrollbar-width: thin; }
+.step-dot { flex: 1 0 14px; min-width: 14px; height: 6px; border-radius: 3px; background: var(--paper-line, #E2DCCF); cursor: pointer; transition: background .15s; }
+.step-dot.done { background: var(--sage, #2E5230); }
+.step-dot.active { background: var(--gold-deep, #A87A20); }
+
+@media (max-width: 600px) {
+  .pager-bar { margin: 28px -16px 0; padding: 10px 14px; flex-wrap: wrap; }
+  .pager-status { order: 3; flex-basis: 100%; }
+  .pager-btn { flex: 1; padding: 10px 10px; font-size: 13px; }
+  .decision-grid > div { padding: 16px 14px !important; }
+}
+
+/* ---- Mascot widget ---- */
+#mascotWidget { position: fixed; right: 18px; bottom: max(18px, env(safe-area-inset-bottom) + 10px); z-index: 1600; display: flex; align-items: flex-end; gap: 10px; font-family: 'Inter', Calibri, sans-serif; touch-action: manipulation; }
+#mascotWidget.hide-mascot .mascot-avatar-btn { opacity: 0.35; }
+.mascot-bubble {
+  max-width: 260px; background: var(--white, #FFFFFF); border-radius: 14px 14px 4px 14px;
+  box-shadow: 0 8px 28px rgba(15,28,51,0.22); padding: 12px 15px; font-size: 13.5px;
+  color: var(--ink, #1A1F2E); line-height: 1.5; display: none; position: relative; margin-bottom: 4px;
+}
+.mascot-bubble.show { display: block; animation: bubbleIn .3s cubic-bezier(.22,.9,.32,1); }
+@keyframes bubbleIn { from { opacity: 0; transform: translateY(6px) scale(.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
+.mascot-bubble .mb-name { font-weight: 700; color: var(--gold-deep, #A87A20); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; display: block; margin-bottom: 4px; }
+.mascot-bubble .mb-close { position: absolute; top: 6px; right: 8px; border: none; background: none; color: var(--ink-soft, #4A5268); cursor: pointer; font-size: 13px; }
+.mascot-avatar-btn { width: 56px; height: 56px; border-radius: 50%; border: 3px solid var(--gold, #C8993A); overflow: hidden; cursor: pointer; padding: 0; background: var(--white, #FFFFFF); box-shadow: 0 6px 18px rgba(15,28,51,0.25); flex-shrink: 0; touch-action: manipulation; -webkit-tap-highlight-color: transparent; position: relative; z-index: 2; }
+.mascot-avatar-btn img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mascot-mute-btn { position: absolute; top: -8px; right: -8px; width: 26px; height: 26px; border-radius: 50%; background: var(--navy, #0F1C33); color: var(--paper, #F5F2EC); border: 2px solid var(--white, #FFFFFF); font-size: 11px; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0; touch-action: manipulation; -webkit-tap-highlight-color: transparent; z-index: 3; }
+.mascot-avatar-wrap { position: relative; }
+@media (max-width: 600px) {
+  #mascotWidget { right: 10px; bottom: calc(74px + env(safe-area-inset-bottom)); }
+  .mascot-bubble { max-width: 200px; font-size: 13px; }
+  .mascot-avatar-btn { width: 48px; height: 48px; }
+}
+
+/* ---- TTS buttons ---- */
+.tts-btn { display: inline-flex; align-items: center; gap: 5px; background: var(--teal-soft, #E4F3F3); color: var(--teal, #1A5C5C); border: 1px solid rgba(26,92,92,0.3); border-radius: 999px; padding: 4px 12px; font-size: 12.5px; font-weight: 600; cursor: pointer; font-family: 'Inter', Calibri, sans-serif; margin: 8px 0; }
+.tts-btn:hover { background: var(--teal, #1A5C5C); color: var(--white, #FFFFFF); }
+.tts-btn.speaking { background: var(--gold-deep, #A87A20); color: var(--white, #FFFFFF); border-color: var(--gold-deep, #A87A20); }
+
+
+
+/* ---- Enriched vocab card ---- */
+.vocab-card2 { background: var(--white, #FFFFFF); border-radius: 10px; padding: 16px 20px; margin-bottom: 12px; box-shadow: 0 2px 10px rgba(15,28,51,0.07); border-left: 4px solid var(--rose, #7A2A4A); }
+.vocab-card2 .vc-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 4px; }
+.vocab-card2 .vc-word { font-family: 'Playfair Display', Georgia, serif; font-size: 18px; color: var(--navy-mid, #1E2E4A); font-weight: 700; }
+.vocab-card2 .vc-pos { font-size: 11.5px; font-style: italic; color: var(--white, #FFFFFF); background: var(--rose, #7A2A4A); border-radius: 4px; padding: 1px 8px; }
+.vocab-card2 .vc-ipa { font-size: 13.5px; color: var(--ink-soft, #4A5268); font-family: 'Inter', monospace; }
+.vocab-card2 .vc-mean { font-size: 14.5px; margin: 6px 0; }
+.vocab-card2 .vc-fam { font-size: 12.5px; color: var(--teal, #1A5C5C); margin: 4px 0; }
+.vocab-card2 .vc-colloc { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.vocab-card2 .vc-colloc span { background: var(--rose-soft, #F5E8EE); color: var(--rose, #7A2A4A); border-radius: 999px; padding: 3px 10px; font-size: 12px; }
+
+/* ---- Memory match game ---- */
+.memory-wrap { margin: 16px 0; }
+.memory-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.memory-tile { aspect-ratio: 1.1; background: var(--navy, #0F1C33); color: var(--paper, #F5F2EC); border-radius: 10px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12.5px; line-height: 1.25; padding: 8px 6px; cursor: pointer; font-weight: 600; user-select: none; transition: transform .18s ease, background .18s ease; }
+.memory-tile:active { transform: scale(.94); }
+.memory-tile[data-state="hidden"] { font-size: 30px; }
+.memory-tile.flip, .memory-tile.matched { font-size: 12.5px; animation: tileFlip .3s ease; }
+@keyframes tileFlip { from { transform: rotateY(90deg); } to { transform: rotateY(0deg); } }
+.memory-tile.flip { background: var(--gold-light, #F0DCA0); color: var(--ink, #1A1F2E); }
+.memory-tile.matched { background: var(--sage-soft, #E8F0E8); color: var(--sage, #2E5230); cursor: default; }
+.memory-status { font-size: 13px; color: var(--ink-soft, #4A5268); margin-top: 8px; }
+@media (max-width: 600px) { .memory-grid { grid-template-columns: repeat(3, 1fr); } }
+
+/* ---- AVA icons ---- */
+.ava-icon { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 8px; background: var(--gold-light, #F0DCA0); color: var(--amber, #7A4A10); font-size: 15px; margin-right: 8px; vertical-align: middle; flex-shrink: 0; }
+
+/* ---- Mobile touch reliability ---- */
+.tf-btn, .mc-opt, .match-item, .memory-tile, .chip, .tts-btn, .pager-btn, .step-dot,
+.check-btn, .reveal-btn, .vp-toggle, .toc a, .nav-panel-list a {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(201,162,39,0.25);
+}
+.memory-tile { min-height: 44px; }
+
+/* ---- Wrong-answer inline correction tags (gap-fill exercises) ---- */
+.answer-reveal { display: inline-block; font-size: 12.5px; font-weight: 600; color: #9E3A5E; background: #F5E8EE; border-radius: 5px; padding: 2px 7px; margin-left: 5px; }
+
+
+
+/* ---- Branching "choose what happens next" scenario game ---- */
+.branch-game { background: var(--white, #FFFFFF); border-radius: 12px; padding: 20px 22px; box-shadow: 0 2px 12px rgba(15,28,51,0.08); margin: 18px 0; }
+.branch-node { display: none; }
+.branch-node.active { display: block; animation: pageIn .35s ease; }
+.branch-text { font-size: 15px; margin-bottom: 14px; line-height: 1.6; }
+.branch-choices { display: flex; flex-direction: column; gap: 8px; }
+.branch-choice { text-align: left; background: var(--paper, #F5F2EC); border: 2px solid var(--paper-line, #E2DCCF); border-radius: 8px; padding: 11px 14px; font-size: 14.5px; cursor: pointer; font-family: 'Inter', Calibri, sans-serif; touch-action: manipulation; }
+.branch-choice:hover, .branch-choice:active { border-color: var(--gold-deep, #A87A20); background: var(--gold-light, #F0DCA0); }
+.branch-outcome { font-size: 13.5px; color: var(--teal, #1A5C5C); margin-top: 4px; padding: 12px 14px; background: var(--teal-soft, #E4F3F3); border-radius: 8px; line-height: 1.5; }
+.branch-restart { margin-top: 14px; background: none; border: 1px solid var(--gold-deep, #A87A20); color: var(--gold-deep, #A87A20); border-radius: 6px; padding: 6px 14px; font-size: 13px; cursor: pointer; font-family: 'Inter', Calibri, sans-serif; }
+.branch-restart:hover { background: var(--gold-deep, #A87A20); color: var(--white, #FFFFFF); }
+
+/* ---- New in-page listening exercises (TTS + hidden transcript) ---- */
+.listen-ex-card { background: var(--white, #FFFFFF); border-radius: 10px; padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 2px 12px rgba(15,28,51,0.08); border-left: 4px solid var(--teal, #1A5C5C); }
+.listen-ex-meta { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--teal, #1A5C5C); font-weight: 700; margin-bottom: 4px; }
+.listen-ex-card h4 { margin: 0 0 10px; font-family: 'Playfair Display', Georgia, serif; }
+.listen-ex-task { margin: 12px 0; }
+.listen-ex-transcript-btn { background: none; border: 1px solid var(--ink-soft, #4A5268); color: var(--ink-soft, #4A5268); border-radius: 5px; padding: 5px 12px; font-size: 12px; cursor: pointer; margin-top: 10px; font-family: 'Inter', Calibri, sans-serif; touch-action: manipulation; }
+.listen-ex-transcript-btn:hover { background: var(--ink-soft, #4A5268); color: var(--white, #FFFFFF); }
+.listen-ex-transcript { display: none; margin-top: 10px; padding: 12px 16px; background: var(--paper, #F5F2EC); border-left: 3px solid var(--ink-soft, #4A5268); border-radius: 0 8px 8px 0; font-size: 13.5px; color: var(--ink-soft, #4A5268); line-height: 1.6; font-style: italic; }
+.listen-ex-transcript.open { display: block; }
+.listen-ex-card .mc-opt { margin-bottom: 6px; }
+
+/* ---- Reveal buttons (native "Reveal a hint" + listening-exercise model answers) ---- */
+.reveal-btn, .rev-btn { display: inline-block; background: none; border: 1px solid var(--gold-deep, #A87A20); color: var(--gold-deep, #A87A20); border-radius: 5px; padding: 5px 12px; font-size: 13px; cursor: pointer; margin-top: 6px; font-family: 'Inter', Arial, sans-serif; }
+.reveal-btn:hover, .rev-btn:hover { background: var(--gold-deep, #A87A20); color: var(--white, #FFFFFF); }
+
+/* ---- Show answers & explanations toggle panels ---- */
+.ak-item { display: grid; grid-template-columns: 48px 1fr 1fr; gap: 8px; padding: 8px 4px; border-bottom: 1px solid var(--paper-line, #E2DCCF); font-size: 14px; }
+.an { white-space: nowrap; }
+.ak-item:last-child { border-bottom: none; }
+.an { font-family: 'Inter', Arial, sans-serif; font-weight: bold; color: var(--red, #9E3A5E); }
+.av { font-weight: bold; color: var(--sage, #2E5230); }
+.anote { font-family: 'Inter', Arial, sans-serif; font-size: 13px; color: var(--concrete, #7F8C8D); font-style: italic; }
+.ak-inline { margin-top: 12px; }
+.ak-toggle { font-family: 'Inter', Arial, sans-serif; font-size: 13.5px; font-weight: bold; color: #946f10; background: transparent; border: 1.5px solid #946f10; border-radius: 6px; padding: 9px 16px; cursor: pointer; min-height: 40px; }
+.ak-toggle:hover { background: #946f10; color: var(--white, #FFFFFF); }
+.ak-panel { margin-top: 10px; background: var(--white, #FFFFFF); border: 1.5px solid #946f10; border-radius: 8px; padding: 12px 16px; }
+.ak-panel .ak-item { font-size: 14px; }
+@media (max-width: 600px) { .ak-item { grid-template-columns: 48px 1fr; } .ak-item .anote { grid-column: 2; } .ak-item .av { grid-column: 2; } }
+
+/* ---- Vocabulary phonetics ---- */
+.vocab-card .pron { font-family: 'Inter', Arial, sans-serif; font-size: 12.5px; color: var(--concrete, #7F8C8D); margin: 2px 0 6px; }
+.vocab-card > div > .word + .pron { margin-left: 8px; margin-top: 0; margin-bottom: 0; display: inline-block; }
+.connector-card .pron { font-family: 'Inter', Arial, sans-serif; font-size: 12.5px; color: var(--concrete, #7F8C8D); margin: 2px 0 6px; }
+
+
+  /* TIMELINE DIAGRAMS */
+  .tl-diagram{background:var(--white);border:1px solid var(--paper-line);border-radius:10px;padding:16px 18px;margin:16px 0;}
+  .tl-diagram-title{font-family:"Playfair Display",Georgia,serif;font-size:15px;color:var(--ink);margin-bottom:8px;}
+  .tl-diagram svg{width:100%;height:auto;display:block;}
+  .tl-caption{font-size:13.5px;color:var(--ink-soft);margin-top:8px;font-style:italic;}
+  /* AGREE GRID */
+  .agree-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0;}
+  .agree-card{border-radius:10px;padding:16px 18px;font-size:14.5px;line-height:1.6;}
+  .agree-card.pos{background:#EAF3EC;border:1px solid #B7D8BE;}
+  .agree-card.neg{background:#F5E9E4;border:1px solid #E0BBA8;}
+  .agree-card b{display:block;margin-bottom:8px;font-family:'Playfair Display',Georgia,serif;font-size:15px;}
+  @media (max-width:600px){.agree-grid{grid-template-columns:1fr;}}
+
+/* ============================================================
+   SHARED LESSON DESIGN: the same in all 50 lessons.
+   --accent is the colour of this grade, as on the homepage.
+   ============================================================ */
+:root{--accent:#7D6207;--accent-soft:#FBF5E0;--navh:52px;--paper:#F7F3E8;--paper-line:#E3DCC8;--ink:#28344A;--ink-soft:#4A5775;--white:#FFFFFF;}
+body{margin:0;padding-top:calc(var(--navh) + 4px);overflow-x:hidden;background-color:var(--paper);background-image:repeating-linear-gradient(transparent,transparent 35px,var(--paper-line) 35px,var(--paper-line) 36px);color:var(--ink);font-family:'Inter',Calibri,Arial,sans-serif;}
+.wrap{max-width:920px;margin:0 auto;padding:0 24px 40px;}
+.wrap p,.wrap li,.wrap td,.wrap th,.wrap h1,.wrap h2,.wrap h3{word-break:normal;overflow-wrap:break-word;}
+
+/* Top bar and menu */
+.nav-bar{position:fixed;top:0;left:0;right:0;height:var(--navh);background:var(--accent);color:#FFFFFF;display:flex;align-items:center;justify-content:flex-start;gap:6px;padding:0 12px;z-index:130;box-shadow:0 2px 12px rgba(0,0,0,.20);border:0;}
+.nav-btn{min-width:44px;min-height:44px;width:auto;height:auto;background:transparent;border:none;color:#FFFFFF;font-size:20px;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-family:'Inter',Arial,sans-serif;text-decoration:none;padding:0;}
+.nav-btn:hover{background:rgba(255,255,255,.14);}
+.nav-top,.nav-home{font-size:13px;font-weight:700;letter-spacing:.03em;white-space:nowrap;padding:0 10px;gap:5px;}
+.nav-home > span:first-child{font-size:20px;line-height:1;}
+.nav-brand{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;text-align:left;padding:0;}
+.nav-brand-week{font-family:'Inter',Arial,sans-serif;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;opacity:.85;}
+.nav-brand-title{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:125;display:block;}
+.nav-overlay.open{opacity:1;pointer-events:auto;}
+.nav-panel{position:fixed;top:var(--navh);left:0;right:0;bottom:auto;width:auto;background:#FFFFFF;z-index:140;max-height:0;overflow:hidden;visibility:hidden;transform:none;padding:0;margin:0;transition:max-height .3s ease,visibility .3s;display:flex;flex-direction:column;box-shadow:0 12px 30px rgba(0,0,0,.18);}
+.nav-panel.open{padding:0;max-height:86vh;overflow-y:auto;visibility:visible;-webkit-overflow-scrolling:touch;}
+.nav-panel-head{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;font-family:'Inter',Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--paper-line);}
+.nav-panel-head .nav-btn{color:var(--ink);font-size:16px;}
+.nav-panel-links{padding:10px 8px;}
+.nav-panel-links a{display:flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.4;}
+.nav-panel-links a:hover{background:var(--accent-soft);color:var(--accent);}
+.nav-panel-brand{border-top:2px solid var(--paper-line);background:var(--paper);padding:16px 20px 18px;}
+.nav-panel-brand .brand-name{font-family:'Playfair Display',Cambria,Georgia,serif;font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.nav-panel-brand .brand-line{font-family:'Inter',Arial,sans-serif;font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;line-height:1.55;}
+.nav-panel-brand a{display:flex;align-items:center;min-height:40px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--accent);text-decoration:none;font-weight:600;}
+.nav-panel-brand .brand-copy{margin-top:10px;font-family:'Inter',Arial,sans-serif;font-size:13px;color:var(--ink-soft);}
+.progress-track{position:fixed;top:var(--navh);left:0;right:0;height:4px;background:var(--paper-line);z-index:120;}
+.progress-fill{height:100%;width:0;background:#E8B84B;transition:width .2s ease;}
+
+/* Lesson header */
+.masthead{background:var(--accent);color:#FFFFFF;margin:0;padding:38px 24px 40px;position:relative;overflow:hidden;border:0;}
+.masthead::before{content:none;}
+.masthead::after{content:"";position:absolute;left:auto;bottom:auto;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:#FFFFFF;opacity:.10;}
+.masthead-inner{max-width:872px;margin:0 auto;padding:0;position:relative;z-index:1;}
+.masthead .eyebrow{font-family:'Playfair Display',Georgia,serif;font-size:14px;font-weight:400;letter-spacing:.12em;text-transform:uppercase;color:#FFE3A3;margin:0 0 10px;}
+.masthead h1.title{font-family:'Playfair Display',Georgia,serif;font-size:36px;font-weight:700;line-height:1.2;margin:0 0 14px;max-width:700px;color:#FFFFFF;}
+.masthead h1.title em{color:inherit;}
+.masthead-desc{font-family:'Inter',Calibri,Arial,sans-serif;font-size:16px;line-height:1.6;color:#FFFFFF;opacity:.94;margin:0 0 8px;max-width:760px;}
+.masthead-meta{display:flex;gap:8px 24px;flex-wrap:wrap;font-family:'Inter',Calibri,Arial,sans-serif;font-size:14px;color:rgba(255,255,255,.88);margin-top:16px;}
+.masthead-meta span{font-weight:700;color:#FFFFFF;}
+
+/* Contents list */
+.toc{background:#FFFFFF;border:0;border-radius:10px;margin:-18px 0 0;padding:20px 26px;box-shadow:0 4px 16px rgba(40,52,74,.12);position:relative;z-index:2;}
+.toc h2{font-family:'Playfair Display',Georgia,serif;font-size:16px;font-weight:700;margin:0 0 10px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.06em;}
+.toc ol{margin:0;padding-left:4px;columns:2;column-gap:30px;font-family:'Inter',Calibri,Arial,sans-serif;font-size:14px;list-style:none;counter-reset:none;}
+.toc li{margin-bottom:6px;break-inside:avoid;}
+.toc li::before{content:none;}
+.toc a{color:var(--accent);text-decoration:none;font-weight:700;border:0;}
+.toc a:hover{text-decoration:underline;}
+
+/* Section headings */
+.tab-section{margin-top:34px;}
+.tab-header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:4px;position:sticky;top:calc(var(--navh) + 4px);z-index:60;background:var(--paper);padding:10px 0 8px;border:0;}
+.wrap .tab-section .tab-header .tab-num,.wrap .tab-section .tab-header .tab-badge{font-family:'Playfair Display',Georgia,serif;font-size:14px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:#FFFFFF;background:var(--accent);border:0;border-radius:6px;padding:6px 14px;white-space:nowrap;}
+h2.tab-title{font-family:'Playfair Display',Georgia,serif;font-size:24px;font-weight:700;line-height:1.3;margin:0;color:var(--ink);}
+.tab-rule{border:none;border-top:2px solid var(--paper-line);margin:14px 0 22px;}
+.exercise .exercise-label,.exercise .ex-label,.exercise .ex-lbl,.exercise .ex-tag{display:inline-block;font-family:'Inter',Calibri,Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#FFFFFF;background:var(--accent);border-radius:5px;padding:3px 10px;margin-bottom:10px;}
+
+/* Buttons */
+.check-btn,.chk-btn{background:#E8B84B;color:#28344A;border:none;border-radius:6px;padding:10px 20px;font-family:'Inter',Calibri,sans-serif;font-weight:700;font-size:14px;cursor:pointer;margin-top:8px;}
+.check-btn:hover,.chk-btn:hover{background:#D9A63A;color:#28344A;}
+.pager-bar{z-index:100;}
+.pager-btn{background:var(--accent);color:#FFFFFF;}
+.pager-btn:not(:disabled):hover{background:var(--accent);opacity:.88;}
+.step-dot.active{background:#C99423;}
+.step-dot.done{background:var(--accent);}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #E8B84B;outline-offset:2px;}
+
+/* Quick explanation box */
+.quick-note{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:0 10px 10px 0;padding:16px 20px;margin:16px 0 18px;font-family:'Inter',Calibri,Arial,sans-serif;}
+.quick-note p{margin:0;font-size:15px;line-height:1.7;color:var(--ink);}
+.quick-note p.quick-note-title{font-weight:700;color:var(--accent);margin-bottom:6px;}
+
+/* Error clinic: no colour clue before the answer is opened */
+.exercise .error-row{border-color:#B9B2A0;}
+.exercise .error-row .error-icon{color:#8A8370;}
+.exercise .error-row.wrong:has(.error-explain.show){border-color:#B14B34;}
+.exercise .error-row.right:has(.error-explain.show){border-color:#1F3A2E;}
+
+/* Guide: stays above the Back and Next buttons */
+#mascotWidget{z-index:115;bottom:calc(92px + env(safe-area-inset-bottom));pointer-events:none;}
+#mascotWidget > *{pointer-events:auto;}
+
+/* Links to the other lessons */
+.lesson-nav{max-width:872px;margin:24px auto 0;padding:0 24px;display:grid;grid-template-columns:1fr auto 1fr;gap:14px;font-family:'Inter',Calibri,Arial,sans-serif;}
+.lesson-link{display:block;background:#FFFFFF;border:1px solid var(--paper-line);border-radius:10px;padding:14px 18px;color:var(--ink);text-decoration:none;font-size:13.5px;line-height:1.5;}
+.lesson-link:hover{border-color:var(--accent);}
+.lesson-link span{display:block;font-weight:700;color:var(--accent);}
+.lesson-link strong{display:block;font-size:14.5px;}
+.lesson-next{text-align:right;}
+.lesson-home{text-align:center;}
+.lesson-link.is-empty{visibility:hidden;}
+
+/* Footer */
+.site-footer{background:var(--accent);color:#FFFFFF;margin-top:40px;padding:34px 24px 40px;text-align:center;border:0;}
+.site-footer-inner{max-width:920px;margin:0 auto;text-align:center;}
+.site-footer p{color:#FFFFFF;}
+.footer-copy{font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:700;margin:0 0 6px;}
+.footer-line{font-family:'Playfair Display',Cambria,Georgia,serif;font-style:italic;font-size:14.5px;margin:0 0 12px;}
+.footer-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+.footer-links a{color:#FFFFFF;font-family:'Inter',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:8px 2px;min-height:44px;display:inline-flex;align-items:center;}
+.footer-note{font-family:'Inter',Arial,sans-serif;font-size:12.5px;opacity:.9;margin:0;}
+
+@media(max-width:600px){
+  .wrap{padding-left:18px;padding-right:18px;}
+  .masthead{padding:30px 20px 38px;}
+  .masthead h1.title{font-size:26px;}
+  .masthead-meta{flex-direction:column;}
+  .toc{padding:18px 18px;}
+  .toc ol{columns:1;}
+  .nav-home-text{display:none;}
+  .nav-bar{padding:0 6px;gap:2px;}
+  .nav-top{padding:0 6px;}
+  h2.tab-title{font-size:20px;}
+  .tab-header{gap:8px;}
+  .pager-bar{margin-left:-18px;margin-right:-18px;}
+  .step-rail{margin-left:0;margin-right:0;padding-left:0;padding-right:0;}
+  .match-grid{grid-template-columns:1fr 1fr;gap:8px;}
+  .match-item{padding:10px;font-size:13.5px;}
+  #mascotWidget{bottom:calc(124px + env(safe-area-inset-bottom));}
+  .lesson-nav{grid-template-columns:1fr;padding:0 18px;}
+  .lesson-link,.lesson-next{text-align:left;}
+  .lesson-link.is-empty{display:none;}
+}
+
+/* ---- Persian learner notes ---- */
+.farsi-note{direction:rtl;text-align:right;font-family:'Vazirmatn',Tahoma,'Segoe UI',Arial,sans-serif;font-size:14.5px;line-height:1.95;color:var(--ink);background:#F4F7FA;border-right:4px solid #3D6E8C;border-radius:8px;padding:10px 16px;margin:10px 0 16px;}
+.farsi-note .farsi-label{font-weight:700;color:#285067;margin-left:4px;}
+.farsi-note--grammar{background:#EEF6F1;border-right-color:#2F7A4F;}
+.farsi-note--grammar .farsi-label{color:#245F3D;}
+.farsi-note--hint{background:#FFF8E8;border-right-color:#C99423;}
+.farsi-note--hint .farsi-label{color:#7D5A0B;}
+</style>
+</head>
+<body>
+<script>
+/* Shared answer checking: accepts curly or straight apostrophes, full or short forms,
+   British or American spelling, and ignores capitals and end punctuation. */
+var LessonCheck = (function () {
+  var needsHelp = false;
+  function norm(s, keepCommas) {
+    s = String(s == null ? '' : s).toLowerCase()
+      .replace(/[\u2018\u2019\u02BC\u00B4`]/g, "'").replace(/[\u201C\u201D"]/g, '')
+      .replace(/\u2026/g, '...').replace(/[\u2010-\u2015-]/g, ' ');
+    s = keepCommas ? s.replace(/[.!?;:]/g, ' ').replace(/\s*,\s*/g, ' , ') : s.replace(/[.,!?;:]/g, ' ');
+    s = s.replace(/\s+/g, ' ').trim();
+    if (!/n't (?:i|you|he|she|it|we|they)$/.test(s)) {
+      s = s.replace(/\bcan't\b/g, 'can not').replace(/\bcannot\b/g, 'can not')
+        .replace(/\bwon't\b/g, 'will not').replace(/n't\b/g, ' not');
+    }
+    s = s.replace(/(^|\w)'ve\b/g, '$1 have').replace(/(^|\w)'re\b/g, '$1 are')
+      .replace(/(^|\w)'ll\b/g, '$1 will').replace(/(^|\bi)'m\b/g, '$1 am')
+      .replace(/(^|\b(?:i|you|he|she|it|we|they))'d (?=like\b|rather\b|love\b)/g, '$1 would ')
+      .replace(/(^|\b(?:he|she|it|that|there|what|who|where|when|how))'s (?=got\b|been\b)/g, '$1 has ')
+      .replace(/\b(he|she|it|that|there|what|who|where|when|how)'s\b/g, '$1 is')
+      .replace(/^'s (?=going\b)/, 'is ');
+    return s.replace(/(\w)is(e|ed|es|ing|ation)\b/g, '$1iz$2').replace(/yse(d|s)?\b/g, 'yze$1').replace(/ysing\b/g, 'yzing')
+      .replace(/colour/g, 'color').replace(/(travel|cancel)l(ed|ing|er|ers)\b/g, '$1$2')
+      .replace(/\s+/g, ' ').trim();
+  }
+  function split(answer) {
+    return answer.indexOf('|') > -1 ? answer.split('|') : answer.split(/,(?=\S)/);
+  }
+  function ok(input, answers) {
+    var strict = input.hasAttribute('data-commas'), v = norm(input.value, strict);
+    return v !== '' && answers.some(function (a) { return norm(a, strict) === v; });
+  }
+  /* Answers with several accepted wordings. A short key phrase may sit inside a longer answer. */
+  function text(value, answers) {
+    var v = norm(value), found, longKey = false;
+    if (v === '') return false;
+    found = answers.split('|').some(function (a) {
+      if (/\u2026|\.\.\./.test(a)) {
+        var at = 0;
+        return a.split(/\u2026|\.\.\./).map(function (p) { return norm(p); }).every(function (p) {
+          var i = (' ' + v + ' ').indexOf(' ' + p + ' ', at); at = i + p.length; return i > -1;
+        });
+      }
+      a = norm(a);
+      if (a.split(' ').length > 5) longKey = true;
+      return a === v || (a.indexOf(' ') > 0 && (' ' + v + ' ').indexOf(' ' + a + ' ') > -1);
+    });
+    if (!found && longKey) needsHelp = true;
+    return found;
+  }
+  function first(answer) {
+    var a = split(answer)[0].trim();
+    if (a.split(' ').length > 4) {
+      a = a.charAt(0).toUpperCase() + a.slice(1);
+      a = a.replace(/\bi\b/g, 'I').replace(/\b(harrowfield festival|friday|december)\b/gi, function (m) {
+        return m.replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+      });
+    }
+    return a;
+  }
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest) return;
+    /* Matching games: ignore clicks while a wrong pair is still showing. */
+    var item = e.target.closest('.match-item');
+    if (item && item.parentElement.querySelector('.wrong-flash, .match-item.wrong')) { e.stopPropagation(); e.preventDefault(); }
+    if (e.target.closest('.check-btn, .chk-btn')) needsHelp = false;
+  }, true);
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('.check-btn, .chk-btn');
+    if (!btn || !needsHelp) return;
+    needsHelp = false;
+    var box = btn.closest('.exercise, .ex-block') || btn.parentElement, fb = box.querySelector('.feedback.bad, .fb.bad');
+    if (fb) fb.textContent += ' Your own wording may also be right, so compare it with the answer key.';
+  });
+  /* Keyboard use for the matching games, memory tiles and step dots. */
+  function keys() {
+    document.querySelectorAll('.match-item, .memory-tile, .step-dot').forEach(function (el) {
+      el.setAttribute('role', 'button'); el.tabIndex = 0;
+    });
+  }
+  window.addEventListener('load', keys);
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('.match-item, .memory-tile, .step-dot')) { e.preventDefault(); e.target.click(); }
+  });
+  return { split: split, ok: ok, text: text, first: first, norm: norm };
+})();
+</script>
+<!-- SECTION: Top Navigation Bar -->
+<header class="nav-bar" id="navBar">
+  <button class="nav-btn nav-hamburger" id="navHamburger" aria-label="Open contents menu" aria-expanded="false">&#9776;</button>
+  <div class="nav-brand">
+    <span class="nav-brand-week">Grade 3 · Unit 4</span>
+    <span class="nav-brand-title">Planning the Weekend</span>
+  </div>
+  <a class="nav-btn nav-home" href="../index.html" aria-label="Home: all grades"><span aria-hidden="true">&#8962;</span><span class="nav-home-text">Home</span></a>
+  <button class="nav-btn nav-top" id="navTopBtn" aria-label="Back to top">&#8593; Top</button>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+<aside class="nav-panel" id="navPanel" aria-hidden="true">
+  <div class="nav-panel-head"><span>On this page</span><button class="nav-btn nav-close" id="navClose" aria-label="Close menu">&#10005;</button></div>
+  <nav class="nav-panel-links" id="navPanelLinks"></nav>
+  <!-- Creator & branding section of the menu -->
+  <div class="nav-panel-brand">
+    <div class="brand-name">Bahar Esmaeelzadeh</div>
+    <div class="brand-line">Designed and created for English learners by Bahar Esmaeelzadeh.</div>
+    <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+    <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn &mdash; Bahar Esmaeelzadeh</a>
+    <div class="brand-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</div>
+  </div>
+</aside>
+
+<div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+
+<!-- SECTION: Masthead / Header -->
+<div class="masthead">
+  <div class="masthead-inner">
+    <p class="eyebrow">Grade 3 &middot; Unit 4 &middot; A2</p>
+    <h1 class="title">Planning the weekend &mdash; was/were &amp; going to</h1>
+    <p class="masthead-desc">Tom and Maya decide where to go for the weekend. They swap stories about past trips and agree on plans for a getaway to Tom's hometown. Their chat is your classroom this week.</p>
+    <div class="masthead-meta">
+      <div>Level: <span>A2</span></div>
+      <div>Grammar: <span>Simple Past of &ldquo;Be&rdquo; &middot; Going To &middot; Me Too/Me Neither</span></div>
+      <div>Theme: <span>Weather, Travel &amp; Hometown</span></div>
+      <div>Study time: <span>90&ndash;120 min</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+<!-- SECTION: Table of Contents -->
+
+<div class="toc">
+  <h2>&#128218; On this page</h2>
+  <ol>
+    <li><a href="#engage">1. Planning the Weekend &mdash; Documents</a></li>
+    <li><a href="#notice">2. Notice the Pattern</a></li>
+    <li><a href="#study1">3. Was/Were &amp; Going To</a></li>
+    <li><a href="#agreement">4. Me Too / Me Neither</a></li>
+    <li><a href="#vocab1">5. Vocabulary &mdash; Weather, Travel &amp; Hometown</a></li>
+    <li><a href="#exercises">6. Exercises 1&ndash;6</a></li>
+    <li><a href="#activate">7. Activate &mdash; past trip &amp; future plan</a></li>
+    <li><a href="#speaking">8. Speaking practice</a></li>
+    <li><a href="#listening">9. Listening &amp; watching</a></li>
+    <li><a href="#autonomy">10. Explore further &mdash; independent learning</a></li>
+    <li><a href="#summary">11. Unit summary &amp; self-check</a></li>
+  </ol>
+</div>
+
+
+<!-- SECTION: Group chat &mdash; Marco is back -->
+<div class="tab-section" id="engage">
+  <div style="background:var(--white);border-left:4px solid var(--gold-dark, #8A6D1F);padding:14px 20px;margin-top:0;margin-bottom:20px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+    <strong style="color:var(--gold-dark, #8A6D1F);">&#8599; How to use this file.</strong>
+    Read Tom and Maya's planning chat. Just try to understand what they're talking about &mdash; past trips, or future plans? We'll look at the grammar afterwards.
+  </div>
+  <div class="tab-header">
+    <span class="tab-num">ENGAGE</span>
+    <h2 class="tab-title">Planning the Weekend &mdash; Documents</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <p style="font-size:15.5px;line-height:1.7;margin-bottom:20px;">Tom and Maya are deciding where to go this weekend. Below is their planning chat, followed by a short profile of Tom's hometown &mdash; read them in order.</p>
+
+  <div class="card" style="padding:0;overflow:hidden;">
+    <div class="chat-msg b">
+      <div class="chat-avatar">T</div>
+      <div><div style="font-size:12px;color:var(--ink-soft);margin-bottom:2px;">Tom</div>So, where should we go this weekend? I <span class="hl1">was</span> in Portugal two years ago &mdash; the weather <span class="hl1">was</span> amazing, really sunny and warm.</div>
+    </div>
+    <div class="chat-msg c">
+      <div class="chat-avatar">M</div>
+      <div><div style="font-size:12px;color:var(--ink-soft);margin-bottom:2px;">Maya</div>Nice! I've never been to Portugal. I <span class="hl1">was</span> in Scotland last spring, but honestly the weather <span class="hl1">was</span> terrible &mdash; it <span class="hl1">was</span> rainy and cold the whole week!</div>
+    </div>
+    <div class="chat-msg b">
+      <div class="chat-avatar">T</div>
+      <div><div style="font-size:12px;color:var(--ink-soft);margin-bottom:2px;">Tom</div>Ha, I hate the cold. <span class="hl3">Me too!</span> Actually, let's just stay somewhere closer. My hometown has a nice coast, about two hours away.</div>
+    </div>
+    <div class="chat-msg c">
+      <div class="chat-avatar">M</div>
+      <div><div style="font-size:12px;color:var(--ink-soft);margin-bottom:2px;">Maya</div>I don't really know your hometown at all. <span class="hl3">Me neither&hellip; wait, I mean, tell me more!</span> &#128517;</div>
+    </div>
+    <div class="chat-msg b">
+      <div class="chat-avatar">T</div>
+      <div><div style="font-size:12px;color:var(--ink-soft);margin-bottom:2px;">Tom</div>Ha! OK. So &mdash; we<span class="hl2">'re going to</span> drive down on Saturday morning. I<span class="hl2">'m going to</span> book a small guesthouse near the beach tonight.</div>
+    </div>
+    <div class="chat-msg c">
+      <div class="chat-avatar">M</div>
+      <div><div style="font-size:12px;color:var(--ink-soft);margin-bottom:2px;">Maya</div>Perfect! I<span class="hl2">'m going to</span> pack my camera &mdash; I want to take lots of photos. What<span class="hl2">'s</span> the weather forecast like for Saturday?</div>
+    </div>
+    <div class="chat-msg b">
+      <div class="chat-avatar">T</div>
+      <div><div style="font-size:12px;color:var(--ink-soft);margin-bottom:2px;">Tom</div>Sunny, apparently! Great, so we<span class="hl2">'re going to</span> have perfect beach weather.</div>
+    </div>
+  </div>
+
+  <div class="hotel-doc" style="margin-top:20px;">
+    <div class="hotel-doc-header">&#128221; Tom's Hometown: Riverside-on-Sea &mdash; From the Riverside Community Centre website</div>
+    <div class="hotel-doc-body">
+      <p>Riverside-on-Sea is a small coastal town, about two hours from the city. It <span class="hl1">was</span> originally a fishing village, and the harbour <span class="hl1">was</span> the centre of the town for over 100 years. Today, the beaches and seafood restaurants are the main attraction. Summers here are usually warm and sunny, while winters <span class="hl1">are</span> mild but rainy.</p>
+    </div>
+  </div>
+
+  <div class="callout yellow" style="margin-top:20px;">
+    <strong>&#128064; Notice</strong>
+    Tom and Maya use "was/were" to talk about trips that already happened, and "going to" to talk about plans they've already decided on for the weekend. "Me too" and "me neither" let them agree quickly without repeating the whole sentence.
+  </div>
+
+  <div style="padding:14px 0;">
+    <button class="tts-btn" onclick="Companion.speak(&quot;So, where should we go this weekend? I was in Portugal two years ago, the weather was amazing, really sunny and warm. Nice! I've never been to Portugal. I was in Scotland last spring, but honestly the weather was terrible, it was rainy and cold the whole week! Ha, I hate the cold. Me too! Actually, let's just stay somewhere closer. My hometown has a nice coast, about two hours away.&quot;, this)">&#128266; Listen to the chat</button>
+  </div>
+
+</div>
+
+
+<div class="tab-section" id="notice">
+  <div style="background:var(--white);border-left:4px solid var(--chalk-yellow-deep);padding:14px 20px;margin-top:0;margin-bottom:20px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+    <strong style="color:var(--chalk-yellow-deep);">&#8599; Now zoom in.</strong>
+    You have read the chat and the hometown profile. Look back at the highlighted words. The questions below will help you discover the grammar pattern before we name it.
+  </div>
+  <div class="tab-header">
+    <span class="tab-num">NOTICE</span>
+    <h2 class="tab-title">What did you notice?</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="notice-box">
+    <h3>&#128064; Notice &amp; discover</h3>
+
+    <div class="farsi-note farsi-note--hint" dir="rtl" lang="fa"><span class="farsi-label">نکته:</span> قبل از این‌که دکمه‌ی «Reveal» رو بزنی، اول خودت به هر سؤال فکر کن و یه حدس بزن؛ این‌جوری الگوی گرامری رو خودت کشف می‌کنی و بهتر یادت می‌مونه.</div>
+
+    <div class="notice-q">
+      <strong>1.</strong> Find every example of "was" and "were" in the chat. Are these sentences about the past, present, or future?
+      <br><button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+      <div class="notice-reveal">They are all about the past — trips and experiences that already happened, before now.</div>
+    </div>
+
+    <div class="notice-q">
+      <strong>2.</strong> Now find every example of "'re going to" and "'m going to". Are these sentences about something that already happened, or something already decided for later?
+      <br><button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+      <div class="notice-reveal">They describe plans already decided for later — the weekend trip they are about to take, not something in the past.</div>
+    </div>
+
+    <div class="notice-q">
+      <strong>3.</strong> Tom says "I hate the cold" and Maya doesn't actually say "I hate the cold too" &mdash; she just says "Me too!" What do you think "me too" means here?
+      <br><button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+      <div class="notice-reveal">"Me too" is a short way of agreeing with a positive statement, without repeating the whole sentence — it means "I hate the cold too."</div>
+    </div>
+
+    <div class="notice-q">
+      <strong>4.</strong> Maya starts to say "Me neither" but then corrects herself. Look at what Maya herself said just before ("I don't really know your hometown at all") &mdash; was this sentence positive or negative? Why might "me neither" not have been the right choice there?
+      <br><button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+      <div class="notice-reveal">Maya's own sentence was negative. "Me neither" is used to AGREE with someone else's negative sentence — it doesn't make sense to say it after your own negative sentence, which is why she corrects herself.</div>
+    </div>
+  </div>
+</div>
+
+
+<!-- SECTION: Was/Were & Going To -->
+<div class="tab-section" id="study1">
+    <div style="background:var(--white);border-left:4px solid var(--gold-dark, #8A6D1F);padding:14px 20px;margin-bottom:24px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+  <strong style="color:var(--gold-dark, #8A6D1F);">&#8599; From observation to structure.</strong>
+  You have already noticed the difference between past experiences and future plans. Now here is the full picture, with one timeline showing both.
+</div>
+  <div class="tab-header study">
+    <span class="tab-num">STUDY 1</span>
+    <h2 class="tab-title">Was/Were &amp; Going To</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="grammar-box">
+    <h3>3.1 &mdash; Simple Past of &ldquo;Be&rdquo;: Form</h3>
+    <div class="table-scroll"><table class="conj-table">
+      <tr><th>Subject</th><th>Form</th><th>Example</th></tr>
+      <tr><td>I / he / she / it</td><td><strong>was</strong></td><td>I <strong>was</strong> in Portugal two years ago.</td></tr>
+      <tr><td>you / we / they</td><td><strong>were</strong></td><td>You <strong>were</strong> right about the weather.</td></tr>
+      <tr><td>negative</td><td><strong>wasn&rsquo;t / weren&rsquo;t</strong></td><td>The weather <strong>wasn&rsquo;t</strong> great in Scotland.</td></tr>
+      <tr><td>question</td><td><strong>Was/Were</strong> + subject&hellip;?</td><td><strong>Were</strong> you in Scotland last spring?</td></tr>
+    </table></div>
+
+    <div class="farsi-note farsi-note--grammar" dir="rtl" lang="fa"><span class="farsi-label">گرامر:</span> «was» برای «I/he/she/it» و «were» برای «you/we/they» به کار می‌ره؛ برای منفی «wasn't/weren't» و برای سؤال «Was/Were» رو اول جمله میاری.</div>
+
+    <div class="tl-diagram">
+      <div class="tl-diagram-title">One timeline, two grammar points: past &ldquo;be&rdquo; and future &ldquo;going to&rdquo;</div>
+      <svg viewBox="0 0 680 170" xmlns="http://www.w3.org/2000/svg">
+        <line x1="30" y1="100" x2="650" y2="100" stroke="#9a9284" stroke-width="2"/>
+        <polygon points="650,100 638,94 638,106" fill="#9a9284"/>
+        <circle cx="340" cy="100" r="6" fill="#2b2620"/>
+        <text x="340" y="125" font-size="14" fill="#2b2620" font-family="Calibri" font-weight="bold" text-anchor="middle">NOW</text>
+        <text x="60" y="60" font-size="13" fill="#5c5346" font-family="Calibri" font-style="italic">PAST</text>
+        <text x="580" y="60" font-size="13" fill="#5c5346" font-family="Calibri" font-style="italic">FUTURE</text>
+        <rect x="100" y="70" width="140" height="16" rx="8" fill="#1d3557"/>
+        <text x="170" y="55" font-size="13.5" fill="#1d3557" font-family="Calibri" font-weight="bold" text-anchor="middle">&quot;I was in Portugal&quot;</text>
+        <line x1="380" y1="70" x2="600" y2="70" stroke="#b8483a" stroke-width="4" stroke-linecap="round"/>
+        <polygon points="600,70 588,64 588,76" fill="#b8483a"/>
+        <text x="490" y="55" font-size="13.5" fill="#b8483a" font-family="Calibri" font-weight="bold" text-anchor="middle">&quot;We're going to drive down&quot;</text>
+        <text x="490" y="140" font-size="11.5" fill="#5c5346" font-family="Calibri" font-style="italic" text-anchor="middle">a plan already decided before now</text>
+        <text x="170" y="140" font-size="11.5" fill="#5c5346" font-family="Calibri" font-style="italic" text-anchor="middle">a finished experience before now</text>
+      </svg>
+      <div class="tl-caption">&ldquo;Was/were&rdquo; points backward from now; &ldquo;going to&rdquo; points forward from a decision already made now.</div>
+    </div>
+
+    <div class="quick-note">
+      <p class="quick-note-title">&#128161; Quick explanation: was/were &amp; going to</p>
+      <p>Was and were point backwards &mdash; they describe a finished experience, something that already happened, like Tom's trip to Portugal two years ago. Going to points forwards &mdash; it describes a plan someone has already decided on, like driving down to Tom's hometown this Saturday. The trick is remembering that 'going to' always needs am, is, or are in front of it: 'I'm going to', 'she's going to', never just 'going to' on its own.</p>
+    </div>
+
+    <h3 style="margin-top:22px;">3.2 &mdash; &ldquo;Going To&rdquo; for Future Plans (Preview)</h3>
+    <p>We use <strong>am/is/are + going to + verb</strong> to talk about something we have already decided to do. You will study this fully, alongside &ldquo;will&rdquo;, in a later grade &mdash; for now, just learn to recognise and use this basic pattern.</p>
+    <div class="table-scroll"><table class="conj-table">
+      <tr><th>Form</th><th>Example</th></tr>
+      <tr><td>I'm going to + verb</td><td>I'm going to book a guesthouse tonight.</td></tr>
+      <tr><td>He/She/It's going to + verb</td><td>It's going to be sunny on Saturday.</td></tr>
+      <tr><td>We/You/They're going to + verb</td><td>We're going to drive down on Saturday.</td></tr>
+      <tr><td>negative</td><td>I'm not going to bring my laptop.</td></tr>
+      <tr><td>question</td><td>Are you going to pack a camera?</td></tr>
+    </table></div>
+
+    <div class="farsi-note farsi-note--grammar" dir="rtl" lang="fa"><span class="farsi-label">گرامر:</span> «going to» برای کارهایی که از قبل تصمیم گرفتی انجامشون بدی به کار می‌ره؛ همیشه با «am/is/are» میاد، هیچ‌وقت به‌تنهایی نه.</div>
+
+    <div class="callout yellow">
+      <strong>&#9888; Don&rsquo;t Forget the Verb &ldquo;Be&rdquo;!</strong>
+      <div class="table-scroll" style="margin-top:10px;"><table class="conj-table">
+        <tr><th>&#10007; Incorrect</th><th>&#10003; Correct</th></tr>
+        <tr><td>I going to book a guesthouse.</td><td>I<strong>'m going</strong> to book a guesthouse.</td></tr>
+        <tr><td>She going to visit her hometown.</td><td>She<strong>'s going</strong> to visit her hometown.</td></tr>
+      </table></div>
+      <p style="margin-bottom:0;margin-top:8px;">&ldquo;Going to&rdquo; is not a verb by itself &mdash; it always needs am/is/are in front of it, just like any other &ldquo;-ing&rdquo; form.</p>
+    </div>
+
+    <div class="farsi-note farsi-note--grammar" dir="rtl" lang="fa"><span class="farsi-label">گرامر:</span> این رایج‌ترین اشتباهه: خیلی‌ها فراموش می‌کنن قبل از «going to» فعل «am/is/are» بذارن؛ یادت باشه «going to» به‌تنهایی فعل نیست.</div>
+
+    <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Try it: was, were, or going to?</button>
+    <span class="notice-reveal">1. I <strong>was</strong> in Spain last year. (past)<br>2. We <strong>were</strong> at the beach yesterday. (past)<br>3. She<strong>'s going</strong> to visit her hometown next month. (future plan)<br>4. <strong>Were</strong> you in Scotland last spring? (past question)</span>
+
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> این یه تمرین کوچیکه داخل همین بخش درس؛ برای هر جمله تصمیم بگیر «was»، «were» یا شکل درست «going to» درسته، بعد دکمه رو بزن تا جواب‌ها رو ببینی.</div>
+  </div>
+</div>
+
+
+<!-- SECTION: Me Too / Me Neither -->
+<div class="tab-section" id="agreement">
+  <div class="tab-header">
+    <span class="tab-num">AGREEMENT</span>
+    <h2 class="tab-title">Me Too / Me Neither</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="grammar-box">
+    <p>In spoken English, we often agree with someone without repeating their whole sentence. The choice between &ldquo;me too&rdquo; and &ldquo;me neither&rdquo; depends on whether the original sentence was <strong>positive</strong> or <strong>negative</strong>.</p>
+    <div class="agree-grid">
+      <div class="agree-card pos"><b>Positive statement &rarr; Me too!</b>&ldquo;I love the beach.&rdquo; &ldquo;Me too!&rdquo;<br>&ldquo;I'm going to bring a camera.&rdquo; &ldquo;Me too!&rdquo;</div>
+      <div class="agree-card neg"><b>Negative statement &rarr; Me neither!</b>&ldquo;I don't like the cold.&rdquo; &ldquo;Me neither!&rdquo;<br>&ldquo;I've never been to Portugal.&rdquo; &ldquo;Me neither!&rdquo;</div>
+    </div>
+
+    <div class="farsi-note farsi-note--grammar" dir="rtl" lang="fa"><span class="farsi-label">گرامر:</span> اگه جمله‌ی طرف مقابل مثبت باشه، با «Me too» موافقت می‌کنی؛ اگه منفی باشه، با «Me neither». دقت کن این به جمله‌ی طرف مقابل مربوطه، نه جمله‌ی خودت.</div>
+
+    <p style="font-size:14px;">This is why Maya nearly made a mistake in the chat &mdash; she started to say &ldquo;me neither&rdquo; after her <em>own</em> negative sentence, catching herself because &ldquo;me neither&rdquo; is for <em>agreeing</em> with someone else's negative sentence, not repeating your own.</p>
+
+    <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Try it: me too or me neither?</button>
+    <span class="notice-reveal">1. &ldquo;I love travelling.&rdquo; &mdash; &ldquo;<strong>Me too!</strong>&rdquo; (positive)<br>2. &ldquo;I can't swim very well.&rdquo; &mdash; &ldquo;<strong>Me neither!</strong>&rdquo; (negative)<br>3. &ldquo;I'm going to pack a camera.&rdquo; &mdash; &ldquo;<strong>Me too!</strong>&rdquo; (positive)<br>4. &ldquo;I've never been skiing.&rdquo; &mdash; &ldquo;<strong>Me neither!</strong>&rdquo; (negative)</span>
+
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> این یه تمرین کوچیکه؛ برای هر جمله تصمیم بگیر جواب درست «Me too» هست یا «Me neither»، بعد دکمه رو بزن تا جواب‌ها رو ببینی.</div>
+  </div>
+</div>
+
+
+<div class="tab-section" id="vocab1">
+  <div style="background:var(--white);border-left:4px solid var(--gold-dark, #8A6D1F);padding:14px 20px;margin-top:0;margin-bottom:20px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+    <strong style="color:var(--gold-dark, #8A6D1F);">&#8599; Now the vocabulary.</strong>
+    Every word below appeared in Section 1, or connects directly to this week's weekend-trip theme. Read the example before the definition &mdash; figure out the meaning from context first.
+  </div>
+  <div class="tab-header vocab">
+    <span class="tab-num">VOCABULARY</span>
+    <h2 class="tab-title">Weather, travel &amp; hometown</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="grammar-box">
+    <h3>5.1 &mdash; Weather</h3>
+    <p style="font-size:14.5px;">&#9728;&#65039; sunny &middot; &#9729;&#65039; cloudy &middot; &#127783;&#65039; rainy &middot; &#128168; windy &middot; &#10052;&#65039; snowy &middot; &#127787;&#65039; foggy &middot; &#129397; boiling / humid &middot; &#129398; freezing &middot; &#127780;&#65039; mild</p>
+
+    <h3 style="margin-top:26px;">5.2 &mdash; Travel Vocabulary</h3>
+    <div class="vocab-grid">
+      <div class="vocab-card">
+        <div><span class="word">passport</span><span class="pron">ˈpɑːspɔːt</span><span class="pos">n</span></div>
+        <div class="def">An official document you need to travel to another country.</div>
+        <div class="ex">Don&rsquo;t forget your <strong>passport</strong> before the trip!</div>
+        <div class="collocations">Collocates: <em>check your passport, a valid passport</em></div>
+      </div>
+      <div class="vocab-card">
+        <div><span class="word">luggage</span><span class="pron">ˈlʌɡɪdʒ</span><span class="pos">n, uncountable</span></div>
+        <div class="def">Your bags and suitcases when travelling.</div>
+        <div class="ex">My <strong>luggage</strong> is heavier than I expected.</div>
+        <div class="collocations">Collocates: <em>pack your luggage, hand luggage — never &ldquo;luggages&rdquo;</em></div>
+      </div>
+      <div class="vocab-card">
+        <div><span class="word">itinerary</span><span class="pron">aɪˈtɪnərəri</span><span class="pos">n</span></div>
+        <div class="def">A planned route or schedule for a trip.</div>
+        <div class="ex">Tom made a rough <strong>itinerary</strong> for the weekend.</div>
+        <div class="collocations">Collocates: <em>plan an itinerary, follow an itinerary</em></div>
+      </div>
+      <div class="vocab-card">
+        <div><span class="word">accommodation</span><span class="pron">əˌkɒməˈdeɪʃən</span><span class="pos">n, uncountable</span></div>
+        <div class="def">Where you stay (hotel, guesthouse, hostel&hellip;).</div>
+        <div class="ex">Tom is going to book <strong>accommodation</strong> near the beach.</div>
+        <div class="collocations">Collocates: <em>book accommodation, find accommodation</em></div>
+      </div>
+      <div class="vocab-card">
+        <div><span class="word">souvenir</span><span class="pron">ˌsuːvəˈnɪər</span><span class="pos">n</span></div>
+        <div class="def">An item you buy to remember a trip.</div>
+        <div class="ex">Maya wants to bring back a <strong>souvenir</strong> for her sister.</div>
+        <div class="collocations">Collocates: <em>buy a souvenir, a souvenir shop</em></div>
+      </div>
+      <div class="vocab-card">
+        <div><span class="word">sightseeing</span><span class="pron">ˈsaɪtsiːɪŋ</span><span class="pos">n, uncountable</span></div>
+        <div class="def">Visiting famous or interesting places as a tourist.</div>
+        <div class="ex">They spent the afternoon <strong>sightseeing</strong> around the harbour.</div>
+        <div class="collocations">Collocates: <em>go sightseeing, a sightseeing tour</em></div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:22px;">5.3 &mdash; Hometown Vocabulary</h3>
+    <p style="font-size:14.5px;">population &middot; located in / near &middot; famous for &middot; landmark &middot; neighbourhood &middot; coastal town &middot; harbour</p>
+
+    <div class="vocab-more" style="margin-top:16px;">
+      <h5>5.4 More Related Vocabulary to Recognise</h5>
+      <p>journey &middot; flight &middot; delay &middot; to check in / check out &middot; a guesthouse / hostel &middot; forecast &middot; to pack &middot; a road trip &middot; a getaway &middot; scenery &middot; a local (person from that area)</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Quick game &mdash; match the word to its meaning</h3>
+    <p style="font-size:13.5px;color:var(--ink-soft);margin:0 0 10px;">Click two tiles to reveal them. Find all 6 pairs from this week's core vocabulary.</p>
+    <div class="memory-grid" id="memGridG3W4"></div>
+    <div class="memory-status" id="memStatusG3W4">0 of 6 pairs found</div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    const pairs = [
+      ['passport', 'an official document you need to travel to another country'],
+      ['itinerary', 'a planned route or schedule for a trip'],
+      ['accommodation', 'where you stay — hotel, guesthouse, hostel'],
+      ['souvenir', 'an item you buy to remember a trip'],
+      ['harbour', 'a sheltered area of water where boats are kept'],
+      ['forecast', 'a prediction of what the weather will be like']
+    ];
+    let tiles = [];
+    pairs.forEach((p, i) => { tiles.push({ text: p[0], pair: i }); tiles.push({ text: p[1], pair: i }); });
+    tiles.sort(() => Math.random() - 0.5);
+    const grid = document.getElementById('memGridG3W4');
+    if (grid) {
+    tiles.forEach(t => {
+      const el = document.createElement('div');
+      el.className = 'memory-tile'; el.dataset.pair = t.pair; el.dataset.state = 'hidden'; el.textContent = '?';
+      el.addEventListener('click', () => flip(el, t.text));
+      grid.appendChild(el);
+    });
+    }
+    let open = [], found = 0, lock = false;
+    function flip(el, text) {
+      if (lock || el.dataset.state !== 'hidden') return;
+      el.textContent = text; el.classList.add('flip'); el.dataset.state = 'flip';
+      open.push(el);
+      if (open.length === 2) {
+        lock = true;
+        if (open[0].dataset.pair === open[1].dataset.pair) {
+          open.forEach(o => { o.classList.remove('flip'); o.classList.add('matched'); o.dataset.state = 'matched'; });
+          found++;
+          document.getElementById('memStatusG3W4').textContent = found + ' of 6 pairs found' + (found === 6 ? ' — all matched! Well done.' : '.');
+          if (typeof Companion !== 'undefined') Companion.playCorrect();
+          open = []; lock = false;
+        } else {
+          if (typeof Companion !== 'undefined') Companion.playIncorrect();
+          setTimeout(() => { open.forEach(o => { o.textContent = '?'; o.classList.remove('flip'); o.dataset.state = 'hidden'; }); open = []; lock = false; }, 700);
+        }
+      }
+    }
+  })();
+</script>
+
+<div class="tab-section" id="exercises">
+    <div style="background:var(--white);border-left:4px solid var(--chalk-yellow-deep);padding:14px 20px;margin-bottom:24px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+  <strong style="color:var(--chalk-yellow-deep);">&#8599; From input to output.</strong>
+  Six exercises test the grammar and vocabulary from this week. Attempt each one without looking back. Use Section 1 if you need to orientate yourself &mdash; but try to work from memory first.
+</div>
+  <div class="tab-header exercise">
+    <span class="tab-num">EXERCISES</span>
+    <h2 class="tab-title">Practice</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <!-- EX 1: Fill in the blank -->
+  <div class="exercise" id="ex1block">
+    <span class="exercise-label">Exercise 1</span>
+    <h4>Fill in the blank</h4>
+    <p class="instr">Complete each sentence with was, were, or the correct "going to" form.</p>
+    <div class="q-row"><span class="q-num">1.</span><span class="q-text">I <input aria-label="Answer 1" class="blank-input" data-answer="was" style="width:90px;"> in Portugal two years ago.</span></div>
+    <div class="q-row"><span class="q-num">2.</span><span class="q-text">The weather <input aria-label="Answer 2" class="blank-input" data-answer="wasn't" style="width:110px;"> great in Scotland.</span></div>
+    <div class="q-row"><span class="q-num">3.</span><span class="q-text">We <input aria-label="Answer 3" class="blank-input" data-answer="'re going to" style="width:150px;"> drive down on Saturday. (write: &lsquo;re going to)</span></div>
+    <div class="q-row"><span class="q-num">4.</span><span class="q-text">I <input aria-label="Answer 4" class="blank-input" data-answer="'m going to" style="width:150px;"> book a guesthouse tonight. (write: &lsquo;m going to)</span></div>
+    <div class="q-row"><span class="q-num">5.</span><span class="q-text">You <input aria-label="Answer 5" class="blank-input" data-answer="were" style="width:100px;"> right about the weather.</span></div>
+    <button class="check-btn" onclick="checkExercise(1)">Check answers</button>
+    <div class="feedback" id="feedback1"></div>
+
+    <div class="ak-inline">
+      <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+      <div class="ak-panel" hidden>
+        <div class="ak-item"><span class="an">1</span><span class="av">was</span><span class="anote">"I" always takes "was."</span></div>
+        <div class="ak-item"><span class="an">2</span><span class="av">wasn't</span><span class="anote">Negative past of "be" for "the weather."</span></div>
+        <div class="ak-item"><span class="an">3</span><span class="av">'re going to</span><span class="anote">"We" takes "are/'re going to."</span></div>
+        <div class="ak-item"><span class="an">4</span><span class="av">'m going to</span><span class="anote">"I" takes "am/'m going to."</span></div>
+        <div class="ak-item"><span class="an">5</span><span class="av">were</span><span class="anote">"You" always takes "were."</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EX 2: T/F -->
+  <div class="exercise" id="ex2block">
+    <span class="exercise-label">Exercise 2</span>
+    <h4>True or false</h4>
+    <p class="instr">Based on the documents in Section 1.</p>
+    <div class="tf-grid">
+      <div class="tf-card">
+        <div class="tf-statement">Tom was in Portugal two years ago, and the weather was amazing.</div>
+        <div class="tf-buttons"><button class="tf-btn" onclick="tfCheck(this,'T')">True</button><button class="tf-btn" onclick="tfCheck(this,'T')">False</button></div>
+        <p class="tf-reveal"><strong>True.</strong> He describes exactly this in the chat.</p>
+      </div>
+      <div class="tf-card">
+        <div class="tf-statement">Maya had great weather in Scotland last spring.</div>
+        <div class="tf-buttons"><button class="tf-btn" onclick="tfCheck(this,'F')">True</button><button class="tf-btn" onclick="tfCheck(this,'F')">False</button></div>
+        <p class="tf-reveal"><strong>False.</strong> She says the weather was terrible, rainy and cold.</p>
+      </div>
+      <div class="tf-card">
+        <div class="tf-statement">Tom and Maya decide to travel to Portugal this weekend.</div>
+        <div class="tf-buttons"><button class="tf-btn" onclick="tfCheck(this,'F')">True</button><button class="tf-btn" onclick="tfCheck(this,'F')">False</button></div>
+        <p class="tf-reveal"><strong>False.</strong> They decide to stay somewhere closer — Tom's hometown.</p>
+      </div>
+      <div class="tf-card">
+        <div class="tf-statement">Riverside-on-Sea was originally a fishing village.</div>
+        <div class="tf-buttons"><button class="tf-btn" onclick="tfCheck(this,'T')">True</button><button class="tf-btn" onclick="tfCheck(this,'T')">False</button></div>
+        <p class="tf-reveal"><strong>True.</strong> The hometown profile confirms this.</p>
+      </div>
+      <div class="tf-card">
+        <div class="tf-statement">Tom is going to book a guesthouse tonight.</div>
+        <div class="tf-buttons"><button class="tf-btn" onclick="tfCheck(this,'T')">True</button><button class="tf-btn" onclick="tfCheck(this,'T')">False</button></div>
+        <p class="tf-reveal"><strong>True.</strong> He says he's going to book it tonight.</p>
+      </div>
+      <div class="tf-card">
+        <div class="tf-statement">The weather forecast for Saturday is rainy.</div>
+        <div class="tf-buttons"><button class="tf-btn" onclick="tfCheck(this,'F')">True</button><button class="tf-btn" onclick="tfCheck(this,'F')">False</button></div>
+        <p class="tf-reveal"><strong>False.</strong> The forecast is sunny.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- EX 3: Match the weather word to its meaning -->
+  <div class="exercise" id="ex3block">
+    <span class="exercise-label">Exercise 3</span>
+    <h4>Match the weather word to its meaning</h4>
+    <p class="instr">Click a word on the left, then its matching definition on the right.</p>
+    <div class="match-grid" id="matchGrid3">
+      <div class="match-item" data-pair="1">boiling</div>
+      <div class="match-item" data-pair="2">very cold</div>
+      <div class="match-item" data-pair="2">freezing</div>
+      <div class="match-item" data-pair="4">hard to see far because of thick mist</div>
+      <div class="match-item" data-pair="3">mild</div>
+      <div class="match-item" data-pair="1">very hot</div>
+      <div class="match-item" data-pair="4">foggy</div>
+      <div class="match-item" data-pair="3">not too hot or too cold</div>
+      <div class="match-item" data-pair="5">humid</div>
+      <div class="match-item" data-pair="5">hot with a lot of moisture in the air</div>
+    </div>
+    <div class="feedback" id="feedback3"></div>
+
+    <div class="ak-inline">
+      <button class="ak-toggle" type="button" onclick="toggleAK(this)" aria-expanded="false">Show answers &amp; explanations</button>
+      <div class="ak-panel" hidden>
+        <div class="ak-item"><span class="an">1</span><span class="av">boiling</span><span class="anote">Very hot.</span></div>
+        <div class="ak-item"><span class="an">2</span><span class="av">freezing</span><span class="anote">Very cold.</span></div>
+        <div class="ak-item"><span class="an">3</span><span class="av">mild</span><span class="anote">Not too hot or too cold.</span></div>
+        <div class="ak-item"><span class="an">4</span><span class="av">foggy</span><span class="anote">Hard to see far because of thick mist.</span></div>
+        <div class="ak-item"><span class="an">5</span><span class="av">humid</span><span class="anote">Hot with a lot of moisture in the air.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EX 4: MC -->
+  <div class="exercise" id="ex4block">
+    <span class="exercise-label">Exercise 4</span>
+    <h4>Multiple choice</h4>
+    <p class="instr">Choose the correct option.</p>
+
+    <p><strong>1.</strong> I ___ in Spain last year.</p>
+    <button class="mc-opt" onclick="mcW3(this,'C','mc4fb1','Correct! &quot;I&quot; always takes &quot;was.&quot;','Not quite. &quot;I&quot; always takes &quot;was,&quot; not &quot;were.&quot;')">A. am</button>
+    <button class="mc-opt" onclick="mcW3(this,'C','mc4fb1','Correct! &quot;I&quot; always takes &quot;was.&quot;','Not quite. &quot;I&quot; always takes &quot;was,&quot; not &quot;were.&quot;')">B. were</button>
+    <button class="mc-opt" onclick="mcW3(this,'C','mc4fb1','Correct! &quot;I&quot; always takes &quot;was.&quot;','Not quite. &quot;I&quot; always takes &quot;was,&quot; not &quot;were.&quot;')">C. was</button>
+    <div class="feedback" id="mc4fb1"></div>
+
+    <p style="margin-top:16px;"><strong>2.</strong> We ___ at the beach yesterday.</p>
+    <button class="mc-opt" onclick="mcW3(this,'B','mc4fb2','Correct! &quot;We&quot; always takes &quot;were.&quot;','Not quite. &quot;We&quot; always takes &quot;were,&quot; not &quot;was.&quot;')">A. was</button>
+    <button class="mc-opt" onclick="mcW3(this,'B','mc4fb2','Correct! &quot;We&quot; always takes &quot;were.&quot;','Not quite. &quot;We&quot; always takes &quot;were,&quot; not &quot;was.&quot;')">B. were</button>
+    <button class="mc-opt" onclick="mcW3(this,'B','mc4fb2','Correct! &quot;We&quot; always takes &quot;were.&quot;','Not quite. &quot;We&quot; always takes &quot;were,&quot; not &quot;was.&quot;')">C. are</button>
+    <div class="feedback" id="mc4fb2"></div>
+
+    <p style="margin-top:16px;"><strong>3.</strong> She ___ visit her hometown next month.</p>
+    <button class="mc-opt" onclick="mcW3(this,'C','mc4fb3','Correct! &quot;Going to&quot; always needs am/is/are before it.','Not quite. &quot;Going to&quot; always needs &quot;is/am/are&quot; before it — she&rsquo;s going to.')">A. going to</button>
+    <button class="mc-opt" onclick="mcW3(this,'C','mc4fb3','Correct! &quot;Going to&quot; always needs am/is/are before it.','Not quite. &quot;Going to&quot; always needs &quot;is/am/are&quot; before it — she&rsquo;s going to.')">B. was going to</button>
+    <button class="mc-opt" onclick="mcW3(this,'C','mc4fb3','Correct! &quot;Going to&quot; always needs am/is/are before it.','Not quite. &quot;Going to&quot; always needs &quot;is/am/are&quot; before it — she&rsquo;s going to.')">C. is going to</button>
+    <div class="feedback" id="mc4fb3"></div>
+
+    <p style="margin-top:16px;"><strong>4.</strong> "I love travelling." "___!"</p>
+    <button class="mc-opt" onclick="mcW3(this,'A','mc4fb4','Correct! Positive statement needs &quot;Me too.&quot;','Not quite. &quot;I love&quot; is positive, so the reply should be &quot;Me too,&quot; not &quot;Me neither.&quot;')">A. Me too</button>
+    <button class="mc-opt" onclick="mcW3(this,'A','mc4fb4','Correct! Positive statement needs &quot;Me too.&quot;','Not quite. &quot;I love&quot; is positive, so the reply should be &quot;Me too,&quot; not &quot;Me neither.&quot;')">B. Me neither</button>
+    <button class="mc-opt" onclick="mcW3(this,'A','mc4fb4','Correct! Positive statement needs &quot;Me too.&quot;','Not quite. &quot;I love&quot; is positive, so the reply should be &quot;Me too,&quot; not &quot;Me neither.&quot;')">C. Me also not</button>
+    <div class="feedback" id="mc4fb4"></div>
+  </div>
+
+  <!-- EX 5: Error clinic -->
+  <div class="exercise" id="ex5block">
+    <span class="exercise-label">Exercise 5</span>
+    <h4>Error clinic &mdash; find the mistake (or don&rsquo;t!)</h4>
+    <p class="instr">Each sentence below may contain an error. Find it and write the correction. <strong>One sentence is already correct</strong> &mdash; identify it without over-correcting.</p>
+
+    <div class="error-row wrong">
+      <div class="error-icon">?</div>
+      <div>
+        <strong>1.</strong> &ldquo;I were in Spain last year.&rdquo;
+        <button class="reveal-btn" style="margin-left:10px;" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+        <div class="error-explain">&#10007; Error: "I" always takes "was." &#10003; Correct: <em>&ldquo;I was in Spain last year.&rdquo;</em></div>
+      </div>
+    </div>
+    <div class="error-row wrong">
+      <div class="error-icon">?</div>
+      <div>
+        <strong>2.</strong> &ldquo;We was at the beach yesterday.&rdquo;
+        <button class="reveal-btn" style="margin-left:10px;" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+        <div class="error-explain">&#10007; Error: "we" always takes "were." &#10003; Correct: <em>&ldquo;We were at the beach yesterday.&rdquo;</em></div>
+      </div>
+    </div>
+    <div class="error-row wrong">
+      <div class="error-icon">?</div>
+      <div>
+        <strong>3.</strong> &ldquo;She going to visit her hometown next month.&rdquo;
+        <button class="reveal-btn" style="margin-left:10px;" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+        <div class="error-explain">&#10007; Error: missing "is." &#10003; Correct: <em>&ldquo;She's going to visit her hometown next month.&rdquo;</em></div>
+      </div>
+    </div>
+    <div class="error-row right">
+      <div class="error-icon">?</div>
+      <div>
+        <strong>4.</strong> &ldquo;I wasn't in London last winter, but he was.&rdquo;
+        <button class="reveal-btn" style="margin-left:10px;" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+        <div class="error-explain">&#10003; <strong>Already correct.</strong> "Wasn't" and "was" are both correctly matched to their subjects. Resist the urge to change anything.</div>
+      </div>
+    </div>
+    <div class="error-row wrong">
+      <div class="error-icon">?</div>
+      <div>
+        <strong>5.</strong> &ldquo;I love travelling.&rdquo; &ldquo;Me neither!&rdquo;
+        <button class="reveal-btn" style="margin-left:10px;" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+        <div class="error-explain">&#10007; Error: the first sentence is positive, so the reply should be "Me too!" &#10003; Correct: <em>&ldquo;I love travelling.&rdquo; &ldquo;Me too!&rdquo;</em></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EX 6: Listening -->
+  <div class="exercise" id="ex6block">
+    <span class="exercise-label">Exercise 6</span>
+    <h4>Listening practice</h4>
+    <p class="instr">Warm up with three quick listening checks, then try the complete listening task below. No audio file needed &mdash; press play to hear your browser read the passage aloud.</p>
+
+    <h5 style="margin:6px 0 4px;font-size:14px;color:var(--ink-soft);">Quick checks</h5>
+
+    <div class="listen-ex-card">
+      <div class="listen-ex-meta">Listening &mdash; Grammar</div>
+      <h4>Catch was/were vs. going to</h4>
+      <button class="tts-btn" onclick="Companion.speak(&quot;I was in Italy last summer, and next year I'm going to visit Greece.&quot;, this)">&#128266; Play</button>
+      <div class="listen-ex-task">
+        <div class="q-row"><span>1. &ldquo;I <input aria-label="Answer 6" class="blank-input" data-answer="was" style="width:90px;" placeholder="______________"> in Italy last summer.&rdquo;</span></div>
+        <div class="q-row"><span>2. &ldquo;Next year I&rsquo;m <input aria-label="Answer 7" class="blank-input" data-answer="going to" style="width:120px;" placeholder="______________"> visit Greece.&rdquo;</span></div>
+        <button class="check-btn" onclick="checkListenGap('lw4a')">Check</button>
+        <div class="feedback" id="feedback-lw4a"></div>
+      </div>
+      <button class="listen-ex-transcript-btn" onclick="this.nextElementSibling.classList.toggle('open')">Show transcript</button>
+      <div class="listen-ex-transcript">&ldquo;I was in Italy last summer, and next year I'm going to visit Greece.&rdquo;</div>
+    </div>
+
+    <div class="listen-ex-card">
+      <div class="listen-ex-meta">Listening &mdash; Vocabulary</div>
+      <h4>Which word do you hear?</h4>
+      <button class="tts-btn" onclick="Companion.speak(&quot;Don't forget to pack your passport before we leave.&quot;, this)">&#128266; Play</button>
+      <div class="listen-ex-task">
+        <p style="margin-bottom:8px;">Which word means &ldquo;an official document you need to travel to another country&rdquo;, as used in the recording?</p>
+        <label class="mc-opt"><input type="radio" name="lw4b" value="correct" onclick="checkListenMC(this,'correct','lw4b')"> passport</label>
+        <label class="mc-opt"><input type="radio" name="lw4b" value="wrong1" onclick="checkListenMC(this,'correct','lw4b')"> itinerary</label>
+        <label class="mc-opt"><input type="radio" name="lw4b" value="wrong2" onclick="checkListenMC(this,'correct','lw4b')"> souvenir</label>
+        <div class="feedback"></div>
+      </div>
+      <button class="listen-ex-transcript-btn" onclick="this.nextElementSibling.classList.toggle('open')">Show transcript</button>
+      <div class="listen-ex-transcript">&ldquo;Don't forget to pack your passport before we leave.&rdquo;</div>
+    </div>
+
+    <div class="listen-ex-card">
+      <div class="listen-ex-meta">Listening &mdash; Comprehension</div>
+      <h4>Weekend plans</h4>
+      <button class="tts-btn" onclick="Companion.speak(&quot;Last weekend the weather was terrible, so we stayed home. This weekend, the forecast is sunny, so we're going to go hiking instead.&quot;, this)">&#128266; Play</button>
+      <div class="listen-ex-task">
+        <p style="margin-bottom:8px;">1. Why did they stay home last weekend?</p>
+        <label class="mc-opt"><input type="radio" name="lw4c1" value="correct" onclick="checkListenMC(this,'correct','lw4c1')"> The weather was terrible</label>
+        <label class="mc-opt"><input type="radio" name="lw4c1" value="wrong1" onclick="checkListenMC(this,'correct','lw4c1')"> They were tired</label>
+        <label class="mc-opt"><input type="radio" name="lw4c1" value="wrong2" onclick="checkListenMC(this,'correct','lw4c1')"> They had no plans</label>
+        <div class="feedback"></div>
+        <p style="margin:14px 0 8px;">2. What are they going to do this weekend?</p>
+        <label class="mc-opt"><input type="radio" name="lw4c2" value="correct" onclick="checkListenMC(this,'correct','lw4c2')"> Go hiking</label>
+        <label class="mc-opt"><input type="radio" name="lw4c2" value="wrong1" onclick="checkListenMC(this,'correct','lw4c2')"> Stay home again</label>
+        <label class="mc-opt"><input type="radio" name="lw4c2" value="wrong2" onclick="checkListenMC(this,'correct','lw4c2')"> Travel abroad</label>
+        <div class="feedback"></div>
+      </div>
+      <button class="listen-ex-transcript-btn" onclick="this.nextElementSibling.classList.toggle('open')">Show transcript</button>
+      <div class="listen-ex-transcript">&ldquo;Last weekend the weather was terrible, so we stayed home. This weekend, the forecast is sunny, so we're going to go hiking instead.&rdquo;</div>
+    </div>
+
+    <h5 style="margin:22px 0 4px;font-size:14px;color:var(--ink-soft);">Complete listening task</h5>
+    <h4 style="margin-bottom:6px;">Maya's voice message</h4>
+    <p style="font-size:14px;color:var(--ink-soft);margin-bottom:14px;">Press play and listen once, without reading anything below. Answer all four questions using only what you hear, then reveal the transcript to check yourself.</p>
+    <button class="tts-btn" onclick="Companion.speak(&quot;Hey Tom, I'm so excited about this weekend! I was thinking about our trip all day at work. I've never actually seen a proper harbour town before, so this is going to be a completely new experience for me. I'm going to bring my good camera, not just my phone. Oh, and I checked the forecast again, it's still going to be sunny all weekend. See you Saturday morning!&quot;, this)">&#128266; Play the passage</button>
+
+    <div class="listen-ex-task" style="margin-top:14px;">
+      <p><strong>1. Gist</strong> &mdash; What is this passage mainly about?</p>
+      <label class="mc-opt"><input type="radio" name="lw4g" value="wrong1" onclick="checkListenMC(this,'correct','lw4g')"> Maya cancelling the weekend trip</label>
+      <label class="mc-opt"><input type="radio" name="lw4g" value="correct" onclick="checkListenMC(this,'correct','lw4g')"> Maya sharing her excitement and plans for the weekend trip</label>
+      <label class="mc-opt"><input type="radio" name="lw4g" value="wrong2" onclick="checkListenMC(this,'correct','lw4g')"> Maya complaining about the weather forecast</label>
+      <div class="feedback"></div>
+
+      <p style="margin-top:18px;"><strong>2. Detail</strong> &mdash; fill in the exact words you hear.</p>
+      <div class="q-row"><span>&ldquo;I <input aria-label="Answer 8" class="blank-input" data-answer="was thinking" style="width:150px;" placeholder="______________"> about our trip all day at work.&rdquo;</span></div>
+      <button class="check-btn" onclick="checkListenGap('lw4detail')">Check</button>
+      <div class="feedback" id="feedback-lw4detail"></div>
+
+      <p style="margin-top:18px;"><strong>3. Comprehension</strong> &mdash; What is Maya going to bring instead of just her phone?</p>
+      <label class="mc-opt"><input type="radio" name="lw4c" value="correct" onclick="checkListenMC(this,'correct','lw4c')"> Her good camera</label>
+      <label class="mc-opt"><input type="radio" name="lw4c" value="wrong1" onclick="checkListenMC(this,'correct','lw4c')"> A guidebook</label>
+      <label class="mc-opt"><input type="radio" name="lw4c" value="wrong2" onclick="checkListenMC(this,'correct','lw4c')"> An umbrella</label>
+      <div class="feedback"></div>
+
+      <p style="margin-top:18px;"><strong>4. Critical thinking</strong> &mdash; Maya mentions she's never seen a harbour town before. Why might this detail make Tom feel good about choosing his hometown for the trip? Write 2&ndash;3 sentences.</p>
+      <textarea aria-label="Your answer" style="width:100%;min-height:80px;padding:10px 12px;border-radius:8px;border:1px solid var(--paper-line, #E2DCCF);font-family:'Inter',Arial,sans-serif;font-size:14.5px;" placeholder="Type your answer here..."></textarea>
+      <button class="reveal-btn" style="margin-top:8px;" onclick="this.nextElementSibling.classList.toggle('show')">Show a model answer</button>
+      <span class="notice-reveal">Knowing that Maya has never experienced something like this before makes the trip feel more special and meaningful, rather than just a convenient, nearby option. It shows Tom he's sharing something genuinely new with her, not just picking somewhere close by default.</span>
+    </div>
+
+    <button class="listen-ex-transcript-btn" style="margin-top:16px;" onclick="this.nextElementSibling.classList.toggle('open')">Show full transcript</button>
+    <div class="listen-ex-transcript">&ldquo;Hey Tom, I'm so excited about this weekend! I was thinking about our trip all day at work. I've never actually seen a proper harbour town before, so this is going to be a completely new experience for me. I'm going to bring my good camera, not just my phone. Oh, and I checked the forecast again, it's still going to be sunny all weekend. See you Saturday morning!&rdquo;</div>
+  </div>
+</div>
+
+<script>
+  function checkListenGap(id) {
+    const fb = document.getElementById('feedback-' + id);
+    const container = fb.closest('.listen-ex-task');
+    const inputs = container.querySelectorAll('.blank-input');
+    let correct = 0;
+    inputs.forEach(input => {
+      const prevTag = input.nextElementSibling;
+      if (prevTag && prevTag.classList && prevTag.classList.contains('answer-reveal')) prevTag.remove();
+      const answers = LessonCheck.split(input.dataset.answer);
+      const val = input.value.trim().toLowerCase();
+      if (LessonCheck.ok(input, answers)) {
+        correct++;
+        input.style.borderColor = '#1F3A2E';
+      } else {
+        input.style.borderColor = '#B14B34';
+        const tag = document.createElement('span');
+        tag.className = 'answer-reveal';
+        tag.textContent = 'correct: ' + LessonCheck.first(input.dataset.answer);
+        input.insertAdjacentElement('afterend', tag);
+      }
+    });
+    fb.classList.add('show');
+    if (correct === inputs.length) {
+      fb.classList.add('good'); fb.classList.remove('bad');
+      fb.textContent = 'All correct! Well done.';
+    } else {
+      fb.classList.add('bad'); fb.classList.remove('good');
+      fb.textContent = correct + ' of ' + inputs.length + ' correct. The correct answer is shown next to each one you missed.';
+    }
+  }
+
+  function checkListenMC(radio, correctValue, groupName) {
+    const allRadios = document.querySelectorAll('input[name="' + groupName + '"]');
+    allRadios.forEach(r => r.closest('.mc-opt').classList.remove('correct-flash', 'wrong-flash'));
+    const lastLabel = allRadios[allRadios.length - 1].closest('.mc-opt');
+    const feedback = lastLabel.nextElementSibling;
+    feedback.classList.add('show');
+    if (radio.value === correctValue) {
+      radio.closest('.mc-opt').classList.add('correct-flash');
+      feedback.classList.add('good'); feedback.classList.remove('bad');
+      feedback.textContent = 'Correct!';
+    } else {
+      radio.closest('.mc-opt').classList.add('wrong-flash');
+      feedback.classList.add('bad'); feedback.classList.remove('good');
+      feedback.textContent = 'Not quite — play it again and check the transcript below if needed.';
+    }
+  }
+</script>
+
+
+<div class="tab-section" id="activate">
+    <div style="background:var(--white);border-left:4px solid var(--chalk-green);padding:14px 20px;margin-bottom:24px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+  <strong style="color:var(--chalk-green);">&#8599; From practice to production.</strong>
+  The exercises test accuracy in controlled contexts. The Activate task below is open &mdash; you choose the details. This is where the language becomes truly yours.
+</div>
+  <div class="tab-header activate">
+    <span class="tab-num">ACTIVATE</span>
+    <h2 class="tab-title">Past trip &amp; future plan</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="activate-box">
+    <h3>&#128172; You are messaging a friend about travel.</h3>
+    <p>Write a short message (60&ndash;90 words) to a friend. Describe a past trip (where you were, what the weather was like) using <strong>was/were</strong>, and describe your plans for an upcoming trip using <strong>going to</strong>. Include one "me too" or "me neither" exchange.</p>
+
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> یه پیام کوتاه (۶۰ تا ۹۰ کلمه) به یه دوست بنویس: یه سفر قبلی رو با «was/were» توصیف کن، و برنامه‌ی یه سفر بعدی رو با «going to»؛ یه بار هم از «me too» یا «me neither» استفاده کن.</div>
+
+    <textarea aria-label="Your answer" class="response-box" id="activateBox" oninput="updateWC('activateBox','wc_act')" placeholder="Start writing here..."></textarea>
+    <div class="word-count" id="wc_act">0 words</div>
+    <div class="notice-q" style="margin-top:14px;"><strong>Self-check before you submit:</strong> Did you match "was" with I/he/she/it and "were" with you/we/they? Did you include "am/is/are" before every "going to"? Did you use "me too" for positive statements and "me neither" for negative ones?</div>
+
+    <div class="farsi-note farsi-note--hint" dir="rtl" lang="fa"><span class="farsi-label">نکته:</span> قبل از اینکه پیامت رو تموم کنی، چک کن: «was» رو با «I/he/she/it» و «were» رو با «you/we/they» جفت کردی؟ قبل از هر «going to» فعل «am/is/are» گذاشتی؟ برای جمله‌ی مثبت «me too» و برای منفی «me neither» به کار بردی؟</div>
+  </div>
+
+  <div class="card">
+    <h3>Then: describe your hometown</h3>
+    <p>Write 2&ndash;3 sentences describing your own hometown, using "was" for a historical fact and "is" for something true today.</p>
+
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> دو تا سه جمله درباره‌ی زادگاه خودت بنویس؛ از «was» برای یه واقعیت تاریخی و از «is» برای چیزی که الان درسته استفاده کن.</div>
+
+    <textarea aria-label="Your answer" class="response-box" id="activateBox2" oninput="updateWC('activateBox2','wc_act2')" placeholder="My hometown..."></textarea>
+    <div class="word-count" id="wc_act2">0 words</div>
+  </div>
+</div>
+
+
+<!-- SECTION: Speaking Practice --><!-- SECTION: Speaking Practice -->
+  <div class="tab-section" id="speaking">
+    <div class="tab-header"><span class="tab-badge tb-speak">SPEAKING PRACTICE</span><h2 class="tab-title">Planning the weekend &mdash; out loud</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">Maya and Tom are planning a trip &mdash; talking about where they were before, and where they're going to go next. Past and future, in one conversation. Voice memo app ready!</p>
+
+    <div class="speak-card">
+      <span class="speak-type">Timed monologue</span>
+      <h3>One minute: then and next</h3>
+      <p>Set a timer for <strong>1 minute</strong>. Two parts:</p>
+      <ul>
+        <li><strong>Part 1 &mdash; your last trip:</strong> <em>"Last summer I was in&hellip; the weather was&hellip; the people were&hellip;"</em></li>
+        <li><strong>Part 2 &mdash; your next trip:</strong> <em>"Next time, I'm going to visit&hellip; I'm going to try&hellip;"</em></li>
+      </ul>
+      <div class="speak-how"><strong>How:</strong> Record without stopping. <strong>When you listen back, check the pair:</strong> <em>was</em> with <em>I/he/she/it</em>, <em>were</em> with <em>you/we/they</em>. And every future plan gets <em>going to</em> + verb.</div>
+
+      <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> یه تایمر یک‌دقیقه‌ای بذار: اول درباره‌ی آخرین سفرت با «was/were» حرف بزن، بعد درباره‌ی برنامه‌ی بعدیت با «going to».</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Me too / Me neither game</span>
+      <h3>Agree out loud</h3>
+      <p>Say these five sentences aloud &mdash; and after each one, answer honestly with <em>Me too!</em> or <em>Me neither!</em> or <em>Really? Not me.</em></p>
+      <ul>
+        <li><em>"I was tired yesterday."</em></li>
+        <li><em>"I wasn't at home last Saturday."</em></li>
+        <li><em>"I'm going to travel this year."</em></li>
+        <li><em>"I can't pack a suitcase quickly."</em></li>
+        <li><em>"I love looking at other people's holiday photos."</em></li>
+      </ul>
+      <p>Then make three sentences of your own for a partner (or your future self) to answer.</p>
+      <div class="speak-how"><strong>How:</strong> Best with a partner &mdash; alone, record both parts. <strong>When you listen back, check:</strong> <em>Me too</em> answers a positive sentence, <em>Me neither</em> answers a negative one. Quick answers, no thinking pause &mdash; that's the game!</div>
+
+      <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> این پنج جمله رو بلند بخون و بعد از هر کدوم صادقانه با «Me too»، «Me neither» یا «Really? Not me» جواب بده؛ بعد سه تا جمله‌ی خودت هم بساز.</div>
+    </div>
+
+    <div class="speak-card">
+      <span class="speak-type">Sentence challenge</span>
+      <h3>Six travel words, one sentence each</h3>
+      <p>Say one sentence with each word &mdash; about a real or dream trip. Up to <strong>60 seconds per word</strong>:</p>
+      <ul>
+        <li><em>a passport</em></li>
+        <li><em>luggage</em></li>
+        <li><em>accommodation</em></li>
+        <li><em>a souvenir</em></li>
+        <li><em>sightseeing</em></li>
+        <li><em>an itinerary</em></li>
+      </ul>
+      <div class="speak-how"><strong>How:</strong> One recording, timer on. <strong>When you listen back, check:</strong> <em>luggage</em> has no plural &mdash; <em>"my luggage IS heavy,"</em> never <em>"luggages."</em></div>
+
+      <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> برای هر کدوم از این شش کلمه‌ی سفر، یه جمله‌ی واقعی درباره‌ی یه سفر واقعی یا رویایی بگو؛ برای هر کدوم تا ۶۰ ثانیه وقت داری.</div>
+    </div>
+
+    <div class="tip-box">
+      <h3>Tips: past and future in one breath</h3>
+      <ul>
+        <li>The trick word is the time word. Start with it, and the grammar follows: <em>"Last year&hellip; was. Next month&hellip; going to."</em></li>
+        <li><em>Going to</em> often sounds like <em>gonna</em>: <em>"I'm gonna visit&hellip;"</em> You'll hear it everywhere now.</li>
+        <li><em>Me too / Me neither</em> are the two fastest ways to keep any conversation alive. Use one today.</li>
+      </ul>
+
+      <div class="farsi-note farsi-note--hint" dir="rtl" lang="fa"><span class="farsi-label">نکته:</span> «going to» تو صحبت روزمره اغلب مثل «gonna» تلفظ می‌شه؛ از الان به بعد زیاد می‌شنویش.</div>
+    </div>
+
+    <div class="card">
+      <h3>Interactive scenario &mdash; choose what happens next</h3>
+      <p style="font-size:13.5px;color:var(--ink-soft);margin-bottom:10px;">No recording needed for this one &mdash; just read, choose, and see where each response leads.</p>
+      <div class="branch-game" id="branchG3W4">
+        <div class="branch-node active" data-node="start">
+          <p class="branch-text">A friend says: &ldquo;I've never been camping before.&rdquo; How do you respond?</p>
+          <div class="branch-choices">
+            <button class="branch-choice" data-next="strong">&ldquo;Me neither! We should try it together sometime.&rdquo;</button>
+            <button class="branch-choice" data-next="weak">&ldquo;Me too!&rdquo;</button>
+          </div>
+        </div>
+        <div class="branch-node" data-node="strong">
+          <p class="branch-text">&ldquo;That's a great idea! Let's plan something for next month.&rdquo;</p>
+          <div class="branch-outcome"><strong>Well answered.</strong> "Me neither" correctly agrees with a negative sentence, and adding a suggestion keeps the conversation moving forward.</div>
+          <button class="branch-restart" onclick="document.querySelectorAll('#branchG3W4 .branch-node').forEach(n=>n.classList.toggle('active', n.dataset.node==='start'))">Try the other choice</button>
+        </div>
+        <div class="branch-node" data-node="weak">
+          <p class="branch-text">Your friend looks confused. &ldquo;Wait, so you HAVE been camping?&rdquo;</p>
+          <div class="branch-outcome"><strong>Missed opportunity.</strong> "Me too" agrees with a positive statement — but your friend's sentence was negative ("never been"). This creates real confusion about what you actually mean.</div>
+          <button class="branch-restart" onclick="document.querySelectorAll('#branchG3W4 .branch-node').forEach(n=>n.classList.toggle('active', n.dataset.node==='start'))">Try the other choice</button>
+        </div>
+      </div>
+
+      <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> این یه بازی تعاملیه؛ فقط بخون، یکی از دو جواب رو انتخاب کن و ببین بعدش چی می‌شه.</div>
+    </div>
+  </div>
+
+
+  <!-- SECTION: Listening & Watching --><!-- SECTION: Listening & Watching -->
+  <div class="tab-section" id="listening">
+    <div class="tab-header"><span class="tab-badge tb-listen">LISTENING &amp; WATCHING</span><h2 class="tab-title">Past trips, future plans &amp; agreement</h2></div>
+    <hr class="tab-rule">
+    <p class="section-intro">Travel talk is simple, useful, and everywhere. Slow, clear sources &mdash; one small task each.</p>
+
+    <div class="media-card">
+      <div class="media-head"><h3>English with Lucy</h3><span class="media-platform">YouTube</span></div>
+      <p><strong>Why this week:</strong> Clear, slow lessons with words on screen &mdash; including lessons on <em>was/were</em> and on <em>going to</em>, this week's two grammar tools, plus travel vocabulary videos.</p>
+      <div class="media-task"><strong>Your task:</strong> Find her lesson on <em>going to</em> (future plans). Watch once without subtitles, once with. Repeat five examples aloud. Then say three of YOUR plans for this month &mdash; record them.</div>
+
+      <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> دنبال درس این کانال درباره‌ی «going to» بگرد؛ اول بدون زیرنویس ببین، بعد با زیرنویس، پنج مثال رو بلند تکرار کن، و در آخر سه تا برنامه‌ی خودت برای این ماه رو ضبط کن.</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>Culips ESL Podcast</h3><span class="media-platform">Podcast &middot; culips.com</span></div>
+      <p><strong>Why this week:</strong> Slow, friendly conversations for learners &mdash; with lots of travel episodes: trips the hosts took, places they want to visit. Past and future travel talk at a speed you can follow.</p>
+      <div class="media-task"><strong>Your task:</strong> Pick a travel episode. Note 3 new words. Listen for the past: write down two things a host said with <em>was/were</em>. Say both sentences aloud &mdash; then change them to be true about YOUR last trip.</div>
+
+      <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> یه قسمت درباره‌ی سفر انتخاب کن؛ سه کلمه‌ی جدید یادداشت کن و دو جمله با «was/were» از حرف‌های مجری بنویس، بعد بلند بخونشون و برای سفر خودت تغییرشون بده.</div>
+    </div>
+
+    <div class="media-card">
+      <div class="media-head"><h3>BBC Learning English &mdash; The English We Speak</h3><span class="media-platform">Podcast &middot; YouTube</span></div>
+      <p><strong>Why this week:</strong> Three slow, clear minutes, one everyday phrase per episode &mdash; including travel phrases (<em>hit the road, off the beaten track</em>). Small bites, big value.</p>
+      <div class="media-task"><strong>Your task:</strong> Find an episode with a travel phrase. Listen twice, second time with the transcript. Write the phrase and 2 new words. Use the phrase in one sentence about your next trip &mdash; aloud, recorded.</div>
+
+      <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> دنبال یه قسمت با یه اصطلاح سفر بگرد؛ دو بار گوش بده، بار دوم با متن. عبارت و دو کلمه‌ی جدید رو بنویس و تو یه جمله درباره‌ی سفر بعدیت به‌کارش ببر.</div>
+    </div>
+  </div>
+
+<div class="tab-section" id="autonomy">
+    <div style="background:var(--white);border-left:4px solid var(--purple);padding:14px 20px;margin-bottom:24px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+  <strong style="color:var(--purple);">&#8599; Go further on your own.</strong>
+  The research cards below are optional but highly recommended. Learners who engage with English outside formal study sessions progress significantly faster. Choose at least two.
+</div>
+  <div class="tab-header autonomy">
+    <span class="tab-num">EXPLORE ON YOUR OWN</span>
+    <h2 class="tab-title">Independent learning &mdash; go further</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="research-card">
+    <span class="research-tag">&#127780;&#65039; Check</span>
+    <h3>Real weather check</h3>
+    <p>Search online for this weekend's weather forecast in a city you'd like to visit. Write 2 sentences using "going to" about what the weather is going to be like.</p>
+
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> آنلاین دنبال پیش‌بینی هوای این آخر هفته تو یه شهری که دوست داری بری بگرد؛ دو جمله با «going to» درباره‌ی هوا بنویس.</div>
+  </div>
+
+  <div class="research-card">
+    <span class="research-tag">&#127916; Watch</span>
+    <h3>Travel vlog hunt</h3>
+    <p>Watch a 1&ndash;2 minute travel vlog in English. Note down 2 examples of "was/were" (about the trip so far) and 2 examples of "going to" (about upcoming plans in the video).</p>
+
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> یه ولاگ سفر یک تا دو دقیقه‌ای به انگلیسی ببین؛ دو مثال «was/were» (درباره‌ی سفر تا الان) و دو مثال «going to» (درباره‌ی برنامه‌های بعدی) یادداشت کن.</div>
+  </div>
+
+  <div class="research-card">
+    <span class="research-tag">&#127968; Research</span>
+    <h3>Hometown facts</h3>
+    <p>Look up 3 interesting facts about your own hometown or a city you love, and write them using "was" (for history) and "is" (for today).</p>
+
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> سه تا واقعیت جالب درباره‌ی زادگاه خودت یا شهری که دوستش داری پیدا کن و با «was» (برای تاریخ) و «is» (برای امروز) بنویسشون.</div>
+  </div>
+
+  <div class="research-card">
+    <span class="research-tag">&#127758; Corpus</span>
+    <h3>Corpus check</h3>
+    <p>Search "going to" vs "will" on a corpus website like English-Corpora.org. Which is more common in spoken English? Why do you think that might be?</p>
+
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> تو یه سایت کورپوس مثل «English-Corpora.org» دنبال «going to» در مقابل «will» بگرد؛ ببین تو انگلیسی محاوره‌ای کدوم رایج‌تره و چرا.</div>
+  </div>
+
+  <div class="research-card">
+    <span class="research-tag">&#128483; Talk</span>
+    <h3>Speaking challenge</h3>
+    <p>Tell a friend or classmate about a past trip and a future plan, and try to get a natural "me too" or "me neither" response from them.</p>
+
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> به یه دوست یا هم‌کلاسی درباره‌ی یه سفر قبلی و یه برنامه‌ی بعدی بگو، و سعی کن یه جواب طبیعی «me too» یا «me neither» ازش بگیری.</div>
+  </div>
+
+  <div class="research-card">
+    <span class="research-tag">&#9997; Reflect</span>
+    <h3>Your own weekend</h3>
+    <p>Write three sentences about a past weekend and a future weekend, mixing was/were and going to.</p>
+
+    <div class="farsi-note farsi-note--exercise" dir="rtl" lang="fa"><span class="farsi-label">تمرین:</span> سه جمله درباره‌ی یه آخر هفته‌ی قبلی و یه آخر هفته‌ی بعدی بنویس؛ «was/were» و «going to» رو با هم قاطی کن.</div>
+  </div>
+</div>
+
+<div class="tab-section" id="summary">
+    <div style="background:var(--white);border-left:4px solid var(--gold-dark, #8A6D1F);padding:14px 20px;margin-bottom:24px;border-radius:0 8px 8px 0;font-size:15px;color:var(--ink-soft);">
+  <strong style="color:var(--gold-dark, #8A6D1F);">&#8599; Bring it all together.</strong>
+  Everything covered this week in one reference page. Use the self-check honestly. If you cannot tick something, go back and re-read that study section.
+</div>
+  <div class="tab-header summary-hd">
+    <span class="tab-num">QUICK REFERENCE</span>
+    <h2 class="tab-title">Unit 4 at a glance</h2>
+  </div>
+  <hr class="tab-rule">
+
+  <div class="summary-grid">
+    <div class="sum-card">
+      <div class="sum-icon">&#128337;</div>
+      <h4>Simple Past of &ldquo;Be&rdquo;</h4>
+      <p>was (I/he/she/it), were (you/we/they).</p>
+    </div>
+    <div class="sum-card">
+      <div class="sum-icon">&#128204;</div>
+      <h4>Going To</h4>
+      <p>am/is/are + going to + verb — decided plans.</p>
+    </div>
+    <div class="sum-card">
+      <div class="sum-icon">&#129309;</div>
+      <h4>Me Too / Me Neither</h4>
+      <p>Positive &rarr; Me too. Negative &rarr; Me neither.</p>
+    </div>
+    <div class="sum-card">
+      <div class="sum-icon">&#9925;&#65039;</div>
+      <h4>Weather</h4>
+      <p>sunny, rainy, mild, freezing, humid.</p>
+    </div>
+    <div class="sum-card">
+      <div class="sum-icon">&#9992;&#65039;</div>
+      <h4>Travel Vocabulary</h4>
+      <p>passport, luggage, itinerary, accommodation.</p>
+    </div>
+    <div class="sum-card">
+      <div class="sum-icon">&#127961;&#65039;</div>
+      <h4>Hometown Vocabulary</h4>
+      <p>population, landmark, harbour, coastal town.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Vocabulary you should now recognise</h3>
+    <div class="chip-row">
+      <span class="chip">passport</span><span class="chip">luggage</span><span class="chip">itinerary</span>
+      <span class="chip">accommodation</span><span class="chip">souvenir</span><span class="chip">sightseeing</span>
+      <span class="chip">harbour</span><span class="chip">landmark</span><span class="chip">forecast</span>
+      <span class="chip">coastal town</span>
+    </div>
+  </div>
+
+  <div class="self-check">
+    <h3>&#9989; Self-check</h3>
+    <p style="font-size:14px;color:var(--ink-soft);margin-bottom:14px;">Tick each item only when you feel genuinely confident. If you hesitate, go back and re-read.</p>
+    <div class="check-item"><input type="checkbox"> <span>I can use was/were correctly for ability, matching the right subject each time.</span></div>
+    <div class="check-item"><input type="checkbox"> <span>I can form "going to" correctly, always including am/is/are.</span></div>
+    <div class="check-item"><input type="checkbox"> <span>I can choose correctly between "me too" and "me neither."</span></div>
+    <div class="check-item"><input type="checkbox"> <span>I can name at least 6 weather words and 6 travel words.</span></div>
+    <div class="check-item"><input type="checkbox"> <span>I have completed all six exercises and the Activate writing task.</span></div>
+  </div>
+
+  <div class="wrapup">
+    <h3>&#128197; Before you finish this unit</h3>
+    <ul>
+      <li>Complete all six exercises (especially the listening task in Exercise 6)</li>
+      <li>Write your past-trip message AND describe your hometown (Activate)</li>
+      <li>Choose at least two Explore More tasks and do them genuinely</li>
+      <li>Review "going to" by noticing it in any English you hear this week</li>
+      <li><strong>Looking ahead:</strong> next week continues by discussing time and place, building on everything you've learned so far</li>
+    </ul>
+  </div>
+</div>
+</div><!-- /wrap -->
+
+
+<!-- SECTION: Footer - Creator & Copyright -->
+<nav class="lesson-nav" aria-label="Lessons">
+  <a class="lesson-link" rel="prev" href="G3_W3_PreClass.html"><span>&larr; Previous unit</span><strong>Grade 3 · Unit 3</strong>Cooking Together: Gerunds After Prepositions</a>
+  <a class="lesson-link lesson-home" href="../index.html"><span>&#8962; Home</span><strong>All grades</strong></a>
+  <a class="lesson-link lesson-next" rel="next" href="G3_W5_PreClass.html"><span>Next unit &rarr;</span><strong>Grade 3 · Unit 5</strong>Discussing Time &amp; Place</a>
+</nav>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p class="footer-copy">&copy; 2026 Bahar Esmaeelzadeh &middot; All rights reserved</p>
+    <p class="footer-line">Designed and created for English learners by Bahar Esmaeelzadeh.</p>
+    <p class="footer-links">
+      <a href="mailto:bahar.esmz.en@gmail.com">&#128231; bahar.esmz.en@gmail.com</a>
+      <span class="footer-dot">&middot;</span>
+      <a href="https://www.linkedin.com/in/bahar-esmaeelzadeh-650b98198" target="_blank" rel="noopener">&#128188; LinkedIn</a>
+    </p>
+    <p class="footer-note">If you found this helpful, feel free to get in touch.</p>
+  </div>
+</footer>
+
+<script>
+  // Progress bar is now driven by Companion pagination (see shared script block below)
+
+function tfCheck(btn,correct){
+  const card=btn.closest(".tf-card");
+  if(card.classList.contains("answered"))return;
+  card.classList.add("answered");
+  const chosen=btn.textContent.trim().charAt(0);
+  if(chosen===correct){btn.classList.add("correct-guess");}
+  else{btn.classList.add("wrong-guess");card.querySelectorAll(".tf-btn").forEach(s=>{if(s.textContent.trim().charAt(0)===correct)s.classList.add("correct-guess");});}
+}
+
+function checkExercise(num){
+  const block=document.getElementById("ex"+num+"block");
+  const inputs=block.querySelectorAll(".blank-input");
+  let correct=0;
+  inputs.forEach(input=>{
+    const prevTag=input.nextElementSibling;
+    if(prevTag&&prevTag.classList&&prevTag.classList.contains('answer-reveal'))prevTag.remove();
+    const answers=LessonCheck.split(input.dataset.answer);
+    const val=input.value.trim().toLowerCase();
+    const ok=LessonCheck.ok(input, answers);
+    input.style.borderColor=ok?"#1F3A2E":"#B14B34";
+    if(ok){correct++;}else{
+      const tag=document.createElement('span');
+      tag.className='answer-reveal';
+      tag.textContent='correct: '+LessonCheck.first(input.dataset.answer);
+      input.insertAdjacentElement('afterend',tag);
+    }
+  });
+  const fb=document.getElementById("feedback"+num);
+  fb.classList.add("show");
+  if(correct===inputs.length){fb.classList.add("good");fb.classList.remove("bad");fb.textContent="All "+inputs.length+" correct! Well done.";}
+  else{fb.classList.add("bad");fb.classList.remove("good");fb.textContent=correct+" of "+inputs.length+" correct. Check the red items.";}
+}
+
+function mcW3(btn,correct,fbId,rightMsg,wrongMsg){
+  const fb=document.getElementById(fbId);
+  let sib=fb.previousElementSibling;
+  const groupButtons=[];
+  while(sib&&sib.classList&&sib.classList.contains('mc-opt')){groupButtons.unshift(sib);sib=sib.previousElementSibling;}
+  groupButtons.forEach(o=>o.style.pointerEvents="none");
+  const chosen=btn.textContent.trim().charAt(0);
+  fb.classList.add("show");
+  if(chosen===correct){btn.classList.add("correct-flash");fb.classList.add("good");fb.classList.remove("bad");fb.textContent=rightMsg;}
+  else{btn.classList.add("wrong-flash");fb.classList.add("bad");fb.classList.remove("good");groupButtons.forEach(o=>{if(o.textContent.trim().charAt(0)===correct)o.classList.add("correct-flash");});fb.textContent=wrongMsg;}
+}
+
+let firstMatch=null,matchCount3=0;
+document.querySelectorAll("#matchGrid3 .match-item").forEach(item=>{
+  item.addEventListener("click",()=>{
+    if(item.classList.contains("matched"))return;
+    if(!firstMatch){firstMatch=item;item.classList.add("selected");return;}
+    if(firstMatch===item){firstMatch.classList.remove("selected");firstMatch=null;return;}
+    if(firstMatch.dataset.pair===item.dataset.pair){
+      firstMatch.classList.remove("selected");firstMatch.classList.add("matched");item.classList.add("matched");
+      matchCount3++;firstMatch=null;
+      if(matchCount3===5){const fb=document.getElementById("feedback3");fb.classList.add("show","good");fb.textContent="All 5 matched! Well done.";}
+    }else{
+      firstMatch.classList.add("wrong-flash");item.classList.add("wrong-flash");
+      setTimeout(()=>{firstMatch.classList.remove("selected","wrong-flash");item.classList.remove("wrong-flash");firstMatch=null;},700);
+    }
+  });
+});
+
+function updateWC(id,wcId){
+  const t=document.getElementById(id).value.trim();
+  const wc=t?t.split(/\s+/).length:0;
+  document.getElementById(wcId).textContent=wc+" word"+(wc!==1?"s":"");
+}
+
+/* Site frame (added): contents panel, back-to-top, table scroll hints */
+(function(){
+  var panel=document.getElementById('navPanel'),ov=document.getElementById('navOverlay'),
+      ham=document.getElementById('navHamburger'),closeB=document.getElementById('navClose'),
+      links=document.getElementById('navPanelLinks');
+  document.querySelectorAll('.toc a').forEach(function(a){
+    var n=document.createElement('a');
+    n.href=a.getAttribute('href');
+    n.textContent=a.textContent.replace(/^\s*\d+[a-z]?\.\s*/,'');
+    links.appendChild(n);
+  });
+  function openP(){panel.classList.add('open');ov.classList.add('open');ham.setAttribute('aria-expanded','true');panel.setAttribute('aria-hidden','false');}
+  function closeP(){panel.classList.remove('open');ov.classList.remove('open');ham.setAttribute('aria-expanded','false');panel.setAttribute('aria-hidden','true');}
+  ham.addEventListener('click',function(){panel.classList.contains('open')?closeP():openP();});
+  closeB.addEventListener('click',closeP);
+  ov.addEventListener('click',closeP);
+  links.addEventListener('click',function(e){if(e.target.tagName==='A')closeP();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeP();});
+  document.getElementById('navTopBtn').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  function hints(){document.querySelectorAll('.table-scroll').forEach(function(w){
+    if(w.scrollWidth>w.clientWidth+2){w.classList.add('has-overflow');}else{w.classList.remove('has-overflow');}
+  });}
+  window.addEventListener('resize',hints);window.addEventListener('load',hints);hints();
+  document.querySelectorAll('.table-scroll').forEach(function(w){
+    w.addEventListener('scroll',function(){if(w.scrollLeft>12)w.classList.remove('has-overflow');},{passive:true});
+  });
+})();
+
+</script>
+<!-- ══════════════════════════════════════════════════════
+     SHARED COMPANION SYSTEM — Mascot · Sound · Pagination · TTS
+     ══════════════════════════════════════════════════════ -->
+<div id="mascotWidget">
+  <div class="mascot-bubble" id="mascotBubble">
+    <button class="mb-close" onclick="Companion.hideBubble()" aria-label="Close">&times;</button>
+    <span class="mb-name">Bahar</span>
+    <span id="mascotText"></span>
+  </div>
+  <div class="mascot-avatar-wrap">
+    <button class="mascot-mute-btn" id="mascotMuteBtn" onclick="Companion.toggleMute()" aria-label="Mute sound effects" title="Mute sound effects">&#128266;</button>
+    <button class="mascot-avatar-btn" onclick="Companion.toggleBubble()" aria-label="Open guide, Bahar">
+      <img src="data:image/jpeg;base64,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" alt="Bahar, your self-study guide">
+    </button>
+  </div>
+</div>
+
+<script>
+const Companion = (function () {
+  const STORE_KEY = 'selfstudy_grade3_unit4';
+
+  // Some viewers (chat-app in-app previews, sandboxed iframes, private-browsing
+  // modes) block localStorage entirely — accessing it can throw synchronously.
+  // Everything below must survive that: fall back to an in-memory store so the
+  // page still works fully within a single viewing session, just without
+  // remembering progress across visits.
+  const memoryStore = {};
+  const safeStorage = {
+    get(key) {
+      try { return localStorage.getItem(key); }
+      catch (e) { return Object.prototype.hasOwnProperty.call(memoryStore, key) ? memoryStore[key] : null; }
+    },
+    set(key, value) {
+      try { localStorage.setItem(key, value); }
+      catch (e) { memoryStore[key] = value; }
+    }
+  };
+
+  let muted = safeStorage.get(STORE_KEY + '_muted') === '1';
+  let audioCtx = null;
+
+  function ctx() {
+    if (!audioCtx) {
+      try { audioCtx = new (window.AudioContext || window.webkitAudioContext)(); }
+      catch (e) { return null; }
+    }
+    return audioCtx;
+  }
+  // Mobile browsers (iOS Safari, Chrome Android) require the AudioContext to be
+  // created AND resumed inside a direct user-gesture handler, or it stays 'suspended'
+  // and no sound will ever play. Unlock it on the very first tap/click anywhere.
+  function unlockAudio() {
+    const ac = ctx();
+    if (ac && ac.state === 'suspended') { ac.resume().catch(() => {}); }
+  }
+  ['touchend', 'click'].forEach(evt => {
+    document.addEventListener(evt, unlockAudio, { once: true, passive: true });
+  });
+
+  function tone(freq, start, dur, type, gainVal) {
+    if (muted) return;
+    try {
+      const ac = ctx();
+      if (!ac) return;
+      if (ac.state === 'suspended') { ac.resume().catch(() => {}); }
+      const osc = ac.createOscillator();
+      const gain = ac.createGain();
+      osc.type = type || 'sine';
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0, ac.currentTime + start);
+      gain.gain.linearRampToValueAtTime(gainVal || 0.08, ac.currentTime + start + 0.01);
+      gain.gain.exponentialRampToValueAtTime(0.0001, ac.currentTime + start + dur);
+      osc.connect(gain); gain.connect(ac.destination);
+      osc.start(ac.currentTime + start);
+      osc.stop(ac.currentTime + start + dur + 0.02);
+    } catch (e) { /* audio unavailable, fail silently */ }
+  }
+  function playCorrect() { tone(523.25, 0, 0.12, 'sine', 0.09); tone(783.99, 0.1, 0.18, 'sine', 0.09); }
+  function playIncorrect() { tone(220, 0, 0.18, 'triangle', 0.07); }
+  function playSectionComplete() { tone(392, 0, 0.1, 'sine', 0.07); tone(523.25, 0.09, 0.1, 'sine', 0.07); tone(659.25, 0.18, 0.22, 'sine', 0.08); }
+  function playUnitComplete() {
+    [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => tone(f, i * 0.13, 0.28, 'sine', 0.09));
+  }
+
+  function toggleMute() {
+    muted = !muted;
+    safeStorage.set(STORE_KEY + '_muted', muted ? '1' : '0');
+    document.getElementById('mascotMuteBtn').textContent = muted ? '\u{1F507}' : '\u{1F50A}';
+    document.getElementById('mascotMuteBtn').title = muted ? 'Unmute sound effects' : 'Mute sound effects';
+  }
+
+  function say(text) {
+    const bubble = document.getElementById('mascotBubble');
+    document.getElementById('mascotText').textContent = text;
+    bubble.classList.add('show');
+    clearTimeout(say._t);
+    say._t = setTimeout(() => bubble.classList.remove('show'), 7000);
+  }
+  function hideBubble() { document.getElementById('mascotBubble').classList.remove('show'); }
+  function toggleBubble() {
+    const bubble = document.getElementById('mascotBubble');
+    bubble.classList.contains('show') ? hideBubble() : bubble.classList.add('show');
+  }
+
+  const TIPS = {
+    engage: "Read the chat and hometown profile once for the gist, then again to notice the language. No need to understand every word yet.",
+    notice: "Before you check the answers below — take your best guess first. Noticing patterns yourself makes them stick.",
+    study1: "Common mistake: forgetting am/is/are before &quot;going to.&quot; Slow down and check every future-plan sentence has one.",
+    agreement: "Try saying the examples out loud — the rhythm of &quot;me too&quot; and &quot;me neither&quot; is easier to remember once you've heard yourself say it.",
+    vocab1: "New words stick best in pairs. As you read, try pairing each word with a moment from Tom and Maya's weekend plan.",
+    exercises: "Take your time on these. Getting one wrong first and then fixing it teaches you more than getting it right by luck.",
+    activate: "Take your time writing this — it's meant to pull together everything from this week, not rush through it.",
+    speaking: "Recording yourself feels awkward at first — everyone thinks that. It's still the fastest way to hear your own patterns.",
+    listening: "Put one of these on in the background today, even for five minutes. Repeated exposure matters more than perfect focus.",
+    autonomy: "These tasks are yours to shape — pick the one that interests you most rather than working through them in order.",
+    summary: "You made it through the whole unit. Take thirty seconds to skim this summary before you close the page."
+  };
+  const CELEBRATE = [
+    "Nicely done — that section's complete.",
+    "Good work. On to the next part.",
+    "That's another one finished — keep the momentum going.",
+    "Solid progress. You're moving through this steadily."
+  ];
+
+  // ---------------- Pagination ----------------
+  let pages = [], current = 0;
+  function initPagination() {
+    pages = Array.from(document.querySelectorAll('.wrap > .tab-section'));
+    if (!pages.length) return;
+    const saved = parseInt(safeStorage.get(STORE_KEY + '_page') || '0', 10);
+    current = (saved >= 0 && saved < pages.length) ? saved : 0;
+
+    const bar = document.createElement('div');
+    bar.className = 'pager-bar';
+    bar.innerHTML = '<button class="pager-btn secondary" id="pagerBack">&larr; Back</button>' +
+      '<div class="pager-status"><strong id="pagerCount"></strong><span class="pager-section-name" id="pagerName"></span></div>' +
+      '<button class="pager-btn" id="pagerNext">Next &rarr;</button>';
+    const wrap = document.querySelector('.wrap');
+    wrap.appendChild(bar);
+
+    const rail = document.createElement('div');
+    rail.className = 'step-rail';
+    rail.id = 'stepRail';
+    const tocEl = wrap.querySelector('.toc');
+    if (tocEl && tocEl.nextSibling) wrap.insertBefore(rail, tocEl.nextSibling);
+    else wrap.insertBefore(rail, pages[0]);
+    pages.forEach((p, i) => {
+      const dot = document.createElement('div');
+      dot.className = 'step-dot';
+      dot.title = sectionLabel(p);
+      dot.addEventListener('click', () => goTo(i));
+      rail.appendChild(dot);
+    });
+
+    document.getElementById('pagerBack').addEventListener('click', () => goTo(current - 1));
+    document.getElementById('pagerNext').addEventListener('click', () => goTo(current + 1));
+
+    // Intercept internal TOC / nav-panel links so they page instead of scroll-jump
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const id = a.getAttribute('href').slice(1);
+        const idx = pages.findIndex(p => p.id === id);
+        if (idx >= 0) { e.preventDefault(); goTo(idx); }
+      });
+    });
+
+    render(true);
+  }
+  function sectionLabel(section) {
+    const h = section.querySelector('.tab-title');
+    return h ? h.textContent : section.id;
+  }
+  function goTo(idx) {
+    if (idx < 0 || idx >= pages.length || idx === current && document.querySelector('.page-active')) return;
+    const advancing = idx > current;
+    stopSpeak();
+    if (advancing && idx <= pages.length - 1 && idx > 0) playSectionComplete();
+    current = idx;
+    safeStorage.set(STORE_KEY + '_page', String(current));
+    render();
+    if (current === pages.length - 1) { setTimeout(() => { playUnitComplete(); say("You've reached the end of this unit. Well done — that's the whole thing covered."); }, 250); }
+  }
+  function render(initial) {
+    pages.forEach((p, i) => p.classList.toggle('page-active', i === current));
+    const fill = document.getElementById('progressFill');
+    if (fill) fill.style.width = (((current + 1) / pages.length) * 100) + '%';
+    document.getElementById('pagerCount').textContent = 'Step ' + (current + 1) + ' of ' + pages.length;
+    document.getElementById('pagerName').textContent = sectionLabel(pages[current]);
+    document.getElementById('pagerBack').disabled = current === 0;
+    document.getElementById('pagerNext').textContent = current === pages.length - 1 ? 'Finish ✓' : 'Next →';
+    document.getElementById('pagerNext').disabled = current === pages.length - 1;
+    document.querySelectorAll('.step-dot').forEach((d, i) => {
+      d.classList.toggle('active', i === current);
+      d.classList.toggle('done', i < current);
+    });
+    if (!initial) {
+      const railEl = document.getElementById('stepRail');
+      if (railEl) window.scrollTo({ top: Math.max(0, railEl.getBoundingClientRect().top + window.scrollY - 70), behavior: 'smooth' });
+    }
+    const tip = TIPS[pages[current].id];
+    if (tip) setTimeout(() => say(tip), initial ? 600 : 300);
+    else hideBubble();
+    if (typeof markScrollableTables === 'function') setTimeout(markScrollableTables, 50);
+  }
+
+  // ---------------- Text-to-speech ----------------
+  let speakRun = 0, speakQueue = [];
+  function stopSpeak() {
+    speakRun++;
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    document.querySelectorAll('.tts-btn.speaking').forEach(b => b.classList.remove('speaking'));
+  }
+  // Reads the text in short parts, because some browsers stop a long reading after about 15 seconds.
+  function speak(text, btn) {
+    if (!('speechSynthesis' in window)) { say("Your browser doesn't support read-aloud — try Chrome or Edge."); return; }
+    const synth = window.speechSynthesis;
+    const wasSpeaking = synth.speaking || synth.pending;
+    const sameButton = btn && btn.classList.contains('speaking');
+    stopSpeak();
+    if (sameButton) return;
+    const run = speakRun, parts = [];
+    (text.match(/(?:\b(?:Dr|Mr|Mrs|Ms|St)\.|[^.!?…])+[.!?…]*["'”’)]*\s*|[.!?…]+\s*/g) || [text]).map(s => s.trim()).filter(Boolean).forEach(s => {
+      const last = parts.length - 1;
+      if (last >= 0 && (parts[last] + ' ' + s).length < 160) parts[last] += ' ' + s; else parts.push(s);
+    });
+    const voices = synth.getVoices();
+    const voice = voices.find(v => /^en[-_]GB/i.test(v.lang)) || voices.find(v => /^en/i.test(v.lang));
+    speakQueue = parts.map((part, i) => {
+      const u = new SpeechSynthesisUtterance(part);
+      u.lang = voice ? voice.lang : 'en-GB'; if (voice) u.voice = voice; u.rate = 0.95;
+      u.onend = u.onerror = () => {
+        if (run !== speakRun) return;
+        if (i + 1 < speakQueue.length) synth.speak(speakQueue[i + 1]);
+        else if (btn) btn.classList.remove('speaking');
+      };
+      return u;
+    });
+    if (btn) btn.classList.add('speaking');
+    if (wasSpeaking) setTimeout(() => { if (run === speakRun) synth.speak(speakQueue[0]); }, 80);
+    else synth.speak(speakQueue[0]);
+  }
+
+
+  function boot() {
+    try {
+      const muteBtn = document.getElementById('mascotMuteBtn');
+      if (muteBtn) muteBtn.textContent = muted ? '\u{1F507}' : '\u{1F50A}';
+    } catch (e) { console.error('Companion mute-btn init failed:', e); }
+    try {
+      initPagination();
+    } catch (e) {
+      console.error('Companion pagination init failed:', e);
+      document.querySelectorAll('.wrap > .tab-section').forEach(s => s.classList.add('page-active'));
+    }
+    try {
+      // Wire up any "choose what happens next" branching scenario games.
+      // (Buttons only carry data-next attributes in the HTML; this is what
+      // actually makes them switch nodes when clicked/tapped.)
+      document.querySelectorAll('.branch-game').forEach(game => {
+        game.querySelectorAll('.branch-choice').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const next = btn.dataset.next;
+            if (!next) return;
+            game.querySelectorAll('.branch-node').forEach(n => n.classList.toggle('active', n.dataset.node === next));
+            playCorrect();
+          });
+        });
+      });
+    } catch (e) { console.error('Companion branch-game init failed:', e); }
+    try {
+      // Universal sound feedback: watches for any exercise-checker adding a
+      // "correct" or "incorrect" style class (feedback boxes, MC options, T/F
+      // buttons) and plays the matching sound automatically. This means sound
+      // works on every exercise, including ones with their own pre-existing
+      // check functions, without needing to edit each one individually.
+      const soundClasses = {
+        good: playCorrect, 'correct-flash': playCorrect, 'correct-guess': playCorrect,
+        bad: playIncorrect, 'wrong-flash': playIncorrect, 'wrong-guess': playIncorrect
+      };
+      const observer = new MutationObserver(mutations => {
+        for (const m of mutations) {
+          if (m.type !== 'attributes' || m.attributeName !== 'class') continue;
+          const el = m.target;
+          const oldClass = m.oldValue || '';
+          for (const cls of Object.keys(soundClasses)) {
+            const hasNow = el.classList.contains(cls);
+            const hadBefore = oldClass.split(/\s+/).includes(cls);
+            if (hasNow && !hadBefore) { soundClasses[cls](); break; }
+          }
+        }
+      });
+      observer.observe(document.body, { attributes: true, attributeFilter: ['class'], attributeOldValue: true, subtree: true });
+    } catch (e) { console.error('Companion sound observer init failed:', e); }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', boot);
+  } else {
+    boot();
+  }
+
+  return { toggleMute, say, hideBubble, toggleBubble, speak, playCorrect, playIncorrect, playSectionComplete, playUnitComplete, goTo: () => goTo, celebrate: () => CELEBRATE[Math.floor(Math.random() * CELEBRATE.length)] };
+})();
+</script>
+<script>
+function toggleAK(btn){var p=btn.nextElementSibling;if(p.hasAttribute('hidden')){p.removeAttribute('hidden');btn.setAttribute('aria-expanded','true');btn.textContent=btn.textContent.replace(/^Show/,'Hide');}else{p.setAttribute('hidden','');btn.setAttribute('aria-expanded','false');btn.textContent=btn.textContent.replace(/^Hide/,'Show');}}
+</script></body>
+</html>
